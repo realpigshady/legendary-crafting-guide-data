@@ -220,6 +220,10 @@
                   "minimum": 0,
                   "description": "reward: minutes per step (0/absent = default estimate)"
                 },
+                "after_activity": {
+                  "type": "string",
+                  "description": "vendor: sells the item only after the player has done this activity once (the activity gives the first copy: Gift of Shipwreck Strand Exploration after Map completion: Shipwreck Strand)"
+                },
                 "via_container": {
                   "type": "string",
                   "description": "reward: the achievement gives this box, which surely contains the item (Proof: Finite Result for Solution: Finite Result); opening it is part of the reward"

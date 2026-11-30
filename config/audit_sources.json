@@ -1,0 +1,45 @@
+{
+  "_note": "Goal audit facts (owner 2026-11-29, addon repo docs/audit/DATA_HANDOVER.md and docs/GOAL_AUDIT.md). Applied by tools/audit_sources.py after the walk, map completion and the other passes. Every id here was checked against the official API (/v2/items, /v2/achievements) on 2026-11-30.",
+  "reward_steps": {
+    "_note": "Reward sources whose achievement time the API step count gets wrong. steps x step_minutes is the planned time. DATA_HANDOVER 2: the five (Bonus) Strike Back achievements that give a Chest of Legendary Crafting Materials (item 68352): one step of 20 minutes each (owner, from experience). DATA_HANDOVER 12: Shipwreck Strand Mastery (8880, reward Survivor's Enchanted Compass 106370) and Starlit Weald Mastery (9057, reward Seer Wreath of Service 106627): 2-5 hours of play, planned at 5 hours in 30-60 minute sessions, so 6 steps of 50 minutes.",
+    "achievements": {
+      "5872": {"name": "(Bonus) Strike Back: Shiverpeaks Pass", "steps": 1, "step_minutes": 20},
+      "5925": {"name": "(Bonus) Strike Back: Cold War", "steps": 1, "step_minutes": 20},
+      "5879": {"name": "(Bonus) Strike Back: Whisper of Jormag", "steps": 1, "step_minutes": 20},
+      "5957": {"name": "(Bonus) Strike Back: Rally at the Eye", "steps": 1, "step_minutes": 20},
+      "5942": {"name": "(Bonus) Strike Back: Raven Sanctum", "steps": 1, "step_minutes": 20},
+      "8880": {"name": "Shipwreck Strand Mastery", "steps": 6, "step_minutes": 50},
+      "9057": {"name": "Starlit Weald Mastery", "steps": 6, "step_minutes": 50}
+    }
+  },
+  "salvage": {
+    "_note": "DATA_HANDOVER 1: Ball of Dark Energy (71994). Wiki Ball of Dark Energy, Acquisition: ascended weapons and armor salvaged with an Ascended Salvage Kit or Tool give one, guaranteed. The planner meets ascended gear as the Ascended Armor Chest (49208) and Ascended Weapon Chest (71413) that fractal chests, raids and loot boxes drop ([fast] loot): open the chest, take any piece, salvage it. The kit is not part of the cost (as for luck from salvage, owner 2026-11-24). Byproducts: the guaranteed Balls from salvaging Finite Result (5) and Upper Bound (9) for their Spirits (same wiki section).",
+    "sources": [
+      {"item": "Ball of Dark Energy", "item_id": 71994, "from": {"name": "Ascended Armor Chest", "item_id": 49208}, "output_count": 1},
+      {"item": "Ball of Dark Energy", "item_id": 71994, "from": {"name": "Ascended Weapon Chest", "item_id": 71413}, "output_count": 1}
+    ],
+    "byproducts": [
+      {"source_of": "Spirit of the Finite Result", "salvaged": "Finite Result", "item": "Ball of Dark Energy", "item_id": 71994, "count": 5},
+      {"source_of": "Spirit of the Upper Bound", "salvaged": "Upper Bound", "item": "Ball of Dark Energy", "item_id": 71994, "count": 9}
+    ],
+    "chest_guidance": "Ascended chest from fractal reward chests, raids, strikes and loot boxes: open it and take any piece of ascended gear to salvage."
+  },
+  "extra_nodes": {
+    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack.",
+    "nodes": [
+      {"id": "item:73834", "name": "Fractal Research Page", "item_id": 73834,
+       "guidance": "1 per daily recommended fractal (3 a day), 1 per Challenge Mode fractal (6 a day), 2 per weekly Fractal Fighter's Cache. 28 make a Fractal Journal."},
+      {"id": "item:75439", "name": "Fractal Journal", "item_id": 75439,
+       "craft": {"inputs": [{"node_id": "item:73834", "count": 28}], "output_count": 1},
+       "guidance": "Double-click a stack of 28 Fractal Research Pages to combine them into a journal."}
+    ]
+  },
+  "vendor_after_activity": {
+    "_note": "DATA_HANDOVER 10: the map vendors (50 g + 300,000 karma) sell these only after the first copy, which the activity gives (story chapter Path of Divinity; map completion). Each vendor source gets after_activity = that activity: the planner may only buy once the activity is done (Planner reads it; the addon ignores the field until then). Survivor's Enchanted Compass and Seer Wreath of Service need nothing here: their vendors' requirement names the mastery that rewards them, so plan::VendorAfterReward already treats them as re-buys.",
+    "items": {
+      "Gift of the Tides": {"item_id": 106275, "activity": "wiki:path_of_divinity"},
+      "Gift of Shipwreck Strand Exploration": {"item_id": 106467, "activity": "wiki:shipwreck_strand"},
+      "Gift of Starlit Weald Exploration": {"item_id": 106672, "activity": "wiki:starlit_weald"}
+    }
+  }
+}

@@ -1,0 +1,96 @@
+"""Goal audit facts (owner 2026-11-29; addon repo docs/audit/DATA_HANDOVER.md), from config/audit_sources.json.
+
+Runs after the walk and the other passes (map completion included), on the final nodes and activities:
+  reward_steps          steps / step_minutes on every reward source of the listed achievements
+  salvage.sources       a salvage source (kind vendor, open_container + salvage) for an item from a box the
+                        planner meets as loot (Ball of Dark Energy from the ascended armor and weapon chests);
+                        the box becomes a node when the pack has none (its sources come from the overlay's loot)
+  salvage.byproducts    a sure extra result on an existing salvage source (Finite Result -> 5 Balls)
+  extra_nodes           nodes no tree walks to (Fractal Research Page, Fractal Journal), for the research layer
+  vendor_after_activity after_activity on the vendor sources of items whose first copy an activity gives
+Missing targets are warnings, never failures.
+"""
+from __future__ import annotations
+
+import json
+import urllib.parse
+from pathlib import Path
+
+CONFIG = json.loads((Path(__file__).resolve().parent.parent / "config" / "audit_sources.json").read_text(encoding="utf-8"))
+WIKI = "https://wiki.guildwars2.com/wiki/"
+
+
+def _wiki(name: str) -> str:
+    return WIKI + urllib.parse.quote(name.replace(" ", "_"))
+
+
+def _node(nodes: dict[str, dict], item_id: int, name: str, guidance: str, sources: list[dict]) -> dict:
+    nid = f"item:{item_id}"
+    if nid not in nodes:
+        nodes[nid] = {"id": nid, "type": "drop", "name": name, "item_id": item_id, "sources": sources,
+                      "guidance": {"wiki_url": _wiki(name), "text": guidance, "waypoint_chat_code": None}}
+    return nodes[nid]
+
+
+def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[str]]:
+    warn: list[str] = []
+    st = {"reward_steps": 0, "salvage_sources": 0, "salvage_byproducts": 0, "extra_nodes": 0, "vendor_after_activity": 0}
+
+    steps = {int(k): v for k, v in CONFIG["reward_steps"]["achievements"].items()}
+    seen = set()
+    for n in nodes.values():
+        for s in n["sources"]:
+            v = steps.get(s.get("achievement_id")) if s["kind"] == "reward" else None
+            if v:
+                s["steps"] = v["steps"]
+                s["step_minutes"] = v["step_minutes"]
+                seen.add(s["achievement_id"])
+                st["reward_steps"] += 1
+    for a in sorted(set(steps) - seen):
+        warn.append(f"audit sources: achievement {a} ({steps[a]['name']}) is no reward source in this pack")
+
+    sv = CONFIG["salvage"]
+    for c in sv["sources"]:
+        target = nodes.get(f"item:{c['item_id']}")
+        if target is None:
+            warn.append(f"audit sources: {c['item']} not in this pack; salvage from {c['from']['name']} left out")
+            continue
+        box = _node(nodes, c["from"]["item_id"], c["from"]["name"], sv["chest_guidance"], [{"kind": "other", "inputs": []}])
+        src = {"kind": "vendor", "inputs": [{"node_id": box["id"], "count": 1}], "open_container": True,
+               "salvage": True, "output_count": c["output_count"]}
+        if not any(s.get("salvage") and s["inputs"] == src["inputs"] for s in target["sources"]):
+            target["sources"] = [s for s in target["sources"] if s["kind"] != "other"] + [src]
+            st["salvage_sources"] += 1
+    by_name = {n["name"]: n for n in nodes.values()}
+    for b in sv["byproducts"]:
+        spirit, salvaged, item = by_name.get(b["source_of"]), by_name.get(b["salvaged"]), nodes.get(f"item:{b['item_id']}")
+        if not (spirit and salvaged and item):
+            warn.append(f"audit sources: {b['source_of']} / {b['salvaged']} / {b['item']} not all in this pack; byproduct left out")
+            continue
+        for s in spirit["sources"]:
+            if s.get("salvage") and any(i["node_id"] == salvaged["id"] for i in s["inputs"]):
+                bp = s.setdefault("byproducts", [])
+                if not any(x["node_id"] == item["id"] for x in bp):
+                    bp.append({"node_id": item["id"], "name": item["name"], "count": b["count"]})
+                    st["salvage_byproducts"] += 1
+
+    for e in CONFIG["extra_nodes"]["nodes"]:
+        if e["id"] in nodes:
+            continue
+        srcs = [{"kind": "craft", "inputs": e["craft"]["inputs"], "output_count": e["craft"]["output_count"],
+                 "disciplines": [], "recipe_id": None}] if e.get("craft") else [{"kind": "other", "inputs": []}]
+        _node(nodes, e["item_id"], e["name"], e["guidance"], srcs)
+        st["extra_nodes"] += 1
+
+    for name, c in CONFIG["vendor_after_activity"]["items"].items():
+        n = nodes.get(f"item:{c['item_id']}")
+        if n is None:
+            continue   # no tree of this pack needs it
+        if c["activity"] not in final:
+            warn.append(f"audit sources: {name}: activity {c['activity']} not in this pack; vendor left ungated")
+            continue
+        for s in n["sources"]:
+            if s["kind"] == "vendor":
+                s["after_activity"] = c["activity"]
+                st["vendor_after_activity"] += 1
+    return st, warn

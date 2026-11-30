@@ -43,6 +43,7 @@ import festivals as fest  # noqa: E402
 import forge_outcomes as fo  # noqa: E402
 import activity_links as alinks  # noqa: E402
 import activity_matches as amatch  # noqa: E402
+import audit_sources  # noqa: E402
 
 FORMAT_VERSION = 1
 GW2_API = "https://api.guildwars2.com"
@@ -519,6 +520,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     stats["mirror_routes"], mwarn = mirror_routes.apply(final, nodes, maps)
     warnings += mwarn
     print(f"mirror routes: {stats['mirror_routes']}")
+    # goal audit facts (config/audit_sources.json, owner 2026-11-29): reward steps, ascended salvage, extra nodes
+    stats["audit_sources"], awarn = audit_sources.apply(final, nodes)
+    warnings += awarn
+    print(f"audit sources: {stats['audit_sources']}")
     def places(names: list[str]) -> dict[str, list[dict]]:
         try:
             return smw.get("place", names)
