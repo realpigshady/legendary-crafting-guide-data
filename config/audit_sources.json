@@ -3,43 +3,576 @@
   "reward_steps": {
     "_note": "Reward sources whose achievement time the API step count gets wrong. steps x step_minutes is the planned time. DATA_HANDOVER 2: the five (Bonus) Strike Back achievements that give a Chest of Legendary Crafting Materials (item 68352): one step of 20 minutes each (owner, from experience). DATA_HANDOVER 12: Shipwreck Strand Mastery (8880, reward Survivor's Enchanted Compass 106370) and Starlit Weald Mastery (9057, reward Seer Wreath of Service 106627): 2-5 hours of play, planned at 5 hours in 30-60 minute sessions, so 6 steps of 50 minutes.",
     "achievements": {
-      "5872": {"name": "(Bonus) Strike Back: Shiverpeaks Pass", "steps": 1, "step_minutes": 20},
-      "5925": {"name": "(Bonus) Strike Back: Cold War", "steps": 1, "step_minutes": 20},
-      "5879": {"name": "(Bonus) Strike Back: Whisper of Jormag", "steps": 1, "step_minutes": 20},
-      "5957": {"name": "(Bonus) Strike Back: Rally at the Eye", "steps": 1, "step_minutes": 20},
-      "5942": {"name": "(Bonus) Strike Back: Raven Sanctum", "steps": 1, "step_minutes": 20},
-      "8880": {"name": "Shipwreck Strand Mastery", "steps": 6, "step_minutes": 50},
-      "9057": {"name": "Starlit Weald Mastery", "steps": 6, "step_minutes": 50}
+      "5872": {
+        "name": "(Bonus) Strike Back: Shiverpeaks Pass",
+        "steps": 1,
+        "step_minutes": 20
+      },
+      "5925": {
+        "name": "(Bonus) Strike Back: Cold War",
+        "steps": 1,
+        "step_minutes": 20
+      },
+      "5879": {
+        "name": "(Bonus) Strike Back: Whisper of Jormag",
+        "steps": 1,
+        "step_minutes": 20
+      },
+      "5957": {
+        "name": "(Bonus) Strike Back: Rally at the Eye",
+        "steps": 1,
+        "step_minutes": 20
+      },
+      "5942": {
+        "name": "(Bonus) Strike Back: Raven Sanctum",
+        "steps": 1,
+        "step_minutes": 20
+      },
+      "8880": {
+        "name": "Shipwreck Strand Mastery",
+        "steps": 6,
+        "step_minutes": 50
+      },
+      "9057": {
+        "name": "Starlit Weald Mastery",
+        "steps": 6,
+        "step_minutes": 50
+      }
     }
   },
   "salvage": {
-    "_note": "DATA_HANDOVER 1: Ball of Dark Energy (71994). Wiki Ball of Dark Energy, Acquisition: ascended weapons and armor salvaged with an Ascended Salvage Kit or Tool give one, guaranteed. The planner meets ascended gear as the Ascended Armor Chest (49208) and Ascended Weapon Chest (71413) that fractal chests, raids and loot boxes drop ([fast] loot): open the chest, take any piece, salvage it. The kit is not part of the cost (as for luck from salvage, owner 2026-11-24). Byproducts: the guaranteed Balls from salvaging Finite Result (5) and Upper Bound (9) for their Spirits (same wiki section).",
+    "_note": "DATA_HANDOVER 1: Ball of Dark Energy (71994). Wiki Ball of Dark Energy, Acquisition: ascended weapons and armor salvaged with an Ascended Salvage Kit or Tool give one, guaranteed. The planner meets ascended gear as the Ascended Armor Chest (49208) and Ascended Weapon Chest (71413) that fractal chests, raids and loot boxes drop ([fast] loot): open the chest, take any piece, salvage it. The kit is not part of the cost (as for luck from salvage, owner 2026-11-24). Byproducts: the guaranteed Balls from salvaging Finite Result (5) and Upper Bound (9) for their Spirits (same wiki section). Byproducts of the chest salvage from the wiki's Ball of Dark Energy/Salvage Rate research (probe 2026-11-30, modern entries): armor 1.000 Ball, 0.77 Lesser Vision Crystal, 0.23 Vision Crystal a piece (111 pieces); weapons 1.000 Ball, 1.00 Vision Crystal (148 pieces).",
     "sources": [
-      {"item": "Ball of Dark Energy", "item_id": 71994, "from": {"name": "Ascended Armor Chest", "item_id": 49208}, "output_count": 1},
-      {"item": "Ball of Dark Energy", "item_id": 71994, "from": {"name": "Ascended Weapon Chest", "item_id": 71413}, "output_count": 1}
+      {
+        "item": "Ball of Dark Energy",
+        "item_id": 71994,
+        "from": {
+          "name": "Ascended Armor Chest",
+          "item_id": 49208
+        },
+        "output_count": 1,
+        "byproducts": [
+          {
+            "item": "Vision Crystal",
+            "item_id": 46746,
+            "count": 0.23
+          },
+          {
+            "item": "Lesser Vision Crystal",
+            "item_id": 49523,
+            "count": 0.77
+          }
+        ]
+      },
+      {
+        "item": "Ball of Dark Energy",
+        "item_id": 71994,
+        "from": {
+          "name": "Ascended Weapon Chest",
+          "item_id": 71413
+        },
+        "output_count": 1,
+        "byproducts": [
+          {
+            "item": "Vision Crystal",
+            "item_id": 46746,
+            "count": 1.0
+          }
+        ]
+      }
     ],
     "byproducts": [
-      {"source_of": "Spirit of the Finite Result", "salvaged": "Finite Result", "item": "Ball of Dark Energy", "item_id": 71994, "count": 5},
-      {"source_of": "Spirit of the Upper Bound", "salvaged": "Upper Bound", "item": "Ball of Dark Energy", "item_id": 71994, "count": 9}
+      {
+        "source_of": "Spirit of the Finite Result",
+        "salvaged": "Finite Result",
+        "item": "Ball of Dark Energy",
+        "item_id": 71994,
+        "count": 5
+      },
+      {
+        "source_of": "Spirit of the Upper Bound",
+        "salvaged": "Upper Bound",
+        "item": "Ball of Dark Energy",
+        "item_id": 71994,
+        "count": 9
+      }
     ],
     "chest_guidance": "Ascended chest from fractal reward chests, raids, strikes and loot boxes: open it and take any piece of ascended gear to salvage."
   },
   "extra_nodes": {
-    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack.",
+    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack. DATA_HANDOVER 6: Fractal Encryption (75919, tradeable per the API, dropped by fractal reward chests; the [fast] overlay opens it with BUY-4373's keys). DATA_HANDOVER 8: +1 to +10 Agony Infusion (49424-49433, API). +1 drops from fractal reward chests and Cracked Fractal Encryptions ([fast] loot); each higher tier is the Artificer recipe 2 x the tier below + 1 Thermocatalytic Reagent (recipes 7851-7859, rating 100, API); INFUZ-5959 sells the odd tiers for lower-tier infusions and coin (wiki INFUZ-5959, probe 2026-11-30). Left out: Infusion Deconstruction (one tier into two of the tier below) would make a cycle with the recipes and is never a way up.",
     "nodes": [
-      {"id": "item:73834", "name": "Fractal Research Page", "item_id": 73834,
-       "guidance": "1 per daily recommended fractal (3 a day), 1 per Challenge Mode fractal (6 a day), 2 per weekly Fractal Fighter's Cache. 28 make a Fractal Journal."},
-      {"id": "item:75439", "name": "Fractal Journal", "item_id": 75439,
-       "craft": {"inputs": [{"node_id": "item:73834", "count": 28}], "output_count": 1},
-       "guidance": "Double-click a stack of 28 Fractal Research Pages to combine them into a journal."}
+      {
+        "id": "item:73834",
+        "name": "Fractal Research Page",
+        "item_id": 73834,
+        "guidance": "1 per daily recommended fractal (3 a day), 1 per Challenge Mode fractal (6 a day), 2 per weekly Fractal Fighter's Cache. 28 make a Fractal Journal.",
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "id": "item:75439",
+        "name": "Fractal Journal",
+        "item_id": 75439,
+        "guidance": "Double-click a stack of 28 Fractal Research Pages to combine them into a journal.",
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:73834",
+                "count": 28
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [],
+            "recipe_id": null
+          }
+        ]
+      },
+      {
+        "id": "item:75919",
+        "name": "Fractal Encryption",
+        "item_id": 75919,
+        "sources": [
+          {
+            "kind": "trading_post",
+            "inputs": []
+          }
+        ],
+        "guidance": "Dropped by fractal reward chests (2-6 a fractal by scale) or bought on the Trading Post. Open with a Fractal Encryption Key from BUY-4373."
+      },
+      {
+        "id": "item:49424",
+        "name": "+1 Agony Infusion",
+        "item_id": 49424,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "1-3 drop from fractal reward chests; 2 from each Cracked Fractal Encryption once Recursive Resourcing is trained."
+      },
+      {
+        "id": "item:49425",
+        "name": "+2 Agony Infusion",
+        "item_id": 49425,
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:49424",
+                "count": 2
+              },
+              {
+                "node_id": "item:46747",
+                "count": 1
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [
+              "Artificer"
+            ],
+            "recipe_id": "7851"
+          }
+        ],
+        "guidance": "Artificer: combine two +1 Agony Infusions with a Thermocatalytic Reagent."
+      },
+      {
+        "id": "item:49426",
+        "name": "+3 Agony Infusion",
+        "item_id": 49426,
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:49425",
+                "count": 2
+              },
+              {
+                "node_id": "item:46747",
+                "count": 1
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [
+              "Artificer"
+            ],
+            "recipe_id": "7852"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49424",
+                "count": 4
+              },
+              {
+                "node_id": "currency:1",
+                "count": 448
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          }
+        ],
+        "guidance": "Artificer: combine two +2 Agony Infusions with a Thermocatalytic Reagent. Or buy it from INFUZ-5959 in the Mistlock Observatory for lower infusions and coin."
+      },
+      {
+        "id": "item:49427",
+        "name": "+4 Agony Infusion",
+        "item_id": 49427,
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:49426",
+                "count": 2
+              },
+              {
+                "node_id": "item:46747",
+                "count": 1
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [
+              "Artificer"
+            ],
+            "recipe_id": "7853"
+          }
+        ],
+        "guidance": "Artificer: combine two +3 Agony Infusions with a Thermocatalytic Reagent."
+      },
+      {
+        "id": "item:49428",
+        "name": "+5 Agony Infusion",
+        "item_id": 49428,
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:49427",
+                "count": 2
+              },
+              {
+                "node_id": "item:46747",
+                "count": 1
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [
+              "Artificer"
+            ],
+            "recipe_id": "7854"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49424",
+                "count": 16
+              },
+              {
+                "node_id": "currency:1",
+                "count": 2240
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49426",
+                "count": 4
+              },
+              {
+                "node_id": "currency:1",
+                "count": 448
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          }
+        ],
+        "guidance": "Artificer: combine two +4 Agony Infusions with a Thermocatalytic Reagent. Or buy it from INFUZ-5959 in the Mistlock Observatory for lower infusions and coin."
+      },
+      {
+        "id": "item:49429",
+        "name": "+6 Agony Infusion",
+        "item_id": 49429,
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:49428",
+                "count": 2
+              },
+              {
+                "node_id": "item:46747",
+                "count": 1
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [
+              "Artificer"
+            ],
+            "recipe_id": "7855"
+          }
+        ],
+        "guidance": "Artificer: combine two +5 Agony Infusions with a Thermocatalytic Reagent."
+      },
+      {
+        "id": "item:49430",
+        "name": "+7 Agony Infusion",
+        "item_id": 49430,
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:49429",
+                "count": 2
+              },
+              {
+                "node_id": "item:46747",
+                "count": 1
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [
+              "Artificer"
+            ],
+            "recipe_id": "7856"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49424",
+                "count": 64
+              },
+              {
+                "node_id": "currency:1",
+                "count": 9424
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49426",
+                "count": 16
+              },
+              {
+                "node_id": "currency:1",
+                "count": 2240
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49428",
+                "count": 4
+              },
+              {
+                "node_id": "currency:1",
+                "count": 448
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          }
+        ],
+        "guidance": "Artificer: combine two +6 Agony Infusions with a Thermocatalytic Reagent. Or buy it from INFUZ-5959 in the Mistlock Observatory for lower infusions and coin."
+      },
+      {
+        "id": "item:49431",
+        "name": "+8 Agony Infusion",
+        "item_id": 49431,
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:49430",
+                "count": 2
+              },
+              {
+                "node_id": "item:46747",
+                "count": 1
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [
+              "Artificer"
+            ],
+            "recipe_id": "7857"
+          }
+        ],
+        "guidance": "Artificer: combine two +7 Agony Infusions with a Thermocatalytic Reagent."
+      },
+      {
+        "id": "item:49432",
+        "name": "+9 Agony Infusion",
+        "item_id": 49432,
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:49431",
+                "count": 2
+              },
+              {
+                "node_id": "item:46747",
+                "count": 1
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [
+              "Artificer"
+            ],
+            "recipe_id": "7858"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49424",
+                "count": 256
+              },
+              {
+                "node_id": "currency:1",
+                "count": 38144
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49426",
+                "count": 64
+              },
+              {
+                "node_id": "currency:1",
+                "count": 9424
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49428",
+                "count": 16
+              },
+              {
+                "node_id": "currency:1",
+                "count": 2240
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:49430",
+                "count": 4
+              },
+              {
+                "node_id": "currency:1",
+                "count": 448
+              }
+            ],
+            "output_count": 1,
+            "vendor": "INFUZ-5959"
+          }
+        ],
+        "guidance": "Artificer: combine two +8 Agony Infusions with a Thermocatalytic Reagent. Or buy it from INFUZ-5959 in the Mistlock Observatory for lower infusions and coin."
+      },
+      {
+        "id": "item:49433",
+        "name": "+10 Agony Infusion",
+        "item_id": 49433,
+        "sources": [
+          {
+            "kind": "craft",
+            "inputs": [
+              {
+                "node_id": "item:49432",
+                "count": 2
+              },
+              {
+                "node_id": "item:46747",
+                "count": 1
+              }
+            ],
+            "output_count": 1,
+            "disciplines": [
+              "Artificer"
+            ],
+            "recipe_id": "7859"
+          }
+        ],
+        "guidance": "Artificer: combine two +9 Agony Infusions with a Thermocatalytic Reagent."
+      }
     ]
   },
   "vendor_after_activity": {
     "_note": "DATA_HANDOVER 10: the map vendors (50 g + 300,000 karma) sell these only after the first copy, which the activity gives (story chapter Path of Divinity; map completion). Each vendor source gets after_activity = that activity: the planner may only buy once the activity is done (Planner reads it; the addon ignores the field until then). Survivor's Enchanted Compass and Seer Wreath of Service need nothing here: their vendors' requirement names the mastery that rewards them, so plan::VendorAfterReward already treats them as re-buys.",
     "items": {
-      "Gift of the Tides": {"item_id": 106275, "activity": "wiki:path_of_divinity"},
-      "Gift of Shipwreck Strand Exploration": {"item_id": 106467, "activity": "wiki:shipwreck_strand"},
-      "Gift of Starlit Weald Exploration": {"item_id": 106672, "activity": "wiki:starlit_weald"}
+      "Gift of the Tides": {
+        "item_id": 106275,
+        "activity": "wiki:path_of_divinity"
+      },
+      "Gift of Shipwreck Strand Exploration": {
+        "item_id": 106467,
+        "activity": "wiki:shipwreck_strand"
+      },
+      "Gift of Starlit Weald Exploration": {
+        "item_id": 106672,
+        "activity": "wiki:starlit_weald"
+      }
+    }
+  },
+  "vendor_templates": {
+    "_note": "Vendor entries for hand-written sources (copied from the walk's own INFUZ-5959 entry for Agonized Essence).",
+    "INFUZ-5959": {
+      "npc": "INFUZ-5959",
+      "locations": [
+        "Mistlock Observatory",
+        "Mistlock Sanctuary"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Fort Marriner Waypoint",
+      "waypoint_chat_code": "[&BDAEAAA=]"
     }
   }
 }

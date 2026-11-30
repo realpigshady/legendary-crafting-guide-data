@@ -45,7 +45,13 @@ def test_audit_sources():
     # the map vendor sells only after map completion (DATA_HANDOVER 10); the activity source is untouched
     v, a = nodes["item:106467"]["sources"]
     assert v["after_activity"] == "wiki:shipwreck_strand" and "after_activity" not in a
-    assert st["salvage_sources"] == 2 and st["extra_nodes"] == 2
+    assert st["salvage_sources"] == 2 and st["extra_nodes"] == 13
+    # +4 Agony Infusion: the Artificer recipe (2 x +3 + 1 reagent); +5 also from INFUZ-5959 (DATA_HANDOVER 8)
+    c = nodes["item:49427"]["sources"][0]
+    assert c["recipe_id"] == "7853" and c["inputs"] == [{"node_id": "item:49426", "count": 2}, {"node_id": "item:46747", "count": 1}]
+    v = [s for s in nodes["item:49428"]["sources"] if s["kind"] == "vendor"]
+    assert len(v) == 2 and v[0]["vendors"][0]["npc"] == "INFUZ-5959" and v[0]["inputs"][0] == {"node_id": "item:49424", "count": 16}
+    assert nodes["item:75919"]["sources"] == [{"kind": "trading_post", "inputs": []}]
     # idempotent
     au.apply(final, nodes)
     assert len(nodes["item:71994"]["sources"]) == 2 and len(nodes["item:75066"]["sources"][0]["byproducts"]) == 1

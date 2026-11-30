@@ -6,7 +6,8 @@ Runs after the walk and the other passes (map completion included), on the final
                         planner meets as loot (Ball of Dark Energy from the ascended armor and weapon chests);
                         the box becomes a node when the pack has none (its sources come from the overlay's loot)
   salvage.byproducts    a sure extra result on an existing salvage source (Finite Result -> 5 Balls)
-  extra_nodes           nodes no tree walks to (Fractal Research Page, Fractal Journal), for the research layer
+  extra_nodes           nodes no tree walks to (Fractal Research Page / Journal, Fractal Encryption, +1 to +10 Agony
+                        Infusion), with hand-written sources (vendor rows take their NPC entry from vendor_templates)
   vendor_after_activity after_activity on the vendor sources of items whose first copy an activity gives
 Missing targets are warnings, never failures.
 """
@@ -58,6 +59,10 @@ def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[st
         box = _node(nodes, c["from"]["item_id"], c["from"]["name"], sv["chest_guidance"], [{"kind": "other", "inputs": []}])
         src = {"kind": "vendor", "inputs": [{"node_id": box["id"], "count": 1}], "open_container": True,
                "salvage": True, "output_count": c["output_count"]}
+        bp = [{"node_id": f"item:{b['item_id']}", "name": nodes[f"item:{b['item_id']}"]["name"], "count": b["count"]}
+              for b in c.get("byproducts", []) if f"item:{b['item_id']}" in nodes]
+        if bp:
+            src["byproducts"] = bp
         if not any(s.get("salvage") and s["inputs"] == src["inputs"] for s in target["sources"]):
             target["sources"] = [s for s in target["sources"] if s["kind"] != "other"] + [src]
             st["salvage_sources"] += 1
@@ -77,8 +82,12 @@ def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[st
     for e in CONFIG["extra_nodes"]["nodes"]:
         if e["id"] in nodes:
             continue
-        srcs = [{"kind": "craft", "inputs": e["craft"]["inputs"], "output_count": e["craft"]["output_count"],
-                 "disciplines": [], "recipe_id": None}] if e.get("craft") else [{"kind": "other", "inputs": []}]
+        srcs = []
+        for s in e["sources"]:
+            s = json.loads(json.dumps(s))
+            if "vendor" in s:   # a hand-written vendor row: the template's NPC entry
+                s["vendors"] = [CONFIG["vendor_templates"][s.pop("vendor")]]
+            srcs.append(s)
         _node(nodes, e["item_id"], e["name"], e["guidance"], srcs)
         st["extra_nodes"] += 1
 
