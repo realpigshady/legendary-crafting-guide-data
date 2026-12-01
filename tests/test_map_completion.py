@@ -37,8 +37,8 @@ def test_generic_activity_dropped_and_zone_enriched():
 
 def test_owner_minutes_and_ten_maps():
     assert mc.CONFIG["minutes"] == 60
-    assert len(mc.CONFIG["maps"]) == 14
-    assert {c["expansion"] for c in mc.CONFIG["maps"].values()} == {"hot", "eod", "soto", "jw"}
+    assert len(mc.CONFIG["maps"]) == 16   # + Shipwreck Strand and Starlit Weald (goal audit, owner 2026-11-29)
+    assert {c["expansion"] for c in mc.CONFIG["maps"].values()} == {"hot", "eod", "soto", "jw", "voe"}
 
 
 def _soto_pack():
