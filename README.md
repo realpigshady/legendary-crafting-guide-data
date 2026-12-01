@@ -29,7 +29,7 @@ python3 tools/lookup.py api /v2/items 19675 19976
 python3 tools/lookup.py --fetch batch questions.json   # misses and entries older than 7 days: one probe job
 ```
 
-With `--fetch`, every miss and every entry older than 7 days goes to one `probe-wiki.yml` run (`mode=lookup`), which commits the answers to the current branch; the tool then pulls and answers. `probe-wiki.yml` also keeps its `probe/queries.json` replies in the cache, and its weekly schedule (Tuesday 03:41 UTC, `mode=refresh`) re-fetches every entry older than 7 days. The pack build keeps using `snapshot/`.
+With `--fetch`, every miss and every entry older than 7 days goes to one `probe-wiki.yml` run (`mode=lookup`), which commits the answers to the current branch; the tool then pulls and answers. `probe-wiki.yml` also keeps its `probe/queries.json` replies in the cache, and its weekly schedule (Tuesday 03:41 UTC, `mode=refresh`) re-fetches every entry older than 7 days. Trading Post prices and listings count as fresh for 1 hour only. The pack build keeps using `snapshot/`.
 
 ## Local run
 

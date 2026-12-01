@@ -84,3 +84,20 @@ def test_answer_from_cache_needs_no_job(cache, capsys, monkeypatch):
 def test_miss_without_fetch_exits_3(cache, capsys):
     assert lookup.main(["page", "Nope"]) == 3
     assert "not cached" in capsys.readouterr().out
+
+
+def test_prices_fresh_for_one_hour_only(cache):
+    idx = {}
+    now = lookup.now_utc()
+    lookup.store(idx, {"api": "/v2/commerce/prices", "id": "19976"}, {"id": 19976}, now - dt.timedelta(hours=2), "api")
+    lookup.store(idx, {"api": "/v2/items", "id": "19976"}, {"id": 19976}, now - dt.timedelta(hours=2), "api")
+    fresh, stale, _ = lookup.classify([{"api": "/v2/commerce/prices", "id": "19976"}, {"api": "/v2/items", "id": "19976"}], idx, 7, now)
+    assert stale == [{"api": "/v2/commerce/prices", "id": "19976"}] and fresh == [{"api": "/v2/items", "id": "19976"}]
+
+
+def test_cancelled_run_is_asked_once_more(cache, monkeypatch, capsys):
+    calls = []
+    monkeypatch.setattr(lookup, "git", lambda *a: "data-lookup-cache")
+    monkeypatch.setattr(lookup, "dispatch", lambda units, ref, wait: calls.append(ref) or ("cancelled" if len(calls) == 1 else "success"))
+    lookup.main(["--fetch", "page", "Nope"])
+    assert calls == ["data-lookup-cache", "data-lookup-cache"]

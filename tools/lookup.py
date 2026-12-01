@@ -73,7 +73,8 @@ ID_ENDPOINTS = {
     "/v2/materials", "/v2/stories", "/v2/quests", "/v2/specializations", "/v2/traits",
     "/v2/skills", "/v2/professions", "/v2/legends", "/v2/pets", "/v2/files",
 }
-PRICE_PATHS = {"/v2/commerce/prices", "/v2/commerce/listings"}  # change by the minute; cached like the rest, read with care
+PRICE_PATHS = {"/v2/commerce/prices", "/v2/commerce/listings"}  # change by the minute: fresh for 1 hour only
+PRICE_MAX_AGE_DAYS = 1 / 24
 
 
 # ---------------------------------------------------------------- requests and keys
@@ -204,7 +205,7 @@ def classify(units: list[dict], index: dict, max_age: float, at: dt.datetime):
         meta = index.get(k)
         if meta is None or not (ROOT / meta["file"]).exists():
             missing.append(u)
-        elif age_days(meta["fetched"], at) > max_age:
+        elif age_days(meta["fetched"], at) > (min(max_age, PRICE_MAX_AGE_DAYS) if u.get("api", "").split("?")[0] in PRICE_PATHS else max_age):
             stale.append(u)
         else:
             fresh.append(u)
@@ -406,7 +407,7 @@ def gh(*args: str) -> str:
     return subprocess.run(["gh", *args], check=True, capture_output=True, text=True).stdout.strip()
 
 
-def dispatch(units: list[dict], ref: str, wait: bool) -> int | None:
+def dispatch(units: list[dict], ref: str, wait: bool):
     payload = json.dumps(units, ensure_ascii=False, separators=(",", ":"))
     if len(payload) > 60000:
         sys.exit(f"{len(units)} requests are {len(payload)} chars; a dispatch input holds about 60000. Split them.")
@@ -432,10 +433,11 @@ def dispatch(units: list[dict], ref: str, wait: bool) -> int | None:
         r = json.loads(gh("api", f"repos/{GH_REPO}/actions/runs/{run_id}"))
         if r["status"] == "completed":
             print(f"run {run_id}: {r['conclusion']}", file=sys.stderr)
+            conclusion = r["conclusion"]
             break
         time.sleep(10)
     git("pull", "--rebase", "--quiet", "origin", ref)
-    return run_id
+    return conclusion
 
 
 def answer(reqs: list[dict], args) -> int:
@@ -453,7 +455,11 @@ def answer(reqs: list[dict], args) -> int:
     print(f"lookup: {len(uniq)} asked, {len(fresh)} fresh in cache, {len(stale)} older than {args.max_age:g} d, "
           f"{len(missing)} missing -> {'no runner job' if not todo else str(len(todo)) + ' to fetch'}", file=sys.stderr)
     if todo and args.fetch:
-        dispatch(todo, args.ref or git("rev-parse", "--abbrev-ref", "HEAD"), wait=True)
+        ref = args.ref or git("rev-parse", "--abbrev-ref", "HEAD")
+        for attempt in range(2):  # probe-wiki has one concurrency group: a queued run can be cancelled by a newer one
+            if dispatch(todo, ref, wait=True) != "cancelled":
+                break
+            print("run was cancelled by a newer probe-wiki run; asking once more", file=sys.stderr)
         index = load_index()
         at = now_utc()
         fresh, stale, missing = classify(uniq, index, args.max_age, at)
