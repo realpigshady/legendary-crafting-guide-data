@@ -1,0 +1,31 @@
+{
+ "key": "api:/v2/items:19976",
+ "request": {
+  "api": "/v2/items",
+  "id": "19976"
+ },
+ "fetched": "2026-12-01T01:57:26Z",
+ "source": "api",
+ "reply": {
+  "name": "Mystic Coin",
+  "description": "Coins are used to create high-level weapons at the Mystic Forge in Lion's Arch. \nPart of Zommoros's favorite trades.",
+  "type": "Trophy",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 50,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage",
+   "NoSell"
+  ],
+  "restrictions": [],
+  "id": 19976,
+  "chat_link": "[&AgEITgAA]",
+  "icon": "https://render.guildwars2.com/file/AB0317DF5B0E1BA47436A5420248660765154C08/62864.png"
+ }
+}

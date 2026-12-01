@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/items:19675",
+ "request": {
+  "api": "/v2/items",
+  "id": "19675"
+ },
+ "fetched": "2026-12-01T01:57:26Z",
+ "source": "api",
+ "reply": {
+  "name": "Mystic Clover",
+  "description": "Used to create legendary equipment.\n\nCan be purchased from some vendors, earned from some reward tracks, and randomly made in the Mystic Forge by combining:\n• Obsidian Shards\n• Mystic Coins\n• Globs of Ectoplasm\n• Philosopher's Stones or Mystic Crystals",
+  "type": "Trophy",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 640,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 19675,
+  "chat_link": "[&AgHbTAAA]",
+  "icon": "https://render.guildwars2.com/file/FE9DC3E10D4B2AE16DADEB07CF28A058570E2EF3/455855.png"
+ }
+}

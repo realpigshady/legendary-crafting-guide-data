@@ -6,9 +6,14 @@ can be inspected without wiki access. One request per second.
 A query {"download": "<File page title>"} instead saves that wiki file (through
 Special:FilePath) to probe/out/files/<name>.<ext>. The wiki answers intermittently, so each
 request is tried up to 10 times, 6 s apart (owner rule 2026-11-12: the wiki's errors clear after a few refreshes).
-A query {"api": "/v2/..."} is one GET to the official GW2 API (no key) instead of the wiki."""
+A query {"api": "/v2/..."} is one GET to the official GW2 API (no key) instead of the wiki.
+Every wiki and API reply is also kept in the lookup cache (tools/lookup.py, lookup/), so the
+same question is answered later without a runner job."""
 import json, sys, time, urllib.parse, urllib.request
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lookup  # noqa: E402
 
 API = "https://wiki.guildwars2.com/api.php"
 GW2_API = "https://api.guildwars2.com"
@@ -59,5 +64,6 @@ for name, params in json.loads((root / "queries.json").read_text()).items():
         except Exception as e:  # noqa: BLE001
             data = {"_error": str(e)}
     (out / f"{name}.json").write_text(json.dumps({"params": params, "reply": data}, indent=1, ensure_ascii=False))
-    print(name, len(json.dumps(data)))
+    kept = lookup.store_probe_reply(params, data)
+    print(name, len(json.dumps(data)), f"(lookup: {kept} kept)")
     time.sleep(1)
