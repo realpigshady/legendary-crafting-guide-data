@@ -100,6 +100,8 @@ def expand(req: dict) -> list[dict]:
         return [{"page": norm_title(t)} for t in titles]
     if "ask" in req:
         return [{"ask": req["ask"].strip()}]
+    if "api" in req and "id" in req:  # already a unit (the form dispatch sends to the runner)
+        return [{"api": norm_api_path(req["api"]), "id": str(req["id"]).strip()}]
     if "api" in req:
         raw = req["api"].strip()
         path, _, qs = raw.partition("?")

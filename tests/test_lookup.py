@@ -26,6 +26,9 @@ def test_expand_api_ids_per_id_and_dedupe():
     assert a == [{"api": "/v2/items", "id": "19976"}, {"api": "/v2/items", "id": "19721"}, {"api": "/v2/items", "id": "24"}]
     assert lookup.expand({"api": "v2/legendaryarmory/"}) == [{"api": "/v2/legendaryarmory"}]
     assert lookup.expand({"api": "/v2/items", "ids": [1]})[0] == {"api": "/v2/items", "id": "1"}
+    # a unit survives a second expand (dispatch sends units; the runner expands again)
+    for u in a + lookup.expand({"page": "x"}) + lookup.expand({"ask": "[[A]]"}) + lookup.expand({"wiki": {"action": "parse"}}):
+        assert lookup.expand(u) == [u]
     assert lookup.expand({"api": "/v2/account/wallet?b=2&a=1"}) == [{"api": "/v2/account/wallet?a=1&b=2"}]
 
 
