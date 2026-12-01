@@ -18,6 +18,19 @@ Nothing here is hand-maintained. A weekly GitHub Action rebuilds the pack and pu
 
 Every successful response is committed under `snapshot/`. During an outage the builder uses those snapshots (any age), marks the pack with `stale_sources`, and a daily retry rebuilds once sources are back. If a needed page has never been fetched, the build aborts and `latest` stays as it was.
 
+## Lookup cache (ad-hoc questions)
+
+`lookup/` keeps wiki and official-API answers to ad-hoc questions, one file per answer with its request and fetch date (UTC), indexed in `lookup/index.json`. Only wiki and API answers go here, never the project dataset. `tools/lookup.py` answers from it locally:
+
+```bash
+python3 tools/lookup.py page "Gift of Battle"
+python3 tools/lookup.py ask "[[Sells item::Mystic Clover]]|?Has vendor|limit=50"
+python3 tools/lookup.py api /v2/items 19675 19976
+python3 tools/lookup.py --fetch batch questions.json   # misses and entries older than 7 days: one probe job
+```
+
+With `--fetch`, every miss and every entry older than 7 days goes to one `probe-wiki.yml` run (`mode=lookup`), which commits the answers to the current branch; the tool then pulls and answers. `probe-wiki.yml` also keeps its `probe/queries.json` replies in the cache, and its weekly schedule (Tuesday 03:41 UTC, `mode=refresh`) re-fetches every entry older than 7 days. The pack build keeps using `snapshot/`.
+
 ## Local run
 
 ```bash
