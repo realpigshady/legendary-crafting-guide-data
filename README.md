@@ -61,4 +61,4 @@ tests/                 parser tests (offline)
 
 ## Credits
 
-Activity loot, yields, run times and conversions used by the Legendary Crafting Guide started from the **[fast] Farming Community** dataset ([fast.farming-community.eu](https://fast.farming-community.eu)), used and published here with their permission (2026-12-01). Thank you to the Fast Farming Community.
+Activity loot, yields, run times and conversions used by the Legendary Crafting Guide started from the **[fast] Farming Community** dataset ([fast.farming-community.eu](https://fast.farming-community.eu)), Thank you to the Fast Farming Community.
