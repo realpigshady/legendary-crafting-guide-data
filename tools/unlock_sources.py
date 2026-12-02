@@ -99,15 +99,17 @@ def apply_reward_containers(nodes: dict[str, dict], store, smw) -> tuple[dict, l
         unlock, w = unlock_of(store, cfg["unlock_item"]) if cfg.get("unlock_item") else (None, None)
         if w:
             warn.append(w)
-        qty = wsrc._int(row.get("Has contained item quantity")) or 1
+        qty = wsrc._qty(row.get("Has contained item quantity")) or 1
         stats["items"] += 1
         for r in rewards:
             if any(s["kind"] == "reward" and s.get("achievement_id") == r["achievement_id"] for s in node["sources"]):
                 continue
             src = dict(r)
             src["via_container"] = box
-            if qty * src.get("output_count", 1) > 1:
-                src["output_count"] = qty * src.get("output_count", 1)
+            total = qty * src.get("expected_output", src.get("output_count", 1))
+            if total > 1:
+                src.pop("expected_output", None)
+                src.update(wsrc.output_fields(total))
             if unlock:
                 src["unlock"] = unlock
             node["sources"] = [s for s in node["sources"] if s["kind"] != "other"] + [src]

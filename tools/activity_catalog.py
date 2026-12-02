@@ -154,8 +154,8 @@ def add_yields(acts: list[dict], store: "ws.SourceStore", currencies: dict[str, 
                 nid = f"item:{iid}"
             else:
                 continue
-            ys[nid] = ys.get(nid, 0) + (ws._int(r.get("Has rewarded item quantity")) or 1)
-        a["yields"] = [{"node_id": k, "count": v, "name": None} for k, v in sorted(ys.items())]
+            ys[nid] = ys.get(nid, 0) + (ws._qty(r.get("Has rewarded item quantity")) or 1)
+        a["yields"] = [{"node_id": k, "count": int(v) if v == int(v) else v, "name": None} for k, v in sorted(ys.items())]
         for y in a["yields"]:
             y.pop("name")
 

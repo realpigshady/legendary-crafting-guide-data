@@ -132,6 +132,33 @@ def _int(v) -> int | None:
         return None
 
 
+_RANGE = re.compile(r"^\s*(\d[\d,]*(?:\.\d+)?)\s*(?:-|–|—|to)\s*(\d[\d,]*(?:\.\d+)?)\s*$")
+
+
+def _qty(v) -> int | float | None:
+    """An item quantity. A range ("2-5", "40–43") is read as its midpoint (3.5, 41.5): the wiki
+    gives no distribution, so every count in the range is taken as equally likely (SPEC §3.3
+    "Range quantities", a Lead default the owner may overrule). Whole midpoints stay ints."""
+    if isinstance(v, list):
+        v = v[0] if v else None
+    m = _RANGE.match(str(v)) if isinstance(v, str) else None
+    if not m:
+        return _int(v)
+    lo, hi = (float(x.replace(",", "")) for x in m.groups())
+    mid = (lo + hi) / 2
+    return int(mid) if mid == int(mid) else mid
+
+
+def output_fields(q: int | float | None) -> dict:
+    """Source fields for a per-attempt quantity: a fractional midpoint goes into expected_output
+    (the engine's per-attempt average) with output_count its whole part, so the pack stays valid."""
+    if not q:
+        return {"output_count": 1}
+    if q != int(q):
+        return {"output_count": max(1, int(q)), "expected_output": q}
+    return {"output_count": int(q)}
+
+
 def _true(v) -> bool:
     if isinstance(v, list):
         v = v[0] if v else None
@@ -393,9 +420,9 @@ def achievement_sources(item: str, rws: list[dict]) -> list[dict]:
         page = (r.get("Has achievement page") or [r["_subject"].split("#")[0]])[0]
         src = {"kind": "reward", "inputs": [], "achievement_id": aid, "achievement_name": name,
                "wiki_page": page}
-        q = _int(r.get("Gives item quantity"))
+        q = _qty(r.get("Gives item quantity"))
         if q and q > 1:
-            src["output_count"] = q
+            src.update(output_fields(q))
         out.append(src)
     return out
 
@@ -413,7 +440,7 @@ def activity_rows(item: str, rewarded: list[dict], tracks: list[dict]) -> list[d
             num = _int(rec.get("Has reward track item number"))
             for m in modes:
                 out.append({"id": f"rt:{slug(track)}:{m}", "name": f"{track} ({'WvW' if m == 'wvw' else 'PvP'})",
-                            "mode": m, "count": _int(rec.get("Has reward track item quantity")) or 1,
+                            "mode": m, "count": _qty(rec.get("Has reward track item quantity")) or 1,
                             "chance": "Guaranteed",
                             "note": f"reward track, reward {num}" if num else "reward track"})
     for r in rewarded:
@@ -421,7 +448,7 @@ def activity_rows(item: str, rewarded: list[dict], tracks: list[dict]) -> list[d
         ctx = ", ".join(r.get("Has location type") or r.get("Has context") or [])
         chance = (r.get("Has rewarded item chance") or ["Chance"])[0]
         out.append({"id": f"wiki:{slug(by)}", "name": by, "mode": "pve",
-                    "count": _int(r.get("Has rewarded item quantity")) or 1, "chance": chance,
+                    "count": _qty(r.get("Has rewarded item quantity")) or 1, "chance": chance,
                     "note": f"{chance.lower()} from {by}" + (f" ({ctx.lower()})" if ctx else "")})
     return out
 
@@ -459,5 +486,5 @@ def container_sources(item: str, rws: list[dict]) -> tuple[list[dict], list[str]
             continue
         names.append(box)
         out.append({"kind": "vendor", "inputs": [{"node_id": "@" + box, "count": 1}], "open_container": True,
-                    "output_count": _int(r.get("Has contained item quantity")) or 1})
+                    **output_fields(_qty(r.get("Has contained item quantity")))})
     return out, names

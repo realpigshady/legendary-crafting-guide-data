@@ -31,7 +31,7 @@ jobs:
       # (after the first live pack is reviewed). Manual runs: the 'publish' input.
       PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.publish || vars.AUTO_PUBLISH == 'true' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v5
         with:
