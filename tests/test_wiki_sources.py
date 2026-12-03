@@ -141,3 +141,29 @@ def test_salvage_sources_one_parent_and_gear_wide_drops():
                     "salvage": True, "output_count": 1}]
     many = [{"_subject": f"Gear {i}", "Salvages into": ["Ball of Dark Energy"]} for i in range(ws.MAX_SALVAGE_PARENTS + 1)]
     assert ws.salvage_sources("Ball of Dark Energy", many) == ([], [])
+
+
+def test_range_quantity_is_midpoint():
+    # SPEC §3.3 "Range quantities": no distribution on the wiki, so the midpoint
+    assert ws._qty(["2-5"]) == 3.5
+    assert ws._qty(["40–43"]) == 41.5
+    assert ws._qty(["10-20"]) == 15 and isinstance(ws._qty(["10-20"]), int)
+    assert ws._qty(["1 to 2"]) == 1.5
+    assert ws._qty([7]) == 7 and ws._qty(["1,250"]) == 1250
+    assert ws._qty([]) is None and ws._qty(["?"]) is None
+
+
+def test_range_container_source_gets_expected_output():
+    rws = [{"Contained in": ["Box"], "Has contained item chance": ["Guaranteed"],
+            "Has contained item quantity": ["2-5"], "Is historical": ["f"], "_subject": "Box#c1"}]
+    (src,), names = ws.container_sources("Lump of Mistonium", rws)
+    assert names == ["Box"] and src["output_count"] == 3 and src["expected_output"] == 3.5
+    rws[0]["Has contained item quantity"] = ["2-4"]
+    (src,), _ = ws.container_sources("Lump of Mistonium", rws)
+    assert src["output_count"] == 3 and "expected_output" not in src
+
+
+def test_range_reward_row_count_is_midpoint():
+    rows = ws.activity_rows("Festival Token", [{"Rewarded by": ["Dolyak Race"], "Has rewarded item chance": ["Guaranteed"],
+                                                "Has rewarded item quantity": ["40-43"], "_subject": "Dolyak Race#r1"}], [])
+    assert rows[0]["count"] == 41.5
