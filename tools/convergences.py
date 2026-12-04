@@ -1,27 +1,42 @@
-"""Convergences: per-run yields, daily choice chest and weekly achievement (Data request 8, ChatGPT Q35).
+"""Convergences: per-run yields, challenge mode, daily choice chest and weekly achievement
+(Data request 8, ChatGPT Q35; checked against the wiki 2026-12-04).
 
 ``config/convergences.json`` names the three Convergence events and the wiki page each amount comes
 from. This module re-reads those pages (``PageStore``, kept in snapshot/wiki-pages, so an offline
 rebuild gives the same pack; a page never stored falls back to the config amount with a warning) and:
 
-  per run      sets the event's guaranteed yields to the success table only. The catalog sums every
-               guaranteed row of the page, and the pages list the Rift Essence rows again in their
-               Failure table (Outer Nayos 37 / 15 / 7 Fine / Masterwork / Rare, Mount Balrior
-               24.5 / 10.5 / 3.5). The amount checked is the item's first listing in the Rewards section.
+  per run      sets the event's guaranteed yields to the success rewards: the daily Spirit Shard and
+               the map meta reward's Rift Essence at the Convergence Mastery amount (25-50 / 10-20 /
+               5-10; mastery bonuses are counted, SPEC §6 as for Castora). The catalog summed every
+               guaranteed row of the page, and the pages list the essence rows again in their Failure
+               table (Outer Nayos had 37 / 15 / 7, Mount Balrior 24.5 / 10.5 / 3.5). The amount checked
+               is the item's first listing in the Rewards section (the success table), with the
+               "N with [[Convergence Mastery]]" note when there is one.
   expansion    SotO / Janthir Wilds / Visions of Eternity (the catalog's prefix rule gave "core").
+  challenge    one CM run a day, "<id>:cm": the run's daily and meta rewards plus the Gold, Silver
+  mode         and Bronze chests (tiers are cumulative, once a day per boss). The boss is random per
+               instance, so Gold is the average over the boss sizes the map rotates (config weights);
+               Nexus of Eternity's Gold chest has no contents on the wiki and is not counted. A CM
+               needs a private instance (the opener spends an Unstable Rift Motivation; joining is
+               free): no start times, 20 minutes (the Gold objective). In the event's variant group,
+               so a plan runs one Convergence of a map a day (normal or CM); config/activity_matches.json
+               links Outer Nayos / Mount Balrior's CM row to the overlay's averaged CM record.
   choice       the daily choice chest (Outer Nayos: Hero's Choice Chest, pick one; Mount Balrior and
-               Nexus of Eternity: Commander's Choice Chest, a vendor panel): one variant per option that is
-               a pack node ("<id>:hc-<item>"), in the event's variant group, all sharing one daily cap
-               group, as tools/castora.py does for the Castora metas. Options that are not pack nodes
-               (Rift Essence Coffer: needs an Unstable Rift Motivation to open) get no variant.
+               Nexus of Eternity: Commander's Choice Chest, a vendor panel), once a day per account:
+               one variant per option that is a pack node ("<id>:hc-<item>", and "<id>:cm:hc-<item>" for
+               the CM run), all sharing one daily cap group, as tools/castora.py does for the Castora
+               metas. Options that are not pack nodes (Rift Essence Coffer) get no variant.
   weekly       the weekly achievement (3 Convergences of that map: 1 Unstable Rift Motivation, then
-               1 + 2 Convergence Extractions) as one untimed once-a-week activity "cw:<map>_weekly"
-               giving 3 Extractions' guaranteed essence (250 / 100 / 50 each), like the weekly extras
-               in config/legendary_insights.json. Its 3 runs are the event's own runs: the planner
-               decides how to couple them (HANDOFF Data, request 8).
+               1 + 2 Convergence Extractions) as one untimed once-a-week activity "cw:<map>_weekly":
+               3 Extractions (250 / 100 / 50 each) plus one Rift Essence Coffer (every run's bonus
+               chest gives one) opened with that Motivation (guaranteed 25-50 / 10-20 / 5-10), like
+               the weekly extras in config/legendary_insights.json. Its 3 runs are the event's own
+               runs: the planner decides how to couple them (HANDOFF Data, request 8).
 
-Not added (no pack node among the contents): the weekly challenge-mode containers (Magnificent /
-Marvelous Convergence Extraction), the challenge-mode bonus chests, Unstable Rift Motivation.
+Not added (no pack node among the guaranteed contents): the weekly challenge-mode containers
+(Magnificent / Marvelous Convergence Extraction: 2 gold, Thimbles of Liquid Karma, gear and chance
+drops; Marvelous always holds one armor token of 20, by its drop-rate page), the gear boxes, the
+coffers of later runs (each needs a Motivation), the one-time achievements.
 """
 from __future__ import annotations
 
@@ -33,35 +48,63 @@ from pathlib import Path
 import castora as cs
 
 CONFIG = json.loads((Path(__file__).resolve().parent.parent / "config" / "convergences.json").read_text(encoding="utf-8"))
-MATCHES = {m["wiki"]: m["fast"] for m in json.loads((Path(__file__).resolve().parent.parent / "config" / "activity_matches.json")
-                                                     .read_text(encoding="utf-8")).get("matches", []) if m.get("wiki") and m.get("fast")}
+MATCHES = {m["wiki"]: m.get("group", m["fast"]) for m in json.loads(
+    (Path(__file__).resolve().parent.parent / "config" / "activity_matches.json").read_text(encoding="utf-8")).get("matches", [])
+    if m.get("wiki") and m.get("fast")}
 _CONTAINS_T = re.compile(r"\{\{\s*contains\s*\|([^{}]*)\}\}", re.IGNORECASE)
+_MASTERY = re.compile(r"(\d+(?:\s*-\s*\d+)?)\s*with\s*(?:\[\[)?Convergence Mastery", re.IGNORECASE)
 
 
 def _kv(parts: list[str]) -> dict[str, str]:
     return {k.strip().lower(): v.strip() for k, v in (p.split("=", 1) for p in parts if "=" in p)}
 
 
-def first_listing(text: str, item: str) -> float | None:
-    """The quantity at the item's first {{rewards item}} in the Rewards section (the success / daily table)."""
-    for m in cs._ITEM_T.finditer(cs._section(cs._COMMENT.sub("", text))):
-        parts = [p.strip() for p in m.group(1).split("|")]
-        if parts and cs._norm(parts[0]) == cs._norm(item):
-            kv = _kv(parts[1:])
-            if kv.get("chance") and kv["chance"].lower() not in ("guaranteed",):
+def qty(raw: str | None) -> float:
+    """'12-25' -> 18.5 (midpoint, SPEC §3.3); '2-5, 10' -> 3.5 (the usual range; the rare jackpot is
+    a chance drop); missing -> 1."""
+    return cs._qty(raw.split(",")[0] if raw else raw)
+
+
+def first_listing(text: str, item: str, mastery: bool = True) -> float | None:
+    """The guaranteed quantity at the item's first {{rewards item}} in the Rewards section (the success
+    / daily table); with ``mastery`` the "N with [[Convergence Mastery]]" amount when the line gives one."""
+    for line in cs._section(cs._COMMENT.sub("", text)).splitlines():
+        for m in cs._ITEM_T.finditer(line):
+            parts = [p.strip() for p in m.group(1).split("|")]
+            if not parts or cs._norm(parts[0]) != cs._norm(item):
                 continue
-            return cs._qty(kv.get("qty"))
+            kv = _kv(parts[1:])
+            if kv.get("chance") and kv["chance"].lower() != "guaranteed":
+                continue
+            mm = _MASTERY.search(line) if mastery else None
+            return qty(mm.group(1).replace(" ", "")) if mm else qty(kv.get("qty"))
     return None
 
 
 def contains(text: str, chance: str) -> dict[str, float]:
-    """{{contains|X|qty=N|chance=<chance>}} rows: normalised item -> N."""
+    """{{contains|X|qty=N|chance=<chance>}} rows: normalised item -> N (first row per item)."""
     out = {}
     for m in _CONTAINS_T.finditer(cs._COMMENT.sub("", text)):
         parts = [p.strip() for p in m.group(1).split("|")]
         kv = _kv(parts[1:])
         if parts and kv.get("chance", "").lower() == chance.lower():
-            out[cs._norm(parts[0])] = cs._qty(kv.get("qty"))
+            out.setdefault(cs._norm(parts[0]), qty(kv.get("qty")))
+    return out
+
+
+def gold_sizes(text: str) -> dict[str, dict[str, float]]:
+    """Convergence Challenge Mode: Gold page: the ';'-headed sections (daily completion of ...) ->
+    first boss named in the heading -> guaranteed contents."""
+    out: dict[str, dict[str, float]] = {}
+    head = None
+    for line in cs._COMMENT.sub("", text).splitlines():
+        if line.startswith(";"):
+            head = line
+            out[head] = {}
+        elif head and line.startswith("=="):
+            head = None
+        elif head:
+            out[head].update(contains(line, "Guaranteed"))
     return out
 
 
@@ -82,13 +125,13 @@ def tier_items(text: str, achievement: str) -> dict[str, int]:
 
 
 def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, list[str]]:
-    """Corrects the Convergence events in ``final`` and adds their choice variants and weekly activities."""
+    """Corrects the Convergence events in ``final`` and adds their CM, choice and weekly activities."""
     warn: list[str] = []
-    stats = {"events": 0, "variants": 0, "weekly": 0, "pages_missing": 0}
+    stats = {"events": 0, "cm": 0, "variants": 0, "weekly": 0, "pages_missing": 0}
     by_name = {cs._norm(n["name"]): n for n in nodes.values() if n.get("name")}
     pages = cs._Pages(store)
-    ex = CONFIG["extraction"]
-    titles = [ex["page"]]
+    ex, cof, ch = CONFIG["extraction"], CONFIG["coffer"], CONFIG["cm_chests"]
+    titles = [ex["page"], cof["page"], ch["gold_page"], ch["silver_page"], ch["bronze_page"]]
     for c in CONFIG["convergences"].values():
         titles += [c["page"], c["choice"]["page"], c["weekly"]["page"]]
     pages.load(titles)
@@ -106,6 +149,9 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
             warn.append(f"convergences: '{page}' now gives {got:g} {item} (config said {want:g}): page used")
         return got
 
+    def read(page: str, rows: list[dict], got: dict[str, float]) -> list[tuple[str, float]]:
+        return [(r["item"], checked(page, r["item"], float(r["expect"]), got.get(cs._norm(r["item"])))) for r in rows]
+
     def yields(pairs: list[tuple[str, float]]) -> list[dict]:
         out: dict[str, float] = {}
         for item, c in pairs:
@@ -122,11 +168,33 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
             if not any(x.get("activity_id") == a["id"] for x in srcs):
                 srcs[:] = [x for x in srcs if x["kind"] != "other"] + [{"kind": "activity", "inputs": [], "activity_id": a["id"]}]
 
-    # one Convergence Extraction, opened
-    ex_text = pages.text(ex["page"])
-    ex_got = contains(ex_text, "Guaranteed") if ex_text else {}
-    extraction = [(e["item"], checked(ex["page"], e["item"], float(e["expect"]), ex_got.get(cs._norm(e["item"]))))
-                  for e in ex["contents"]]
+    def text_of(pairs: list[tuple[str, float]]) -> str:
+        return ", ".join(f"{n:g} {i}" for i, n in pairs)
+
+    def total(*groups: list[tuple[str, float]], weight: float = 1.0) -> list[tuple[str, float]]:
+        out: dict[str, float] = {}
+        for g in groups:
+            for i, n in g:
+                out[i] = out.get(i, 0) + n * weight
+        return list(out.items())
+
+    # containers read once
+    t = pages.text(ex["page"])
+    extraction = read(ex["page"], ex["contents"], contains(t, "Guaranteed") if t else {})
+    t = pages.text(cof["page"])
+    coffer = read(cof["page"], cof["contents"], contains(t, "Guaranteed") if t else {})
+    t = pages.text(ch["silver_page"])
+    silver = read(ch["silver_page"], ch["silver"], contains(t, "Guaranteed") if t else {})
+    t = pages.text(ch["bronze_page"])
+    bronze = read(ch["bronze_page"], ch["bronze"], contains(t, "Guaranteed") if t else {})
+    t = pages.text(ch["gold_page"])
+    sections = gold_sizes(t) if t else {}
+    gold = {}
+    for size, g in ch["gold_sizes"].items():
+        sec = next((v for k, v in sections.items() if g["marker"] in k), None)
+        if t is not None and sec is None:
+            warn.append(f"convergences: no '{g['marker']}' section on '{ch['gold_page']}': config amounts used")
+        gold[size] = read(ch["gold_page"], g["contents"], sec or {})
 
     for aid, c in CONFIG["convergences"].items():
         base = final.get(aid)
@@ -138,53 +206,78 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
                for f in c["per_run"]]
         base["yields"] = yields(own)
         base["expansion"] = c["expansion"]
-        base["group"] = MATCHES.get(aid, base.get("group", aid))   # the [fast] record's id when matched, so the variants share it
+        base["group"] = MATCHES.get(aid, base.get("group", aid))   # the [fast] record's group when matched, so every row of the map shares it
         g = base.setdefault("guidance", {})
-        g["text"] = (g.get("text", "").rstrip(".") + "; first run of the day: "
-                     + ", ".join(f"{n:g} {i}" for i, n in own) + " (wiki, success rewards; Convergence Mastery doubles the essence)").lstrip("; ")
+        g["text"] = (g.get("text", "").rstrip(".") + "; first run of the day: " + text_of(own)
+                     + " (wiki success rewards, Rift Essence at the Convergence Mastery amount)").lstrip("; ")
         link(base)
         stats["events"] += 1
 
-        # daily choice chest: one variant per option that is a pack node
+        # one CM run a day: the run's own rewards + Gold (average over the bosses) + Silver + Bronze
+        cm = c["cm"]
+        # Gold averaged over the boss sizes (weights sum to 1); empty when the map's Gold has no known contents
+        gold_avg = [(i, round(sum(dict(gold[s]).get(i, 0) * wgt for s, wgt in cm["gold"].items()), 4))
+                    for i in dict.fromkeys(i for s in cm["gold"] for i, _ in gold[s])]
+        cm_pairs = total(own, gold_avg, silver, bronze)
+        act = copy.deepcopy(base)
+        act.update({"id": cm["id"], "name": base["name"] + " (challenge mode)", "est_minutes": cm["est_minutes"],
+                    "yields": yields(cm_pairs), "_page": c["page"]})
+        for k in ("starts_utc", "same_as", "description"):
+            act.pop(k, None)
+        act["guidance"] = {"text": (f"Challenge mode in a private instance (the opener spends an Unstable Rift Motivation; "
+                                    f"joining a squad's CM is free), {cm['est_minutes']} min ({cm['minutes_why']}). "
+                                    f"First CM run of the day: {text_of(cm_pairs)}: the run's rewards, then the Gold, "
+                                    f"Silver and Bronze chests (cumulative, once a day per boss); Gold "
+                                    + (f"averaged over the bosses ({cm['why']})" if cm["gold"] else f"not counted ({cm['why']})")
+                                    + " (wiki)"),
+                           "wiki_url": g.get("wiki_url") or cs._url(c["page"])}
+        if g.get("waypoint_chat_code"):
+            act["guidance"]["waypoint_chat_code"] = g["waypoint_chat_code"]
+        final[act["id"]] = act
+        link(act)
+        stats["cm"] += 1
+
+        # daily choice chest: one variant per option that is a pack node, for the normal and the CM run
         h = c["choice"]
         ht = pages.text(h["page"])
         opts = {**cs.choice_options(ht), **contains(ht, "Choice")} if ht else {}
         cap = {"id": h["cap_group"], "name": f"{h['chest']} (one a day per account)", "max_runs_per_day": 1}
         for o in h["options"]:
-            n = by_name.get(cs._norm(o["item"]))
-            if n is None:
+            if by_name.get(cs._norm(o["item"])) is None:
                 continue
             count = checked(h["page"], o["item"], float(o["expect"]), opts.get(cs._norm(o["item"])))
-            v = copy.deepcopy(base)
-            v["id"] = f"{aid}:hc-{cs._slug(o['item'])}"
-            v["name"] = f"{base['name']} + Choice: {count:g} {o['item']}"
-            v["yields"] = yields(own + [(o["item"], count)])
-            v["cap_groups"] = [x for x in v.get("cap_groups", []) if x["id"] != cap["id"]] + [cap]
-            v["guidance"]["text"] = g["text"] + f"; take {count:g} {o['item']} from the {h['chest']} (once a day per account)"
-            v.pop("same_as", None)
-            v["_page"] = c["page"]   # festival tagging reads the event page's categories
-            final[v["id"]] = v
-            link(v)
-            stats["variants"] += 1
+            for row, pairs in ((base, own), (act, cm_pairs)):
+                v = copy.deepcopy(row)
+                v["id"] = f"{row['id']}:hc-{cs._slug(o['item'])}"
+                v["name"] = f"{row['name']} + Choice: {count:g} {o['item']}"
+                v["yields"] = yields(total(pairs, [(o["item"], count)]))
+                v["cap_groups"] = [x for x in v.get("cap_groups", []) if x["id"] != cap["id"]] + [cap]
+                v["guidance"]["text"] = row["guidance"]["text"] + f"; take {count:g} {o['item']} from the {h['chest']} (once a day per account)"
+                v.pop("same_as", None)
+                v["_page"] = c["page"]   # festival tagging reads the event page's categories
+                final[v["id"]] = v
+                link(v)
+                stats["variants"] += 1
 
-        # weekly achievement: 3 runs of this Convergence give 3 Convergence Extractions
+        # weekly achievement: 3 runs of this Convergence give 1 Unstable Rift Motivation and 3 Convergence Extractions
         w = c["weekly"]
         wt = pages.text(w["page"])
         if wt is not None:
             tiers = tier_items(wt, str(w["achievement_id"])) or tier_items(wt, w["name"].split(": ", 1)[0])
-            got = tiers.get(cs._norm("Convergence Extraction"))
-            if got is None:
-                warn.append(f"convergences: no Convergence Extraction tier rewards for {w['achievement_id']} on '{w['page']}': config used")
-            elif got != w["extractions"]:
-                warn.append(f"convergences: '{w['page']}' now gives {got} Convergence Extractions for {w['achievement_id']} (config said {w['extractions']}): config used")
-        act = {"id": w["id"], "name": w["name"], "_page": c["page"], "mode": "pve", "expansion": c["expansion"], "max_runs_per_week": 1,
-               "yields": yields([(i, n * w["extractions"]) for i, n in extraction]),
-               "guidance": {"text": (f"Weekly achievement {w['achievement_id']}: complete {w['runs']} {base['name']} "
-                                     f"(public or private) this week; tiers give {w['extractions']} Convergence Extractions "
-                                     f"(each 250 Fine, 100 Masterwork, 50 Rare Rift Essence) and {w['other']}. "
-                                     "The runs themselves are the event's own (wiki)"),
-                            "wiki_url": cs._url(w["page"])}}
-        final[act["id"]] = act
-        link(act)
+            for item, want in (("Convergence Extraction", w["extractions"]), ("Unstable Rift Motivation", 1)):
+                got = tiers.get(cs._norm(item))
+                if got != want:
+                    warn.append(f"convergences: '{w['page']}' gives {got} {item} for {w['achievement_id']} (config said {want}): config used")
+        weekly = total([(i, n * w["extractions"]) for i, n in extraction], coffer)
+        wk = {"id": w["id"], "name": w["name"], "_page": c["page"], "mode": "pve", "expansion": c["expansion"], "max_runs_per_week": 1,
+              "yields": yields(weekly),
+              "guidance": {"text": (f"Weekly achievement {w['achievement_id']}: complete {w['runs']} {base['name']} "
+                                    f"(public or private, normal or challenge mode) this week: {text_of(weekly)}. "
+                                    f"Tiers give {w['extractions']} Convergence Extractions (each 250 Fine, 100 Masterwork, "
+                                    f"50 Rare Rift Essence) and {w['other']}, used here to open one Rift Essence Coffer "
+                                    "from a run's bonus chest (guaranteed 25-50 / 10-20 / 5-10). The runs themselves are the event's own (wiki)"),
+                           "wiki_url": cs._url(w["page"])}}
+        final[wk["id"]] = wk
+        link(wk)
         stats["weekly"] += 1
     return stats, warn

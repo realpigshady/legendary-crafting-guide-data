@@ -1,13 +1,22 @@
 {
-  "_note": "Convergences (Data request 8, ChatGPT Q35 record, addon repo docs/changes/2026-12-03-q35-convergence-weekly-rewards.md). Applied by tools/convergences.py after the catalog. Every amount below was read from the wiki page named next to it (lookup cache, revision id = revid; probe runs 47237500909 and 47238150167, 2026-12-04); the module re-reads the pages it can (snapshot/wiki-pages) and warns when a page now says something else. Ranges are midpoints (SPEC §3.3 'Range quantities'); Convergence Mastery amounts are not counted (as before).",
+  "_note": "Convergences (Data request 8, ChatGPT Q35 record, addon repo docs/changes/2026-12-03-q35-convergence-weekly-rewards.md). Applied by tools/convergences.py after the catalog. Every amount below was read from the wiki page named next to it (lookup cache, revision id = revid; probe runs 47237500909, 47238150167, 47247943345, 47248314765, 2026-12-04); the module re-reads the pages (snapshot/wiki-pages) and warns when a page now says something else. Ranges are midpoints (SPEC §3.3 'Range quantities'); mastery bonuses are counted as for Castora (SPEC §6, owner rule: no mastery gating), so the map meta reward is the Convergence Mastery amount (25-50 / 10-20 / 5-10). Chance drops are never counted.",
   "extraction": {
     "_note": "Convergence Extraction (item 101295, wiki revid 3210566): exactly one Amalgamated Rift Essence worth of essence, guaranteed.",
     "page": "Convergence Extraction",
     "item_id": 101295,
     "contents": [
-      {"item": "Fine Rift Essence", "expect": 250},
-      {"item": "Masterwork Rift Essence", "expect": 100},
-      {"item": "Rare Rift Essence", "expect": 50}
+      {
+        "item": "Fine Rift Essence",
+        "expect": 250
+      },
+      {
+        "item": "Masterwork Rift Essence",
+        "expect": 100
+      },
+      {
+        "item": "Rare Rift Essence",
+        "expect": 50
+      }
     ]
   },
   "convergences": {
@@ -16,12 +25,24 @@
       "revid": 3221783,
       "expansion": "soto",
       "per_run": [
-        {"item": "Spirit Shard", "expect": 1},
-        {"item": "Fine Rift Essence", "expect": 18.5},
-        {"item": "Masterwork Rift Essence", "expect": 7.5},
-        {"item": "Rare Rift Essence", "expect": 3.5}
+        {
+          "item": "Spirit Shard",
+          "expect": 1
+        },
+        {
+          "item": "Fine Rift Essence",
+          "expect": 37.5
+        },
+        {
+          "item": "Masterwork Rift Essence",
+          "expect": 15
+        },
+        {
+          "item": "Rare Rift Essence",
+          "expect": 7.5
+        }
       ],
-      "per_run_note": "Spirit Shard from the daily reward; Rift Essence from the Repeatable map meta reward (12-25 / 5-10 / 2-5). The page's Failure table repeats the three Rift Essence rows and the catalog summed both (37 / 15 / 7).",
+      "per_run_note": "Spirit Shard from the daily reward; Rift Essence from the Repeatable map meta reward (25-50 / 10-20 / 5-10 with Convergence Mastery; 12-25 / 5-10 / 2-5 without). The page's Failure table repeats the three Rift Essence rows and the catalog summed both (37 / 15 / 7).",
       "choice": {
         "page": "Convergence: Hero's Choice Chest",
         "revid": 3022191,
@@ -29,11 +50,26 @@
         "item_id": 101185,
         "cap_group": "convergence-outer-nayos-choice",
         "options": [
-          {"item": "Amalgamated Gemstone", "expect": 1},
-          {"item": "Fine Rift Essence", "expect": 100},
-          {"item": "Masterwork Rift Essence", "expect": 40},
-          {"item": "Rare Rift Essence", "expect": 20},
-          {"item": "Rift Essence Coffer", "expect": 1}
+          {
+            "item": "Amalgamated Gemstone",
+            "expect": 1
+          },
+          {
+            "item": "Fine Rift Essence",
+            "expect": 100
+          },
+          {
+            "item": "Masterwork Rift Essence",
+            "expect": 40
+          },
+          {
+            "item": "Rare Rift Essence",
+            "expect": 20
+          },
+          {
+            "item": "Rift Essence Coffer",
+            "expect": 1
+          }
         ]
       },
       "weekly": {
@@ -45,6 +81,17 @@
         "runs": 3,
         "extractions": 3,
         "other": "1 Unstable Rift Motivation (tier 1)"
+      },
+      "cm": {
+        "gold": {
+          "small": 0.3333333333333333,
+          "medium": 0.3333333333333333,
+          "large": 0.3333333333333333
+        },
+        "why": "random boss per instance: each week one small (Demon Knight or Dreadwing), one medium (Sorrow or Hell Sister) and Umbriel (large), wiki Convergence: Outer Nayos Phase 3",
+        "id": "evt:public-con:outer_nayos:cm",
+        "est_minutes": 20,
+        "minutes_why": "the Gold objective is under 20:00 (wiki)"
       }
     },
     "evt:public-con:mount_balrior": {
@@ -52,12 +99,24 @@
       "revid": 3182390,
       "expansion": "jw",
       "per_run": [
-        {"item": "Spirit Shard", "expect": 1},
-        {"item": "Fine Rift Essence", "expect": 18.5},
-        {"item": "Masterwork Rift Essence", "expect": 7.5},
-        {"item": "Rare Rift Essence", "expect": 3.5}
+        {
+          "item": "Spirit Shard",
+          "expect": 1
+        },
+        {
+          "item": "Fine Rift Essence",
+          "expect": 37.5
+        },
+        {
+          "item": "Masterwork Rift Essence",
+          "expect": 15
+        },
+        {
+          "item": "Rare Rift Essence",
+          "expect": 7.5
+        }
       ],
-      "per_run_note": "Spirit Shard from the daily reward; Rift Essence from the Repeatable map meta reward (12-25 / 5-10 / 2-5). The page's Failure table (6 Fine, 3 Masterwork) was summed in by the catalog (24.5 / 10.5).",
+      "per_run_note": "Spirit Shard from the daily reward; Rift Essence from the Repeatable map meta reward (25-50 / 10-20 / 5-10 with Convergence Mastery; 12-25 / 5-10 / 2-5 without). The page's Failure table (6 Fine, 3 Masterwork) was summed in by the catalog (24.5 / 10.5).",
       "choice": {
         "page": "Convergence: Mount Balrior Commander's Choice Chest",
         "revid": 3137793,
@@ -65,12 +124,30 @@
         "item_id": 103842,
         "cap_group": "convergence-mount-balrior-choice",
         "options": [
-          {"item": "Amalgamated Gemstone", "expect": 1},
-          {"item": "Fine Rift Essence", "expect": 100},
-          {"item": "Masterwork Rift Essence", "expect": 40},
-          {"item": "Rare Rift Essence", "expect": 20},
-          {"item": "Rotted Titan Amber", "expect": 30},
-          {"item": "Charged Titan Ore", "expect": 30}
+          {
+            "item": "Amalgamated Gemstone",
+            "expect": 1
+          },
+          {
+            "item": "Fine Rift Essence",
+            "expect": 100
+          },
+          {
+            "item": "Masterwork Rift Essence",
+            "expect": 40
+          },
+          {
+            "item": "Rare Rift Essence",
+            "expect": 20
+          },
+          {
+            "item": "Rotted Titan Amber",
+            "expect": 30
+          },
+          {
+            "item": "Charged Titan Ore",
+            "expect": 30
+          }
         ]
       },
       "weekly": {
@@ -82,6 +159,17 @@
         "runs": 3,
         "extractions": 3,
         "other": "1 Unstable Rift Motivation (tier 1)"
+      },
+      "cm": {
+        "gold": {
+          "small": 0.3333333333333333,
+          "medium": 0.3333333333333333,
+          "large": 0.3333333333333333
+        },
+        "why": "Decima (small), Ura (medium), Greer (large); the titan rotates weekly, wiki Convergence: Mount Balrior Phase 3",
+        "id": "evt:public-con:mount_balrior:cm",
+        "est_minutes": 20,
+        "minutes_why": "the Gold objective is under 20:00 (wiki)"
       }
     },
     "evt:public-con:nexus_of_eternity": {
@@ -89,12 +177,24 @@
       "revid": 3221817,
       "expansion": "voe",
       "per_run": [
-        {"item": "Spirit Shard", "expect": 1},
-        {"item": "Fine Rift Essence", "expect": 18.5},
-        {"item": "Masterwork Rift Essence", "expect": 7.5},
-        {"item": "Rare Rift Essence", "expect": 3.5}
+        {
+          "item": "Spirit Shard",
+          "expect": 1
+        },
+        {
+          "item": "Fine Rift Essence",
+          "expect": 37.5
+        },
+        {
+          "item": "Masterwork Rift Essence",
+          "expect": 15
+        },
+        {
+          "item": "Rare Rift Essence",
+          "expect": 7.5
+        }
       ],
-      "per_run_note": "Spirit Shard from the daily reward; Rift Essence from the Repeatable map meta reward (12-25 / 5-10 / 2-5, the page asks to verify them against Mount Balrior). The page's Failure tables are stubs (no rows).",
+      "per_run_note": "Spirit Shard from the daily reward; Rift Essence from the Repeatable map meta reward (25-50 / 10-20 / 5-10 with Convergence Mastery; 12-25 / 5-10 / 2-5 without, the page asks to verify them against Mount Balrior). The page's Failure tables are stubs (no rows).",
       "choice": {
         "page": "Convergence: Nexus of Eternity Commander's Choice Chest",
         "revid": 3196345,
@@ -102,12 +202,30 @@
         "item_id": 110137,
         "cap_group": "convergence-nexus-of-eternity-choice",
         "options": [
-          {"item": "Amalgamated Gemstone", "expect": 1},
-          {"item": "Fine Rift Essence", "expect": 100},
-          {"item": "Masterwork Rift Essence", "expect": 40},
-          {"item": "Rare Rift Essence", "expect": 20},
-          {"item": "Shadowstone Fragment", "expect": 30},
-          {"item": "Shadowstone Research Data", "expect": 30}
+          {
+            "item": "Amalgamated Gemstone",
+            "expect": 1
+          },
+          {
+            "item": "Fine Rift Essence",
+            "expect": 100
+          },
+          {
+            "item": "Masterwork Rift Essence",
+            "expect": 40
+          },
+          {
+            "item": "Rare Rift Essence",
+            "expect": 20
+          },
+          {
+            "item": "Shadowstone Fragment",
+            "expect": 30
+          },
+          {
+            "item": "Shadowstone Research Data",
+            "expect": 30
+          }
         ]
       },
       "weekly": {
@@ -119,7 +237,124 @@
         "runs": 3,
         "extractions": 3,
         "other": "1 Unstable Rift Motivation (tier 1)"
+      },
+      "cm": {
+        "gold": {},
+        "why": "one CM boss (Vloxx); its Gold chest (110173) has no contents on the wiki: not counted",
+        "id": "evt:public-con:nexus_of_eternity:cm",
+        "est_minutes": 20,
+        "minutes_why": "the Gold objective is under 20:00 (wiki)"
       }
     }
+  },
+  "mastery": {
+    "_note": "Convergence Mastery (wiki revid 2945509): doubles the Rift Essence of a completed Convergence (the map meta reward); the event pages give it as '(25-50 with [[Convergence Mastery]])'.",
+    "page": "Convergence Mastery"
+  },
+  "coffer": {
+    "_note": "Unlocked Rift Essence Coffer (item 101266, wiki revid 3180714): a Rift Essence Coffer (every run's bonus chest) opened with an Unstable Rift Motivation; guaranteed 25-50 Fine, 10-20 Masterwork, 5-10 Rare (uncommon 125 / 50 / 25 not counted). The weekly achievement's tier 1 gives one Motivation.",
+    "page": "Unlocked Rift Essence Coffer",
+    "item_id": 101266,
+    "contents": [
+      {
+        "item": "Fine Rift Essence",
+        "expect": 37.5
+      },
+      {
+        "item": "Masterwork Rift Essence",
+        "expect": 15
+      },
+      {
+        "item": "Rare Rift Essence",
+        "expect": 7.5
+      }
+    ]
+  },
+  "cm_chests": {
+    "_note": "Convergence Challenge Mode chests (wiki revids Gold 3205271, Silver 3205780, Bronze 3205779; Rift essence revid 3208850): tiers are cumulative (a Gold clear also gives Silver and Bronze; the event pages' hidden combined bonus chests are 5 + 3 + 2 = 10 gear boxes), once a day per boss. Gold has three sizes by boss: small (Demon Knight, Dreadwing, Decima: 2 drops of 12-25 / 5-10 / 2-5), medium (Hell Sister, Sorrow, Ura: 4 drops), large (Umbriel, Greer: 6 drops); the Nexus of Eternity Gold (item 110173) is a wiki stub with no contents, so it is not counted.",
+    "gold_page": "Convergence Challenge Mode: Gold",
+    "silver_page": "Convergence Challenge Mode: Silver",
+    "bronze_page": "Convergence Challenge Mode: Bronze",
+    "gold_sizes": {
+      "small": {
+        "marker": "Demon Knight",
+        "contents": [
+          {
+            "item": "Fine Rift Essence",
+            "expect": 37
+          },
+          {
+            "item": "Masterwork Rift Essence",
+            "expect": 15
+          },
+          {
+            "item": "Rare Rift Essence",
+            "expect": 7
+          }
+        ]
+      },
+      "medium": {
+        "marker": "Hell Sister",
+        "contents": [
+          {
+            "item": "Fine Rift Essence",
+            "expect": 74
+          },
+          {
+            "item": "Masterwork Rift Essence",
+            "expect": 30
+          },
+          {
+            "item": "Rare Rift Essence",
+            "expect": 14
+          }
+        ]
+      },
+      "large": {
+        "marker": "Umbriel",
+        "contents": [
+          {
+            "item": "Fine Rift Essence",
+            "expect": 111
+          },
+          {
+            "item": "Masterwork Rift Essence",
+            "expect": 45
+          },
+          {
+            "item": "Rare Rift Essence",
+            "expect": 21
+          }
+        ]
+      }
+    },
+    "silver": [
+      {
+        "item": "Fine Rift Essence",
+        "expect": 37
+      },
+      {
+        "item": "Masterwork Rift Essence",
+        "expect": 15
+      },
+      {
+        "item": "Rare Rift Essence",
+        "expect": 7
+      }
+    ],
+    "bronze": [
+      {
+        "item": "Fine Rift Essence",
+        "expect": 18.5
+      },
+      {
+        "item": "Masterwork Rift Essence",
+        "expect": 7.5
+      },
+      {
+        "item": "Rare Rift Essence",
+        "expect": 3.5
+      }
+    ]
   }
 }

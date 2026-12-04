@@ -17,7 +17,8 @@ PAGE = """== Rewards ==
 
 
 def test_first_listing_is_the_success_table():
-    assert cv.first_listing(PAGE, "Fine Rift Essence") == 18.5
+    assert cv.first_listing(PAGE, "Fine Rift Essence") == 37.5   # the Convergence Mastery amount (25-50)
+    assert cv.first_listing(PAGE, "Fine Rift Essence", mastery=False) == 18.5
     assert cv.first_listing(PAGE, "Spirit Shard") == 1
     assert cv.first_listing(PAGE, "Amalgamated Gemstone") is None   # chance only
 
@@ -38,3 +39,27 @@ def test_tier_items_sum_over_tiers():
 3;Convergence Extraction;2
 }}"""
     assert cv.tier_items(text, "9447")["convergenceextraction"] == 3
+
+
+def test_mastery_note_without_link_and_in_notes():
+    a = "== Rewards ==\n** {{rewards item|Masterwork Rift Essence|qty=5-10}} (10-20 with Convergence Mastery)\n"
+    b = "== Rewards ==\n** {{rewards item|Rare Rift Essence|qty=2-5|notes=5-10 with [[Convergence Mastery]]}}\n"
+    assert cv.first_listing(a, "Masterwork Rift Essence") == 15
+    assert cv.first_listing(b, "Rare Rift Essence") == 7.5
+
+
+def test_qty_jackpot_is_left_out():
+    assert cv.qty("2-5, 10") == 3.5
+    assert cv.qty("25-50, 125") == 37.5
+
+
+def test_gold_sizes_by_section():
+    text = """; Daily completion of [[Demon Knight]], [[Dreadwing (NPC)|Dreadwing]], or [[Decima]] <!-- 101751 -->
+* {{contains|Fine Rift Essence|qty=24-50|chance=Guaranteed|notes=x}} <small>(As two drops)</small>
+; Daily completion of [[Umbriel]] or [[Greer]], or first time completion of any boss
+* {{contains|Fine Rift Essence|qty=72-150|chance=Guaranteed}}
+== Variants =="""
+    got = cv.gold_sizes(text)
+    small = next(v for k, v in got.items() if "Demon Knight" in k)
+    large = next(v for k, v in got.items() if "Umbriel" in k)
+    assert small == {"fineriftessence": 37.0} and large == {"fineriftessence": 111.0}
