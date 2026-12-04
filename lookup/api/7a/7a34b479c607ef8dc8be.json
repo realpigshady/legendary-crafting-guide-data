@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:67267",
+ "request": {
+  "api": "/v2/items",
+  "id": "67267"
+ },
+ "fetched": "2026-12-04T20:54:27Z",
+ "source": "api",
+ "reply": {
+  "name": "Trophy Bag",
+  "description": "Contains a fifth-tier rare crafting trophy.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 67267,
+  "chat_link": "[&AgHDBgEA]",
+  "icon": "https://render.guildwars2.com/file/96784FB5994B02F30924C066E8F10B99052669D2/561729.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

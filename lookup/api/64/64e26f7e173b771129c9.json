@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:67265",
+ "request": {
+  "api": "/v2/items",
+  "id": "67265"
+ },
+ "fetched": "2026-12-04T20:54:27Z",
+ "source": "api",
+ "reply": {
+  "name": "Sigil Bag",
+  "description": "Contains major sigils.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 67265,
+  "chat_link": "[&AgHBBgEA]",
+  "icon": "https://render.guildwars2.com/file/B19B3414770ED1C205D6DA0F05E534D86C6A739C/882238.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

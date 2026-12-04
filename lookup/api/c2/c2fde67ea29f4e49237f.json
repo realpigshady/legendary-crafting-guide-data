@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:86804",
+ "request": {
+  "api": "/v2/items",
+  "id": "86804"
+ },
+ "fetched": "2026-12-04T20:54:27Z",
+ "source": "api",
+ "reply": {
+  "name": "Tyrian Exchange Voucher",
+  "description": "Use to redeem this voucher for your choice of any map or dungeon currency.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86804,
+  "chat_link": "[&AgEUUwEA]",
+  "icon": "https://render.guildwars2.com/file/38957AFAB9021123740B5502FC0202AFA033A4F6/1925522.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}
