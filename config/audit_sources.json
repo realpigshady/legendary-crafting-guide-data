@@ -100,7 +100,7 @@
     "chest_guidance": "Ascended chest from fractal reward chests, raids, strikes and loot boxes: open it and take any piece of ascended gear to salvage."
   },
   "extra_nodes": {
-    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack. DATA_HANDOVER 6: Fractal Encryption (75919, tradeable per the API, dropped by fractal reward chests; the [fast] overlay opens it with BUY-4373's keys). DATA_HANDOVER 8: +1 to +10 Agony Infusion (49424-49433, API). +1 drops from fractal reward chests and Cracked Fractal Encryptions ([fast] loot); each higher tier is the Artificer recipe 2 x the tier below + 1 Thermocatalytic Reagent (recipes 7851-7859, rating 100, API); INFUZ-5959 sells the odd tiers for lower-tier infusions and coin (wiki INFUZ-5959, probe 2026-11-30). Left out: Infusion Deconstruction (one tier into two of the tier below) would make a cycle with the recipes and is never a way up. Crafting bags (ChatGPT Q39, Data 2026-12-04): the five bags the planner opens for gold ([fast] conversion names, matched by exact name so the Today / Shopping row shows the box icon; no tree uses them and no source plans them). Ids and contents from the wiki item pages (lookup cache, probe runs 47400222020 / 47400369860): Light Crafting Bag 39121 (revid 2668515), Medium Crafting Bag 39122 (revid 2675889), Heavy Crafting Bag 39124 (revid 2717710), Medium Karmic Crafting Bag 67245 (revid 2986734; also 76674 from Ley-Energy, Sigurlina, Gharr Leadclaw), Heavy Karmic Crafting Bag 67248 (revid 2394456; also 74407 from Sigurlina); names and icons confirmed by /v2/items (the Karmic variants share the plain bags' icons). The wiki's vendor list (SMW Sells item) has Gharr Leadclaw and the Portable Wizard's Tower Exchange selling the Karmic bags and the Fractal Reliquary the plain ones, the other way round from the [fast] names; contents are the same tier either way, so the icon is right; the box-open record (DRF) keys on the id named here.",
+    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack. DATA_HANDOVER 6: Fractal Encryption (75919, tradeable per the API, dropped by fractal reward chests; the [fast] overlay opens it with BUY-4373's keys). DATA_HANDOVER 8: +1 to +10 Agony Infusion (49424-49433, API). +1 drops from fractal reward chests and Cracked Fractal Encryptions ([fast] loot); each higher tier is the Artificer recipe 2 x the tier below + 1 Thermocatalytic Reagent (recipes 7851-7859, rating 100, API); INFUZ-5959 sells the odd tiers for lower-tier infusions and coin (wiki INFUZ-5959, probe 2026-11-30). Left out: Infusion Deconstruction (one tier into two of the tier below) would make a cycle with the recipes and is never a way up. Crafting bags (ChatGPT Q39, Data 2026-12-04): the five bags the planner opens for gold ([fast] conversion names, matched by exact name so the Today / Shopping row shows the box icon; no tree uses them and no source plans them). Ids and contents from the wiki item pages (lookup cache, probe runs 47400222020 / 47400369860): Light Crafting Bag 39121 (revid 2668515), Medium Crafting Bag 39122 (revid 2675889), Heavy Crafting Bag 39124 (revid 2717710), Medium Karmic Crafting Bag 67245 (revid 2986734; also 76674 from Ley-Energy, Sigurlina, Gharr Leadclaw), Heavy Karmic Crafting Bag 67248 (revid 2394456; also 74407 from Sigurlina); names and icons confirmed by /v2/items (the Karmic variants share the plain bags' icons). The wiki's vendor list (SMW Sells item) has Gharr Leadclaw and the Portable Wizard's Tower Exchange selling the Karmic bags and the Fractal Reliquary the plain ones, the other way round from the [fast] names; contents are the same tier either way, so the icon is right; the box-open record (DRF) keys on the id named here. Every other box the overlay opens (Data 2026-12-04, owner: add the whole family, not one bag at a time): 57 more nodes, one per [fast] conversion name that was not a pack node, id from the wiki item page (revid in the node's guidance) and name + type checked against /v2/items; the rarity variants (Sigil Bag (Rare), Trophy Bag (Fine/Masterwork/Rare)) keep the [fast] name, the API calls them Sigil Bag / Trophy Bag. Left out: Vigil Emissary Chest (a chest in the world, no item id), the ten Tyrian Exchange Voucher: <choice> rows (one item, 86804, picked as a choice; currency outputs, never a gold-only row), offer labels such as \"10 Geode\" and the Research Notes gear (priced live, not boxes). The addon's --conversions-report lists any new box without a pack node.",
     "nodes": [
       {
         "id": "item:73834",
@@ -601,6 +601,690 @@
           }
         ],
         "guidance": "Container, account bound. 3 tier 6 fine materials, each one of: Ancient Bone, Vicious Claw, Pile of Crystalline Dust, Vicious Fang, Armored Scale, Elaborate Totem, Powerful Venom Sac, Vial of Powerful Blood. The planner opens it to sell the materials on the Trading Post."
+      },
+      {
+        "id": "item:101727",
+        "name": "Astral Fluctuating Mass",
+        "item_id": 101727,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Astral Fluctuating Mass, revid 2997650). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:73711",
+        "name": "Bag of Aurillium",
+        "item_id": 73711,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Bag of Aurillium, revid 2808091). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:70064",
+        "name": "Bag of Fractal Relics",
+        "item_id": 70064,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Bag of Fractal Relics, revid 2877435). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:9257",
+        "name": "Bag of Jewels",
+        "item_id": 9257,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Bag of Jewels, revid 3218103). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:73634",
+        "name": "Bag of Ley-Line Crystals",
+        "item_id": 73634,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Bag of Ley-Line Crystals, revid 2862695). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:95796",
+        "name": "Bounty of Dragon's End",
+        "item_id": 95796,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Bounty of Dragon's End, revid 2969724). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:97797",
+        "name": "Bounty of Echovald Wilds",
+        "item_id": 97797,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Bounty of Echovald Wilds, revid 2952417). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:95771",
+        "name": "Bounty of New Kaineng City",
+        "item_id": 95771,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Bounty of New Kaineng City, revid 2951027). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:96345",
+        "name": "Bounty of Seitung Province",
+        "item_id": 96345,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Bounty of Seitung Province, revid 2605514). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:67257",
+        "name": "Box of WvW Supplies",
+        "item_id": 67257,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Box of WvW Supplies, revid 3158864). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:79431",
+        "name": "Chest of Legendary Shards",
+        "item_id": 79431,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Chest of Legendary Shards, revid 2838426). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:85873",
+        "name": "Cloth Shipment",
+        "item_id": 85873,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Cloth Shipment, revid 2923675). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:84783",
+        "name": "Cowrie League Cloth Crate",
+        "item_id": 84783,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Cowrie League Cloth Crate, revid 2434536). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:83352",
+        "name": "Cowrie League Leather Crate",
+        "item_id": 83352,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Cowrie League Leather Crate, revid 2434534). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:84254",
+        "name": "Cowrie League Metal Crate",
+        "item_id": 84254,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Cowrie League Metal Crate, revid 3011300). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:83265",
+        "name": "Cowrie League Trophy Crate",
+        "item_id": 83265,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Cowrie League Trophy Crate, revid 2434538). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:82825",
+        "name": "Cowrie League Wood Crate",
+        "item_id": 82825,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Cowrie League Wood Crate, revid 2434535). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:75409",
+        "name": "Cracked Fractal Encryption",
+        "item_id": 75409,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Cracked Fractal Encryption, revid 3179166). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:77299",
+        "name": "Crafter's Supply Bag",
+        "item_id": 77299,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Crafter's Supply Bag, revid 2955529). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:101870",
+        "name": "Extra-Large Calcified Gasp",
+        "item_id": 101870,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Extra-Large Calcified Gasp, revid 2998914). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:101862",
+        "name": "Extra-Large Pinch of Stardust",
+        "item_id": 101862,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Extra-Large Pinch of Stardust, revid 2998913). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:101797",
+        "name": "Extra-Large Static Charge",
+        "item_id": 101797,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Extra-Large Static Charge, revid 2998909). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:77647",
+        "name": "Festive Bag of Materials",
+        "item_id": 77647,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Festive Bag of Materials, revid 2912489). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:82564",
+        "name": "Hamaseen Cloth Crate",
+        "item_id": 82564,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Hamaseen Cloth Crate, revid 2628986). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:83419",
+        "name": "Hamaseen Ingot Crate",
+        "item_id": 83419,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Hamaseen Ingot Crate, revid 2434519). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:83298",
+        "name": "Hamaseen Leather Crate",
+        "item_id": 83298,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Hamaseen Leather Crate, revid 2607472). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:83462",
+        "name": "Hamaseen Trophy Crate",
+        "item_id": 83462,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Hamaseen Trophy Crate, revid 2434522). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:82946",
+        "name": "Hamaseen Wood Crate",
+        "item_id": 82946,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Hamaseen Wood Crate, revid 2590406). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:82219",
+        "name": "House of Daoud Cloth Crate",
+        "item_id": 82219,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: House of Daoud Cloth Crate, revid 2962748). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:83554",
+        "name": "House of Daoud Leather Crate",
+        "item_id": 83554,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: House of Daoud Leather Crate, revid 2593028). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:83582",
+        "name": "House of Daoud Metal Crate",
+        "item_id": 83582,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: House of Daoud Metal Crate, revid 2635464). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:84668",
+        "name": "House of Daoud Trophy Crate",
+        "item_id": 84668,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: House of Daoud Trophy Crate, revid 2627267). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:82969",
+        "name": "House of Daoud Wood Crate",
+        "item_id": 82969,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: House of Daoud Wood Crate, revid 2434528). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:102468",
+        "name": "Janthir Hoard",
+        "item_id": 102468,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Janthir Hoard, revid 3007739). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:74339",
+        "name": "Large Bag of Airship Parts",
+        "item_id": 74339,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Large Bag of Airship Parts, revid 3126876). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:39123",
+        "name": "Large Crafting Bag",
+        "item_id": 39123,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Large Crafting Bag, revid 2717698). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:67258",
+        "name": "Large Karmic Crafting Bag",
+        "item_id": 67258,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Large Karmic Crafting Bag, revid 2668514). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:86231",
+        "name": "Leather Shipment",
+        "item_id": 86231,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Leather Shipment, revid 2923677). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:67256",
+        "name": "Light Karmic Crafting Bag",
+        "item_id": 67256,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Light Karmic Crafting Bag, revid 2694339). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:39088",
+        "name": "Lost Orrian Jewelry Box",
+        "item_id": 39088,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Lost Orrian Jewelry Box, revid 3164806). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:79186",
+        "name": "Magic-Warped Bundle",
+        "item_id": 79186,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Magic-Warped Bundle, revid 2958743). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:79114",
+        "name": "Magic-Warped Packet",
+        "item_id": 79114,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Magic-Warped Packet, revid 2794548). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:85990",
+        "name": "Metal Shipment",
+        "item_id": 85990,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Metal Shipment, revid 2923674). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:83878",
+        "name": "Pile of Elonian Trade Contracts",
+        "item_id": 83878,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Pile of Elonian Trade Contracts, revid 2998896). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:102346",
+        "name": "Precious Lowland Shore Gear Box",
+        "item_id": 102346,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Precious Lowland Shore Gear Box, revid 3072781). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:92311",
+        "name": "Season 4 Currency Box",
+        "item_id": 92311,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Season 4 Currency Box, revid 2632518). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:67265",
+        "name": "Sigil Bag (Rare)",
+        "item_id": 67265,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Sigil Bag (rare), revid 3221923). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:94710",
+        "name": "Skritt Supply Box",
+        "item_id": 94710,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Skritt Supply Box, revid 3029776). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:39120",
+        "name": "Small Crafting Bag",
+        "item_id": 39120,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Small Crafting Bag, revid 2668530). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:67255",
+        "name": "Small Karmic Crafting Bag",
+        "item_id": 67255,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Small Karmic Crafting Bag, revid 2694342). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:39119",
+        "name": "Tiny Crafting Bag",
+        "item_id": 39119,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Tiny Crafting Bag, revid 2668536). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:67254",
+        "name": "Tiny Karmic Crafting Bag",
+        "item_id": 67254,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Tiny Karmic Crafting Bag, revid 2668538). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:67269",
+        "name": "Trophy Bag (Fine)",
+        "item_id": 67269,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Trophy Bag (fine), revid 2877376). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:67268",
+        "name": "Trophy Bag (Masterwork)",
+        "item_id": 67268,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Trophy Bag (masterwork), revid 2877375). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:67267",
+        "name": "Trophy Bag (Rare)",
+        "item_id": 67267,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Trophy Bag (rare), revid 2877371). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:85725",
+        "name": "Trophy Shipment",
+        "item_id": 85725,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Trophy Shipment, revid 2979132). No legendary tree uses it; the planner opens it as an exchange."
+      },
+      {
+        "id": "item:86053",
+        "name": "Wood Shipment",
+        "item_id": 86053,
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ],
+        "guidance": "Container, opened for its contents (wiki: Wood Shipment, revid 2923930). No legendary tree uses it; the planner opens it as an exchange."
       }
     ]
   },
