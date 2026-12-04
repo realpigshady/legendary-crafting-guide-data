@@ -1,0 +1,30 @@
+{
+ "key": "wiki:{\"action\": \"query\", \"aplimit\": \"50\", \"apprefix\": \"Magnificent Convergence\", \"list\": \"allpages\"}",
+ "request": {
+  "wiki": {
+   "action": "query",
+   "aplimit": "50",
+   "apprefix": "Magnificent Convergence",
+   "list": "allpages"
+  }
+ },
+ "fetched": "2026-12-04T01:58:42Z",
+ "source": "wiki",
+ "reply": {
+  "batchcomplete": true,
+  "query": {
+   "allpages": [
+    {
+     "pageid": 388837,
+     "ns": 0,
+     "title": "Magnificent Convergence Extraction"
+    },
+    {
+     "pageid": 411251,
+     "ns": 0,
+     "title": "Magnificent Convergence Extraction/Drop rate"
+    }
+   ]
+  }
+ }
+}

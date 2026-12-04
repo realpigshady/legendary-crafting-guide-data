@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:101295",
+ "request": {
+  "api": "/v2/items",
+  "id": "101295"
+ },
+ "fetched": "2026-12-04T01:58:41Z",
+ "source": "api",
+ "reply": {
+  "name": "Convergence Extraction",
+  "description": "Double-click to open.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Fine",
+  "vendor_value": 29,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 101295,
+  "chat_link": "[&AgGviwEA]",
+  "icon": "https://render.guildwars2.com/file/46EC231103323FB5EEBBC1AEF74AE015050F013E/3122156.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}
