@@ -91,7 +91,9 @@
         "why": "random boss per instance: each week one small (Demon Knight or Dreadwing), one medium (Sorrow or Hell Sister) and Umbriel (large), wiki Convergence: Outer Nayos Phase 3",
         "id": "evt:public-con:outer_nayos:cm",
         "est_minutes": 20,
-        "minutes_why": "the Gold objective is under 20:00 (wiki)"
+        "minutes_why": "the Gold objective is under 20:00 (wiki)",
+        "emit": false,
+        "emit_why": "held back until the addon overlay's averaged CM record (branch data-convergence-cm) merges: until then [fast]'s per-boss CM records model this map's CM, and a wiki CM row in their variant group, without their gold value, pushed them out of the daily run (gate 2026-12-04: Gen 2 Cheapest +23 to +34 g). With the overlay merge: set emit true and add the two CM rows back to config/activity_matches.json."
       }
     },
     "evt:public-con:mount_balrior": {
@@ -169,7 +171,9 @@
         "why": "Decima (small), Ura (medium), Greer (large); the titan rotates weekly, wiki Convergence: Mount Balrior Phase 3",
         "id": "evt:public-con:mount_balrior:cm",
         "est_minutes": 20,
-        "minutes_why": "the Gold objective is under 20:00 (wiki)"
+        "minutes_why": "the Gold objective is under 20:00 (wiki)",
+        "emit": false,
+        "emit_why": "held back until the addon overlay's averaged CM record (branch data-convergence-cm) merges: until then [fast]'s per-boss CM records model this map's CM, and a wiki CM row in their variant group, without their gold value, pushed them out of the daily run (gate 2026-12-04: Gen 2 Cheapest +23 to +34 g). With the overlay merge: set emit true and add the two CM rows back to config/activity_matches.json."
       }
     },
     "evt:public-con:nexus_of_eternity": {

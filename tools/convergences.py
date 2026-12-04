@@ -19,8 +19,10 @@ rebuild gives the same pack; a page never stored falls back to the config amount
                Nexus of Eternity's Gold chest has no contents on the wiki and is not counted. A CM
                needs a private instance (the opener spends an Unstable Rift Motivation; joining is
                free): no start times, 20 minutes (the Gold objective). In the event's variant group,
-               so a plan runs one Convergence of a map a day (normal or CM); config/activity_matches.json
-               links Outer Nayos / Mount Balrior's CM row to the overlay's averaged CM record.
+               so a plan runs one Convergence of a map a day (normal or CM). A map whose CM row has
+               "emit": false in the config (Outer Nayos, Mount Balrior) gets none for now: [fast]'s
+               per-boss CM records model it until the overlay's averaged CM record merges (then the row
+               comes back, matched to that record in config/activity_matches.json).
   choice       the daily choice chest (Outer Nayos: Hero's Choice Chest, pick one; Mount Balrior and
                Nexus of Eternity: Commander's Choice Chest, a vendor panel), once a day per account:
                one variant per option that is a pack node ("<id>:hc-<item>", and "<id>:cm:hc-<item>" for
@@ -219,6 +221,10 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
 
         # one CM run a day: the run's own rewards + Gold (average over the bosses) + Silver + Bronze
         cm = c["cm"]
+        if not cm.get("emit", True):   # config says why (a [fast] record models this map's CM for now)
+            choice_rows = ((base, own),)
+        else:
+            choice_rows = None
         # Gold averaged over the boss sizes (weights sum to 1); empty when the map's Gold has no known contents
         gold_avg = [(i, round(sum(dict(gold[s]).get(i, 0) * wgt for s, wgt in cm["gold"].items()), 4))
                     for i in dict.fromkeys(i for s in cm["gold"] for i, _ in gold[s])]
@@ -237,9 +243,11 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
                            "wiki_url": g.get("wiki_url") or cs._url(c["page"])}
         if g.get("waypoint_chat_code"):
             act["guidance"]["waypoint_chat_code"] = g["waypoint_chat_code"]
-        final[act["id"]] = act
-        link(act)
-        stats["cm"] += 1
+        if choice_rows is None:
+            final[act["id"]] = act
+            link(act)
+            stats["cm"] += 1
+            choice_rows = ((base, own), (act, cm_pairs))
 
         # daily choice chest: one variant per option that is a pack node, for the normal and the CM run
         h = c["choice"]
@@ -250,7 +258,7 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
             if by_name.get(cs._norm(o["item"])) is None:
                 continue
             count = checked(h["page"], o["item"], float(o["expect"]), opts.get(cs._norm(o["item"])))
-            for row, pairs in ((base, own), (act, cm_pairs)):
+            for row, pairs in choice_rows:
                 if FAST_OF.get(row["id"]):
                     # Outer Nayos / Mount Balrior: the [fast] record (normal, averaged CM) already holds this
                     # chest and the addon takes the goal's option. A variant in its group without the record's
