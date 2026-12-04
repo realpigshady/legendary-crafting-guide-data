@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:77299",
+ "request": {
+  "api": "/v2/items",
+  "id": "77299"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Crafter's Supply Bag",
+  "description": "Double-click to open.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 256,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 77299,
+  "chat_link": "[&AgHzLQEA]",
+  "icon": "https://render.guildwars2.com/file/5D95E04F131AF60E7C5A32040BA6B30CCB436401/1302727.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

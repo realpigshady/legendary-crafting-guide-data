@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:82946",
+ "request": {
+  "api": "/v2/items",
+  "id": "82946"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Hamaseen Wood Crate",
+  "description": "Can contain green and soft wood logs.\nPurchase from renown region karma merchants across the Crystal Desert with trade contracts.\nFind trade contracts in chests and lost supplies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 55,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 82946,
+  "chat_link": "[&AgECRAEA]",
+  "icon": "https://render.guildwars2.com/file/36011473D605EFCD370B2C2061767503E91AFC06/1766449.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

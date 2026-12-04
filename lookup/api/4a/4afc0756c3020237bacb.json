@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:83419",
+ "request": {
+  "api": "/v2/items",
+  "id": "83419"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Hamaseen Ingot Crate",
+  "description": "Can contain ingots of iron, darksteel, bronze, or gold.\nPurchase from renown region karma merchants across the Crystal Desert with trade contracts.\nFind trade contracts in chests and lost supplies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 100,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 83419,
+  "chat_link": "[&AgHbRQEA]",
+  "icon": "https://render.guildwars2.com/file/C79951E93F935228CBE8616E1712941F656F94B9/1766446.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:97797",
+ "request": {
+  "api": "/v2/items",
+  "id": "97797"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Bounty of Echovald Wilds",
+  "description": "Double-click to open.\nContains materials gathered from Echovald Wilds.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 97797,
+  "chat_link": "[&AgEFfgEA]",
+  "icon": "https://render.guildwars2.com/file/30E46503C16C1B2A59AC4A087FA6D0C40DF6BDA5/2594265.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

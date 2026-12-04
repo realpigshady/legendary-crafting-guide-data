@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:83878",
+ "request": {
+  "api": "/v2/items",
+  "id": "83878"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Pile of Elonian Trade Contracts",
+  "description": "<c=@Flavor>\"Business is life, and life is good!\"<br>—Anonymous Vabbian Trade Official</c>",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 40,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "BulkConsume",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 83878,
+  "chat_link": "[&AgGmRwEA]",
+  "icon": "https://render.guildwars2.com/file/497B6B6311E0B8D900CE59E063E1E296A6FE9E57/1766467.png",
+  "details": {
+   "type": "Generic"
+  }
+ }
+}

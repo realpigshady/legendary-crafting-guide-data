@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:39120",
+ "request": {
+  "api": "/v2/items",
+  "id": "39120"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Small Crafting Bag",
+  "description": "Contains second-tier crafting materials. Double-click to open.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Fine",
+  "vendor_value": 29,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 39120,
+  "chat_link": "[&AgHQmAAA]",
+  "icon": "https://render.guildwars2.com/file/452575F50F3A7005BDF49F08F913DB0EE17441DC/534211.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

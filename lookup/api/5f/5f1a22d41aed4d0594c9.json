@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:85873",
+ "request": {
+  "api": "/v2/items",
+  "id": "85873"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Cloth Shipment",
+  "description": "Open to receive an assortment of cloth.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 32,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 85873,
+  "chat_link": "[&AgFxTwEA]",
+  "icon": "https://render.guildwars2.com/file/2744D4804A0EC667FF2624FFC2DFE10A39B148C0/1894765.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:84668",
+ "request": {
+  "api": "/v2/items",
+  "id": "84668"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "House of Daoud Trophy Crate",
+  "description": "Can contain totems, dust, fossils, or thorns.\nPurchase from renown region karma merchants across the Crystal Desert with trade contracts.\nFind trade contracts in chests and lost supplies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 55,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 84668,
+  "chat_link": "[&AgG8SgEA]",
+  "icon": "https://render.guildwars2.com/file/9325274F08BF10683AD7D5CAC5505195F3530215/1766443.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

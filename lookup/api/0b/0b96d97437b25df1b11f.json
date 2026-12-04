@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:83462",
+ "request": {
+  "api": "/v2/items",
+  "id": "83462"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Hamaseen Trophy Crate",
+  "description": "Can contain vials of blood, bone, or claws.\nPurchase from renown region karma merchants across the Crystal Desert with trade contracts.\nFind trade contracts in chests and lost supplies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 55,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 83462,
+  "chat_link": "[&AgEGRgEA]",
+  "icon": "https://render.guildwars2.com/file/16FAC119B3AC67DD954D2966AFBC01F3294075FF/1766448.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:86231",
+ "request": {
+  "api": "/v2/items",
+  "id": "86231"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Leather Shipment",
+  "description": "Open to receive an assortment of leather.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 32,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86231,
+  "chat_link": "[&AgHXUAEA]",
+  "icon": "https://render.guildwars2.com/file/1E02CE983234C77D033D6D2178AEC3B8F602AAF4/1894766.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

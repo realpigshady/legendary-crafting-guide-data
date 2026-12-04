@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:84254",
+ "request": {
+  "api": "/v2/items",
+  "id": "84254"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Cowrie League Metal Crate",
+  "description": "Can contain ingots of steel, platinum, copper, or silver.\nPurchase from renown region karma merchants across the Crystal Desert with trade contracts.\nFind trade contracts in chests and lost supplies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 100,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 84254,
+  "chat_link": "[&AgEeSQEA]",
+  "icon": "https://render.guildwars2.com/file/0EE25DC40649931EDAB85697E72EC480FE4BEED1/1766436.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

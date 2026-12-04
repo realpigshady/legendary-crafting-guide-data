@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:86053",
+ "request": {
+  "api": "/v2/items",
+  "id": "86053"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Wood Shipment",
+  "description": "Open to receive an assortment of wood.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 32,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86053,
+  "chat_link": "[&AgElUAEA]",
+  "icon": "https://render.guildwars2.com/file/562DBDBF912E7B09D79CA90B0D620ADC5CC84BA4/1894769.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

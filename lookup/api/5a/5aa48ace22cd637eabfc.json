@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:79186",
+ "request": {
+  "api": "/v2/items",
+  "id": "79186"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Magic-Warped Bundle",
+  "description": "Contains rare crafting materials.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 79186,
+  "chat_link": "[&AgFSNQEA]",
+  "icon": "https://render.guildwars2.com/file/A8A7AF7DF2087B676215F3157835CF7F9A419F32/1465577.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

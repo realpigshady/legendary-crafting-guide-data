@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:101870",
+ "request": {
+  "api": "/v2/items",
+  "id": "101870"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Extra-Large Calcified Gasp",
+  "description": "Adds 10 calcified gasps to your wallet.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 0,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "BulkConsume",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 101870,
+  "chat_link": "[&AgHujQEA]",
+  "icon": "https://render.guildwars2.com/file/C264AC5057A0BE4EFA94D39C550256162EAAE8CD/3188138.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

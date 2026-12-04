@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:102468",
+ "request": {
+  "api": "/v2/items",
+  "id": "102468"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Janthir Hoard",
+  "description": "Double-click to open.\nContains materials from Janthir.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 102468,
+  "chat_link": "[&AgFEkAEA]",
+  "icon": "https://render.guildwars2.com/file/719F2F21D177B2F768683AB0BF6D1921241C0FB2/3374901.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

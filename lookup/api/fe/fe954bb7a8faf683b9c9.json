@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:82564",
+ "request": {
+  "api": "/v2/items",
+  "id": "82564"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Hamaseen Cloth Crate",
+  "description": "Can contain jute and wool scraps.\nPurchase from renown region karma merchants across the Crystal Desert with trade contracts.\nFind trade contracts in chests and lost supplies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 55,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 82564,
+  "chat_link": "[&AgGEQgEA]",
+  "icon": "https://render.guildwars2.com/file/95517860BCED0640DAB13735487F431FFAFD7D12/1766445.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:85725",
+ "request": {
+  "api": "/v2/items",
+  "id": "85725"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Trophy Shipment",
+  "description": "Open to receive a collection of crafting trophies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 32,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 85725,
+  "chat_link": "[&AgHdTgEA]",
+  "icon": "https://render.guildwars2.com/file/12280A76B8BF2B15ADFE092A0B9FF6EE442851EE/1894768.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

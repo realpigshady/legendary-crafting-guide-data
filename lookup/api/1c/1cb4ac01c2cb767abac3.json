@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:101797",
+ "request": {
+  "api": "/v2/items",
+  "id": "101797"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Extra-Large Static Charge",
+  "description": "Adds 10 static charges to your wallet.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 0,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "BulkConsume",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 101797,
+  "chat_link": "[&AgGljQEA]",
+  "icon": "https://render.guildwars2.com/file/7DF5364F6D3EA4749A2C777B2C572AC706152695/3123705.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

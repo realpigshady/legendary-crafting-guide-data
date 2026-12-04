@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:83352",
+ "request": {
+  "api": "/v2/items",
+  "id": "83352"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Cowrie League Leather Crate",
+  "description": "Can contain coarse or rugged leather squares. \nPurchase from renown region karma merchants across the Crystal Desert with trade contracts.\nFind trade contracts in chests and lost supplies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 55,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 83352,
+  "chat_link": "[&AgGYRQEA]",
+  "icon": "https://render.guildwars2.com/file/9EAC2CA3A23D030C30671907C5307B57DE752B72/1766437.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

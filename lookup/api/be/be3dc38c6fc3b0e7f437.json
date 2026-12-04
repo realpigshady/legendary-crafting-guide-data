@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:79114",
+ "request": {
+  "api": "/v2/items",
+  "id": "79114"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Magic-Warped Packet",
+  "description": "Contains basic crafting materials with a chance to get ascended materials.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 79114,
+  "chat_link": "[&AgEKNQEA]",
+  "icon": "https://render.guildwars2.com/file/C399F9556A9478EF32A491345C4DA07605AD49D6/1465576.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

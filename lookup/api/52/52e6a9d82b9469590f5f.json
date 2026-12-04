@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:83582",
+ "request": {
+  "api": "/v2/items",
+  "id": "83582"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "House of Daoud Metal Crate",
+  "description": "Can contain ingots of orichalcum or mithril.\nPurchase from renown region karma merchants across the Crystal Desert with trade contracts.\nFind trade contracts in chests and lost supplies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 100,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 83582,
+  "chat_link": "[&AgF+RgEA]",
+  "icon": "https://render.guildwars2.com/file/1CCF3FA691E325DD6B0E63B314146D594BCED2DB/1766441.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

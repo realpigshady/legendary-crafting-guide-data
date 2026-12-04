@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:85990",
+ "request": {
+  "api": "/v2/items",
+  "id": "85990"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Metal Shipment",
+  "description": "Open to receive an assortment of metal.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 32,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 85990,
+  "chat_link": "[&AgHmTwEA]",
+  "icon": "https://render.guildwars2.com/file/4B5E0734A136A1A62E1F149B07DBF113437DF403/1894767.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

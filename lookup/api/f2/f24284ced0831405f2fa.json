@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:94710",
+ "request": {
+  "api": "/v2/items",
+  "id": "94710"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Skritt Supply Box",
+  "description": "Double-click to open.\nContains materials gathered by the skritt.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 94710,
+  "chat_link": "[&AgH2cQEA]",
+  "icon": "https://render.guildwars2.com/file/9CEDCE36CCBD1002CE6F69B8F607B6FB7A09086D/2412858.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

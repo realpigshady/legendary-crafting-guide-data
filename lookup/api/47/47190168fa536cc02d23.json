@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:67257",
+ "request": {
+  "api": "/v2/items",
+  "id": "67257"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of WvW Supplies",
+  "description": "Contains various items to aid in battle in the mists.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 67257,
+  "chat_link": "[&AgG5BgEA]",
+  "icon": "https://render.guildwars2.com/file/1C3DD4B279C49A027751DEA7B5649FB447C80D08/882232.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

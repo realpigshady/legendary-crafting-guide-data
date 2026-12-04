@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:79431",
+ "request": {
+  "api": "/v2/items",
+  "id": "79431"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Legendary Shards",
+  "description": "Contains a choice of legendary weapon shards.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 79431,
+  "chat_link": "[&AgFHNgEA]",
+  "icon": "https://render.guildwars2.com/file/02BEB919E40F2A4E61AF3AD8AA3701A7D99A62EA/1493226.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

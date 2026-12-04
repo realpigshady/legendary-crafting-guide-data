@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:84783",
+ "request": {
+  "api": "/v2/items",
+  "id": "84783"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Cowrie League Cloth Crate",
+  "description": "Can contain linen and cotton scraps.\nPurchase from renown region karma merchants across the Crystal Desert with trade contracts.\nFind trade contracts in chests and lost supplies.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 55,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 84783,
+  "chat_link": "[&AgEvSwEA]",
+  "icon": "https://render.guildwars2.com/file/B63C5CCFCB1FCB134F24524F0FCC9D37B4B7942B/1766435.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

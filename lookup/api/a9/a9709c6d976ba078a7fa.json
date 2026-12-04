@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:73711",
+ "request": {
+  "api": "/v2/items",
+  "id": "73711"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Bag of Aurillium",
+  "description": "Contains 10 lumps of Aurillium.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 92,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73711,
+  "chat_link": "[&AgHvHwEA]",
+  "icon": "https://render.guildwars2.com/file/513C51FF350D1AF32E4DEF15536E7B2809E1C108/1201734.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

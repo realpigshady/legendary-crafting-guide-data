@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:67258",
+ "request": {
+  "api": "/v2/items",
+  "id": "67258"
+ },
+ "fetched": "2026-12-04T20:53:38Z",
+ "source": "api",
+ "reply": {
+  "name": "Large Karmic Crafting Bag",
+  "description": "Contains fifth-tier crafting materials. Double-click to open.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Fine",
+  "vendor_value": 57,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 67258,
+  "chat_link": "[&AgG6BgEA]",
+  "icon": "https://render.guildwars2.com/file/190A14720A79FED075949798D29D136DBF7EBD92/534214.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}
