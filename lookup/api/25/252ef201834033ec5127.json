@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:101185",
+ "request": {
+  "api": "/v2/items",
+  "id": "101185"
+ },
+ "fetched": "2026-12-04T00:37:08Z",
+ "source": "api",
+ "reply": {
+  "name": "Convergence: Hero's Choice Chest",
+  "description": "Awards your choice of items. Double-click to open.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 101185,
+  "chat_link": "[&AgFBiwEA]",
+  "icon": "https://render.guildwars2.com/file/46EC231103323FB5EEBBC1AEF74AE015050F013E/3122156.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

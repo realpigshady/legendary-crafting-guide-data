@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:110244",
+ "request": {
+  "api": "/v2/items",
+  "id": "110244"
+ },
+ "fetched": "2026-12-04T00:37:08Z",
+ "source": "api",
+ "reply": {
+  "name": "Marvelous Convergence Extraction",
+  "description": "Double-click to open. Right-click to preview.\n\nContains 2 gold, karma, and a chance at rare loot.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 256,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 110244,
+  "chat_link": "[&AgGkrgEA]",
+  "icon": "https://render.guildwars2.com/file/1B7BAAE3623A08E19245920FD718234B2B4F2528/3820436.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

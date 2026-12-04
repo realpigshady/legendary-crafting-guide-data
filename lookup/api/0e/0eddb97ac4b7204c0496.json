@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:9422",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "9422"
+ },
+ "fetched": "2026-12-04T00:37:09Z",
+ "source": "api",
+ "reply": {
+  "id": 9422,
+  "name": "(Weekly) Challenge Mode Convergences: Nexus of Eternity",
+  "description": "",
+  "requirement": "Successfully complete  unique Weekly Convergence: Nexus of Eternity with challenge mode active.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Weekly"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 110244,
+    "count": 1
+   }
+  ]
+ }
+}

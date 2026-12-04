@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:9447",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "9447"
+ },
+ "fetched": "2026-12-04T00:37:09Z",
+ "source": "api",
+ "reply": {
+  "id": 9447,
+  "name": "(Weekly) Convergences: Nexus of Eternity",
+  "description": "",
+  "requirement": "Successfully complete  (Weekly) Convergence: Nexus of Eternity.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "CategoryDisplay",
+   "MoveToTop",
+   "Weekly"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   },
+   {
+    "count": 2,
+    "points": 0
+   },
+   {
+    "count": 3,
+    "points": 0
+   }
+  ]
+ }
+}

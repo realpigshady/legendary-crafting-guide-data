@@ -1,0 +1,55 @@
+{
+ "key": "api:/v2/achievements:8776",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8776"
+ },
+ "fetched": "2026-12-04T00:37:09Z",
+ "source": "api",
+ "reply": {
+  "id": 8776,
+  "name": "(Weekly) Challenge Mode Convergences: Mount Balrior",
+  "description": "",
+  "requirement": "Successfully complete  unique Weekly Convergence: Mount Balrior with challenge mode active.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Weekly"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Decima, the Stormsinger"
+   },
+   {
+    "type": "Text",
+    "text": "Greer, the Blightbringer"
+   },
+   {
+    "type": "Text",
+    "text": "Ura, the Steamshrieker"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   },
+   {
+    "count": 2,
+    "points": 0
+   },
+   {
+    "count": 3,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 103848,
+    "count": 1
+   }
+  ]
+ }
+}

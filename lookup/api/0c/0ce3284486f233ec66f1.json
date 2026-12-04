@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:8448",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8448"
+ },
+ "fetched": "2026-12-04T00:37:09Z",
+ "source": "api",
+ "reply": {
+  "id": 8448,
+  "name": "(Weekly) Convergences: Mount Balrior",
+  "description": "\"Gather 'round for another tale of triumph and struggle...\"",
+  "requirement": "Successfully complete  (Weekly) Convergence: Mount Balrior.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "CategoryDisplay",
+   "MoveToTop",
+   "Weekly"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   },
+   {
+    "count": 2,
+    "points": 0
+   },
+   {
+    "count": 3,
+    "points": 0
+   }
+  ]
+ }
+}
