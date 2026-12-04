@@ -35,6 +35,7 @@ import activity_catalog as acat  # noqa: E402
 import ls3_currencies as ls3  # noqa: E402
 import map_completion  # noqa: E402
 import castora  # noqa: E402
+import convergences  # noqa: E402
 import collection_gifts as cgift  # noqa: E402
 import unlock_sources as unl  # noqa: E402
 import mirror_routes  # noqa: E402
@@ -516,6 +517,13 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
         raise SourceDown(str(e)) from e
     warnings += cwarn
     print(f"castora: {stats['castora']}")
+    # Convergences: success-table yields, daily choice chest, weekly achievement (config/convergences.json, Data request 8)
+    try:
+        stats["convergences"], vwarn = convergences.apply(final, nodes, store)
+    except wp.WikiDown as e:
+        raise SourceDown(str(e)) from e
+    warnings += vwarn
+    print(f"convergences: {stats['convergences']}")
     # Magic Mirror routes, owner-measured (config/mirror_routes.json; images are release assets, Data 4o (1b))
     stats["mirror_routes"], mwarn = mirror_routes.apply(final, nodes, maps)
     warnings += mwarn

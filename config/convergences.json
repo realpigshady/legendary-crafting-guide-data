@@ -1,0 +1,125 @@
+{
+  "_note": "Convergences (Data request 8, ChatGPT Q35 record, addon repo docs/changes/2026-12-03-q35-convergence-weekly-rewards.md). Applied by tools/convergences.py after the catalog. Every amount below was read from the wiki page named next to it (lookup cache, revision id = revid; probe runs 47237500909 and 47238150167, 2026-12-04); the module re-reads the pages it can (snapshot/wiki-pages) and warns when a page now says something else. Ranges are midpoints (SPEC §3.3 'Range quantities'); Convergence Mastery amounts are not counted (as before).",
+  "extraction": {
+    "_note": "Convergence Extraction (item 101295, wiki revid 3210566): exactly one Amalgamated Rift Essence worth of essence, guaranteed.",
+    "page": "Convergence Extraction",
+    "item_id": 101295,
+    "contents": [
+      {"item": "Fine Rift Essence", "expect": 250},
+      {"item": "Masterwork Rift Essence", "expect": 100},
+      {"item": "Rare Rift Essence", "expect": 50}
+    ]
+  },
+  "convergences": {
+    "evt:public-con:outer_nayos": {
+      "page": "Convergence: Outer Nayos",
+      "revid": 3221783,
+      "expansion": "soto",
+      "per_run": [
+        {"item": "Spirit Shard", "expect": 1},
+        {"item": "Fine Rift Essence", "expect": 18.5},
+        {"item": "Masterwork Rift Essence", "expect": 7.5},
+        {"item": "Rare Rift Essence", "expect": 3.5}
+      ],
+      "per_run_note": "Spirit Shard from the daily reward; Rift Essence from the Repeatable map meta reward (12-25 / 5-10 / 2-5). The page's Failure table repeats the three Rift Essence rows and the catalog summed both (37 / 15 / 7).",
+      "choice": {
+        "page": "Convergence: Hero's Choice Chest",
+        "revid": 3022191,
+        "chest": "Convergence: Hero's Choice Chest",
+        "item_id": 101185,
+        "cap_group": "convergence-outer-nayos-choice",
+        "options": [
+          {"item": "Amalgamated Gemstone", "expect": 1},
+          {"item": "Fine Rift Essence", "expect": 100},
+          {"item": "Masterwork Rift Essence", "expect": 40},
+          {"item": "Rare Rift Essence", "expect": 20},
+          {"item": "Rift Essence Coffer", "expect": 1}
+        ]
+      },
+      "weekly": {
+        "id": "cw:outer_nayos_weekly",
+        "name": "(Weekly) Convergences: 3 Outer Nayos Convergences",
+        "achievement_id": 7706,
+        "page": "Convergences: Outer Nayos",
+        "revid": 3212703,
+        "runs": 3,
+        "extractions": 3,
+        "other": "1 Unstable Rift Motivation (tier 1)"
+      }
+    },
+    "evt:public-con:mount_balrior": {
+      "page": "Convergence: Mount Balrior",
+      "revid": 3182390,
+      "expansion": "jw",
+      "per_run": [
+        {"item": "Spirit Shard", "expect": 1},
+        {"item": "Fine Rift Essence", "expect": 18.5},
+        {"item": "Masterwork Rift Essence", "expect": 7.5},
+        {"item": "Rare Rift Essence", "expect": 3.5}
+      ],
+      "per_run_note": "Spirit Shard from the daily reward; Rift Essence from the Repeatable map meta reward (12-25 / 5-10 / 2-5). The page's Failure table (6 Fine, 3 Masterwork) was summed in by the catalog (24.5 / 10.5).",
+      "choice": {
+        "page": "Convergence: Mount Balrior Commander's Choice Chest",
+        "revid": 3137793,
+        "chest": "Convergence: Mount Balrior Commander's Choice Chest",
+        "item_id": 103842,
+        "cap_group": "convergence-mount-balrior-choice",
+        "options": [
+          {"item": "Amalgamated Gemstone", "expect": 1},
+          {"item": "Fine Rift Essence", "expect": 100},
+          {"item": "Masterwork Rift Essence", "expect": 40},
+          {"item": "Rare Rift Essence", "expect": 20},
+          {"item": "Rotted Titan Amber", "expect": 30},
+          {"item": "Charged Titan Ore", "expect": 30}
+        ]
+      },
+      "weekly": {
+        "id": "cw:mount_balrior_weekly",
+        "name": "(Weekly) Convergences: 3 Mount Balrior Convergences",
+        "achievement_id": 8448,
+        "page": "Convergences: Mount Balrior",
+        "revid": 2975058,
+        "runs": 3,
+        "extractions": 3,
+        "other": "1 Unstable Rift Motivation (tier 1)"
+      }
+    },
+    "evt:public-con:nexus_of_eternity": {
+      "page": "Convergence: Nexus of Eternity",
+      "revid": 3221817,
+      "expansion": "voe",
+      "per_run": [
+        {"item": "Spirit Shard", "expect": 1},
+        {"item": "Fine Rift Essence", "expect": 18.5},
+        {"item": "Masterwork Rift Essence", "expect": 7.5},
+        {"item": "Rare Rift Essence", "expect": 3.5}
+      ],
+      "per_run_note": "Spirit Shard from the daily reward; Rift Essence from the Repeatable map meta reward (12-25 / 5-10 / 2-5, the page asks to verify them against Mount Balrior). The page's Failure tables are stubs (no rows).",
+      "choice": {
+        "page": "Convergence: Nexus of Eternity Commander's Choice Chest",
+        "revid": 3196345,
+        "chest": "Convergence: Nexus of Eternity Commander's Choice Chest",
+        "item_id": 110137,
+        "cap_group": "convergence-nexus-of-eternity-choice",
+        "options": [
+          {"item": "Amalgamated Gemstone", "expect": 1},
+          {"item": "Fine Rift Essence", "expect": 100},
+          {"item": "Masterwork Rift Essence", "expect": 40},
+          {"item": "Rare Rift Essence", "expect": 20},
+          {"item": "Shadowstone Fragment", "expect": 30},
+          {"item": "Shadowstone Research Data", "expect": 30}
+        ]
+      },
+      "weekly": {
+        "id": "cw:nexus_of_eternity_weekly",
+        "name": "(Weekly) Convergences: 3 Nexus of Eternity Convergences",
+        "achievement_id": 9447,
+        "page": "Convergence: Nexus of Eternity (achievements)",
+        "revid": 3206048,
+        "runs": 3,
+        "extractions": 3,
+        "other": "1 Unstable Rift Motivation (tier 1)"
+      }
+    }
+  }
+}
