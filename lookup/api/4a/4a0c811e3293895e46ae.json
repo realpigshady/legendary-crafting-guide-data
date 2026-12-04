@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:76674",
+ "request": {
+  "api": "/v2/items",
+  "id": "76674"
+ },
+ "fetched": "2026-12-04T18:41:29Z",
+ "source": "api",
+ "reply": {
+  "name": "Medium Karmic Crafting Bag",
+  "description": "Contains fourth-tier crafting materials. Double-click to open.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Fine",
+  "vendor_value": 50,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76674,
+  "chat_link": "[&AgGCKwEA]",
+  "icon": "https://render.guildwars2.com/file/780F646336EBBE9F6B904AA515441026F1E2FE25/534213.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}
