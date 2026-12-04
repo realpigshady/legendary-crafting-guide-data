@@ -25,7 +25,10 @@ rebuild gives the same pack; a page never stored falls back to the config amount
                Nexus of Eternity: Commander's Choice Chest, a vendor panel), once a day per account:
                one variant per option that is a pack node ("<id>:hc-<item>", and "<id>:cm:hc-<item>" for
                the CM run), all sharing one daily cap group, as tools/castora.py does for the Castora
-               metas. Options that are not pack nodes (Rift Essence Coffer) get no variant.
+               metas. Options that are not pack nodes (Rift Essence Coffer) get no variant. Rows with a
+               [fast] record (Outer Nayos, Mount Balrior, normal and CM) get none: that record already holds
+               the chest (the addon takes the goal's option) and carries the run's gold value; variants in
+               its group would push it out of the daily run (gate 2026-12-04: Gen 2 Cheapest +60-80 g).
   weekly       the weekly achievement (3 Convergences of that map: 1 Unstable Rift Motivation, then
                1 + 2 Convergence Extractions) as one untimed once-a-week activity "cw:<map>_weekly":
                3 Extractions (250 / 100 / 50 each) plus one Rift Essence Coffer (every run's bonus
@@ -48,9 +51,10 @@ from pathlib import Path
 import castora as cs
 
 CONFIG = json.loads((Path(__file__).resolve().parent.parent / "config" / "convergences.json").read_text(encoding="utf-8"))
-MATCHES = {m["wiki"]: m.get("group", m["fast"]) for m in json.loads(
-    (Path(__file__).resolve().parent.parent / "config" / "activity_matches.json").read_text(encoding="utf-8")).get("matches", [])
-    if m.get("wiki") and m.get("fast")}
+_MATCH_ROWS = [m for m in json.loads((Path(__file__).resolve().parent.parent / "config" / "activity_matches.json")
+                                      .read_text(encoding="utf-8")).get("matches", []) if m.get("wiki") and m.get("fast")]
+MATCHES = {m["wiki"]: m.get("group", m["fast"]) for m in _MATCH_ROWS}   # wiki id -> variant group
+FAST_OF = {m["wiki"]: m["fast"] for m in _MATCH_ROWS}                    # wiki id -> the [fast] record it copies
 _CONTAINS_T = re.compile(r"\{\{\s*contains\s*\|([^{}]*)\}\}", re.IGNORECASE)
 _MASTERY = re.compile(r"(\d+(?:\s*-\s*\d+)?)\s*with\s*(?:\[\[)?Convergence Mastery", re.IGNORECASE)
 
@@ -247,6 +251,13 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
                 continue
             count = checked(h["page"], o["item"], float(o["expect"]), opts.get(cs._norm(o["item"])))
             for row, pairs in ((base, own), (act, cm_pairs)):
+                if FAST_OF.get(row["id"]):
+                    # Outer Nayos / Mount Balrior: the [fast] record (normal, averaged CM) already holds this
+                    # chest and the addon takes the goal's option. A variant in its group without the record's
+                    # gold value would push the record out of the daily run, and as a merged copy its unpicked
+                    # options (Titan Amber / Ore) would turn into guaranteed extras. No variant then; with the
+                    # overlay off these maps plan without the chest (an undercount).
+                    continue
                 v = copy.deepcopy(row)
                 v["id"] = f"{row['id']}:hc-{cs._slug(o['item'])}"
                 v["name"] = f"{row['name']} + Choice: {count:g} {o['item']}"
