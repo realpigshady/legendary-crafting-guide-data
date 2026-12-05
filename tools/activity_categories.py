@@ -1,14 +1,16 @@
 """Activity categories (owner 2026-12-04; addon SPEC §6.7 "Activity categories and raid wings").
 
 Every pack activity carries at most one ``category`` from the owner's list: Convergences, CM
-Convergences, Strikes, CM Strikes, Raids, CM Raids, Fractals, CM Fractals. Anything else has no
+Convergences, Strikes, CM Strikes, Raids, CM Raids, Fractals, CM Fractals, Seasonal events (owner
+2026-12-05). Anything else has no
 ``category`` field. The addon's Block list uses it for its "block whole group" toggles. It is a
 new field, not ``group`` (``group`` is the duplicate-activity group, tools/activity_matches.py).
 
 Rules, first match wins (``config/activity_categories.json``):
 
   none         ids that look like a category but are not (a wiki user's sandbox page)
-  ids          one id, one category (Forsaken Thicket, Secret Lair of the Snowmen, raid bounties)
+  festival     an activity with a festival tag (tools/festivals.py) = Seasonal events, first
+  ids          one id, one category (Forsaken Thicket, Fractals of the Mists, raid bounties)
   raid lists   config/legendary_insights.json: ``wings`` = Raids, ``strikes`` = Strikes
   prefixes     id starts with (``evt:public-con:``, ``cw:`` = Convergences)
   place type   the wiki location type of a catalog place (Raid = Raids, Fractal = Fractals)
@@ -39,11 +41,14 @@ def _cm(aid: str, cat: str) -> str:
     return cat
 
 
-def category_of(aid: str, place_types: list[str] | None = None) -> tuple[str | None, str | None]:
+def category_of(aid: str, place_types: list[str] | None = None,
+                festival: str | None = None) -> tuple[str | None, str | None]:
     """-> (category or None, warning or None) for one activity id; ``place_types`` = the wiki
-    location types of the catalog place (``loc:`` records), if any."""
+    location types of the catalog place (``loc:`` records), if any; ``festival`` = its festival tag."""
     if aid in CONFIG["none"]:
         return None, None
+    if festival:
+        return CONFIG["festival"], None
     if aid in CONFIG["ids"]:
         return _cm(aid, CONFIG["ids"][aid]), None
     if aid in RAID_LISTS:
@@ -68,7 +73,7 @@ def apply(final: dict[str, dict], catalog: dict[str, dict]) -> tuple[dict, list[
     warn: list[str] = []
     counts: dict[str, int] = {c: 0 for c in CATEGORIES}
     for aid, a in final.items():
-        cat, w = category_of(aid, (catalog.get(aid) or {}).get("_types"))
+        cat, w = category_of(aid, (catalog.get(aid) or {}).get("_types"), a.get("festival"))
         if w:
             warn.append(w)
         if cat:

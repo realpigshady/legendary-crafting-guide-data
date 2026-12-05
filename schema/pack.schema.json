@@ -500,7 +500,7 @@
             "description": "variants of one activity: the planner plans at most one activity of a group per play day (missing = its own group)"
           },
           "category": {
-            "enum": ["Convergences", "CM Convergences", "Strikes", "CM Strikes", "Raids", "CM Raids", "Fractals", "CM Fractals"],
+            "enum": ["Convergences", "CM Convergences", "Strikes", "CM Strikes", "Raids", "CM Raids", "Fractals", "CM Fractals", "Seasonal events"],
             "description": "the owner's activity category (config/activity_categories.json; addon SPEC §6.7 \"Activity categories and raid wings\"): the Block list's \"block whole group\" toggles; missing = none. Not `group` (the duplicate-activity group)"
           },
           "same_as": {
