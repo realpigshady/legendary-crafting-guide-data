@@ -56,8 +56,8 @@ def test_festival_activities_are_festivals_first():
 
 
 def test_mass_exclusion_edges():
-    # owner 2026-12-05 11:16: the fractal hub stays reachable; Quickplay runs only former strikes
+    # owner 2026-12-05 11:16 / 12:42: both fractal vendor hubs stay reachable; Quickplay runs only former strikes
     assert ac.category_of("loc:mistlock_observatory", ["Fractal"]) == (None, None)
-    assert ac.category_of("loc:fractals_of_the_mists", ["Dungeon"]) == ("Fractals", None)
+    assert ac.category_of("loc:fractals_of_the_mists", ["Dungeon"]) == (None, None)   # gathering area, vendors
     assert ac.category_of("li:weekly_quickplay_raid_milestones") == ("Strikes", None)
     assert ac.category_of("li:daily_raid_bounties") == ("Raids", None)

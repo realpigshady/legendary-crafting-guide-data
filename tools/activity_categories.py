@@ -6,14 +6,15 @@ Convergences, Strikes, CM Strikes, Raids, CM Raids, Fractals, CM Fractals, Festi
 ``category`` field. The addon's Block list uses it for its mass exclusion toggles (owner 2026-12-05
 11:16): a toggle excludes any and all activities of its kind however the data splits them (whole
 wings, single raid bosses and daily raid bounties are all Raids), so every such activity must carry
-it; a place that must stay reachable (Mistlock Observatory, the fractal vendors' hub) carries none. It is a
+it; a place that must stay reachable (Mistlock Observatory and the Fractals of the Mists gathering
+area, where the fractal vendors are) carries none. It is a
 new field, not ``group`` (``group`` is the duplicate-activity group, tools/activity_matches.py).
 
 Rules, first match wins (``config/activity_categories.json``):
 
-  none         ids that look like a category but are not (a wiki user's sandbox page, Mistlock Observatory)
+  none         ids that look like a category but are not (a wiki sandbox page, the two fractal vendor hubs)
   festival     an activity with a festival tag (tools/festivals.py) = Festivals, first
-  ids          one id, one category (Forsaken Thicket, Fractals of the Mists, raid bounties)
+  ids          one id, one category (Forsaken Thicket, raid bounties)
   raid lists   config/legendary_insights.json: ``wings`` = Raids, ``strikes`` = Strikes
   prefixes     id starts with (``evt:public-con:``, ``cw:`` = Convergences)
   place type   the wiki location type of a catalog place (Raid = Raids, Fractal = Fractals)
