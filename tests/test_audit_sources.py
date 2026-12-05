@@ -45,7 +45,7 @@ def test_audit_sources():
     # the map vendor sells only after map completion (DATA_HANDOVER 10); the activity source is untouched
     v, a = nodes["item:106467"]["sources"]
     assert v["after_activity"] == "wiki:shipwreck_strand" and "after_activity" not in a
-    assert st["salvage_sources"] == 2 and st["extra_nodes"] == 13
+    assert st["salvage_sources"] == 2 and st["extra_nodes"] == 75   # 13 + 62 boxes the overlay opens (Data 2026-12-04)
     # +4 Agony Infusion: the Artificer recipe (2 x +3 + 1 reagent); +5 also from INFUZ-5959 (DATA_HANDOVER 8)
     c = nodes["item:49427"]["sources"][0]
     assert c["recipe_id"] == "7853" and c["inputs"] == [{"node_id": "item:49426", "count": 2}, {"node_id": "item:46747", "count": 1}]
