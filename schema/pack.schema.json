@@ -510,9 +510,17 @@
               "required": ["name", "magnetite"],
               "properties": {
                 "name": {"type": "string"},
-                "same_as": {"type": "string", "description": "the project dataset's per-boss record ([fast] raids) for this encounter"},
+                "bounty_sets": {
+            "type": "array",
+            "items": {"type": "array", "items": {"type": "object", "required": ["name", "activity"],
+              "properties": {"name": {"type": "string"}, "activity": {"type": "string"}, "same_as": {"type": "string"}}}},
+            "description": "daily raid bounties: the four rotations; the day's bounty of a set = set[day index mod set length] (see bounty_day). `activity` = the wing or strike the encounter belongs to"
+          },
+          "bounty_day": {"type": "string", "description": "how the day index of bounty_sets is counted"},
+          "same_as": {"type": "string", "description": "the project dataset's per-boss record ([fast] raids) for this encounter"},
                 "est_minutes": {"type": "number", "exclusiveMinimum": 0},
                 "magnetite": {"type": "number", "minimum": 0},
+                "insight": {"type": "number", "minimum": 0},
                 "step": {"type": "boolean", "description": "part of the wing that is not an encounter (no time needed)"}
               }
             },
