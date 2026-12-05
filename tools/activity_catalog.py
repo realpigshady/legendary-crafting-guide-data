@@ -123,7 +123,8 @@ def places(store: "ws.SourceStore") -> list[dict]:
                     "expansion": exp, "yields": [], **({"map_ids": maps} if maps else {}),
                     "guidance": {"text": kind + (f" in {where}" if where else "") + " (no run length on the wiki: DRF times it)",
                                  "wiki_url": _url(page)}, "_page": page,
-                    "_cats": sorted(cats)})   # festival tags (tools/festivals.py)
+                    "_cats": sorted(cats),   # festival tags (tools/festivals.py)
+                    "_types": list(r.get("Has location type") or [])})   # categories (tools/activity_categories.py)
     import collections
     import sys
     counts = collections.Counter(a["guidance"]["text"].split(" (")[0].split(" in ")[0] for a in out)

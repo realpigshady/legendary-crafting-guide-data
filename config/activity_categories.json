@@ -1,0 +1,29 @@
+{
+  "_comment": "Activity categories (owner 2026-12-04 01:47 and 11:06; Lead 2026-12-05; addon SPEC §6.7 \"Activity categories and raid wings\"). Every pack activity gets at most one `category` from `categories`; anything else gets none (no field). It is not `group`, which means the duplicate-activity group (SPEC §6.7 \"Duplicate activities\"). tools/activity_categories.py reads, in this order: `none` (ids that look like a category but are not), `ids` (one id, one category), the raid lists of config/legendary_insights.json (`wings` = Raids, `strikes` = Strikes; the owner's sheet, which counts the Visions of Eternity raid encounters Kela and Vloxx as strikes), `prefixes` (id starts with), then the wiki location type of a catalog place (`place_types`). An id with a `cm` segment (`...:cm`, `...:cm:<choice>`) takes the CM category of its base (CM Convergences). The wiki has filed the former strike missions as raid encounters since 2026-02-03 (wiki Raid page, 'List of raid encounters': filter `wing` = raid wing, `encounter` = single raid encounter); a catalog place of type Raid that neither list names is warned about, so a new release is sorted by hand.",
+  "categories": ["Convergences", "CM Convergences", "Strikes", "CM Strikes", "Raids", "CM Raids", "Fractals", "CM Fractals"],
+  "none": {
+    "loc:user_seikilos_sandbox": "a wiki user's sandbox page (User:Seikilos/sandbox) that carries the Fractal location type; not a fractal"
+  },
+  "ids": {
+    "loc:forsaken_thicket": "Raids",
+    "loc:fractals_of_the_mists": "Fractals",
+    "loc:secret_lair_of_the_snowmen": "Strikes",
+    "li:daily_raid_bounties": "Raids",
+    "li:weekly_quickplay_raid_milestones": "Raids"
+  },
+  "ids_notes": {
+    "loc:forsaken_thicket": "the instance that holds wings 1 to 3 (Spirit Vale, Salvation Pass, Stronghold of the Faithful)",
+    "loc:fractals_of_the_mists": "the fractal dungeon as a whole (wiki location type Dungeon)",
+    "loc:secret_lair_of_the_snowmen": "Wintersday single raid encounter (wiki: first labeled a strike mission 2019-12-17); festival-gated",
+    "li:daily_raid_bounties": "the four daily raid bounty encounters (wing bosses and former strikes)",
+    "li:weekly_quickplay_raid_milestones": "Quickplay raids (former strikes, wiki Raid page 'Quickplay mode'); a raid milestone"
+  },
+  "prefixes": {
+    "evt:public-con:": "Convergences",
+    "cw:": "Convergences"
+  },
+  "place_types": {
+    "Raid": "Raids",
+    "Fractal": "Fractals"
+  }
+}

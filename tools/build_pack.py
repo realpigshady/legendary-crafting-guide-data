@@ -44,6 +44,7 @@ import festivals as fest  # noqa: E402
 import forge_outcomes as fo  # noqa: E402
 import activity_links as alinks  # noqa: E402
 import activity_matches as amatch  # noqa: E402
+import activity_categories as acats  # noqa: E402
 import audit_sources  # noqa: E402
 
 FORMAT_VERSION = 1
@@ -571,6 +572,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     stats["activity_matches"], mwarn = amatch.apply(final)
     warnings += mwarn
     print(f"activity matches: {stats['activity_matches']}")
+    # owner's categories (Convergences, Strikes, Raids, Fractals and their CM forms) for the Block list
+    stats["activity_categories"], kwarn = acats.apply(final, by_cat)
+    warnings += kwarn
+    print(f"activity categories: {stats['activity_categories']}")
     nwin = {w["name"]: len(w["windows"]) for w in festivals}
     for f, v in stats["festivals"]["by_festival"].items():
         print(f"festival {f}: {v['activities']} activities, {v['vendor_sources']} vendor sources, {nwin.get(f, 0)} windows")
