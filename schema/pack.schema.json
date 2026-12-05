@@ -503,6 +503,21 @@
             "enum": ["Convergences", "CM Convergences", "Strikes", "CM Strikes", "Raids", "CM Raids", "Fractals", "CM Fractals", "Festivals"],
             "description": "the owner's activity category (config/activity_categories.json; addon SPEC §6.7 \"Activity categories and raid wings\"): the Block list's mass exclusion toggles (owner 2026-12-05 11:16: a toggle excludes every activity of its kind, however split); missing = none. Not `group` (the duplicate-activity group)"
           },
+          "encounters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "magnetite"],
+              "properties": {
+                "name": {"type": "string"},
+                "same_as": {"type": "string", "description": "the project dataset's per-boss record ([fast] raids) for this encounter"},
+                "est_minutes": {"type": "number", "exclusiveMinimum": 0},
+                "magnetite": {"type": "number", "minimum": 0},
+                "step": {"type": "boolean", "description": "part of the wing that is not an encounter (no time needed)"}
+              }
+            },
+            "description": "raid wing: its encounters in order (config/raid_wings.json); the wing is one activity, never a single boss (addon SPEC §6.7 \"Activity categories and raid wings\")"
+          },
           "same_as": {
             "type": "string",
             "description": "id of the addon's [fast] overlay record that is the same activity (config/activity_matches.json); its group is that record's group"

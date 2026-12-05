@@ -1,0 +1,58 @@
+{
+  "_comment": "Raid wings as whole activities and the daily raid bounties (owner 2026-12-04 11:06; addon SPEC §6.7 \"Activity categories and raid wings\"): players group for a whole wing or for the daily bounties, never for one random boss. tools/raid_wings.py writes onto each wing's catalog place (`activity`): `encounters` (in order), the weekly Magnetite Shards of a full clear, and `est_minutes` = the sum of the encounter times only when every encounter has one (otherwise the wing stays untimed and DRF times it; nothing invented). Encounters and shards: wiki 'Magnetite Shard' (revid 3175208), section 'Rewarded by' (per-encounter table and 'Totals per raid', which add the 10 shards of the wing's Weekly Raids achievement). Times: the project dataset's per-boss raid records ([fast] raids, `fast` = that record's id), as the owner's raid sheet (2026-11-10, addon data/fast/owner_raid_rewards.json) keeps them; boss time only, the walk between bosses is in none of them. Legendary Insight per wing stays in config/legendary_insights.json. `step: true` = not an encounter (wiki note): listed, no time needed.",
+  "sources": {
+    "encounters_and_shards": "wiki Magnetite Shard, revid 3175208 (lookup cache 2026-12-04)",
+    "wing_list": "wiki Raid, revid 3221368, 'List of raid encounters' (filter wing)",
+    "times": "project dataset [fast] raid records, owner raid sheet 2026-11-10",
+    "bounties": "wiki Raid, revid 3221368, 'Daily Raid Bounties' (four achievements a day, one extra coffer each); owner raid sheet 2026-11-10 (4 encounters, 45 min for all four with group finding)"
+  },
+  "wings": [
+    {"wing": 1, "activity": "loc:spirit_vale", "name": "Spirit Vale", "magnetite": 38, "encounters": [
+      {"name": "Vale Guardian", "fast": "fast:instances.raids:vale-guardian", "minutes": 5.0, "magnetite": 10},
+      {"name": "Spirit Woods", "minutes": null, "magnetite": 0},
+      {"name": "Gorseval the Multifarious", "fast": "fast:instances.raids:gorseval", "minutes": 4.5, "magnetite": 8},
+      {"name": "Sabetha the Saboteur", "fast": "fast:instances.raids:sabetha", "minutes": 5.5, "magnetite": 10}]},
+    {"wing": 2, "activity": "loc:salvation_pass", "name": "Salvation Pass", "magnetite": 42, "encounters": [
+      {"name": "Slothasor", "fast": "fast:instances.raids:slothasor", "minutes": 6.5, "magnetite": 12},
+      {"name": "Prison Camp (Bandit Trio)", "minutes": null, "magnetite": 8},
+      {"name": "Matthias Gabrel", "fast": "fast:instances.raids:matthias", "minutes": 6.0, "magnetite": 12}]},
+    {"wing": 3, "activity": "loc:stronghold_of_the_faithful", "name": "Stronghold of the Faithful", "magnetite": 34, "encounters": [
+      {"name": "Siege the Stronghold (escort)", "minutes": null, "magnetite": 0},
+      {"name": "Keep Construct", "fast": "fast:instances.raids:keep-construct", "minutes": 5.0, "magnetite": 12},
+      {"name": "Twisted Castle", "minutes": null, "magnetite": 0},
+      {"name": "Xera", "fast": "fast:instances.raids:xera", "minutes": 6.5, "magnetite": 12}]},
+    {"wing": 4, "activity": "loc:bastion_of_the_penitent", "name": "Bastion of the Penitent", "magnetite": 52, "encounters": [
+      {"name": "Cairn the Indomitable", "fast": "fast:instances.raids:cairn", "minutes": 4.0, "magnetite": 8},
+      {"name": "Mursaat Overseer", "fast": "fast:instances.raids:mursaat-overseer", "minutes": 4.5, "magnetite": 8},
+      {"name": "Samarog", "fast": "fast:instances.raids:samarog", "minutes": 6.5, "magnetite": 12},
+      {"name": "Deimos", "fast": "fast:instances.raids:deimos", "minutes": 7.5, "magnetite": 14}]},
+    {"wing": 5, "activity": "loc:hall_of_chains", "name": "Hall of Chains", "magnetite": 58, "encounters": [
+      {"name": "Soulless Horror", "fast": "fast:instances.raids:soulless-horror", "minutes": 6.0, "magnetite": 14},
+      {"name": "River of Souls", "minutes": null, "magnetite": 8},
+      {"name": "Statues of Grenth", "minutes": null, "magnetite": 10},
+      {"name": "Dhuum (Voice in the Void)", "fast": "fast:instances.raids:dhuum", "minutes": 9.0, "magnetite": 16}]},
+    {"wing": 6, "activity": "loc:mythwright_gambit", "name": "Mythwright Gambit", "magnetite": 50, "encounters": [
+      {"name": "Conjured Amalgamate", "fast": "fast:instances.raids:conjured-amalgamate", "minutes": 5.5, "magnetite": 12},
+      {"name": "Twin Largos (Nikare and Kenut)", "fast": "fast:instances.raids:twin-largos", "minutes": 6.5, "magnetite": 12},
+      {"name": "Qadim", "fast": "fast:instances.raids:qadim", "minutes": 8.5, "magnetite": 16}]},
+    {"wing": 7, "activity": "loc:the_key_of_ahdashim", "name": "The Key of Ahdashim", "magnetite": 46, "encounters": [
+      {"name": "Gates of Ahdashim", "minutes": null, "magnetite": 0},
+      {"name": "Cardinal Sabir", "fast": "fast:instances.raids:cardinal-sabir", "minutes": 5.5, "magnetite": 8},
+      {"name": "Cardinal Adina", "fast": "fast:instances.raids:cardinal-adina", "minutes": 6.5, "magnetite": 14},
+      {"name": "Qadim the Peerless", "fast": "fast:instances.raids:qadim-the-peerless", "minutes": 9.5, "magnetite": 14}]},
+    {"wing": 8, "activity": "loc:mount_balrior", "name": "Mount Balrior", "magnetite": 55, "encounters": [
+      {"name": "Cleanse the camp", "step": true, "minutes": null, "magnetite": 1},
+      {"name": "Greer, the Blightbringer", "fast": "fast:instances.raids:greer-the-blightbringer", "minutes": 6.5, "magnetite": 16},
+      {"name": "Decima, the Stormsinger", "fast": "fast:instances.raids:decima-the-stormsinger", "minutes": 6.0, "magnetite": 14},
+      {"name": "Ura, the Steamshrieker", "fast": "fast:instances.raids:ura", "minutes": 7.0, "magnetite": 14}]}
+  ],
+  "weekly_achievement_magnetite": 10,
+  "bounties": {
+    "activity": "li:daily_raid_bounties",
+    "name": "Daily raid bounties (4 encounters)",
+    "encounters_per_day": 4,
+    "insight_per_encounter": 1,
+    "minutes": 45.0,
+    "fast": "owner:daily-raid-bounties"
+  }
+}
