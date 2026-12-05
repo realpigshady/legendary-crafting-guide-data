@@ -69,3 +69,11 @@ def test_bounties_on_a_day():
     assert names == ["Gorseval the Multifarious", "Vale Guardian", "Samarog", "Harvest Temple"]
     assert rw.bounties_on(dt.date(2026, 12, 5))[0] == {"name": "Gorseval the Multifarious", "activity": "loc:spirit_vale",
                                                        "same_as": "fast:instances.raids:gorseval"}
+
+
+def test_bounties_match_the_wiki_template():
+    # wiki expandtemplates of Template:Raid Bounty week overview/data for 339, 60 and 365 (lookup cache 2026-12-05)
+    names = lambda d: [e["name"] for e in rw.bounties_on(d)]   # noqa: E731
+    assert names(dt.date(2026, 3, 1)) == ["Shiverpeaks Pass", "Aetherblade Hideout", "Slothasor", "Qadim"]
+    assert names(dt.date(2026, 12, 31)) == ["Mursaat Overseer", "Cold War", "Twin Largos (Nikare and Kenut)",
+                                            "Greer, the Blightbringer"]
