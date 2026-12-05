@@ -20,9 +20,9 @@ rebuild gives the same pack; a page never stored falls back to the config amount
                needs a private instance (the opener spends an Unstable Rift Motivation; joining is
                free): no start times, 20 minutes (the Gold objective). In the event's variant group,
                so a plan runs one Convergence of a map a day (normal or CM). A map whose CM row has
-               "emit": false in the config (Outer Nayos, Mount Balrior) gets none for now: [fast]'s
-               per-boss CM records model it until the overlay's averaged CM record merges (then the row
-               comes back, matched to that record in config/activity_matches.json).
+               "emit": false in the config gets none. Outer Nayos and Mount Balrior were held that way
+               on 2026-12-04 and came back on 2026-12-05, matched in config/activity_matches.json to the
+               overlay's averaged CM record (one per map, the boss random per instance).
   choice       the daily choice chest (Outer Nayos: Hero's Choice Chest, pick one; Mount Balrior and
                Nexus of Eternity: Commander's Choice Chest, a vendor panel), once a day per account:
                one variant per option that is a pack node ("<id>:hc-<item>", and "<id>:cm:hc-<item>" for

@@ -92,8 +92,8 @@
         "id": "evt:public-con:outer_nayos:cm",
         "est_minutes": 20,
         "minutes_why": "the Gold objective is under 20:00 (wiki)",
-        "emit": false,
-        "emit_why": "held back until the addon overlay's averaged CM record (branch data-convergence-cm) merges: until then [fast]'s per-boss CM records model this map's CM, and a wiki CM row in their variant group, without their gold value, pushed them out of the daily run (gate 2026-12-04: Gen 2 Cheapest +23 to +34 g). With the overlay merge: set emit true and add the two CM rows back to config/activity_matches.json."
+        "emit": true,
+        "emit_why": "back since 2026-12-05 (held 2026-12-04 while [fast]'s per-boss CM records modelled this map's CM): matched in config/activity_matches.json (same_as) to the addon overlay's averaged CM record fast:open-world.meta:convergence-<map>-cm (addon branch data-convergence-cm, the boss random per instance), in the normal record's group. With the overlay on, MergeOverlay merges this row into that record; with it off, this row is the map's CM run. No choice-chest variants for it: the [fast] record holds the chest (FAST_OF)."
       }
     },
     "evt:public-con:mount_balrior": {
@@ -172,8 +172,8 @@
         "id": "evt:public-con:mount_balrior:cm",
         "est_minutes": 20,
         "minutes_why": "the Gold objective is under 20:00 (wiki)",
-        "emit": false,
-        "emit_why": "held back until the addon overlay's averaged CM record (branch data-convergence-cm) merges: until then [fast]'s per-boss CM records model this map's CM, and a wiki CM row in their variant group, without their gold value, pushed them out of the daily run (gate 2026-12-04: Gen 2 Cheapest +23 to +34 g). With the overlay merge: set emit true and add the two CM rows back to config/activity_matches.json."
+        "emit": true,
+        "emit_why": "back since 2026-12-05 (held 2026-12-04 while [fast]'s per-boss CM records modelled this map's CM): matched in config/activity_matches.json (same_as) to the addon overlay's averaged CM record fast:open-world.meta:convergence-<map>-cm (addon branch data-convergence-cm, the boss random per instance), in the normal record's group. With the overlay on, MergeOverlay merges this row into that record; with it off, this row is the map's CM run. No choice-chest variants for it: the [fast] record holds the chest (FAST_OF)."
       }
     },
     "evt:public-con:nexus_of_eternity": {
