@@ -1,0 +1,17 @@
+{
+ "key": "page:Template:Day of year index",
+ "request": {
+  "page": "Template:Day of year index"
+ },
+ "fetched": "2026-12-05T09:32:51Z",
+ "source": "wiki",
+ "reply": {
+  "title": "Template:Day of year index",
+  "redirected_from": null,
+  "missing": false,
+  "pageid": 295921,
+  "revid": 2631702,
+  "timestamp": "2023-01-06T00:48:02Z",
+  "content": "<includeonly>{{#if:\n{{#vardefine: date| {{#time: c| {{{1|now}}} }} }}\n{{#vardefine: doy| {{#time: z| {{#var: date}} }} }}\n{{#ifexpr: not {{#time: L| {{#var: date}} }} and 59 <= {{#var: doy}} | {{#vardefine: doy| {{#expr: {{#var: doy}}+1 }} }} }}\n}}{{#var: doy}}</includeonly><noinclude>\n== Description ==\nReturns a day of year index (0-365) that is fixed to a given month and day. Meaning that for every combination of month and day the index will be the same in both leap and non leap years. Notably this will skip the index value of 59 (February 29) in non leap years.\n\n== Usage ==\n<pre>\n{{day of year index}}\n{{day of year index|<date>}}\n</pre>\n\n=== Parameters ===\n;1 ''(unnamed parameter)''\n:Optional. The date for which to return the fixed day of year index. The date can be specified in any format supported by [[mw:Help:Extension:ParserFunctions##time|#time]]. If not specified the current date is used.\n\n=== Examples ===\n<pre>\n* {{day of year index}}\n* {{day of year index|2021-04-23}}\n\n* {{day of year index|2020-01-01}}\n* {{day of year index|2020-02-28}}\n* {{day of year index|2020-02-29}}\n* {{day of year index|2020-03-01}}\n* {{day of year index|2020-12-31}}\n\n* {{day of year index|2021-01-01}}\n* {{day of year index|2021-02-28}}\n* {{day of year index|2021-03-01}}\n* {{day of year index|2021-12-31}}\n</pre>\n* {{day of year index}}\n* {{day of year index|2021-04-23}}\n\n* {{day of year index|2020-01-01}}\n* {{day of year index|2020-02-28}}\n* {{day of year index|2020-02-29}}\n* {{day of year index|2020-03-01}}\n* {{day of year index|2020-12-31}}\n\n* {{day of year index|2021-01-01}}\n* {{day of year index|2021-02-28}}\n* {{day of year index|2021-03-01}}\n* {{day of year index|2021-12-31}}\n\n=== Return values ===\n{{#arraymap:\nJanuary: 31\nFebruary: 29\nMarch: 31\nApril: 30\nMay: 31\nJune: 30\nJuly: 31\nAugust: 31\nSeptember: 30\nOctober: 31\nNovember: 30\nDecember: 31\n|\\n|@@@|{{#vardefine: month| {{#explode: @@@|:|0}} }}\n  {{{!}} {{STDT}}\n  ! colspan=\"2\" {{!}} {{#var: month}}\n  {{!}}-\n  ! Day\n  ! Index\n  {{#arraymap: {{numbers|1| {{#explode: @@@|:|1}} }} |,|$$$|{{#vardefine: doyi| {{day of year index| {{#var: month}} $$$, 2020 <!-- Any leap year will do here to make February 29 show up correctly. --> }} }}\n    {{!}}- {{#ifeq: {{#var: doyi}} | 59 | style=\"background-color: orange;\" title=\"Only when applicable to the year (it is a leap year). Skipped otherwise.\" }}\n    {{!}} $$$\n    {{!}} {{#var: doyi}}\n  |\\n}}\n  {{!}}}\n|\\n}}\n\n[[Category:Data templates]]\n</noinclude>"
+ }
+}
