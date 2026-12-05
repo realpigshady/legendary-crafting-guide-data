@@ -1,0 +1,17 @@
+{
+ "key": "page:Template:Raid Bounty week overview",
+ "request": {
+  "page": "Template:Raid Bounty week overview"
+ },
+ "fetched": "2026-12-05T09:32:17Z",
+ "source": "wiki",
+ "reply": {
+  "title": "Template:Raid Bounty week overview",
+  "redirected_from": null,
+  "missing": false,
+  "pageid": 418526,
+  "revid": 3222823,
+  "timestamp": "2026-12-02T18:04:13Z",
+  "content": "<templatestyles src=\"Highlight yellow/styles.css\" />\n{{#if: <!-- trim whitespace -->\n\n{{#vardefine: weekday offset | {{#time: N }} }} <!-- current weekday (mon=1 to sun=7), used to start table on weekly reset (monday) -->\n\n}}{| {{STDT|mech1}}{| {{STDT|mech1 collapsible}}\n! Date (UTC)\n! Day\n! colspan=\"4\" | [[Daily Raid Bounties]]\n|-\n{{#arraymap: {{numbers|1|14}} |,|@@@|\n{{#vardefine: day | {{#time: U| {{#time: Y-m-d}} - {{#var:weekday offset}} days + @@@ days }} }}\n{{#vardefine: index | {{day of year index| {{#time: F j, Y| @{{#var: day}}}} }} }}\n{{!}}- {{#ifeq: {{#time: Y-m-d}} | {{#time: Y-m-d| @{{#var: day}}}} | class=\"highlight-yellow\" }}\n! {{#time: F j, Y| @{{#var: day}}}}<!--\n-->{{#ifexpr: {{#time: U | @{{#var: day}} }} >= {{#time: U | 2027-01-01T00:00Z }}\n| {{#info: New year logic may be wrongly implemented in template}}\n}}{{#ifexpr: {{#time: U | @{{#var: day}} }} >= {{#time: U | 2027-03-01T00:00Z }}\n| {{#ifexpr: {{#time: U | @{{#var: day}} }} <= {{#time: U | 2027-03-08T00:00Z }}\n| {{#info: Years without a leap day will likely skip a day in rotation}}\n}}\n}}\n! {{#time: D | @{{#var: day}}}}\n{{!}} {{Raid Bounty week overview/data | {{#var:index}} }}\n{{#ifeq: @@@ | 7 |\n{{!}}- class=\"expandable\"\n! colspan=\"2\" style=\"width:15em\" {{!}} Next week\n! style=\"width: 14em\" {{!}} \n! style=\"width: 14em\" {{!}} \n! style=\"width: 14em\" {{!}} \n! style=\"width: 14em\" {{!}} \n}}\n|\\n}}\n|}{{purge}}<noinclude>\n\n== Description ==\nAn overview showing the [[Daily Raid Bounties]] of each day of the current [[weekly reset]].\n\nUses {{tl|Raid Bounty week overview/data}}.\n\n== See also ==\n* {{tl|Daily Raid Bounties}}\n\n[[Category:Data templates]]\n</noinclude>"
+ }
+}
