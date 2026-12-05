@@ -7,7 +7,7 @@ import activity_categories as ac  # noqa: E402
 
 def test_owner_list_and_no_group_clash():
     assert ac.CATEGORIES == ["Convergences", "CM Convergences", "Strikes", "CM Strikes",
-                             "Raids", "CM Raids", "Fractals", "CM Fractals", "Seasonal events"]
+                             "Raids", "CM Raids", "Fractals", "CM Fractals", "Festivals"]
     final = {"loc:spirit_vale": {"id": "loc:spirit_vale", "group": "g"}}
     ac.apply(final, {})
     assert final["loc:spirit_vale"] == {"id": "loc:spirit_vale", "group": "g", "category": "Raids"}
@@ -46,10 +46,18 @@ def test_config_categories_are_on_the_list():
     assert not set(ac.CONFIG["ids"]) & set(ac.CONFIG["none"])
 
 
-def test_festival_activities_are_seasonal_events_first():
-    assert ac.category_of("loc:secret_lair_of_the_snowmen", ["Raid"], "Wintersday") == ("Seasonal events", None)
-    assert ac.category_of("wiki:reach_the_finish_line_super_adventure_box", None, "Super Adventure Festival") == ("Seasonal events", None)
+def test_festival_activities_are_festivals_first():
+    assert ac.category_of("loc:secret_lair_of_the_snowmen", ["Raid"], "Wintersday") == ("Festivals", None)
+    assert ac.category_of("wiki:reach_the_finish_line_super_adventure_box", None, "Super Adventure Festival") == ("Festivals", None)
     assert ac.category_of("loc:user_seikilos_sandbox", ["Fractal"], "Halloween") == (None, None)   # none still wins
     final = {"evt:x": {"id": "evt:x", "festival": "Halloween"}}
     ac.apply(final, {})
-    assert final["evt:x"]["category"] == "Seasonal events"
+    assert final["evt:x"]["category"] == "Festivals"
+
+
+def test_mass_exclusion_edges():
+    # owner 2026-12-05 11:16: the fractal hub stays reachable; Quickplay runs only former strikes
+    assert ac.category_of("loc:mistlock_observatory", ["Fractal"]) == (None, None)
+    assert ac.category_of("loc:fractals_of_the_mists", ["Dungeon"]) == ("Fractals", None)
+    assert ac.category_of("li:weekly_quickplay_raid_milestones") == ("Strikes", None)
+    assert ac.category_of("li:daily_raid_bounties") == ("Raids", None)

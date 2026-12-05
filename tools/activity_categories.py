@@ -1,15 +1,18 @@
 """Activity categories (owner 2026-12-04; addon SPEC §6.7 "Activity categories and raid wings").
 
 Every pack activity carries at most one ``category`` from the owner's list: Convergences, CM
-Convergences, Strikes, CM Strikes, Raids, CM Raids, Fractals, CM Fractals, Seasonal events (owner
+Convergences, Strikes, CM Strikes, Raids, CM Raids, Fractals, CM Fractals, Festivals (owner
 2026-12-05). Anything else has no
-``category`` field. The addon's Block list uses it for its "block whole group" toggles. It is a
+``category`` field. The addon's Block list uses it for its mass exclusion toggles (owner 2026-12-05
+11:16): a toggle excludes any and all activities of its kind however the data splits them (whole
+wings, single raid bosses and daily raid bounties are all Raids), so every such activity must carry
+it; a place that must stay reachable (Mistlock Observatory, the fractal vendors' hub) carries none. It is a
 new field, not ``group`` (``group`` is the duplicate-activity group, tools/activity_matches.py).
 
 Rules, first match wins (``config/activity_categories.json``):
 
-  none         ids that look like a category but are not (a wiki user's sandbox page)
-  festival     an activity with a festival tag (tools/festivals.py) = Seasonal events, first
+  none         ids that look like a category but are not (a wiki user's sandbox page, Mistlock Observatory)
+  festival     an activity with a festival tag (tools/festivals.py) = Festivals, first
   ids          one id, one category (Forsaken Thicket, Fractals of the Mists, raid bounties)
   raid lists   config/legendary_insights.json: ``wings`` = Raids, ``strikes`` = Strikes
   prefixes     id starts with (``evt:public-con:``, ``cw:`` = Convergences)

@@ -1,21 +1,22 @@
 {
-  "_comment": "Activity categories (owner 2026-12-04 01:47 and 11:06; Lead 2026-12-05; addon SPEC §6.7 \"Activity categories and raid wings\"). Every pack activity gets at most one `category` from `categories`; anything else gets none (no field). It is not `group`, which means the duplicate-activity group (SPEC §6.7 \"Duplicate activities\"). Seasonal events added by the owner 2026-12-05 09:30. tools/activity_categories.py reads, in this order: `none` (ids that look like a category but are not), `festival` (an activity with a festival tag, tools/festivals.py, is a Seasonal event whatever else it is, so Secret Lair of the Snowmen is a Seasonal event, not a strike), `ids` (one id, one category), the raid lists of config/legendary_insights.json (`wings` = Raids, `strikes` = Strikes; the owner's sheet, which counts the Visions of Eternity raid encounters Kela and Vloxx as strikes), `prefixes` (id starts with), then the wiki location type of a catalog place (`place_types`). An id with a `cm` segment (`...:cm`, `...:cm:<choice>`) takes the CM category of its base (CM Convergences). The wiki has filed the former strike missions as raid encounters since 2026-02-03 (wiki Raid page, 'List of raid encounters': filter `wing` = raid wing, `encounter` = single raid encounter); a catalog place of type Raid that neither list names is warned about, so a new release is sorted by hand.",
-  "categories": ["Convergences", "CM Convergences", "Strikes", "CM Strikes", "Raids", "CM Raids", "Fractals", "CM Fractals", "Seasonal events"],
-  "festival": "Seasonal events",
+  "_comment": "Activity categories (owner 2026-12-04 01:47 and 11:06; Lead 2026-12-05; addon SPEC §6.7 \"Activity categories and raid wings\"). Every pack activity gets at most one `category` from `categories`; anything else gets none (no field). It is not `group`, which means the duplicate-activity group (SPEC §6.7 \"Duplicate activities\"). Festivals added by the owner 2026-12-05 09:30 (named Festivals 11:16). Owner 2026-12-05 11:16: each category is a mass exclusion toggle of the Block list (Raids, Convergences, Strikes, Fractals, Festivals, and the CM counterpart of each that has one); a toggle excludes any and all activities of that kind however the data splits them (whole wings, single bosses and daily raid bounties are all Raids; every strike permutation is Strikes; single fractals, daily T4s and daily recommended are Fractals), except places that must stay reachable (Mistlock Observatory, the fractal hub with the vendors for fractal currencies, is in no category). tools/activity_categories.py reads, in this order: `none` (ids that look like a category but are not), `festival` (an activity with a festival tag, tools/festivals.py, is in Festivals whatever else it is, so Secret Lair of the Snowmen is in Festivals, not Strikes), `ids` (one id, one category), the raid lists of config/legendary_insights.json (`wings` = Raids, `strikes` = Strikes; the owner's sheet, which counts the Visions of Eternity raid encounters Kela and Vloxx as strikes), `prefixes` (id starts with), then the wiki location type of a catalog place (`place_types`). An id with a `cm` segment (`...:cm`, `...:cm:<choice>`) takes the CM category of its base (CM Convergences). The wiki has filed the former strike missions as raid encounters since 2026-02-03 (wiki Raid page, 'List of raid encounters': filter `wing` = raid wing, `encounter` = single raid encounter); a catalog place of type Raid that neither list names is warned about, so a new release is sorted by hand.",
+  "categories": ["Convergences", "CM Convergences", "Strikes", "CM Strikes", "Raids", "CM Raids", "Fractals", "CM Fractals", "Festivals"],
+  "festival": "Festivals",
   "none": {
-    "loc:user_seikilos_sandbox": "a wiki user's sandbox page (User:Seikilos/sandbox) that carries the Fractal location type; not a fractal"
+    "loc:user_seikilos_sandbox": "a wiki user's sandbox page (User:Seikilos/sandbox) that carries the Fractal location type; not a fractal",
+    "loc:mistlock_observatory": "the fractal hub (owner 2026-12-05 11:16): its vendors sell for fractal currencies (Laurels and others), so blocking Fractals must not block it"
   },
   "ids": {
     "loc:forsaken_thicket": "Raids",
     "loc:fractals_of_the_mists": "Fractals",
     "li:daily_raid_bounties": "Raids",
-    "li:weekly_quickplay_raid_milestones": "Raids"
+    "li:weekly_quickplay_raid_milestones": "Strikes"
   },
   "ids_notes": {
     "loc:forsaken_thicket": "the instance that holds wings 1 to 3 (Spirit Vale, Salvation Pass, Stronghold of the Faithful)",
     "loc:fractals_of_the_mists": "the fractal dungeon as a whole (wiki location type Dungeon)",
     "li:daily_raid_bounties": "the four daily raid bounty encounters (wing bosses and former strikes)",
-    "li:weekly_quickplay_raid_milestones": "Quickplay raids (former strikes, wiki Raid page 'Quickplay mode'); a raid milestone"
+    "li:weekly_quickplay_raid_milestones": "Quickplay mode runs only the former strikes (wiki Raid page 'Quickplay mode'), so Strikes"
   },
   "prefixes": {
     "evt:public-con:": "Convergences",
