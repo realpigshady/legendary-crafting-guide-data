@@ -7,9 +7,15 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: 'Publish to the latest release (off = dry run: pack only as a run artifact)'
+        description: 'Publish to the target release (off = dry run: pack only as a run artifact)'
         type: boolean
         default: false
+      target:
+        description: 'latest (what every player downloads; from main) or night (the rolling night-pack pre-release for the night DLL; run on the night branch)'
+        type: choice
+        options: [latest, night]
+        default: latest
+  # main only: a push to night (the night runs' branch, addon docs/NIGHT.md) starts no dry run, snapshot commit or publish
   push:
     branches: [main]
     paths: ['tools/**', 'config/**', 'schema/**', 'assets/**']
@@ -30,7 +36,17 @@ jobs:
       # Scheduled/push runs publish only once the owner turns on repo variable AUTO_PUBLISH=true
       # (after the first live pack is reviewed). Manual runs: the 'publish' input.
       PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.publish || vars.AUTO_PUBLISH == 'true' }}
+      # night: publish the night-pack pre-release (never latest, no new-legendary issue). Scheduled and push runs: latest.
+      TARGET: ${{ github.event_name == 'workflow_dispatch' && inputs.target || 'latest' }}
     steps:
+      - name: Check target and branch
+        run: |
+          if [ "$TARGET" = night ] && [ "$GITHUB_REF" != refs/heads/night ]; then
+            echo "::error::target night runs on the night branch only (this run: $GITHUB_REF)"; exit 1; fi
+          if [ "$TARGET" = latest ] && [ "$PUBLISH" = true ] && [ "$GITHUB_REF" = refs/heads/night ]; then
+            echo "::error::the night branch never publishes to latest: use target night"; exit 1; fi
+          echo "target $TARGET, publish $PUBLISH, ref $GITHUB_REF"
+
       - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v5
@@ -124,7 +140,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Publish
-        if: success() && steps.gate.outputs.run == 'true' && env.PUBLISH == 'true'
+        if: success() && steps.gate.outputs.run == 'true' && env.PUBLISH == 'true' && env.TARGET == 'latest'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -147,8 +163,30 @@ jobs:
           done
           echo "::error::releases/download/latest/pack.json does not serve the new pack (draft or missing)"; exit 1
 
+      # night: the rolling night-pack pre-release, read only by the night DLL (addon docs/NIGHT.md). Never marked latest; the
+      # release stays and its files are replaced (the addon-URL check of latest above is not needed here).
+      - name: Publish night-pack
+        if: success() && steps.gate.outputs.run == 'true' && env.PUBLISH == 'true' && env.TARGET == 'night'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ASSETS=$(ls dist/mirror-*.jpg dist/waypoint-map-icon.png 2>/dev/null | tr '\n' ' ')
+          FILES="dist/pack.json dist/pack.json.sha256 dist/warnings.txt $ASSETS"
+          NOTES="Night pack built from night @ ${GITHUB_SHA::7} ($(date -u +'%Y-%m-%d %H:%M UTC')). Read only by the night DLL; players get latest."
+          if gh release view night-pack >/dev/null 2>&1; then
+            gh release upload night-pack $FILES --clobber
+            keep=" "; for f in $FILES; do keep+="$(basename "$f") "; done
+            gh release view night-pack --json assets --jq '.assets[].name' | while read -r a; do
+              case "$keep" in *" $a "*) ;; *) echo "remove old asset $a"; gh release delete-asset night-pack "$a" --yes;; esac
+            done
+            gh release edit night-pack --prerelease --draft=false --latest=false --notes "$NOTES"
+          else
+            gh release create night-pack $FILES --target "$GITHUB_SHA" --prerelease --latest=false --title "night-pack" --notes "$NOTES"
+          fi
+          gh release view night-pack --json isPrerelease,isDraft,assets --jq '"prerelease \(.isPrerelease), draft \(.isDraft), \(.assets | length) files"'
+
       - name: Flag new legendaries
-        if: success() && env.PUBLISH == 'true' && hashFiles('dist/new_legendaries.txt') != ''
+        if: success() && env.PUBLISH == 'true' && env.TARGET == 'latest' && hashFiles('dist/new_legendaries.txt') != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue create --title "New legendaries detected" --body-file dist/new_legendaries.txt || true
