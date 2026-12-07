@@ -45,6 +45,12 @@ def _cm(aid: str, cat: str) -> str:
     return cat
 
 
+def _base(aid: str) -> str:
+    """The id without its `cm` segment and what follows (`loc:hall_of_chains:cm` -> `loc:hall_of_chains`)."""
+    parts = aid.split(":")
+    return ":".join(parts[:parts.index("cm", 1)]) if "cm" in parts[1:] else aid
+
+
 def category_of(aid: str, place_types: list[str] | None = None,
                 festival: str | None = None) -> tuple[str | None, str | None]:
     """-> (category or None, warning or None) for one activity id; ``place_types`` = the wiki
@@ -57,6 +63,9 @@ def category_of(aid: str, place_types: list[str] | None = None,
         return _cm(aid, CONFIG["ids"][aid]), None
     if aid in RAID_LISTS:
         return _cm(aid, RAID_LISTS[aid]), None
+    base = _base(aid)
+    if base in RAID_LISTS:   # a raid wing's challenge-mode row (`loc:<wing>:cm`, tools/raid_wings.py): CM Raids
+        return _cm(aid, RAID_LISTS[base]), None
     for pre, cat in CONFIG["prefixes"].items():
         if aid.startswith(pre):
             return _cm(aid, cat), None

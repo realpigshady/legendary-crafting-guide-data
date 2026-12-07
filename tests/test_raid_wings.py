@@ -1,4 +1,5 @@
 import datetime as dt
+import json
 import sys
 from pathlib import Path
 
@@ -77,3 +78,43 @@ def test_bounties_match_the_wiki_template():
     assert names(dt.date(2026, 3, 1)) == ["Shiverpeaks Pass", "Aetherblade Hideout", "Slothasor", "Qadim"]
     assert names(dt.date(2026, 12, 31)) == ["Mursaat Overseer", "Cold War", "Twin Largos (Nikare and Kenut)",
                                             "Greer, the Blightbringer"]
+
+
+def test_cm_bosses_add_up_to_the_wiki_totals():
+    # wiki Challenge Mote revid 3170385 (bosses), Magnetite Shard revid 3175208 ('+ All CMs'), Raid revid 3221368
+    rows = rw.cm_rows()   # raises when 10 x CM bosses != the wiki's '+ All CMs' of the wing
+    assert {r["wing"]: r["magnetite_extra"] for r in rows} == {3: 10, 4: 40, 5: 20, 6: 30, 7: 30, 8: 30}
+    assert sum(len(r["bosses"]) for r in rows) == 16
+    assert {r["wing"]: r["bosses"] for r in rows}[5] == ["Soulless Horror", "Dhuum (Voice in the Void)"]
+    assert all(r["insight_extra"] == 0 and r["est_minutes"] == 67.5 for r in rows)   # no extra Insight since 2026-02-03
+
+
+def test_cm_rows_share_the_wing_group():
+    final, nodes = _final()
+    stats, warn = rw.apply(final, nodes)
+    assert not warn
+    snap = json.dumps(final, sort_keys=True)
+    rw.apply(final, nodes)   # idempotent
+    assert json.dumps(final, sort_keys=True) == snap
+    assert stats["cm_wings"] == [w["activity"] + ":cm" for w in rw.CONFIG["wings"] if w["wing"] >= 3]
+    assert "loc:spirit_vale:cm" not in final and "loc:salvation_pass:cm" not in final
+    assert "group" not in final["loc:spirit_vale"]
+    n, c = final["loc:hall_of_chains"], final["loc:hall_of_chains:cm"]
+    assert c["name"] == "Hall of Chains (challenge mode)"
+    assert c["est_minutes"] == 67.5 and n["est_minutes"] == 45.0
+    assert c["max_runs_per_week"] == 1
+    assert n["group"] == c["group"] == "loc:hall_of_chains"
+    assert n["yields"] == [{"node_id": "currency:70", "count": 4}, {"node_id": "currency:28", "count": 58}]
+    assert c["yields"] == [{"node_id": "currency:70", "count": 4}, {"node_id": "currency:28", "count": 78}]
+    assert [e["name"] for e in c["encounters"] if e.get("cm")] == ["Soulless Horror", "Dhuum (Voice in the Void)"]
+    assert not any(e.get("cm") for e in n["encounters"])
+    assert final["loc:stronghold_of_the_faithful:cm"]["yields"][1] == {"node_id": "currency:28", "count": 44}
+    srcs = [s["activity_id"] for s in nodes["currency:28"]["sources"]]
+    assert "loc:hall_of_chains:cm" in srcs and srcs.count("loc:hall_of_chains:cm") == 1
+
+
+def test_cm_rows_are_in_cm_raids():
+    import activity_categories as ac
+    assert ac.category_of("loc:hall_of_chains") == ("Raids", None)
+    assert ac.category_of("loc:hall_of_chains:cm") == ("CM Raids", None)
+    assert ac.category_of("loc:mount_balrior:cm") == ("CM Raids", None)

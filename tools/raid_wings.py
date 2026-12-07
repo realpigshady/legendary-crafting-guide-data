@@ -22,6 +22,14 @@ weekly loot (owner 2026-12-05): a wing run after a bounty kill gets nothing from
 after the wing run still gets its coffer. That choice is the planner's; the data gives each boss's
 weekly loot (``encounters``) and the day's bounties.
 
+Raid challenge modes (owner 2026-12-06 20:46, decision 16 (c); night 2026-12-07 item D1): a wing with at
+least one challenge-mode boss (``"cm": true`` in ``encounters``) gets a second row ``<wing id>:cm``, the same
+wing with every challenge mote it has switched on: ``wing_minutes`` x ``cm.minutes_factor`` (45 -> 67.5), the
+normal wing's yields plus ``cm.per_boss.magnetite`` per CM boss (no extra Legendary Insight), the same
+``group`` as the normal wing (a week has one or the other) and, through the ``cm`` id segment, category
+CM Raids. Gold, experience and the exotic of a CM kill go into the description only (the normal row has
+none of its gold either). Sources: ``cm.sources`` in the config.
+
 With the overlay on, the per-boss [fast] records named in ``encounters`` still come in next to the
 wing: the addon has to drop them (or fold them into the wing) before this ships, else a week counts
 a boss twice. Nothing here reads the wiki.
@@ -99,6 +107,73 @@ def wing_rows() -> list[dict]:
     return rows
 
 
+def cm_rows() -> list[dict]:
+    """One row per wing with challenge-mode bosses; also the config check (CM shards add up to the wiki's
+    '+ All CMs' column)."""
+    cm = CONFIG["cm"]
+    per = cm["per_boss"]
+    rows = []
+    for w in CONFIG["wings"]:
+        bosses = [e["name"] for e in w["encounters"] if e.get("cm")]
+        total = cm["magnetite_totals"].get(str(w["wing"]))
+        if not bosses:
+            if total:
+                raise ValueError(f"raid wings: {w['name']} has no challenge-mode boss, the wiki total says +{total}")
+            continue
+        extra = per["magnetite"] * len(bosses)
+        if extra != total:
+            raise ValueError(f"raid wings: {w['name']} challenge modes give {extra} shards, the wiki total says +{total}")
+        rows.append({"wing": w["wing"], "activity": w["activity"], "id": w["activity"] + ":cm", "name": w["name"],
+                     "bosses": bosses, "magnetite_extra": extra, "gold_extra": per["gold"] * len(bosses),
+                     "insight_extra": per["insight"] * len(bosses),
+                     "est_minutes": CONFIG["wing_minutes"] * cm["minutes_factor"]})
+    return rows
+
+
+def _apply_cm(final: dict[str, dict], nodes: dict[str, dict]) -> list[str]:
+    """The challenge-mode row of each wing that has CM bosses, built from the finished normal wing row."""
+    done = []
+    by_wing = {w["activity"]: w for w in CONFIG["wings"]}
+    per = CONFIG["cm"]["per_boss"]
+    for r in cm_rows():
+        base = final.get(r["activity"])
+        if base is None:
+            continue   # already warned for the normal wing
+        group = base.setdefault("group", base["id"])
+        a = json.loads(json.dumps({k: v for k, v in base.items() if k != "same_as"}))
+        a["id"] = r["id"]
+        a["name"] = f"{r['name']} (challenge mode)"
+        a["group"] = group
+        a["encounters"] = [{**e, "cm": True} if e["name"] in r["bosses"] else e for e in a["encounters"]]
+        ys = {y["node_id"]: y["count"] for y in a["yields"]}
+        if MAGNETITE in ys:
+            ys[MAGNETITE] += r["magnetite_extra"]
+        if r["insight_extra"]:
+            ys[INSIGHT] = ys.get(INSIGHT, 0) + r["insight_extra"]
+        a["yields"] = [{"node_id": k, "count": v} for k, v in ys.items()]
+        a["max_runs_per_week"] = 1
+        a["est_minutes"] = r["est_minutes"]
+        w = by_wing[r["activity"]]
+        n = len(r["bosses"])
+        a["guidance"] = {**a.get("guidance", {}),
+                         "text": f"Raid wing {w['wing']}, full clear with the challenge mote on for: {', '.join(r['bosses'])}"}
+        a["description"] = (f"Raid wing {w['wing']} with challenge modes, the whole wing once a week instead of the normal "
+                            f"run: about {_fmt(r['est_minutes'])} min (the normal 45 min plus half for failed attempts "
+                            f"and longer grouping; your own runs adjust it). First clear of the week: "
+                            f"{ys.get(MAGNETITE, 0):g} Magnetite Shards ({r['magnetite_extra']} of them from the "
+                            f"{n} challenge mode{'s' if n > 1 else ''}) and {ys.get(INSIGHT, 0):g} Legendary Insight; "
+                            f"each challenge-mode boss also gives {per['gold']} gold, {per['experience']:,} experience and "
+                            f"one exotic weapon or armor piece ({r['gold_extra']} gold in all). A boss already killed "
+                            f"this week for a daily bounty gives nothing here.")
+        final[a["id"]] = a
+        if MAGNETITE in nodes:
+            _link(nodes, MAGNETITE, a["id"])
+        if INSIGHT in nodes and any(s.get("activity_id") == base["id"] for s in nodes[INSIGHT]["sources"]):
+            _link(nodes, INSIGHT, a["id"])
+        done.append(a["id"])
+    return done
+
+
 def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[str]]:
     """-> (stats, warnings). Idempotent."""
     warn: list[str] = []
@@ -157,4 +232,5 @@ def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[st
                             f"for all of them with group finding (owner): one extra coffer each, {n} Legendary Insight a "
                             f"day, also after the boss's weekly clear. A boss not yet killed this week also gives its "
                             f"weekly loot here, and then nothing in its wing or strike later that week.")
-    return {"wings": done, "bounty_sets": [len(s) for s in CONFIG["bounties"]["sets"]]}, warn
+    cm = _apply_cm(final, nodes)
+    return {"wings": done, "cm_wings": cm, "bounty_sets": [len(s) for s in CONFIG["bounties"]["sets"]]}, warn
