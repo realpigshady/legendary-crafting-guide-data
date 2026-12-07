@@ -1,4 +1,6 @@
-# Night 2026-12-07  (status: open)
+# Night 2026-12-07  (status: Promoted 2026-12-07)
+
+Promoted by Lead with the owner at 07:00 London: data `night` (the night-pack publish choice in `build-pack.yml`, which the owner reviewed and accepted, and the 2026-12-07 snapshot) fast-forwarded into data `main`. D1 stays on `raid-wings` as planned; the owner accepted its decisions D1.1 to D1.8, and it ships with the Planner rule that never plans a single raid boss.
 Runs: data https://claude.ai/code/session_01T6dtVm7rKoxQwKwe5MQwjj 02:30-02:35 London (queue done: D1 was the only data item)
 
 Start of the night: no earlier data report existed and data `night` was not equal to data `main`, so `night` was not reset; `origin/main` (6ab7b0b) was already contained in `night` (nothing to merge). The run waited from 01:58 until the setup marker appeared on the addon `night` branch at 02:30.
