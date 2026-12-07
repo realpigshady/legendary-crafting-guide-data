@@ -26,7 +26,8 @@ Raid challenge modes (owner 2026-12-06 20:46, decision 16 (c); night 2026-12-07 
 least one challenge-mode boss (``"cm": true`` in ``encounters``) gets a second row ``<wing id>:cm``, the same
 wing with every challenge mote it has switched on: ``wing_minutes`` x ``cm.minutes_factor`` (45 -> 67.5), the
 normal wing's yields plus ``cm.per_boss.magnetite`` per CM boss (no extra Legendary Insight), the same
-``group`` as the normal wing (a week has one or the other) and, through the ``cm`` id segment, category
+``group`` as the normal wing and a shared weekly cap group (``cap_groups``, one clear a week of either, as
+the engine's ``group`` alone only keeps them off the same play day) and, through the ``cm`` id segment, category
 CM Raids. Gold, experience and the exotic of a CM kill go into the description only (the normal row has
 none of its gold either). Sources: ``cm.sources`` in the config.
 
@@ -140,6 +141,12 @@ def _apply_cm(final: dict[str, dict], nodes: dict[str, dict]) -> list[str]:
         if base is None:
             continue   # already warned for the normal wing
         group = base.setdefault("group", base["id"])
+        # `group` keeps the two rows off the same play day; the shared weekly cap keeps them to one a week
+        cap = {"id": "raid-wing-" + base["id"].split(":", 1)[1].replace("_", "-"),
+               "name": f"{r['name']} weekly clear (normal or challenge mode)", "max_runs_per_week": 1}
+        caps = base.setdefault("cap_groups", [])
+        if cap not in caps:
+            caps.append(cap)
         a = json.loads(json.dumps({k: v for k, v in base.items() if k != "same_as"}))
         a["id"] = r["id"]
         a["name"] = f"{r['name']} (challenge mode)"

@@ -89,7 +89,7 @@ def test_cm_bosses_add_up_to_the_wiki_totals():
     assert all(r["insight_extra"] == 0 and r["est_minutes"] == 67.5 for r in rows)   # no extra Insight since 2026-02-03
 
 
-def test_cm_rows_share_the_wing_group():
+def test_cm_rows_share_the_wing_group_and_weekly_cap():
     final, nodes = _final()
     stats, warn = rw.apply(final, nodes)
     assert not warn
@@ -98,12 +98,15 @@ def test_cm_rows_share_the_wing_group():
     assert json.dumps(final, sort_keys=True) == snap
     assert stats["cm_wings"] == [w["activity"] + ":cm" for w in rw.CONFIG["wings"] if w["wing"] >= 3]
     assert "loc:spirit_vale:cm" not in final and "loc:salvation_pass:cm" not in final
-    assert "group" not in final["loc:spirit_vale"]
+    assert "group" not in final["loc:spirit_vale"] and "cap_groups" not in final["loc:spirit_vale"]
     n, c = final["loc:hall_of_chains"], final["loc:hall_of_chains:cm"]
     assert c["name"] == "Hall of Chains (challenge mode)"
     assert c["est_minutes"] == 67.5 and n["est_minutes"] == 45.0
     assert c["max_runs_per_week"] == 1
     assert n["group"] == c["group"] == "loc:hall_of_chains"
+    cap = {"id": "raid-wing-hall-of-chains", "name": "Hall of Chains weekly clear (normal or challenge mode)",
+           "max_runs_per_week": 1}
+    assert n["cap_groups"] == c["cap_groups"] == [cap]
     assert n["yields"] == [{"node_id": "currency:70", "count": 4}, {"node_id": "currency:28", "count": 58}]
     assert c["yields"] == [{"node_id": "currency:70", "count": 4}, {"node_id": "currency:28", "count": 78}]
     assert [e["name"] for e in c["encounters"] if e.get("cm")] == ["Soulless Horror", "Dhuum (Voice in the Void)"]
