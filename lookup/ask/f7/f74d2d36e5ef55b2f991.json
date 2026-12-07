@@ -1,0 +1,1854 @@
+{
+ "key": "ask:[[Sells item::Lost Orrian Jewelry Box]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Lost Orrian Jewelry Box]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:49:07Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Agent Crandle#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Agent Crandle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Agent_Crandle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Fort Trinity",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fort_Trinity",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Agent Crandle#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Agent_Crandle#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Agent Siobhan#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Agent Siobhan",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Agent_Siobhan",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Blighted Battleground",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Blighted_Battleground",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Agent Siobhan#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Agent_Siobhan#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Arcanist Repth#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Arcanist Repth",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arcanist_Repth",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Triumph Plaza",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Triumph_Plaza",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Arcanist Repth#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Arcanist_Repth#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ballistician Heavyhammer#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ballistician Heavyhammer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ballistician_Heavyhammer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Signal Peak",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Signal_Peak",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ballistician Heavyhammer#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ballistician_Heavyhammer#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Crusader Benson#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Crusader Benson",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crusader_Benson",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Narthex",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Narthex",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Crusader Benson#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Crusader_Benson#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Crusader Vilborg#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Crusader Vilborg",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crusader_Vilborg",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Squall Cusps",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Squall_Cusps",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Crusader Vilborg#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Crusader_Vilborg#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "EVAC-U-ATOR 9000#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "EVAC-U-ATOR 9000",
+        "fullurl": "https://wiki.guildwars2.com/wiki/EVAC-U-ATOR_9000",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Jinx Isle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jinx_Isle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "EVAC-U-ATOR 9000#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/EVAC-U-ATOR_9000#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Explorer Gavbeorn Serpentslayer#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Explorer Gavbeorn Serpentslayer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Explorer_Gavbeorn_Serpentslayer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Winterknell Shore",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Winterknell_Shore",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Explorer Gavbeorn Serpentslayer#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Explorer_Gavbeorn_Serpentslayer#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grretergrret#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grretergrret",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grretergrret",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Crippled Bridges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crippled_Bridges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Grretergrret#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grretergrret#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Historian Vermoth#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Historian Vermoth",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Historian_Vermoth",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Cathedral of Zephyrs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cathedral_of_Zephyrs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Historian Vermoth#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Historian_Vermoth#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Keeper Jonez Deadrun#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Keeper Jonez Deadrun",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Keeper_Jonez_Deadrun",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Cathedral of Silence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cathedral_of_Silence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Keeper Jonez Deadrun#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Keeper_Jonez_Deadrun#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Keeper Lyrda#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Keeper Lyrda",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Keeper_Lyrda",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Karst Plains",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Karst_Plains",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Keeper Lyrda#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Keeper_Lyrda#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Lightbringer Brutefur#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Lightbringer Brutefur",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lightbringer_Brutefur",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Cathedral of Eternal Radiance",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cathedral_of_Eternal_Radiance",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Lightbringer Brutefur#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Lightbringer_Brutefur#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Lightbringer Ives#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Lightbringer Ives",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lightbringer_Ives",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Fields of Gold",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fields_of_Gold",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Lightbringer Ives#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Lightbringer_Ives#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Lightbringer Surefoot#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Lightbringer Surefoot",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lightbringer_Surefoot",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Cathedral of Verdance",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cathedral_of_Verdance",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Lightbringer Surefoot#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Lightbringer_Surefoot#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Lightbringer Zykk#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Lightbringer Zykk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lightbringer_Zykk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Garden of Ilya",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Garden_of_Ilya",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Lightbringer Zykk#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Lightbringer_Zykk#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Maakel the Immortal#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Maakel the Immortal",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maakel_the_Immortal",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Compass Plaza",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Compass_Plaza",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Maakel the Immortal#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Maakel_the_Immortal#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Magister Pagga#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Magister Pagga",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magister_Pagga",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Theater of Delight",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Theater_of_Delight",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Magister Pagga#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Magister_Pagga#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Marksman Kamekeck#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Marksman Kamekeck",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Marksman_Kamekeck",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hunter's Table",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hunter%27s_Table",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Marksman Kamekeck#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Marksman_Kamekeck#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Nessa#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Nessa",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Nessa",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Cathedral of Eternal Radiance",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cathedral_of_Eternal_Radiance",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Nessa#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Nessa#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Recruit Tochacatl#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Recruit Tochacatl",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recruit_Tochacatl",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Shark's Teeth Archipelago",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Shark%27s_Teeth_Archipelago",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Recruit Tochacatl#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Recruit_Tochacatl#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Recruit Wongoo#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Recruit Wongoo",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recruit_Wongoo",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Terzetto Bay",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Terzetto_Bay",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Recruit Wongoo#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Recruit_Wongoo#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Blix#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Blix",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Blix",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Fields of Gold",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fields_of_Gold",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Noose Road",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noose_Road",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Penitent Path",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Penitent_Path",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Blix#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Blix#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Maroola#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Maroola",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Maroola",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Waste Hollows",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Waste_Hollows",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Maroola#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Maroola#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Merla#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Merla",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Merla",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Winterknell Shore",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Winterknell_Shore",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Merla#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Merla#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Slayer Feldera#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Slayer Feldera",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Slayer_Feldera",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Whisper Bay",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Whisper_Bay",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Slayer Feldera#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Slayer_Feldera#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Supply Sergeant Mattimer#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Supply Sergeant Mattimer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Supply_Sergeant_Mattimer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Theater of Delight",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Theater_of_Delight",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Supply Sergeant Mattimer#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Supply_Sergeant_Mattimer#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tactician Almonia#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Tactician Almonia",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tactician_Almonia",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Fields of Gold",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fields_of_Gold",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Tactician Almonia#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tactician_Almonia#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tactician Deathstrider#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Tactician Deathstrider",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tactician_Deathstrider",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Cathedral of Glorious Victory",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cathedral_of_Glorious_Victory",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Tactician Deathstrider#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tactician_Deathstrider#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Warmaster Chan#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Warmaster Chan",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Warmaster_Chan",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Compass Plaza",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Compass_Plaza",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Warmaster Chan#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Warmaster_Chan#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Warmaster Jofast#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Orrian Jewelry Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Orrian_Jewelry_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Warmaster Jofast",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Warmaster_Jofast",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4550"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Craven Blight",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Craven_Blight",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Warmaster Jofast#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Warmaster_Jofast#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "c545fe48d9a8e01c15d603f2010fb171",
+    "count": 31,
+    "offset": 0,
+    "source": "",
+    "time": "0.296268"
+   }
+  }
+ }
+}

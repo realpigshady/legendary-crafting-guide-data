@@ -1,0 +1,523 @@
+{
+ "key": "ask:[[Sells item::Magic-Warped Packet]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Magic-Warped Packet]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:49:11Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Natto#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magic-Warped Packet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magic-Warped_Packet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Natto",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Natto",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Pride of the Pact",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pride_of_the_Pact",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Natto#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Provisioner Anlana#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magic-Warped Packet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magic-Warped_Packet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Provisioner Anlana",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Anlana",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bloated Beach",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloated_Beach",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Provisioner Anlana#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Anlana#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Quartermaster Hitchens#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magic-Warped Packet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magic-Warped_Packet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Quartermaster Hitchens",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Hitchens",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Doric's Landing",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Doric%27s_Landing",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Quartermaster Hitchens#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Hitchens#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Surra#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magic-Warped Packet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magic-Warped_Packet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Surra",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Surra",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Infernal Cape",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Infernal_Cape",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Surra#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Surra#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Slooshoo#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magic-Warped Packet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magic-Warped_Packet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Slooshoo",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Slooshoo",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Sorrow's Eclipse Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sorrow%27s_Eclipse_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Slooshoo#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Slooshoo#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Supplymaster Hanjo#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magic-Warped Packet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magic-Warped_Packet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Supplymaster Hanjo",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Supplymaster_Hanjo",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mariner Landing",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mariner_Landing",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Supplymaster Hanjo#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Supplymaster_Hanjo#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "07fcb0dfdf1c8441c0f29c172adeb452",
+    "count": 6,
+    "offset": 0,
+    "source": "",
+    "time": "0.128327"
+   }
+  }
+ }
+}

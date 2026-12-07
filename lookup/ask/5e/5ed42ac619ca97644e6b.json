@@ -1,0 +1,132 @@
+{
+ "key": "ask:[[Sells item::Bounty of New Kaineng City]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Bounty of New Kaineng City]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:47:53Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Myung-Hee#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bounty of New Kaineng City",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bounty_of_New_Kaineng_City",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Myung-Hee",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Myung-Hee",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Imperial Favor"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Shing Jea Monastery",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Shing_Jea_Monastery",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "bringing her all four statuettes for the week: [[Jade Empress Statuette]], [[Jade Gate Statuette]], [[Jade Cathedral Statuette]], [[Jade Dragon Statuette]]"
+      ]
+     },
+     "fulltext": "Myung-Hee#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Myung-Hee#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "f55d9a69af04db2a8feba406e021bba4",
+    "count": 1,
+    "offset": 0,
+    "source": "",
+    "time": "0.042092"
+   }
+  }
+ }
+}

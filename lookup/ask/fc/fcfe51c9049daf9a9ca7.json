@@ -1,0 +1,318 @@
+{
+ "key": "ask:[[Sells item::Skritt Supply Box]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Skritt Supply Box]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:49:33Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Tactician Erlandson#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Skritt Supply Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Supply_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Tactician Erlandson",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tactician_Erlandson",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Tyrian Defense Seal"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Tactician Erlandson#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tactician_Erlandson#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tyrn Ironmaw#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Skritt Supply Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Supply_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Tyrn Ironmaw",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrn_Ironmaw",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Tyrian Defense Seal"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Tyrn Ironmaw#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tyrn_Ironmaw#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tyrn Ironmaw#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Skritt Supply Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Supply_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Tyrn Ironmaw",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrn_Ironmaw",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "23"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Tyrian Defense Seal"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Tyrn Ironmaw#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tyrn_Ironmaw#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Tyrn Ironmaw#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Skritt Supply Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Supply_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Tyrn Ironmaw",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Tyrn_Ironmaw",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Tyrian Defense Seal"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Tyrn Ironmaw#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Tyrn_Ironmaw#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Tyrn Ironmaw#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Skritt Supply Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Supply_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Tyrn Ironmaw",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Tyrn_Ironmaw",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "23"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Tyrian Defense Seal"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Tyrn Ironmaw#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Tyrn_Ironmaw#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "49ccbfa097e0c16b5f93d80e18811313",
+    "count": 5,
+    "offset": 0,
+    "source": "",
+    "time": "0.093423"
+   }
+  }
+ }
+}

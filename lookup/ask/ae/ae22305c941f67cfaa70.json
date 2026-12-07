@@ -1,0 +1,1865 @@
+{
+ "key": "ask:[[Sells item::Trophy Shipment]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Trophy Shipment]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:49:45Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Alaleh#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Alaleh",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Alaleh",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Chalon Docks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chalon_Docks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Alaleh#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Alaleh#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Basic Magnetite Exchange Operative#vendor121": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Basic Magnetite Exchange Operative",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Basic_Magnetite_Exchange_Operative",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lion's Arch Aerodrome",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lion%27s_Arch_Aerodrome",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Basic Magnetite Exchange Operative#vendor121",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Basic_Magnetite_Exchange_Operative#vendor121",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ethall#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ethall",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ethall",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Atholma",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Atholma",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ethall#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ethall#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor88": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor88",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor88",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karnn Fallenskull#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Karnn Fallenskull",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Karnn_Fallenskull",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Karnn Fallenskull#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karnn_Fallenskull#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kynon#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kynon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kynon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Kynon#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kynon#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mist Warden Quartermaster#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mist Warden Quartermaster",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Warden_Quartermaster",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Pact Command",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pact_Command",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Cutting Weeds"
+      ]
+     },
+     "fulltext": "Mist Warden Quartermaster#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Warden_Quartermaster#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Nalar#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Nalar",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Nalar",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Allied Encampment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Allied_Encampment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Nalar#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Nalar#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor88": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor88",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor88",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Quartermaster Zineb#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Quartermaster Zineb",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Zineb",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Powdered Rose Quartz"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Astralarium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Astralarium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Quartermaster Zineb#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Zineb#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Quartermaster Zineb#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Quartermaster Zineb",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Zineb",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "60"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Astralarium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Astralarium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Quartermaster Zineb#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Zineb#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rally Provisioner#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rally Provisioner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rally_Provisioner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lower Blood Keep",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lower_Blood_Keep",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "The Ooze Pit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Ooze_Pit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Rally Provisioner#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rally_Provisioner#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Bastion of the Penitent)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Glenna (Bastion of the Penitent)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Bastion_of_the_Penitent)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bastion of the Penitent",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bastion_of_the_Penitent",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Glenna (Bastion of the Penitent)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Bastion_of_the_Penitent)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Hall of Chains)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Glenna (Hall of Chains)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Hall_of_Chains)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hall of Chains",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Chains",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Glenna (Hall of Chains)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Hall_of_Chains)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Mount Balrior)#vendor44": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Glenna (Mount Balrior)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Mount_Balrior)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mount Balrior",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mount_Balrior",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Glenna (Mount Balrior)#vendor44",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Mount_Balrior)#vendor44",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Mythwright Gambit)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Glenna (Mythwright Gambit)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Mythwright_Gambit)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mythwright Gambit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mythwright_Gambit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Glenna (Mythwright Gambit)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Mythwright_Gambit)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Salvation Pass)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Glenna (Salvation Pass)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Salvation_Pass)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Salvation Pass",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Salvation_Pass",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Glenna (Salvation Pass)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Salvation_Pass)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Glenna (Spirit Vale)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Spirit Vale",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Spirit_Vale",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Stronghold of the Faithful)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Glenna (Stronghold of the Faithful)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Stronghold_of_the_Faithful)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Stronghold of the Faithful",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stronghold_of_the_Faithful",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Glenna (Stronghold of the Faithful)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Stronghold_of_the_Faithful)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (The Key of Ahdashim)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scholar Glenna (The Key of Ahdashim)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(The_Key_of_Ahdashim)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Key of Ahdashim",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Key_of_Ahdashim",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scholar Glenna (The Key of Ahdashim)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(The_Key_of_Ahdashim)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Titan Specialist Tante#vendor44": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Titan Specialist Tante",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Titan_Specialist_Tante",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Sulfurous Springs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sulfurous_Springs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mantle's Arrival",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mantle%27s_Arrival",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Titan Specialist Tante#vendor44",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Titan_Specialist_Tante#vendor44",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Trader Hyacinth#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Trader Hyacinth",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader_Hyacinth",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Yatendi Village",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Yatendi_Village",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Trader Hyacinth#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Trader_Hyacinth#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ward Trader Sampaguita#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ward Trader Sampaguita",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ward_Trader_Sampaguita",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "15"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Curious Mursaat Remnants"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mantle's Arrival",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mantle%27s_Arrival",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ward Trader Sampaguita#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ward_Trader_Sampaguita#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor88": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor88",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor88",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "4de77d8e924eaac9a4dc7afca8a6244a",
+    "count": 24,
+    "offset": 0,
+    "source": "",
+    "time": "0.505118"
+   }
+  }
+ }
+}

@@ -1,0 +1,537 @@
+{
+ "key": "ask:[[Sells item::Tyrian Exchange Voucher]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Tyrian Exchange Voucher]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:49:49Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Candy Corn Vendor (Weekly)#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tyrian Exchange Voucher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrian_Exchange_Voucher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Candy Corn Vendor (Weekly)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Candy_Corn_Vendor_(Weekly)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Candy Corn Cob"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Grand Piazza",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grand_Piazza",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Fort Marriner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fort_Marriner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Inner Harbor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Inner_Harbor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Halloween]]"
+      ]
+     },
+     "fulltext": "Candy Corn Vendor (Weekly)#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Candy_Corn_Vendor_(Weekly)#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Dragon Bash Merchant (Weekly)#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tyrian Exchange Voucher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrian_Exchange_Voucher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Dragon Bash Merchant (Weekly)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dragon_Bash_Merchant_(Weekly)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Jorbreaker"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Might and Main",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Might_and_Main",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Dragon Bash]]"
+      ]
+     },
+     "fulltext": "Dragon Bash Merchant (Weekly)#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Dragon_Bash_Merchant_(Weekly)#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Weekly)#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tyrian Exchange Voucher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrian_Exchange_Voucher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Festival Rewards Vendor (Weekly)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Weekly)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Crown Pavilion (zone)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Crown_Pavilion_(zone)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Bazaar Docks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bazaar_Docks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Festival of the Four Winds]]"
+      ]
+     },
+     "fulltext": "Festival Rewards Vendor (Weekly)#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Weekly)#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tyrian Exchange Voucher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrian_Exchange_Voucher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Manfred Njallson",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lion's Arch Aerodrome",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lion%27s_Arch_Aerodrome",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Manfred Njallson#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "New Year Rewards#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tyrian Exchange Voucher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrian_Exchange_Voucher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "New Year Rewards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/New_Year_Rewards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Exotic Essence of Luck"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Crown Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Crown_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Lunar New Year]]"
+      ]
+     },
+     "fulltext": "New Year Rewards#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/New_Year_Rewards#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Super Adventure Box Weekly Trader#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tyrian Exchange Voucher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrian_Exchange_Voucher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Super Adventure Box Weekly Trader",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Super_Adventure_Box_Weekly_Trader",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "16"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Bauble Bubble"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Creator's Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Creator%27s_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Hub",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hub",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Super Adventure Festival]]"
+      ]
+     },
+     "fulltext": "Super Adventure Box Weekly Trader#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Super_Adventure_Box_Weekly_Trader#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wintersday Trader (Weekly)#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tyrian Exchange Voucher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrian_Exchange_Voucher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wintersday Trader (Weekly)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wintersday_Trader_(Weekly)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Snow Diamond"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Crown Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Crown_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Wintersday]]"
+      ]
+     },
+     "fulltext": "Wintersday Trader (Weekly)#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wintersday_Trader_(Weekly)#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "d5a71921f34130431575074ee46c8d9b",
+    "count": 7,
+    "offset": 0,
+    "source": "",
+    "time": "0.133105"
+   }
+  }
+ }
+}

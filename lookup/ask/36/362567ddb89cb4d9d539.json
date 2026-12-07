@@ -1,0 +1,823 @@
+{
+ "key": "ask:[[Sells item::Hamaseen Trophy Crate]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Hamaseen Trophy Crate]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:48:35Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Adisa#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Adisa",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Adisa",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade contract"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Ustulate Barrens",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ustulate_Barrens",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Adisa#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Adisa#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Assistant Foreman Kofi#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Assistant Foreman Kofi",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Assistant_Foreman_Kofi",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade contract"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Arid Gladefields",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arid_Gladefields",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Assistant Foreman Kofi#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Assistant_Foreman_Kofi#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Director Abioye Bayu#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Director Abioye Bayu",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Director_Abioye_Bayu",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade Contract"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Garden of Seborhin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Garden_of_Seborhin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Director Abioye Bayu#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Director_Abioye_Bayu#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Groffmok#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Groffmok",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Groffmok",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade contract"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Auburn Hills",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Auburn_Hills",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Groffmok#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Groffmok#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Keeper Pamir#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Keeper Pamir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Keeper_Pamir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade contract"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Ruination",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Ruination",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Keeper Pamir#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Keeper_Pamir#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mehmet#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mehmet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mehmet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade Contract"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Mehmet#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mehmet#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Priestess Karima#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Priestess Karima",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Priestess_Karima",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade Contract"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Amnoon Farms",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Amnoon_Farms",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Priestess Karima#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Priestess_Karima#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Stablemaster Unja#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Stablemaster Unja",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stablemaster_Unja",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade contract"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Stampede Uplands",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stampede_Uplands",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Stablemaster Unja#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Stablemaster_Unja#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Supreme Training Specialist Tozan#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Supreme Training Specialist Tozan",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Supreme_Training_Specialist_Tozan",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade Contract"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Necropolis",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Necropolis",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Supreme Training Specialist Tozan#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Supreme_Training_Specialist_Tozan#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tariq Ayim#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hamaseen Trophy Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hamaseen_Trophy_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Tariq Ayim",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tariq_Ayim",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "630"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Trade contract"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Bonestrand",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Bonestrand",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Tariq Ayim#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tariq_Ayim#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "5f01c59c0946ee0879ccff365dbd755a",
+    "count": 10,
+    "offset": 0,
+    "source": "",
+    "time": "0.210999"
+   }
+  }
+ }
+}

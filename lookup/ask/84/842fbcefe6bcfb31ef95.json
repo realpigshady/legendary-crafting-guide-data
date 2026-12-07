@@ -1,0 +1,265 @@
+{
+ "key": "ask:[[Sells item::Bag of Fractal Relics]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Bag of Fractal Relics]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:47:41Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "BUY-2046 PFR#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Fractal Relics",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Fractal_Relics",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "BUY-2046 PFR",
+        "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mistlock Observatory",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Observatory",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "INFUZ-5959#vendor63": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Fractal Relics",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Fractal_Relics",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "INFUZ-5959",
+        "fullurl": "https://wiki.guildwars2.com/wiki/INFUZ-5959",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "5 Simple Infusion"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mistlock Observatory",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Observatory",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "INFUZ-5959#vendor63",
+     "fullurl": "https://wiki.guildwars2.com/wiki/INFUZ-5959#vendor63",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "INFUZ-5959#vendor64": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Fractal Relics",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Fractal_Relics",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "INFUZ-5959",
+        "fullurl": "https://wiki.guildwars2.com/wiki/INFUZ-5959",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "7 Simple Infusion"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mistlock Observatory",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Observatory",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "INFUZ-5959#vendor64",
+     "fullurl": "https://wiki.guildwars2.com/wiki/INFUZ-5959#vendor64",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "fcb4f3e339f7165e4118184016927d87",
+    "count": 3,
+    "offset": 0,
+    "source": "",
+    "time": "0.092369"
+   }
+  }
+ }
+}

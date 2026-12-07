@@ -1,0 +1,1207 @@
+{
+ "key": "ask:[[Sells item::Extra-Large Static Charge]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Extra-Large Static Charge]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:48:21Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Citadel of Zakiros: Commander's Choice Chest#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Citadel of Zakiros: Commander's Choice Chest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Citadel_of_Zakiros:_Commander%27s_Choice_Chest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Citadel of Zakiros: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Citadel of Zakiros: Commander's Choice Chest#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Citadel_of_Zakiros:_Commander%27s_Choice_Chest#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Bulk Exchanges#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Bulk Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Bulk_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Citadel of Zakiros: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Bulk Exchanges#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Bulk_Exchanges#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Daily Exchanges#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pinch of Stardust"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Daily Exchanges#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Daily_Exchanges#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Daily Exchanges#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Calcified Gasp"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Daily Exchanges#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Daily_Exchanges#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gift of Skywatch Archipelago"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Masterwork Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor57": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor57",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor57",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Bulk Exchanges#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Bulk Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Bulk_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Citadel of Zakiros: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Bulk Exchanges#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Bulk_Exchanges#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Daily Exchanges#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pinch of Stardust"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Daily Exchanges#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Daily_Exchanges#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Daily Exchanges#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Calcified Gasp"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Daily Exchanges#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Daily_Exchanges#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gift of Skywatch Archipelago"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Masterwork Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor57": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor57",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor57",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Bulk Exchanges#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Bulk Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Bulk_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Citadel of Zakiros: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Bulk Exchanges#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Bulk_Exchanges#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pinch of Stardust"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Daily_Exchanges#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Calcified Gasp"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Daily_Exchanges#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gift of Skywatch Archipelago"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Masterwork Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor57": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Static Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Static_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor57",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor57",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "204eb2c605a493236d457546fdb7dcca",
+    "count": 22,
+    "offset": 0,
+    "source": "",
+    "time": "0.243195"
+   }
+  }
+ }
+}

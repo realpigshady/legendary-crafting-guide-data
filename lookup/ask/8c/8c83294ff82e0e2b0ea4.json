@@ -1,0 +1,914 @@
+{
+ "key": "ask:[[Sells item::Medium Crafting Bag]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Medium Crafting Bag]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:49:15Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Brass Nettlemoor#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Brass Nettlemoor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Brass Nettlemoor#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Dugan#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Dugan",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dugan",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Badge of Honor"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "WvW Skirmish Claim Ticket"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Testimony of Castoran Heroics"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "World vs. World",
+        "fullurl": "https://wiki.guildwars2.com/wiki/World_vs._World",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Dugan#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Dugan#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Fractal Reliquary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Fractal Reliquary#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Guest Elder (Laurel Merchant)#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Guest Elder (Laurel Merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Guest_Elder_(Laurel_Merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Guest Elder (Laurel Merchant)#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Guest_Elder_(Laurel_Merchant)#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Jale#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Jale",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jale",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Jale#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Jale#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Jocasta#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Jocasta",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hall of Memories",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Memories",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Jocasta#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kriss#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kriss",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kriss",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Kriss#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kriss#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Laurel Merchant#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Laurel Merchant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Great Lodge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Great_Lodge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "The Upper City",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Upper_City",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Hall of Memories",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Memories",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Fort Marriner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fort_Marriner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Memorial Quadrant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Memorial_Quadrant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Creator's Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Creator%27s_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Garden of Dusk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Garden_of_Dusk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Havoc's Heir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Havoc%27s_Heir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Observatory",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Observatory",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Commodore's Quarter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Commodore%27s_Quarter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Fort Marriner (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fort_Marriner_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Laurel Merchant#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Manfred Njallson",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lion's Arch Aerodrome",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lion%27s_Arch_Aerodrome",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Manfred Njallson#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Merit Professor Rizzak#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Merit Professor Rizzak",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Merit_Professor_Rizzak",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Merit Professor Rizzak#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Merit_Professor_Rizzak#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Nicola (laurel merchant)#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Nicola (laurel merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Nicola (laurel merchant)#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Varka#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Varka",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Varka",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lava Lounge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lava_Lounge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Varka#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Varka#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Fractal Reliquary#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Fractal Reliquary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Fractal_Reliquary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Fractal Reliquary#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Fractal_Reliquary#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "dee3b2a4f09c77db20c97a5b5512a187",
+    "count": 13,
+    "offset": 0,
+    "source": "",
+    "time": "0.212102"
+   }
+  }
+ }
+}

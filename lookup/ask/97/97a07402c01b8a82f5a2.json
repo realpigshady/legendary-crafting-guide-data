@@ -1,0 +1,191 @@
+{
+ "key": "ask:[[Sells item::Festive Bag of Materials]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Festive Bag of Materials]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:48:23Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Charity Corps Seraph (Wintersday Crafting)#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Festive Bag of Materials",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Festive_Bag_of_Materials",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Charity Corps Seraph (Wintersday Crafting)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Charity_Corps_Seraph_(Wintersday_Crafting)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Crown Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Crown_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Wintersday]]"
+      ]
+     },
+     "fulltext": "Charity Corps Seraph (Wintersday Crafting)#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Charity_Corps_Seraph_(Wintersday_Crafting)#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Charity Corps Seraph (Wintersday Crafting)#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Festive Bag of Materials",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Festive_Bag_of_Materials",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Charity Corps Seraph (Wintersday Crafting)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Charity_Corps_Seraph_(Wintersday_Crafting)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "7000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Crown Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Crown_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Wintersday]]"
+      ]
+     },
+     "fulltext": "Charity Corps Seraph (Wintersday Crafting)#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Charity_Corps_Seraph_(Wintersday_Crafting)#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "084fc51a193b117cd600f29661f5a573",
+    "count": 2,
+    "offset": 0,
+    "source": "",
+    "time": "0.052604"
+   }
+  }
+ }
+}

@@ -1,0 +1,1207 @@
+{
+ "key": "ask:[[Sells item::Extra-Large Calcified Gasp]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Extra-Large Calcified Gasp]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:48:17Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Citadel of Zakiros: Commander's Choice Chest#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Citadel of Zakiros: Commander's Choice Chest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Citadel_of_Zakiros:_Commander%27s_Choice_Chest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Citadel of Zakiros: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Citadel of Zakiros: Commander's Choice Chest#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Citadel_of_Zakiros:_Commander%27s_Choice_Chest#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Bulk Exchanges#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Bulk Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Bulk_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Citadel of Zakiros: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Bulk Exchanges#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Bulk_Exchanges#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Daily Exchanges#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Static Charge"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Daily Exchanges#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Daily_Exchanges#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Daily Exchanges#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pinch of Stardust"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Daily Exchanges#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Daily_Exchanges#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gift of Inner Nayos"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor61": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor61",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor61",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor62": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Masterwork Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor62",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor62",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor63": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor63",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor63",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Bulk Exchanges#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Bulk Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Bulk_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Citadel of Zakiros: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Bulk Exchanges#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Bulk_Exchanges#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Daily Exchanges#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Static Charge"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Daily Exchanges#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Daily_Exchanges#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Daily Exchanges#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pinch of Stardust"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Daily Exchanges#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Daily_Exchanges#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gift of Inner Nayos"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor61": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor61",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor61",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor62": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Masterwork Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor62",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor62",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor63": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor63",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor63",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Bulk Exchanges#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Bulk Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Bulk_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Citadel of Zakiros: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Bulk Exchanges#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Bulk_Exchanges#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Static Charge"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Daily_Exchanges#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Daily_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pinch of Stardust"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Daily Exchanges#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Daily_Exchanges#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gift of Inner Nayos"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor61": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor61",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor61",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor62": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Masterwork Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor62",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor62",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor63": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Extra-Large Calcified Gasp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Extra-Large_Calcified_Gasp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor63",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor63",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "27fd12894889bcc95dbdae85f8207ca4",
+    "count": 22,
+    "offset": 0,
+    "source": "",
+    "time": "0.220098"
+   }
+  }
+ }
+}

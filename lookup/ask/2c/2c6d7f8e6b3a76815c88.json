@@ -1,0 +1,1669 @@
+{
+ "key": "ask:[[Sells item::Crafter's Supply Bag]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Crafter's Supply Bag]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:48:15Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Ash Legion Provisioner#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ash Legion Provisioner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Memorial Quadrant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Memorial_Quadrant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Astral Ward Mage (Bastion of Balance)#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Astral Ward Mage (Bastion of Balance)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Mage_(Bastion_of_Balance)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bastion of Balance",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bastion_of_Balance",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Astral Ward Mage (Bastion of Balance)#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Mage_(Bastion_of_Balance)#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Astral Ward Mage (Bastion of the Natural)#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Astral Ward Mage (Bastion of the Natural)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Mage_(Bastion_of_the_Natural)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bastion of the Natural",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bastion_of_the_Natural",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Astral Ward Mage (Bastion of the Natural)#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Mage_(Bastion_of_the_Natural)#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Astral Ward Mage (The Commons)#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Astral Ward Mage (The Commons)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Mage_(The_Commons)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Astral Ward Mage (The Commons)#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Mage_(The_Commons)#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Astral Ward Protector (Bastion of the Obscure)#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Astral Ward Protector (Bastion of the Obscure)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Protector_(Bastion_of_the_Obscure)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bastion of the Obscure",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bastion_of_the_Obscure",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Astral Ward Protector (Bastion of the Obscure)#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Protector_(Bastion_of_the_Obscure)#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Astral Ward Protector (Wizard's Ascent)#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Astral Ward Protector (Wizard's Ascent)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Protector_(Wizard%27s_Ascent)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Wizard's Ascent",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Ascent",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Astral Ward Protector (Wizard's Ascent)#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Protector_(Wizard%27s_Ascent)#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Astral Ward Skirmisher (Bastion of Knowledge)#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Astral Ward Skirmisher (Bastion of Knowledge)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Skirmisher_(Bastion_of_Knowledge)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bastion of Knowledge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bastion_of_Knowledge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Astral Ward Skirmisher (Bastion of Knowledge)#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Skirmisher_(Bastion_of_Knowledge)#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Astral Ward Skirmisher (Bastion of Strength)#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Astral Ward Skirmisher (Bastion of Strength)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Skirmisher_(Bastion_of_Strength)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bastion of Strength",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bastion_of_Strength",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Astral Ward Skirmisher (Bastion of Strength)#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Skirmisher_(Bastion_of_Strength)#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Astral Ward Skirmisher (Memory's Hollow)#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Astral Ward Skirmisher (Memory's Hollow)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Skirmisher_(Memory%27s_Hollow)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Memory's Hollow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Memory%27s_Hollow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Astral Ward Skirmisher (Memory's Hollow)#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Skirmisher_(Memory%27s_Hollow)#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Aym#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Aym",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Aym",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trade Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trade_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Aym#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Aym#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Brath#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Brath",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Brath",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Alliance Staging Ground",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Alliance_Staging_Ground",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Brath#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Brath#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Deldrimor Dwarf (Faction Provisioner)#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Deldrimor Dwarf (Faction Provisioner)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Deldrimor_Dwarf_(Faction_Provisioner)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Droknar's Light",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Droknar%27s_Light",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Deldrimor Dwarf (Faction Provisioner)#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Deldrimor_Dwarf_(Faction_Provisioner)#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gaerlar Stormrider#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gaerlar Stormrider",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gaerlar_Stormrider",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Moon Camp Covert",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Moon_Camp_Covert",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gaerlar Stormrider#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gaerlar_Stormrider#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kestrel Watchkeeper (Faction Provisioner)#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kestrel Watchkeeper (Faction Provisioner)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kestrel_Watchkeeper_(Faction_Provisioner)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Jade Mech Habitation Zone 03",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jade_Mech_Habitation_Zone_03",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Kestrel Watchkeeper (Faction Provisioner)#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kestrel_Watchkeeper_(Faction_Provisioner)#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Quartermaster Natomi#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Quartermaster Natomi",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Natomi",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Maguuma's Breach",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maguuma%27s_Breach",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Quartermaster Natomi#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Natomi#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rend Scorchmaul",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Researcher (Faction Provisioner)#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Researcher (Faction Provisioner)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Researcher_(Faction_Provisioner)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Rata Novus Promenade",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rata_Novus_Promenade",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Researcher (Faction Provisioner)#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Researcher_(Faction_Provisioner)#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scavenger Rakatin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Tarnished Treetop",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tarnished_Treetop",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Shining Isle (Faction Provisioner)#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Shining Isle (Faction Provisioner)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Shining_Isle_(Faction_Provisioner)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Old Hutment Site",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Old_Hutment_Site",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Shining Isle (Faction Provisioner)#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Shining_Isle_(Faction_Provisioner)#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Skritt Trader (Lion's Arch)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Skritt Trader (Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Trader_(Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Commodore's Quarter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Commodore%27s_Quarter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Skritt Trader (Lion's Arch)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Trader_(Lion%27s_Arch)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Supply Assistant#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Supply Assistant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Supply_Assistant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Ogre Camp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ogre_Camp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Supply Assistant#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Supply_Assistant#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Synergetics Intern#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Synergetics Intern",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Synergetics_Intern",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Interdisciplinary Accessium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Interdisciplinary_Accessium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Synergetics Intern#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Synergetics_Intern#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Temple Quartermaster#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Temple Quartermaster",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Temple_Quartermaster",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Dwayna High Road",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dwayna_High_Road",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Temple Quartermaster#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Temple_Quartermaster#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Vignir the Storm (Faction Provisioner)#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Vignir the Storm (Faction Provisioner)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vignir_the_Storm_(Faction_Provisioner)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Autumn's Vale",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Autumn%27s_Vale",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Vignir the Storm (Faction Provisioner)#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Vignir_the_Storm_(Faction_Provisioner)#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ward Member Bones#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ward Member Bones",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ward_Member_Bones",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mantle's Arrival",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mantle%27s_Arrival",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ward Member Bones#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ward_Member_Bones#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ward Member Viszay#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ward Member Viszay",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ward_Member_Viszay",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mantle's Arrival",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mantle%27s_Arrival",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ward Member Viszay#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ward_Member_Viszay#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Warden Eve#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Warden Eve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Warden_Eve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Maker's Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maker%27s_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Warden Eve#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Warden_Eve#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Zaishen Warrior (Faction Provisioner)#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Zaishen Warrior (Faction Provisioner)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Zaishen_Warrior_(Faction_Provisioner)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Skyward Marches",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skyward_Marches",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Zaishen Warrior (Faction Provisioner)#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Zaishen_Warrior_(Faction_Provisioner)#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "ba16c4a157bed66cbb53184b8b24d1a0",
+    "count": 28,
+    "offset": 0,
+    "source": "",
+    "time": "0.353468"
+   }
+  }
+ }
+}

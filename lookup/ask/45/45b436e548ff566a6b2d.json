@@ -1,0 +1,1812 @@
+{
+ "key": "ask:[[Sells item::Provisioner Token]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Provisioner Token]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:49:25Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Ash Legion Provisioner#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ash Legion Provisioner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Obsidian Shard"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Memorial Quadrant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Memorial_Quadrant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ash Legion Provisioner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Large Skull"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Memorial Quadrant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Memorial_Quadrant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ash Legion Provisioner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "12"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Superior Rune of the Citadel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Memorial Quadrant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Memorial_Quadrant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Aym#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Aym",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Aym",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Spool of Thick Elonian Cord"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trade Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trade_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Aym#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Aym#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Aym#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Aym",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Aym",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Superior Sigil of Icebrood Slaying"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trade Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trade_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Aym#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Aym#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Aym#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Aym",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Aym",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "14"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Superior Rune of Hoelbrak"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trade Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trade_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Aym#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Aym#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Dugan#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Dugan",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dugan",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Badge of Honor"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "WvW Skirmish Claim Ticket"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Memory of Battle"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Testimony of Castoran Heroics"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "World vs. World",
+        "fullurl": "https://wiki.guildwars2.com/wiki/World_vs._World",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Dugan#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Dugan#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "League Vendor#vendor54": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "League Vendor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/League_Vendor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "PvP League Ticket"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Shard of Glory"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hall of Memories",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Memories",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "League Vendor#vendor54",
+     "fullurl": "https://wiki.guildwars2.com/wiki/League_Vendor#vendor54",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "League Vendor#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "League Vendor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/League_Vendor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Emblem of Tournament Victory"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hall of Memories",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Memories",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "League Vendor#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/League_Vendor#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Quartermaster Natomi#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Quartermaster Natomi",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Natomi",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Reclaimed Metal Plate"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Maguuma's Breach",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maguuma%27s_Breach",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Quartermaster Natomi#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Natomi#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rend Scorchmaul",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Lump of Mithrillium"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rend Scorchmaul",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Glob of Elder Spirit Residue"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rend Scorchmaul",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Spool of Thick Elonian Cord"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rend Scorchmaul",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Charged Quartz Crystal"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rend Scorchmaul",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Research Note"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Scavenger Rakatin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Auric Ingot"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Tarnished Treetop",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tarnished_Treetop",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Skritt Trader (Lion's Arch)#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Skritt Trader (Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Trader_(Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mystic Forge Stone"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Commodore's Quarter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Commodore%27s_Quarter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Skritt Trader (Lion's Arch)#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Trader_(Lion%27s_Arch)#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Skritt Trader (Lion's Arch)#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Skritt Trader (Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Trader_(Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Glob of Ectoplasm"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Commodore's Quarter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Commodore%27s_Quarter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Skritt Trader (Lion's Arch)#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Trader_(Lion%27s_Arch)#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Skritt Trader (Lion's Arch)#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Skritt Trader (Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Trader_(Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Superior Rune of the Adventurer"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Commodore's Quarter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Commodore%27s_Quarter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Skritt Trader (Lion's Arch)#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Skritt_Trader_(Lion%27s_Arch)#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Supply Assistant#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Supply Assistant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Supply_Assistant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Chak Egg"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Ogre Camp",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ogre_Camp",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Supply Assistant#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Supply_Assistant#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Synergetics Intern#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Synergetics Intern",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Synergetics_Intern",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Charged Quartz Crystal"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Interdisciplinary Accessium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Interdisciplinary_Accessium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Synergetics Intern#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Synergetics_Intern#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Synergetics Intern#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Synergetics Intern",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Synergetics_Intern",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "24"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Crystal Lodestone"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Interdisciplinary Accessium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Interdisciplinary_Accessium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Synergetics Intern#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Synergetics_Intern#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Synergetics Intern#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Synergetics Intern",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Synergetics_Intern",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "14"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Superior Rune of Rata Sum"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Interdisciplinary Accessium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Interdisciplinary_Accessium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Synergetics Intern#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Synergetics_Intern#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Temple Quartermaster#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Temple Quartermaster",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Temple_Quartermaster",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Lump of Mithrillium"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Dwayna High Road",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dwayna_High_Road",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Temple Quartermaster#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Temple_Quartermaster#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Temple Quartermaster#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Temple Quartermaster",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Temple_Quartermaster",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "34"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Superior Sigil of Justice"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Dwayna High Road",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dwayna_High_Road",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Temple Quartermaster#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Temple_Quartermaster#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Temple Quartermaster#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Temple Quartermaster",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Temple_Quartermaster",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Superior Rune of Divinity"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Dwayna High Road",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dwayna_High_Road",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Temple Quartermaster#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Temple_Quartermaster#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Warden Eve#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Warden Eve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Warden_Eve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Glob of Elder Spirit Residue"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Maker's Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maker%27s_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Warden Eve#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Warden_Eve#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Warden Eve#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Warden Eve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Warden_Eve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Sheet of Ambrite"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Maker's Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maker%27s_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Warden Eve#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Warden_Eve#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Warden Eve#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Warden Eve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Warden_Eve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "14"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Superior Rune of the Grove"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Maker's Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maker%27s_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Warden Eve#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Warden_Eve#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "0c56f8e4617ee534d58439d116723f7a",
+    "count": 29,
+    "offset": 0,
+    "source": "",
+    "time": "0.315218"
+   }
+  }
+ }
+}

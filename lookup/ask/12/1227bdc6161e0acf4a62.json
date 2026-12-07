@@ -1,0 +1,1331 @@
+{
+ "key": "ask:[[Sells item::Cloth Shipment]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Cloth Shipment]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:48:01Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Alaleh#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Alaleh",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Alaleh",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Chalon Docks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chalon_Docks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Alaleh#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Alaleh#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ethall#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ethall",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ethall",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Atholma",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Atholma",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ethall#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ethall#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor89": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Weekly, Map Currency & Essence#vendor89",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Weekly,_Map_Currency_%26_Essence#vendor89",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Guest Elder (Research Merchant)#vendor125": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Guest Elder (Research Merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Guest_Elder_(Research_Merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Jade Sliver"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Guest Elder (Research Merchant)#vendor125",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Guest_Elder_(Research_Merchant)#vendor125",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Jade Servitor (merchant)#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Jade Servitor (merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jade_Servitor_(merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Jade Sliver"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Xunlai Jade Junkyard (area)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Xunlai_Jade_Junkyard_(area)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Jade Servitor (merchant)#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Jade_Servitor_(merchant)#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karnn Fallenskull#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Karnn Fallenskull",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Karnn_Fallenskull",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Karnn Fallenskull#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karnn_Fallenskull#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kynon#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kynon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kynon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Kynon#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kynon#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mist Warden Quartermaster#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mist Warden Quartermaster",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Warden_Quartermaster",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Pact Command",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pact_Command",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Cutting Weeds"
+      ]
+     },
+     "fulltext": "Mist Warden Quartermaster#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Warden_Quartermaster#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Nalar#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Nalar",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Nalar",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Allied Encampment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Allied_Encampment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Nalar#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Nalar#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor89": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Weekly, Map Currency & Essence#vendor89",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Weekly,_Map_Currency_%26_Essence#vendor89",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Quartermaster Zineb#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Quartermaster Zineb",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Zineb",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "60"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Astralarium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Astralarium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Quartermaster Zineb#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Zineb#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Quartermaster Zineb#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Quartermaster Zineb",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Zineb",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Powdered Rose Quartz"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Astralarium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Astralarium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Quartermaster Zineb#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Quartermaster_Zineb#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rally Provisioner#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rally Provisioner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rally_Provisioner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lower Blood Keep",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lower_Blood_Keep",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "The Ooze Pit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Ooze_Pit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Rally Provisioner#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rally_Provisioner#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Repurposed Jade Servitor (Research Merchant)#vendor117": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Repurposed Jade Servitor (Research Merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Repurposed_Jade_Servitor_(Research_Merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Jade Sliver"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Echovald Fringe",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Echovald_Fringe",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Repurposed Jade Servitor (Research Merchant)#vendor117",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Repurposed_Jade_Servitor_(Research_Merchant)#vendor117",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Trader Hyacinth#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Trader Hyacinth",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader_Hyacinth",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Volatile Magic"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Yatendi Village",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Yatendi_Village",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Trader Hyacinth#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Trader_Hyacinth#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor89": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rare Rift Essence"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Weekly, Map Currency & Essence#vendor89",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Weekly,_Map_Currency_%26_Essence#vendor89",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Xunlai Jade Sales Associate#vendor134": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloth Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloth_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Xunlai Jade Sales Associate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Xunlai_Jade_Sales_Associate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Jade Sliver"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Shing Jea Monastery",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Shing_Jea_Monastery",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mori Village",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mori_Village",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Cobble Ward",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cobble_Ward",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Garden Heights",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Garden_Heights",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Daigo Ward",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Daigo_Ward",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Lutgardis Plaza",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lutgardis_Plaza",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Harbor Market",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Harbor_Market",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Xunlai Jade Quarry",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Xunlai_Jade_Quarry",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Southern Bluff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Southern_Bluff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Xunlai Jade Sales Associate#vendor134",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Xunlai_Jade_Sales_Associate#vendor134",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "abd384fdd8a4c435a6605b42bee2bd67",
+    "count": 17,
+    "offset": 0,
+    "source": "",
+    "time": "0.429252"
+   }
+  }
+ }
+}

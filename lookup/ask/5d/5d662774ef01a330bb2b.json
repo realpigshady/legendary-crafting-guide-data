@@ -1,0 +1,1055 @@
+{
+ "key": "ask:[[Sells item::Chest of Legendary Shards]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Chest of Legendary Shards]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:47:59Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Brass Nettlemoor#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Brass Nettlemoor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": [
+       "Revered Antiquarian"
+      ]
+     },
+     "fulltext": "Brass Nettlemoor#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Candy Corn Vendor (Weekly)#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Candy Corn Vendor (Weekly)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Candy_Corn_Vendor_(Weekly)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Candy Corn Cob"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Grand Piazza",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grand_Piazza",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Fort Marriner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fort_Marriner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Inner Harbor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Inner_Harbor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Halloween]]"
+      ]
+     },
+     "fulltext": "Candy Corn Vendor (Weekly)#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Candy_Corn_Vendor_(Weekly)#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Dragon Bash Merchant (Weekly)#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Dragon Bash Merchant (Weekly)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dragon_Bash_Merchant_(Weekly)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Jorbreaker"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Might and Main",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Might_and_Main",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Dragon Bash]]"
+      ]
+     },
+     "fulltext": "Dragon Bash Merchant (Weekly)#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Dragon_Bash_Merchant_(Weekly)#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Weekly)#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Festival Rewards Vendor (Weekly)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Weekly)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Crown Pavilion (zone)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Crown_Pavilion_(zone)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Bazaar Docks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bazaar_Docks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Festival of the Four Winds]]"
+      ]
+     },
+     "fulltext": "Festival Rewards Vendor (Weekly)#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Weekly)#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Guest Elder (Laurel Merchant)#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Guest Elder (Laurel Merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Guest_Elder_(Laurel_Merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Revered Antiquarian"
+      ]
+     },
+     "fulltext": "Guest Elder (Laurel Merchant)#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Guest_Elder_(Laurel_Merchant)#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Jale#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Jale",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jale",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Revered Antiquarian"
+      ]
+     },
+     "fulltext": "Jale#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Jale#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Jocasta#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Jocasta",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hall of Memories",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Memories",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Revered Antiquarian"
+      ]
+     },
+     "fulltext": "Jocasta#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kriss#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kriss",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kriss",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Revered Antiquarian"
+      ]
+     },
+     "fulltext": "Kriss#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kriss#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Laurel Merchant#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Laurel Merchant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Great Lodge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Great_Lodge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "The Upper City",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Upper_City",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Hall of Memories",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Memories",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Fort Marriner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fort_Marriner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Memorial Quadrant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Memorial_Quadrant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Creator's Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Creator%27s_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Garden of Dusk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Garden_of_Dusk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Havoc's Heir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Havoc%27s_Heir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Observatory",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Observatory",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Commodore's Quarter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Commodore%27s_Quarter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Fort Marriner (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fort_Marriner_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Revered Antiquarian"
+      ]
+     },
+     "fulltext": "Laurel Merchant#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Merit Professor Rizzak#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Merit Professor Rizzak",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Merit_Professor_Rizzak",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Revered Antiquarian"
+      ]
+     },
+     "fulltext": "Merit Professor Rizzak#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Merit_Professor_Rizzak#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "New Year Rewards#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "New Year Rewards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/New_Year_Rewards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Exotic Essence of Luck"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Crown Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Crown_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Lunar New Year]]"
+      ]
+     },
+     "fulltext": "New Year Rewards#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/New_Year_Rewards#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Nicola (laurel merchant)#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Nicola (laurel merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Revered Antiquarian"
+      ]
+     },
+     "fulltext": "Nicola (laurel merchant)#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Super Adventure Box Weekly Trader#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Super Adventure Box Weekly Trader",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Super_Adventure_Box_Weekly_Trader",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "6"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Bauble Bubble"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Creator's Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Creator%27s_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Hub",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hub",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Super Adventure Festival]]"
+      ]
+     },
+     "fulltext": "Super Adventure Box Weekly Trader#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Super_Adventure_Box_Weekly_Trader#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Varka#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Varka",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Varka",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lava Lounge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lava_Lounge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Revered Antiquarian"
+      ]
+     },
+     "fulltext": "Varka#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Varka#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wintersday Trader (Weekly)#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Legendary Shards",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Legendary_Shards",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wintersday Trader (Weekly)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wintersday_Trader_(Weekly)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Snow Diamond"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Crown Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Crown_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "the festival [[Wintersday]]"
+      ]
+     },
+     "fulltext": "Wintersday Trader (Weekly)#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wintersday_Trader_(Weekly)#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "e4b9adda6a411c74a54c13a1482ed12e",
+    "count": 15,
+    "offset": 0,
+    "source": "",
+    "time": "0.178522"
+   }
+  }
+ }
+}

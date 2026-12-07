@@ -1,0 +1,171 @@
+{
+ "key": "ask:[[Sells item::Precious Lowland Shore Gear Box]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Precious Lowland Shore Gear Box]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:49:23Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Portable Wizard's Tower Exchange/Janthir Exchanges#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Precious Lowland Shore Gear Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Precious_Lowland_Shore_Gear_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Janthir Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Janthir_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ursus Oblige"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Janthir Exchanges#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Janthir_Exchanges#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Janthir#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Precious Lowland Shore Gear Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Precious_Lowland_Shore_Gear_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Janthir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Janthir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ursus Oblige"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Janthir#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Janthir#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "3f5252533a3f23db9d1b3153d5460e25",
+    "count": 2,
+    "offset": 0,
+    "source": "",
+    "time": "0.052993"
+   }
+  }
+ }
+}

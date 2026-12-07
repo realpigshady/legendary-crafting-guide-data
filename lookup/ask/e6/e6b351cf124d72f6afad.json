@@ -1,0 +1,1910 @@
+{
+ "key": "ask:[[Sells item::Heavy Crafting Bag]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Heavy Crafting Bag]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:48:39Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Arid Esker#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Arid Esker",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arid_Esker",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rotted Titan Amber"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Charged Titan Ore"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Echoing Hills",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Echoing_Hills",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Arid Esker#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Arid_Esker#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Black Lion Chest Merchant#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Black Lion Chest Merchant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Black_Lion_Chest_Merchant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Black Lion Statuette"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Dwayna High Road",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dwayna_High_Road",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trade Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trade_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Memorial Quadrant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Memorial_Quadrant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Interdisciplinary Accessium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Interdisciplinary_Accessium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Reckoner's Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Reckoner%27s_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Black Lion Chest Merchant#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Black_Lion_Chest_Merchant#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Black Lion Representative (Black Lion Chest Merchant)#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Black Lion Representative (Black Lion Chest Merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Black_Lion_Representative_(Black_Lion_Chest_Merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Black Lion Statuette"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Black Lion Representative (Black Lion Chest Merchant)#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Black_Lion_Representative_(Black_Lion_Chest_Merchant)#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Black Lion Statuette#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Black Lion Statuette",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Black_Lion_Statuette",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Black Lion Statuette"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Black Lion Statuette#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Black_Lion_Statuette#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Brass Nettlemoor#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Brass Nettlemoor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Brass Nettlemoor#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Dugan#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Dugan",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dugan",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Badge of Honor"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "WvW Skirmish Claim Ticket"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Testimony of Castoran Heroics"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "World vs. World",
+        "fullurl": "https://wiki.guildwars2.com/wiki/World_vs._World",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Dugan#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Dugan#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor51": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Festival Rewards Vendor (Festival Rewards)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Crown Pavilion (zone)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Crown_Pavilion_(zone)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Bazaar Docks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bazaar_Docks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor51",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor51",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Four Winds Vendor#vendor51": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Four Winds Vendor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Four_Winds_Vendor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hooligan's Route",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hooligan%27s_Route",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Four Winds Vendor#vendor51",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Four_Winds_Vendor#vendor51",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Fractal Reliquary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Fractal Reliquary#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Guest Elder (Laurel Merchant)#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Guest Elder (Laurel Merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Guest_Elder_(Laurel_Merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Guest Elder (Laurel Merchant)#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Guest_Elder_(Laurel_Merchant)#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Guiding Breath#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Guiding Breath",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Guiding_Breath",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Honey Flower"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Harvest Den",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Harvest_Den",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Guiding Breath#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Guiding_Breath#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Jale#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Jale",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jale",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Jale#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Jale#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Jocasta#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Jocasta",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hall of Memories",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Memories",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Jocasta#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kodan Landspeaker (Renown Heart NPC)#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kodan Landspeaker (Renown Heart NPC)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kodan_Landspeaker_(Renown_Heart_NPC)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Titan Heatstone"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Alliance Staging Ground",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Alliance_Staging_Ground",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Kodan Landspeaker (Renown Heart NPC)#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kodan_Landspeaker_(Renown_Heart_NPC)#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kodan Landspeaker (Renown Heart NPC)#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kodan Landspeaker (Renown Heart NPC)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kodan_Landspeaker_(Renown_Heart_NPC)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mursaat Obsidian Chunk"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Alliance Staging Ground",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Alliance_Staging_Ground",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Kodan Landspeaker (Renown Heart NPC)#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kodan_Landspeaker_(Renown_Heart_NPC)#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kodan Landspeaker (Renown Heart NPC)#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kodan Landspeaker (Renown Heart NPC)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kodan_Landspeaker_(Renown_Heart_NPC)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Curious Mursaat Ruin Shard"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Alliance Staging Ground",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Alliance_Staging_Ground",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Kodan Landspeaker (Renown Heart NPC)#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kodan_Landspeaker_(Renown_Heart_NPC)#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kriss#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kriss",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kriss",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Kriss#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kriss#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Laurel Merchant#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Laurel Merchant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Great Lodge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Great_Lodge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "The Upper City",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Upper_City",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Hall of Memories",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Memories",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Fort Marriner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fort_Marriner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Memorial Quadrant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Memorial_Quadrant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Creator's Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Creator%27s_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Garden of Dusk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Garden_of_Dusk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Havoc's Heir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Havoc%27s_Heir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Observatory",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Observatory",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Commodore's Quarter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Commodore%27s_Quarter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Fort Marriner (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fort_Marriner_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Laurel Merchant#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Manfred Njallson",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lion's Arch Aerodrome",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lion%27s_Arch_Aerodrome",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Manfred Njallson#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Merit Professor Rizzak#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Merit Professor Rizzak",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Merit_Professor_Rizzak",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Merit Professor Rizzak#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Merit_Professor_Rizzak#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mezzar Richmire#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mezzar Richmire",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mezzar_Richmire",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Black Lion Statuette"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Mezzar Richmire#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mezzar_Richmire#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Nicola (laurel merchant)#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Nicola (laurel merchant)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Nicola (laurel merchant)#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Shading Willow#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Shading Willow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Shading_Willow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Honey Flower"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Lowland Pine Log"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Autumn's Vale",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Autumn%27s_Vale",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Shading Willow#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Shading_Willow#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Varka#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Varka",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Varka",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Laurel"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lava Lounge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lava_Lounge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Varka#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Varka#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Vast Caldera#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Vast Caldera",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vast_Caldera",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Lowland Pine Log"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Coursing Upland",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Coursing_Upland",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Vast Caldera#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Vast_Caldera#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Vigilant Dawn#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Vigilant Dawn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vigilant_Dawn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Charged Titan Ore"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Old Hutment Site",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Old_Hutment_Site",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Vigilant Dawn#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Vigilant_Dawn#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ward Trader Sampaguita#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ward Trader Sampaguita",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ward_Trader_Sampaguita",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "8"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Curious Mursaat Remnants"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mantle's Arrival",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mantle%27s_Arrival",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Ward Trader Sampaguita#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ward_Trader_Sampaguita#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Whispers of Wind#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Whispers of Wind",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Whispers_of_Wind",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Rotted Titan Amber"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Festering Basin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Festering_Basin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Whispers of Wind#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Whispers_of_Wind#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Fractal Reliquary#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Fractal Reliquary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Fractal_Reliquary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Fractal Reliquary#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Fractal_Reliquary#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "bbbe7ea678cb8fe941f235b8ccbc7da7",
+    "count": 29,
+    "offset": 0,
+    "source": "",
+    "time": "0.349196"
+   }
+  }
+ }
+}

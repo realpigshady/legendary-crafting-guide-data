@@ -1,0 +1,607 @@
+{
+ "key": "ask:[[Sells item::Fine Rift Essence]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60",
+ "request": {
+  "ask": "[[Sells item::Fine Rift Essence]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60"
+ },
+ "fetched": "2026-12-07T10:48:25Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Convergence: Mount Balrior Commander's Choice Chest#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Convergence: Mount Balrior Commander's Choice Chest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Convergence:_Mount_Balrior_Commander%27s_Choice_Chest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Convergences: Mount Balrior Wayfinder's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Convergence: Mount Balrior Commander's Choice Chest#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Convergence:_Mount_Balrior_Commander%27s_Choice_Chest#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Convergence: Nexus of Eternity Commander's Choice Chest#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Convergence: Nexus of Eternity Commander's Choice Chest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Convergence:_Nexus_of_Eternity_Commander%27s_Choice_Chest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Convergence: Nexus of Eternity Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Convergence: Nexus of Eternity Commander's Choice Chest#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Convergence:_Nexus_of_Eternity_Commander%27s_Choice_Chest#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Convergence: Outer Nayos: Commander's Choice Chest#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Convergence: Outer Nayos: Commander's Choice Chest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Convergence:_Outer_Nayos:_Commander%27s_Choice_Chest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Convergence: Outer Nayos: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Convergence: Outer Nayos: Commander's Choice Chest#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Convergence:_Outer_Nayos:_Commander%27s_Choice_Chest#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gharr Leadclaw/Bulk Exchanges#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gharr Leadclaw/Bulk Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Bulk_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Convergence: Outer Nayos: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Gharr Leadclaw/Bulk Exchanges#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gharr_Leadclaw/Bulk_Exchanges#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Manfred Njallson",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lion's Arch Aerodrome",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lion%27s_Arch_Aerodrome",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Manfred Njallson#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Bulk Exchanges#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Bulk Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Bulk_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Convergence: Outer Nayos: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Bulk Exchanges#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Bulk_Exchanges#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Portable Wizard's Tower Exchange/Janthir Exchanges#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Portable Wizard's Tower Exchange/Janthir Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Janthir_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Convergence: Mount Balrior Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Portable Wizard's Tower Exchange/Janthir Exchanges#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Portable_Wizard%27s_Tower_Exchange/Janthir_Exchanges#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rift Researcher Adam#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rift Researcher Adam",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rift_Researcher_Adam",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Moon Camp Covert",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Moon_Camp_Covert",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "consumable to convert it into wallet currency"
+      ]
+     },
+     "fulltext": "Rift Researcher Adam#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rift_Researcher_Adam#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Horn of Maguuma/Bulk Exchanges#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Horn of Maguuma/Bulk Exchanges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Bulk_Exchanges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Convergence: Outer Nayos: Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Horn of Maguuma/Bulk Exchanges#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Horn_of_Maguuma/Bulk_Exchanges#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Janthir#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Janthir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Janthir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Convergence: Mount Balrior Commander's Choice Chest"
+         ]
+        }
+       }
+      ],
+      "Located in": [],
+      "Has requirement": []
+     },
+     "fulltext": "Wizard's Gobbler/Janthir#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Janthir#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "433e12073b98cacb933f2c5f2b749476",
+    "count": 10,
+    "offset": 0,
+    "source": "",
+    "time": "0.175983"
+   }
+  }
+ }
+}
