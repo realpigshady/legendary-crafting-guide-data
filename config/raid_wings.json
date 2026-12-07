@@ -1,0 +1,192 @@
+{
+  "_comment": "Raid wings as whole activities and the daily raid bounties (owner 2026-12-04 11:06 and 2026-12-05 09:30; addon SPEC §6.7 \"Activity categories and raid wings\"): players group for a whole wing or for the daily bounties, never for one random boss. tools/raid_wings.py writes onto each wing's catalog place (`activity`): `encounters` (in order: name, the project dataset's per-boss record as `same_as`, its boss-fight minutes where known, weekly Magnetite Shards and Legendary Insight), the full-clear Magnetite as a yield, and `est_minutes` = `wing_minutes` for every wing (owner 2026-12-05: an average of 45 min a wing, with the boss fights, the separate events and organising; DRF adjusts it as play is recorded). Encounters and shards: wiki 'Magnetite Shard' (revid 3175208), section 'Rewarded by' (its 'Totals per raid' add the 10 shards of the wing's Weekly Raids achievement). Insight: wiki 'Legendary Insight' (revid 3217600): 1 from each encounter's weekly completion (Wings 1-4 15, Wings 5-7 10, Wing 8 3), so Gates of Ahdashim gives none. Boss minutes: the per-boss raid records ([fast] raids), as the owner's raid sheet (2026-11-10) keeps them. `step: true` = not an encounter (wiki note). Daily raid bounties: `bounties` (wiki 'Raid', revid 3221368: four achievements a day, one extra coffer each; rotation from wiki Template:Raid Bounty week overview/data, fetched 2026-12-05, four sets, each day's bounty of a set = set[day index mod set length], day index = day of the year from 0 with every date from 1 March one higher in a non-leap year (Template:Day of year index), days from 00:00 UTC). A bounty coffer is extra to the encounter's weekly loot; whichever activity kills a boss first in the week takes its weekly loot (owner 2026-12-05 09:30, Planner rule).",
+  "sources": {
+    "encounters_and_shards": "wiki Magnetite Shard, revid 3175208 (lookup cache 2026-12-04)",
+    "wing_list": "wiki Raid, revid 3221368, 'List of raid encounters' (filter wing)",
+    "times": "owner 2026-12-05 09:30: 45 min a wing on average (boss fights, events, organising), then DRF; boss minutes: project dataset [fast] raid records, owner raid sheet 2026-11-10",
+    "bounties": "wiki Raid, revid 3221368, 'Daily Raid Bounties' (four achievements a day, one extra coffer each); owner raid sheet 2026-11-10 (4 encounters, 45 min for all four with group finding)",
+    "insight": "wiki Legendary Insight, revid 3217600 (lookup cache 2026-12-04)",
+    "bounty_rotation": "wiki Template:Raid Bounty week overview/data and Template:Day of year index (lookup cache 2026-12-05, probe run 47504738854 and the next)"
+  },
+  "wings": [
+    {
+      "wing": 1,
+      "activity": "loc:spirit_vale",
+      "name": "Spirit Vale",
+      "magnetite": 38,
+      "encounters": [
+        {"name": "Vale Guardian", "fast": "fast:instances.raids:vale-guardian", "minutes": 5.0, "magnetite": 10, "insight": 1},
+        {"name": "Spirit Woods", "minutes": null, "magnetite": 0, "insight": 1},
+        {"name": "Gorseval the Multifarious", "fast": "fast:instances.raids:gorseval", "minutes": 4.5, "magnetite": 8, "insight": 1},
+        {"name": "Sabetha the Saboteur", "fast": "fast:instances.raids:sabetha", "minutes": 5.5, "magnetite": 10, "insight": 1}
+      ]
+    },
+    {
+      "wing": 2,
+      "activity": "loc:salvation_pass",
+      "name": "Salvation Pass",
+      "magnetite": 42,
+      "encounters": [
+        {"name": "Slothasor", "fast": "fast:instances.raids:slothasor", "minutes": 6.5, "magnetite": 12, "insight": 1},
+        {"name": "Prison Camp (Bandit Trio)", "minutes": null, "magnetite": 8, "insight": 1},
+        {"name": "Matthias Gabrel", "fast": "fast:instances.raids:matthias", "minutes": 6.0, "magnetite": 12, "insight": 1}
+      ]
+    },
+    {
+      "wing": 3,
+      "activity": "loc:stronghold_of_the_faithful",
+      "name": "Stronghold of the Faithful",
+      "magnetite": 34,
+      "encounters": [
+        {"name": "Siege the Stronghold (escort)", "minutes": null, "magnetite": 0, "insight": 1},
+        {"name": "Keep Construct", "fast": "fast:instances.raids:keep-construct", "minutes": 5.0, "magnetite": 12, "insight": 1, "cm": true},
+        {"name": "Twisted Castle", "minutes": null, "magnetite": 0, "insight": 1},
+        {"name": "Xera", "fast": "fast:instances.raids:xera", "minutes": 6.5, "magnetite": 12, "insight": 1}
+      ]
+    },
+    {
+      "wing": 4,
+      "activity": "loc:bastion_of_the_penitent",
+      "name": "Bastion of the Penitent",
+      "magnetite": 52,
+      "encounters": [
+        {"name": "Cairn the Indomitable", "fast": "fast:instances.raids:cairn", "minutes": 4.0, "magnetite": 8, "insight": 1, "cm": true},
+        {"name": "Mursaat Overseer", "fast": "fast:instances.raids:mursaat-overseer", "minutes": 4.5, "magnetite": 8, "insight": 1, "cm": true},
+        {"name": "Samarog", "fast": "fast:instances.raids:samarog", "minutes": 6.5, "magnetite": 12, "insight": 1, "cm": true},
+        {"name": "Deimos", "fast": "fast:instances.raids:deimos", "minutes": 7.5, "magnetite": 14, "insight": 1, "cm": true}
+      ]
+    },
+    {
+      "wing": 5,
+      "activity": "loc:hall_of_chains",
+      "name": "Hall of Chains",
+      "magnetite": 58,
+      "encounters": [
+        {"name": "Soulless Horror", "fast": "fast:instances.raids:soulless-horror", "minutes": 6.0, "magnetite": 14, "insight": 1, "cm": true},
+        {"name": "River of Souls", "minutes": null, "magnetite": 8, "insight": 1},
+        {"name": "Statues of Grenth", "minutes": null, "magnetite": 10, "insight": 1},
+        {"name": "Dhuum (Voice in the Void)", "fast": "fast:instances.raids:dhuum", "minutes": 9.0, "magnetite": 16, "insight": 1, "cm": true}
+      ]
+    },
+    {
+      "wing": 6,
+      "activity": "loc:mythwright_gambit",
+      "name": "Mythwright Gambit",
+      "magnetite": 50,
+      "encounters": [
+        {"name": "Conjured Amalgamate", "fast": "fast:instances.raids:conjured-amalgamate", "minutes": 5.5, "magnetite": 12, "insight": 1, "cm": true},
+        {"name": "Twin Largos (Nikare and Kenut)", "fast": "fast:instances.raids:twin-largos", "minutes": 6.5, "magnetite": 12, "insight": 1, "cm": true},
+        {"name": "Qadim", "fast": "fast:instances.raids:qadim", "minutes": 8.5, "magnetite": 16, "insight": 1, "cm": true}
+      ]
+    },
+    {
+      "wing": 7,
+      "activity": "loc:the_key_of_ahdashim",
+      "name": "The Key of Ahdashim",
+      "magnetite": 46,
+      "encounters": [
+        {"name": "Gates of Ahdashim", "minutes": null, "magnetite": 0, "insight": 0},
+        {"name": "Cardinal Sabir", "fast": "fast:instances.raids:cardinal-sabir", "minutes": 5.5, "magnetite": 8, "insight": 1, "cm": true},
+        {"name": "Cardinal Adina", "fast": "fast:instances.raids:cardinal-adina", "minutes": 6.5, "magnetite": 14, "insight": 1, "cm": true},
+        {"name": "Qadim the Peerless", "fast": "fast:instances.raids:qadim-the-peerless", "minutes": 9.5, "magnetite": 14, "insight": 1, "cm": true}
+      ]
+    },
+    {
+      "wing": 8,
+      "activity": "loc:mount_balrior",
+      "name": "Mount Balrior",
+      "magnetite": 55,
+      "encounters": [
+        {"name": "Cleanse the camp", "step": true, "minutes": null, "magnetite": 1, "insight": 0},
+        {"name": "Greer, the Blightbringer", "fast": "fast:instances.raids:greer-the-blightbringer", "minutes": 6.5, "magnetite": 16, "insight": 1, "cm": true},
+        {"name": "Decima, the Stormsinger", "fast": "fast:instances.raids:decima-the-stormsinger", "minutes": 6.0, "magnetite": 14, "insight": 1, "cm": true},
+        {"name": "Ura, the Steamshrieker", "fast": "fast:instances.raids:ura", "minutes": 7.0, "magnetite": 14, "insight": 1, "cm": true}
+      ]
+    }
+  ],
+  "weekly_achievement_magnetite": 10,
+  "bounties": {
+    "activity": "li:daily_raid_bounties",
+    "name": "Daily raid bounties (4 encounters)",
+    "encounters_per_day": 4,
+    "insight_per_encounter": 1,
+    "minutes": 45.0,
+    "fast": "owner:daily-raid-bounties",
+    "sets": [
+      [
+        ["Shiverpeaks Pass"],
+        ["Voice of the Fallen and Claw of the Fallen"],
+        ["Fraenir of Jormag"],
+        ["loc:spirit_vale", "Gorseval the Multifarious"],
+        ["loc:bastion_of_the_penitent", "Cairn the Indomitable"],
+        ["loc:bastion_of_the_penitent", "Mursaat Overseer"]
+      ],
+      [
+        ["Aetherblade Hideout"],
+        ["loc:the_key_of_ahdashim", "Cardinal Sabir"],
+        ["Whisper of Jormag"],
+        ["loc:spirit_vale", "Vale Guardian"],
+        ["Cosmic Observatory"],
+        ["Cold War"],
+        ["Boneskinner"],
+        ["loc:spirit_vale", "Sabetha the Saboteur"],
+        ["Xunlai Jade Junkyard"],
+        ["Temple of Febe"],
+        ["loc:stronghold_of_the_faithful", "Keep Construct"],
+        ["Guardian's Glade (Kela)"]
+      ],
+      [
+        ["loc:salvation_pass", "Slothasor"],
+        ["loc:salvation_pass", "Matthias Gabrel"],
+        ["loc:stronghold_of_the_faithful", "Xera"],
+        ["loc:bastion_of_the_penitent", "Samarog"],
+        ["loc:mythwright_gambit", "Conjured Amalgamate"],
+        ["loc:mythwright_gambit", "Twin Largos (Nikare and Kenut)"],
+        ["loc:mount_balrior", "Decima, the Stormsinger"],
+        ["loc:the_key_of_ahdashim", "Cardinal Adina"],
+        ["Old Lion's Court"],
+        ["loc:mount_balrior", "Ura, the Steamshrieker"],
+        ["Kaineng Overlook"],
+        ["loc:bastion_of_the_penitent", "Deimos"]
+      ],
+      [
+        ["loc:mythwright_gambit", "Qadim"],
+        ["loc:the_key_of_ahdashim", "Qadim the Peerless"],
+        ["loc:hall_of_chains", "Soulless Horror"],
+        ["Harvest Temple"],
+        ["loc:hall_of_chains", "Dhuum (Voice in the Void)"],
+        ["loc:mount_balrior", "Greer, the Blightbringer"]
+      ]
+    ],
+    "strikes": {
+      "Shiverpeaks Pass": ["loc:shiverpeaks_pass", "fast:instances.raids:shiverpeaks-pass"],
+      "Voice of the Fallen and Claw of the Fallen": ["loc:voice_of_the_fallen_and_claw_of_the_fallen", "fast:instances.raids:voice-and-claw-of-the-fallen"],
+      "Fraenir of Jormag": ["loc:fraenir_of_jormag", "fast:instances.raids:fraenir-of-jormag"],
+      "Aetherblade Hideout": ["loc:aetherblade_hideout", "fast:instances.raids:aetherblade-hideout-weekly"],
+      "Whisper of Jormag": ["loc:whisper_of_jormag", "fast:instances.raids:whisper-of-jormag"],
+      "Cosmic Observatory": ["loc:cosmic_observatory", "fast:instances.raids:cosmic-observatory-weekly"],
+      "Cold War": ["loc:cold_war", "fast:instances.raids:cold-war"],
+      "Boneskinner": ["loc:boneskinner", "fast:instances.raids:boneskinner"],
+      "Xunlai Jade Junkyard": ["loc:xunlai_jade_junkyard", "fast:instances.raids:xunlai-jade-junkyard-weekly"],
+      "Temple of Febe": ["loc:temple_of_febe", "fast:instances.raids:temple-of-febe-weekly"],
+      "Guardian's Glade (Kela)": ["loc:guardian_s_glade", null],
+      "Old Lion's Court": ["loc:old_lion_s_court", "fast:instances.raids:old-lions-court-weekly"],
+      "Kaineng Overlook": ["loc:kaineng_overlook", "fast:instances.raids:kaineng-overlook-weekly"],
+      "Harvest Temple": ["loc:harvest_temple", "fast:instances.raids:harvest-temple-weekly"]
+    }
+  },
+  "wing_minutes": 45.0,
+  "cm": {
+    "_comment": "Raid challenge modes (owner 2026-12-06 20:46, decision 16 (c); addon SPEC §6.7 \"Raid challenge modes\"; night 2026-12-07 item D1). A wing with at least one challenge-mode boss (encounters with \"cm\": true) gets a second row `<wing id>:cm`: the same wing run with every challenge mote it has switched on. Time: the wing's 45 min plus 50% (67.5 min; the extra stands for failed attempts and longer grouping, owner). Rewards: the normal wing's weekly loot plus, once per boss per week, what the wiki lists for challenge mode. Only Magnetite Shards are pack yields; gold, experience and the exotic are listed for the description, as the normal wing row carries none of its own gold either. Legendary Insight: none extra. Same `group` as the normal wing, so a week has one or the other. Category CM Raids (the `cm` id segment, tools/activity_categories.py).",
+    "minutes_factor": 1.5,
+    "per_boss": {"magnetite": 10, "gold": 2, "experience": 133350, "exotic": 1, "insight": 0},
+    "magnetite_totals": {"3": 10, "4": 40, "5": 20, "6": 30, "7": 30, "8": 30},
+    "sources": {
+      "bosses": "wiki Challenge Mote (redirect from Challenge Mode), revid 3170385, 'List of challenges' / Raids (lookup cache 2026-12-04); agrees with the CM markers of wiki Magnetite Shard, revid 3175208",
+      "per_boss": "wiki Raid, revid 3221368, 'Rewards' / 'Challenge mode': in addition to normal mode rewards, once per boss per week 2 gold, 10 Magnetite Shards, 133,350 experience, one random exotic weapon or armor piece (Antique Summoning Stone and Magnificent Coffer only for End of Dragons and later encounters, none of them in a wing)",
+      "magnetite_totals": "wiki Magnetite Shard, revid 3175208, 'Totals per raid', column '+ All CMs' (challenge-mode shards do not count toward the 800 weekly cap)",
+      "insight": "wiki Legendary Insight, revid 3217600: challenge modes no longer award additional Legendary Insight (February 3, 2026 raid changes)",
+      "wing_pages": "wiki Stronghold of the Faithful revid 3222487, Bastion of the Penitent 3222488, Hall of Chains 3222489, Mythwright Gambit 3222490, The Key of Ahdashim 3222491 (lookup cache 2026-12-07, probe run 47736108606) and Mount Balrior 3222492 (lookup cache 2026-12-04): challenge-mode mechanics only, no further challenge-mode rewards"
+    }
+  }
+}
