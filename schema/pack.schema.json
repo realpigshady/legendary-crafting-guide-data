@@ -682,6 +682,21 @@
                   }
                 }
               },
+              "counts_by_spawns": {
+                "description": "Optional: the other chest mix a run can have, depending on spawns (Leyspring Hollows: 2 medium + 2 large instead of 3 + 1). Same shape as counts.",
+                "type": "object",
+                "properties": {
+                  "mirrors": {
+                    "type": "integer"
+                  },
+                  "medium_chests": {
+                    "type": "integer"
+                  },
+                  "large_chests": {
+                    "type": "integer"
+                  }
+                }
+              },
               "large_rule": {
                 "enum": [
                   "first",

@@ -21,7 +21,7 @@ def _nodes():
 def test_owner_numbers_and_key_budget():
     by = {m["map"]: m["route"] for m in mr.CONFIG["maps"]}
     want = {"Shipwreck Strand": (9, 10, 1, 50, 7), "Starlit Weald": (10, 12, 1, 57, 7),
-            "Eternity's Garden": (9, 12, 0, 51, 12.5), "Leyspring Hollows": (4, 2, 1, 19, 5)}
+            "Eternity's Garden": (9, 12, 0, 51, 12.5), "Leyspring Hollows": (4, 3, 1, 21, 5)}
     for name, (mir, med, lg, total, mins) in want.items():
         r = by[name]
         assert (r["mirrors"], r["medium_chests"], r["large_chests"], r["total"], r["minutes"]) == (mir, med, lg, total, mins), name
@@ -73,3 +73,13 @@ def test_apply_makes_one_route_per_map():
 def test_copy_assets(tmp_path):
     assert mr.copy_assets(tmp_path) == []
     assert sorted(p.name for p in tmp_path.iterdir()) == sorted(mr.asset_names())
+
+
+def test_leyspring_by_spawns_counts():
+    """Owner 2026-12-07: 4 mirrors + 4 chests a run, 1 large + 3 medium or 2 large + 2 medium by spawns."""
+    r = next(m["route"] for m in mr.CONFIG["maps"] if m["map"] == "Leyspring Hollows")
+    alt = r["by_spawns"]
+    assert (alt["mirrors"], alt["medium_chests"], alt["large_chests"]) == (4, 2, 2)
+    assert alt["medium_chests"] + alt["large_chests"] == r["medium_chests"] + r["large_chests"] == 4
+    assert r["keys_in"] >= 4 * alt["medium_chests"] + 10 * alt["large_chests"]
+    assert all("by_spawns" not in m["route"] for m in mr.CONFIG["maps"] if m["map"] != "Leyspring Hollows")

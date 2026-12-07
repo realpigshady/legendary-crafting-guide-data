@@ -63,6 +63,9 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], maps: list[dict]) -> t
             warn.append(f"mirror routes: {m['map']}: total {r['total']} is not mirrors x 3 + medium x 2 + large x 3")
         if r["keys_in"] < r["keys_out"]:
             warn.append(f"mirror routes: {m['map']}: the route spends more key charges than it earns")
+        alt = r.get("by_spawns")   # the other chest mix a run can have, by spawns (Leyspring Hollows, owner 2026-12-07)
+        if alt and r["keys_in"] < 4 * alt["medium_chests"] + 10 * alt["large_chests"]:
+            warn.append(f"mirror routes: {m['map']}: the by-spawns chest mix spends more key charges than the route earns")
         api = next((x for x in maps if x.get("id") == m["map_id"]), None)
         wps = {w[0]: w[3] for w in (api or {}).get("waypoints", [])}
         starts = [{"name": leg["start"], "chat_code": wps.get(leg["start"], leg["chat_code"]), "x": leg["x"], "y": leg["y"]}
@@ -78,6 +81,7 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], maps: list[dict]) -> t
             "stops": geo["stops"],
             "path": [{"start": leg["start"], "points": leg["points"]} for leg in geo["legs"]],
             "counts": {"mirrors": r["mirrors"], "medium_chests": r["medium_chests"], "large_chests": r["large_chests"]},
+            **({"counts_by_spawns": {k: alt[k] for k in ("mirrors", "medium_chests", "large_chests")}} if alt else {}),
             "large_rule": r["large"],
             "credit": CONFIG["credit"],
         }

@@ -1,0 +1,3591 @@
+{
+ "_comment": "Data 2026-12-07: the trader the wiki names for each kept [fast] exchange row in the addon overlay (res/packs/fast_overlay.json, conversions), from SMW [[Sells item::<offer>]] with the same cost currencies (lookup cache, probe run 47803616436). wiki_sellers are NPC pages (merchandise subpages folded into their NPC). The plain / Karmic crafting bag names are swapped in [fast]; wiki_item names the one that matched. No wiki seller = not a vendor offer on the wiki (Vigil Emissary Chest is a chest in the world; BUY-4373 key rows are owner rows). For the overlay fix in the addon repo (HANDOFF Data).",
+ "rows": [
+  {
+   "key": "conv:calcified-gasp:bag-of-jewels",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Bag of Jewels",
+   "wiki_item": "Bag of Jewels",
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:box-of-wvw-supplies",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Box of WvW Supplies",
+   "wiki_item": "Box of WvW Supplies",
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:heavy-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Heavy Crafting Bag",
+   "wiki_item": "Heavy Karmic Crafting Bag",
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:large-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Large Crafting Bag",
+   "wiki_item": "Large Karmic Crafting Bag",
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:light-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Light Crafting Bag",
+   "wiki_item": "Light Karmic Crafting Bag",
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:medium-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Medium Crafting Bag",
+   "wiki_item": "Medium Karmic Crafting Bag",
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:sigil-bag-rare",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Sigil Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:small-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Small Crafting Bag",
+   "wiki_item": "Small Karmic Crafting Bag",
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:tiny-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Tiny Crafting Bag",
+   "wiki_item": "Tiny Karmic Crafting Bag",
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:trophy-bag-fine",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Bag (Fine)",
+   "wiki_item": null,
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:trophy-bag-masterwork",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Bag (Masterwork)",
+   "wiki_item": null,
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:calcified-gasp:trophy-bag-rare",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Calcified Gasp"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:elegy-mosaic:astral-fluctuating-mass",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Astral Fluctuating Mass",
+   "wiki_item": "Astral Fluctuating Mass",
+   "cost": [
+    "Elegy Mosaic"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:elegy-mosaic:pile-of-elonian-trade-contracts",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Pile of Elonian Trade Contracts",
+   "wiki_item": "Pile of Elonian Trade Contracts",
+   "cost": [
+    "Elegy Mosaic",
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:elegy-mosaic:conversions-tyrian-defense-seal",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Tyrian Defense Seal",
+   "wiki_item": "Tyrian Defense Seal",
+   "cost": [
+    "Elegy Mosaic",
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:heavy-karmic-crafting-bag",
+   "fast_vendor": "Vendor",
+   "offer": "Heavy Crafting Bag",
+   "wiki_item": "Heavy Crafting Bag",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Festival Rewards)",
+    "Four Winds Vendor"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Festival Rewards)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:1",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Geode",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:2",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Bandit Crest",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:3",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Airship Part",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:4",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Lump of Aurillium",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:5",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Ley Line Crystal",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:6",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Unbound Magic",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:7",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Trade Contract",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:8",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Elegy Mosaic",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:9",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Volatile Magic",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:tyrian-exchange-voucher:10",
+   "fast_vendor": "Vendor",
+   "offer": "Tyrian Exchange Voucher: Fractal Relic",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:festival-token:chest-of-legendary-shards",
+   "fast_vendor": "Vendor",
+   "offer": "Chest of Legendary Shards",
+   "wiki_item": "Chest of Legendary Shards",
+   "cost": [
+    "Festival Token"
+   ],
+   "wiki_sellers": [
+    "Festival Rewards Vendor (Weekly)"
+   ],
+   "suggested_npc": "Festival Rewards Vendor (Weekly)",
+   "suggested_locations": [
+    "Bazaar Docks",
+    "The Crown Pavilion (zone)"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:astral-fluctuating-mass",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Astral Fluctuating Mass",
+   "wiki_item": "Astral Fluctuating Mass",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:extra-large-static-charge",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Extra-Large Static Charge",
+   "wiki_item": "Extra-Large Static Charge",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:extra-large-pinch-of-stardust",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Extra-Large Pinch of Stardust",
+   "wiki_item": "Extra-Large Pinch of Stardust",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:extra-large-calcified-gasp",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Extra-Large Calcified Gasp",
+   "wiki_item": "Extra-Large Calcified Gasp",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:pile-of-elonian-trade-contracts",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Pile of Elonian Trade Contracts",
+   "wiki_item": "Pile of Elonian Trade Contracts",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:conversions-geode",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "10 Geode",
+   "wiki_item": "Geode",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:conversions-bandit-crest",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "10 Bandit Crest",
+   "wiki_item": "Bandit Crest",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:conversions-tyrian-defense-seal",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "10 Tyrian Defense Seal",
+   "wiki_item": "Tyrian Defense Seal",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:large-bag-of-airship-parts",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Large Bag of Airship Parts",
+   "wiki_item": "Large Bag of Airship Parts",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:bag-of-ley-line-crystals",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Bag of Ley-Line Crystals",
+   "wiki_item": "Bag of Ley-Line Crystals",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fine-rift-essence:bag-of-aurillium",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Bag of Aurillium",
+   "wiki_item": "Bag of Aurillium",
+   "cost": [
+    "Fine Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fractal-relic:heavy-karmic-crafting-bag",
+   "fast_vendor": "Fractal Reliquary",
+   "offer": "Heavy Karmic Crafting Bag",
+   "wiki_item": "Heavy Crafting Bag",
+   "cost": [
+    "Fractal Relic"
+   ],
+   "wiki_sellers": [
+    "Fractal Reliquary",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Fractal Reliquary",
+   "suggested_locations": [],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:fractal-relic:large-karmic-crafting-bag",
+   "fast_vendor": "Fractal Reliquary",
+   "offer": "Large Karmic Crafting Bag",
+   "wiki_item": "Large Crafting Bag",
+   "cost": [
+    "Fractal Relic"
+   ],
+   "wiki_sellers": [
+    "Fractal Reliquary",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Fractal Reliquary",
+   "suggested_locations": [],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:fractal-relic:light-karmic-crafting-bag",
+   "fast_vendor": "Fractal Reliquary",
+   "offer": "Light Karmic Crafting Bag",
+   "wiki_item": "Light Crafting Bag",
+   "cost": [
+    "Fractal Relic"
+   ],
+   "wiki_sellers": [
+    "Fractal Reliquary",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Fractal Reliquary",
+   "suggested_locations": [],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:fractal-relic:medium-karmic-crafting-bag",
+   "fast_vendor": "Fractal Reliquary",
+   "offer": "Medium Karmic Crafting Bag",
+   "wiki_item": "Medium Crafting Bag",
+   "cost": [
+    "Fractal Relic"
+   ],
+   "wiki_sellers": [
+    "Fractal Reliquary",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Fractal Reliquary",
+   "suggested_locations": [],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:fractal-relic:small-karmic-crafting-bag",
+   "fast_vendor": "Fractal Reliquary",
+   "offer": "Small Karmic Crafting Bag",
+   "wiki_item": "Small Crafting Bag",
+   "cost": [
+    "Fractal Relic"
+   ],
+   "wiki_sellers": [
+    "Fractal Reliquary",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Fractal Reliquary",
+   "suggested_locations": [],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:fractal-relic:tiny-karmic-crafting-bag",
+   "fast_vendor": "Fractal Reliquary",
+   "offer": "Tiny Karmic Crafting Bag",
+   "wiki_item": "Tiny Crafting Bag",
+   "cost": [
+    "Fractal Relic"
+   ],
+   "wiki_sellers": [
+    "Fractal Reliquary",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Fractal Reliquary",
+   "suggested_locations": [],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:imperial-favor:bounty-of-seitung-province",
+   "fast_vendor": "Myung-Hee",
+   "offer": "Bounty of Seitung Province",
+   "wiki_item": "Bounty of Seitung Province",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Myung-Hee"
+   ],
+   "suggested_npc": "Myung-Hee",
+   "suggested_locations": [
+    "Shing Jea Monastery"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:imperial-favor:bounty-of-new-kaineng-city",
+   "fast_vendor": "Myung-Hee",
+   "offer": "Bounty of New Kaineng City",
+   "wiki_item": "Bounty of New Kaineng City",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Myung-Hee"
+   ],
+   "suggested_npc": "Myung-Hee",
+   "suggested_locations": [
+    "Shing Jea Monastery"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:imperial-favor:bounty-of-echovald-wilds",
+   "fast_vendor": "Myung-Hee",
+   "offer": "Bounty of Echovald Wilds",
+   "wiki_item": "Bounty of Echovald Wilds",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Myung-Hee"
+   ],
+   "suggested_npc": "Myung-Hee",
+   "suggested_locations": [
+    "Shing Jea Monastery"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:imperial-favor:bounty-of-dragons-end",
+   "fast_vendor": "Myung-Hee",
+   "offer": "Bounty of Dragon's End",
+   "wiki_item": "Bounty of Dragon's End",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Myung-Hee"
+   ],
+   "suggested_npc": "Myung-Hee",
+   "suggested_locations": [
+    "Shing Jea Monastery"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:imperial-favor:bag-of-jewels",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Bag of Jewels",
+   "wiki_item": "Bag of Jewels",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:box-of-wvw-supplies",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Box of WvW Supplies",
+   "wiki_item": "Box of WvW Supplies",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:heavy-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Heavy Crafting Bag",
+   "wiki_item": "Heavy Karmic Crafting Bag",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:large-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Large Crafting Bag",
+   "wiki_item": "Large Karmic Crafting Bag",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:light-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Light Crafting Bag",
+   "wiki_item": "Light Karmic Crafting Bag",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:medium-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Medium Crafting Bag",
+   "wiki_item": "Medium Karmic Crafting Bag",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:sigil-bag-rare",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Sigil Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:small-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Small Crafting Bag",
+   "wiki_item": "Small Karmic Crafting Bag",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:tiny-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Tiny Crafting Bag",
+   "wiki_item": "Tiny Karmic Crafting Bag",
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:trophy-bag-fine",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Trophy Bag (Fine)",
+   "wiki_item": null,
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:trophy-bag-masterwork",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Trophy Bag (Masterwork)",
+   "wiki_item": null,
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:imperial-favor:trophy-bag-rare",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Trophy Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Imperial Favor"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:bag-of-jewels",
+   "fast_vendor": "Vendor",
+   "offer": "Bag of Jewels",
+   "wiki_item": "Bag of Jewels",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Karmic Converter",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Karmic Converter",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:box-of-wvw-supplies",
+   "fast_vendor": "Vendor",
+   "offer": "Box of WvW Supplies",
+   "wiki_item": "Box of WvW Supplies",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Karmic Converter",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Karmic Converter",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:heavy-karmic-crafting-bag",
+   "fast_vendor": "Vendor",
+   "offer": "Heavy Crafting Bag",
+   "wiki_item": "Heavy Karmic Crafting Bag",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Karmic Converter",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Karmic Converter",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:large-karmic-crafting-bag",
+   "fast_vendor": "Vendor",
+   "offer": "Large Crafting Bag",
+   "wiki_item": "Large Karmic Crafting Bag",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Karmic Converter",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Karmic Converter",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:light-karmic-crafting-bag",
+   "fast_vendor": "Vendor",
+   "offer": "Light Crafting Bag",
+   "wiki_item": "Light Karmic Crafting Bag",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Karmic Converter",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Karmic Converter",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:medium-karmic-crafting-bag",
+   "fast_vendor": "Vendor",
+   "offer": "Medium Crafting Bag",
+   "wiki_item": "Medium Karmic Crafting Bag",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Karmic Converter",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Karmic Converter",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:sigil-bag-rare",
+   "fast_vendor": "Vendor",
+   "offer": "Sigil Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:small-karmic-crafting-bag",
+   "fast_vendor": "Vendor",
+   "offer": "Small Crafting Bag",
+   "wiki_item": "Small Karmic Crafting Bag",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Karmic Converter",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Karmic Converter",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:tiny-karmic-crafting-bag",
+   "fast_vendor": "Vendor",
+   "offer": "Tiny Crafting Bag",
+   "wiki_item": "Tiny Karmic Crafting Bag",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Karmic Converter",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Karmic Converter",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:trophy-bag-fine",
+   "fast_vendor": "Vendor",
+   "offer": "Trophy Bag (Fine)",
+   "wiki_item": null,
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:trophy-bag-masterwork",
+   "fast_vendor": "Vendor",
+   "offer": "Trophy Bag (Masterwork)",
+   "wiki_item": null,
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:trophy-bag-rare",
+   "fast_vendor": "Vendor",
+   "offer": "Trophy Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:festive-bag-of-materials",
+   "fast_vendor": "Charity Corps Seraph: Wintersday Crafting",
+   "offer": "Festive Bag of Materials",
+   "wiki_item": "Festive Bag of Materials",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Charity Corps Seraph (Wintersday Crafting)"
+   ],
+   "suggested_npc": "Charity Corps Seraph (Wintersday Crafting)",
+   "suggested_locations": [
+    "The Crown Pavilion"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:karma:lost-orrian-jewelry-box",
+   "fast_vendor": "Fort Trinity Karma Vendor",
+   "offer": "Lost Orrian Jewelry Box",
+   "wiki_item": "Lost Orrian Jewelry Box",
+   "cost": [
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Agent Crandle",
+    "Agent Siobhan",
+    "Arcanist Repth",
+    "Ballistician Heavyhammer",
+    "Crusader Benson",
+    "Crusader Vilborg",
+    "EVAC-U-ATOR 9000",
+    "Explorer Gavbeorn Serpentslayer",
+    "Grretergrret",
+    "Historian Vermoth",
+    "Keeper Jonez Deadrun",
+    "Keeper Lyrda",
+    "Lightbringer Brutefur",
+    "Lightbringer Ives",
+    "Lightbringer Surefoot",
+    "Lightbringer Zykk",
+    "Maakel the Immortal",
+    "Magister Pagga",
+    "Marksman Kamekeck",
+    "Nessa",
+    "Recruit Tochacatl",
+    "Recruit Wongoo",
+    "Scholar Blix",
+    "Scholar Maroola",
+    "Scholar Merla",
+    "Slayer Feldera",
+    "Supply Sergeant Mattimer",
+    "Tactician Almonia",
+    "Tactician Deathstrider",
+    "Warmaster Chan",
+    "Warmaster Jofast"
+   ],
+   "suggested_npc": "Agent Crandle",
+   "suggested_locations": [
+    "Fort Trinity"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:1",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Geode",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:2",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Bandit Crest",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:3",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Airship Part",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:4",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Lump of Aurillium",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:5",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Ley Line Crystal",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:6",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Unbound Magic",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:7",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Trade Contract",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:8",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Elegy Mosaic",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:9",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Volatile Magic",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:tyrian-exchange-voucher:10",
+   "fast_vendor": "Merchant",
+   "offer": "Tyrian Exchange Voucher: Fractal Relic",
+   "wiki_item": "Tyrian Exchange Voucher",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:conversions-fine-rift-essence",
+   "fast_vendor": "Merchant",
+   "offer": "5 Fine Rift Essence",
+   "wiki_item": "Fine Rift Essence",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:conversions-masterwork-rift-essence",
+   "fast_vendor": "Merchant",
+   "offer": "3 Masterwork Rift Essence",
+   "wiki_item": "Masterwork Rift Essence",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:conversions-rare-rift-essence",
+   "fast_vendor": "Merchant",
+   "offer": "2 Rare Rift Essence",
+   "wiki_item": "Rare Rift Essence",
+   "cost": [
+    "Legendary Insight",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Manfred Njallson"
+   ],
+   "suggested_npc": "Manfred Njallson",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:trophy-shipment",
+   "fast_vendor": "Portable Magnetite Shard Exchange / Scholar Glenna",
+   "offer": "Trophy Shipment",
+   "wiki_item": "Trophy Shipment",
+   "cost": [
+    "Coin",
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [
+    "Basic Magnetite Exchange Operative",
+    "Scholar Glenna (Bastion of the Penitent)",
+    "Scholar Glenna (Hall of Chains)",
+    "Scholar Glenna (Mount Balrior)",
+    "Scholar Glenna (Mythwright Gambit)",
+    "Scholar Glenna (Salvation Pass)",
+    "Scholar Glenna (Spirit Vale)",
+    "Scholar Glenna (Stronghold of the Faithful)",
+    "Scholar Glenna (The Key of Ahdashim)",
+    "Titan Specialist Tante"
+   ],
+   "suggested_npc": "Basic Magnetite Exchange Operative",
+   "suggested_locations": [
+    "Lion's Arch Aerodrome"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:vigil-emissary-chest-lit-echoes-raven-shiverpeaks-whisper-cold-war-steel-3-prophet-crystal",
+   "fast_vendor": "Raven, Shiverpeaks, Whisper",
+   "offer": "Vigil Emissary Chest (Lit Echoes: Raven, Shiverpeaks, Whisper, Cold War, Steel) - 3 Prophet Crystal",
+   "wiki_item": null,
+   "cost": [
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:vigil-emissary-chest-lit-echoes-raven-shiverpeaks-whisper-cold-war-3-prophet-crystal",
+   "fast_vendor": "Raven, Shiverpeaks, Whisper",
+   "offer": "Vigil Emissary Chest (Lit Echoes: Raven, Shiverpeaks, Whisper, Cold War) - 3 Prophet Crystal",
+   "wiki_item": null,
+   "cost": [
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:magnetite-shard:vigil-emissary-chest-lit-echoes-raven-shiverpeaks-whisper-3-prophet-crystal",
+   "fast_vendor": "Raven, Shiverpeaks, Whisper",
+   "offer": "Vigil Emissary Chest (Lit Echoes: Raven, Shiverpeaks, Whisper) - 3 Prophet Crystal",
+   "wiki_item": null,
+   "cost": [
+    "Magnetite Shard"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:astral-fluctuating-mass",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Astral Fluctuating Mass",
+   "wiki_item": "Astral Fluctuating Mass",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:extra-large-static-charge",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Extra-Large Static Charge",
+   "wiki_item": "Extra-Large Static Charge",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:extra-large-pinch-of-stardust",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Extra-Large Pinch of Stardust",
+   "wiki_item": "Extra-Large Pinch of Stardust",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:extra-large-calcified-gasp",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Extra-Large Calcified Gasp",
+   "wiki_item": "Extra-Large Calcified Gasp",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:pile-of-elonian-trade-contracts",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Pile of Elonian Trade Contracts",
+   "wiki_item": "Pile of Elonian Trade Contracts",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:conversions-geode",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "10 Geode",
+   "wiki_item": "Geode",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:conversions-bandit-crest",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "10 Bandit Crest",
+   "wiki_item": "Bandit Crest",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:conversions-tyrian-defense-seal",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "10 Tyrian Defense Seal",
+   "wiki_item": "Tyrian Defense Seal",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:large-bag-of-airship-parts",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Large Bag of Airship Parts",
+   "wiki_item": "Large Bag of Airship Parts",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:bag-of-ley-line-crystals",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Bag of Ley-Line Crystals",
+   "wiki_item": "Bag of Ley-Line Crystals",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:bag-of-aurillium",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Bag of Aurillium",
+   "wiki_item": "Bag of Aurillium",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:masterwork-rift-essence:season-4-currency-box",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Season 4 Currency Box",
+   "wiki_item": "Season 4 Currency Box",
+   "cost": [
+    "Masterwork Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:bag-of-jewels",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Bag of Jewels",
+   "wiki_item": "Bag of Jewels",
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:box-of-wvw-supplies",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Box of WvW Supplies",
+   "wiki_item": "Box of WvW Supplies",
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:heavy-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Heavy Crafting Bag",
+   "wiki_item": "Heavy Karmic Crafting Bag",
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:large-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Large Crafting Bag",
+   "wiki_item": "Large Karmic Crafting Bag",
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:light-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Light Crafting Bag",
+   "wiki_item": "Light Karmic Crafting Bag",
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:medium-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Medium Crafting Bag",
+   "wiki_item": "Medium Karmic Crafting Bag",
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:small-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Small Crafting Bag",
+   "wiki_item": "Small Karmic Crafting Bag",
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:tiny-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Tiny Crafting Bag",
+   "wiki_item": "Tiny Karmic Crafting Bag",
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:sigil-bag-rare",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Sigil Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:trophy-bag-fine",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Bag (Fine)",
+   "wiki_item": null,
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:trophy-bag-masterwork",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Bag (Masterwork)",
+   "wiki_item": null,
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pinch-of-stardust:trophy-bag-rare",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Pinch of Stardust"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:pristine-fractal-relic:bag-of-fractal-relics",
+   "fast_vendor": "BUY-2046 Vendor PFR",
+   "offer": "Bag of Fractal Relics",
+   "wiki_item": "Bag of Fractal Relics",
+   "cost": [
+    "Pristine Fractal Relic"
+   ],
+   "wiki_sellers": [
+    "BUY-2046 PFR"
+   ],
+   "suggested_npc": "BUY-2046 PFR",
+   "suggested_locations": [
+    "Mistlock Observatory",
+    "Mistlock Sanctuary"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:provisioner-token:crafters-supply-bag",
+   "fast_vendor": "Vendor",
+   "offer": "Crafter's Supply Bag",
+   "wiki_item": "Crafter's Supply Bag",
+   "cost": [
+    "Provisioner Token"
+   ],
+   "wiki_sellers": [
+    "Ash Legion Provisioner",
+    "Astral Ward Mage (Bastion of Balance)",
+    "Astral Ward Mage (Bastion of the Natural)",
+    "Astral Ward Mage (The Commons)",
+    "Astral Ward Protector (Bastion of the Obscure)",
+    "Astral Ward Protector (Wizard's Ascent)",
+    "Astral Ward Skirmisher (Bastion of Knowledge)",
+    "Astral Ward Skirmisher (Bastion of Strength)",
+    "Astral Ward Skirmisher (Memory's Hollow)",
+    "Aym",
+    "Brath",
+    "Deldrimor Dwarf (Faction Provisioner)",
+    "Gaerlar Stormrider",
+    "Kestrel Watchkeeper (Faction Provisioner)",
+    "Quartermaster Natomi",
+    "Rend Scorchmaul",
+    "Researcher (Faction Provisioner)",
+    "Scavenger Rakatin",
+    "Shining Isle (Faction Provisioner)",
+    "Skritt Trader (Lion's Arch)",
+    "Supply Assistant",
+    "Synergetics Intern",
+    "Temple Quartermaster",
+    "Vignir the Storm (Faction Provisioner)",
+    "Ward Member Bones",
+    "Ward Member Viszay",
+    "Warden Eve",
+    "Zaishen Warrior (Faction Provisioner)"
+   ],
+   "suggested_npc": "Ash Legion Provisioner",
+   "suggested_locations": [
+    "Memorial Quadrant"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:provisioner-token:provisioner-token",
+   "fast_vendor": "Ash Legion Provisioner",
+   "offer": "Provisioner Token",
+   "wiki_item": "Provisioner Token",
+   "cost": [
+    "Obsidian Shard"
+   ],
+   "wiki_sellers": [
+    "Ash Legion Provisioner"
+   ],
+   "suggested_npc": "Ash Legion Provisioner",
+   "suggested_locations": [
+    "Memorial Quadrant"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:provisioner-token:provisioner-token:2",
+   "fast_vendor": "Ash Legion Provisioner",
+   "offer": "Provisioner Token",
+   "wiki_item": "Provisioner Token",
+   "cost": [
+    "Large Skull"
+   ],
+   "wiki_sellers": [
+    "Ash Legion Provisioner"
+   ],
+   "suggested_npc": "Ash Legion Provisioner",
+   "suggested_locations": [
+    "Memorial Quadrant"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:provisioner-token:provisioner-token:3",
+   "fast_vendor": "Rend Scorchmaul",
+   "offer": "Provisioner Token",
+   "wiki_item": "Provisioner Token",
+   "cost": [
+    "Glob of Elder Spirit Residue"
+   ],
+   "wiki_sellers": [
+    "Rend Scorchmaul",
+    "Warden Eve"
+   ],
+   "suggested_npc": "Rend Scorchmaul",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:provisioner-token:provisioner-token:4",
+   "fast_vendor": "Rend Scorchmaul",
+   "offer": "Provisioner Token",
+   "wiki_item": "Provisioner Token",
+   "cost": [
+    "Charged Quartz Crystal"
+   ],
+   "wiki_sellers": [
+    "Rend Scorchmaul",
+    "Synergetics Intern"
+   ],
+   "suggested_npc": "Rend Scorchmaul",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:provisioner-token:provisioner-token:5",
+   "fast_vendor": "Scavenger Rakatin (Collector's Provisioner Token Exchange)",
+   "offer": "Provisioner Token",
+   "wiki_item": "Provisioner Token",
+   "cost": [
+    "Auric Ingot"
+   ],
+   "wiki_sellers": [
+    "Scavenger Rakatin"
+   ],
+   "suggested_npc": "Scavenger Rakatin",
+   "suggested_locations": [
+    "Tarnished Treetop"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:provisioner-token:provisioner-token:6",
+   "fast_vendor": "Skritt Trader",
+   "offer": "Provisioner Token",
+   "wiki_item": "Provisioner Token",
+   "cost": [
+    "Glob of Ectoplasm"
+   ],
+   "wiki_sellers": [
+    "Skritt Trader (Lion's Arch)"
+   ],
+   "suggested_npc": "Skritt Trader (Lion's Arch)",
+   "suggested_locations": [
+    "Commodore's Quarter"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:provisioner-token:provisioner-token:7",
+   "fast_vendor": "Synergetics Intern",
+   "offer": "Provisioner Token",
+   "wiki_item": "Provisioner Token",
+   "cost": [
+    "Charged Quartz Crystal"
+   ],
+   "wiki_sellers": [
+    "Rend Scorchmaul",
+    "Synergetics Intern"
+   ],
+   "suggested_npc": "Rend Scorchmaul",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:provisioner-token:provisioner-token:8",
+   "fast_vendor": "Warden Eve",
+   "offer": "Provisioner Token",
+   "wiki_item": "Provisioner Token",
+   "cost": [
+    "Glob of Elder Spirit Residue"
+   ],
+   "wiki_sellers": [
+    "Rend Scorchmaul",
+    "Warden Eve"
+   ],
+   "suggested_npc": "Rend Scorchmaul",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:provisioner-token:provisioner-token:9",
+   "fast_vendor": "Warden Eve",
+   "offer": "Provisioner Token",
+   "wiki_item": "Provisioner Token",
+   "cost": [
+    "Sheet of Ambrite"
+   ],
+   "wiki_sellers": [
+    "Warden Eve"
+   ],
+   "suggested_npc": "Warden Eve",
+   "suggested_locations": [
+    "Maker's Terrace"
+   ],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:rare-rift-essence:astral-fluctuating-mass",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Astral Fluctuating Mass",
+   "wiki_item": "Astral Fluctuating Mass",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:extra-large-static-charge",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Extra-Large Static Charge",
+   "wiki_item": "Extra-Large Static Charge",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:extra-large-pinch-of-stardust",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Extra-Large Pinch of Stardust",
+   "wiki_item": "Extra-Large Pinch of Stardust",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:extra-large-calcified-gasp",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Extra-Large Calcified Gasp",
+   "wiki_item": "Extra-Large Calcified Gasp",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:pile-of-elonian-trade-contracts",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Pile of Elonian Trade Contracts",
+   "wiki_item": "Pile of Elonian Trade Contracts",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:conversions-geode",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "10 Geode",
+   "wiki_item": "Geode",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:conversions-bandit-crest",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "10 Bandit Crest",
+   "wiki_item": "Bandit Crest",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:conversions-tyrian-defense-seal",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "10 Tyrian Defense Seal",
+   "wiki_item": "Tyrian Defense Seal",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:large-bag-of-airship-parts",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Large Bag of Airship Parts",
+   "wiki_item": "Large Bag of Airship Parts",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:bag-of-ley-line-crystals",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Bag of Ley-Line Crystals",
+   "wiki_item": "Bag of Ley-Line Crystals",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:bag-of-aurillium",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Bag of Aurillium",
+   "wiki_item": "Bag of Aurillium",
+   "cost": [
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:wood-shipment",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Wood Shipment",
+   "wiki_item": "Wood Shipment",
+   "cost": [
+    "Coin",
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:cloth-shipment",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Cloth Shipment",
+   "wiki_item": "Cloth Shipment",
+   "cost": [
+    "Coin",
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:metal-shipment",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Metal Shipment",
+   "wiki_item": "Metal Shipment",
+   "cost": [
+    "Coin",
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:leather-shipment",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Leather Shipment",
+   "wiki_item": "Leather Shipment",
+   "cost": [
+    "Coin",
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:rare-rift-essence:trophy-shipment",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Shipment",
+   "wiki_item": "Trophy Shipment",
+   "cost": [
+    "Coin",
+    "Rare Rift Essence"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:bag-of-jewels",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Bag of Jewels",
+   "wiki_item": "Bag of Jewels",
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:box-of-wvw-supplies",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Box of WvW Supplies",
+   "wiki_item": "Box of WvW Supplies",
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:heavy-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Heavy Crafting Bag",
+   "wiki_item": "Heavy Karmic Crafting Bag",
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:large-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Large Crafting Bag",
+   "wiki_item": "Large Karmic Crafting Bag",
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:light-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Light Crafting Bag",
+   "wiki_item": "Light Karmic Crafting Bag",
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:medium-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Medium Crafting Bag",
+   "wiki_item": "Medium Karmic Crafting Bag",
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:sigil-bag-rare",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Sigil Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:small-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Small Crafting Bag",
+   "wiki_item": "Small Karmic Crafting Bag",
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:tiny-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Tiny Crafting Bag",
+   "wiki_item": "Tiny Karmic Crafting Bag",
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:trophy-bag-fine",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Bag (Fine)",
+   "wiki_item": null,
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:trophy-bag-masterwork",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Bag (Masterwork)",
+   "wiki_item": null,
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:static-charge:trophy-bag-rare",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Trophy Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Static Charge"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:conversions-tyrian-defense-seal",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "10 Tyrian Defense Seal",
+   "wiki_item": "Tyrian Defense Seal",
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:bag-of-jewels",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Bag of Jewels",
+   "wiki_item": "Bag of Jewels",
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:box-of-wvw-supplies",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Box of WvW Supplies",
+   "wiki_item": "Box of WvW Supplies",
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:heavy-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Heavy Crafting Bag",
+   "wiki_item": "Heavy Karmic Crafting Bag",
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:large-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Large Crafting Bag",
+   "wiki_item": "Large Karmic Crafting Bag",
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:light-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Light Crafting Bag",
+   "wiki_item": "Light Karmic Crafting Bag",
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:medium-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Medium Crafting Bag",
+   "wiki_item": "Medium Karmic Crafting Bag",
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:sigil-bag-rare",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Sigil Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:small-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Small Crafting Bag",
+   "wiki_item": "Small Karmic Crafting Bag",
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:tiny-karmic-crafting-bag",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Tiny Crafting Bag",
+   "wiki_item": "Tiny Karmic Crafting Bag",
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:trophy-bag-fine",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Trophy Bag (Fine)",
+   "wiki_item": null,
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:trophy-bag-masterwork",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Trophy Bag (Masterwork)",
+   "wiki_item": null,
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:trophy-bag-rare",
+   "fast_vendor": "Gharr Leadclaw",
+   "offer": "Trophy Bag (Rare)",
+   "wiki_item": null,
+   "cost": [
+    "Trade Contract"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:cowrie-league-cloth-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Cowrie League Cloth Crate",
+   "wiki_item": "Cowrie League Cloth Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Aksim",
+    "Amusement Adjunct Cagri",
+    "Awakened Servant Tooraj",
+    "Distinguished Professor Nazimi",
+    "Fallen Awakened Soldier",
+    "Mehmet",
+    "Priest Hakim",
+    "Tendaji"
+   ],
+   "suggested_npc": "Aksim",
+   "suggested_locations": [
+    "The Sinking Ruins"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:cowrie-league-leather-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Cowrie League Leather Crate",
+   "wiki_item": "Cowrie League Leather Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Aksim",
+    "Amusement Adjunct Cagri",
+    "Awakened Servant Tooraj",
+    "Distinguished Professor Nazimi",
+    "Fallen Awakened Soldier",
+    "Mehmet",
+    "Priest Hakim",
+    "Tendaji"
+   ],
+   "suggested_npc": "Aksim",
+   "suggested_locations": [
+    "The Sinking Ruins"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:cowrie-league-ingot-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Cowrie League Metal Crate",
+   "wiki_item": "Cowrie League Metal Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Aksim",
+    "Amusement Adjunct Cagri",
+    "Awakened Servant Tooraj",
+    "Distinguished Professor Nazimi",
+    "Fallen Awakened Soldier",
+    "Mehmet",
+    "Priest Hakim",
+    "Tendaji"
+   ],
+   "suggested_npc": "Aksim",
+   "suggested_locations": [
+    "The Sinking Ruins"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:cowrie-league-trophy-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Cowrie League Trophy Crate",
+   "wiki_item": "Cowrie League Trophy Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Aksim",
+    "Amusement Adjunct Cagri",
+    "Awakened Servant Tooraj",
+    "Distinguished Professor Nazimi",
+    "Fallen Awakened Soldier",
+    "Mehmet",
+    "Priest Hakim",
+    "Tendaji"
+   ],
+   "suggested_npc": "Aksim",
+   "suggested_locations": [
+    "The Sinking Ruins"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:cowrie-league-wood-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Cowrie League Wood Crate",
+   "wiki_item": "Cowrie League Wood Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Aksim",
+    "Amusement Adjunct Cagri",
+    "Awakened Servant Tooraj",
+    "Distinguished Professor Nazimi",
+    "Fallen Awakened Soldier",
+    "Mehmet",
+    "Priest Hakim",
+    "Tendaji"
+   ],
+   "suggested_npc": "Aksim",
+   "suggested_locations": [
+    "The Sinking Ruins"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:hamaseen-cloth-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Hamaseen Cloth Crate",
+   "wiki_item": "Hamaseen Cloth Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Director Abioye Bayu",
+    "Mehmet",
+    "Priestess Karima",
+    "Supreme Training Specialist Tozan"
+   ],
+   "suggested_npc": "Director Abioye Bayu",
+   "suggested_locations": [
+    "Garden of Seborhin"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:hamaseen-leather-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Hamaseen Leather Crate",
+   "wiki_item": "Hamaseen Leather Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Director Abioye Bayu",
+    "Mehmet",
+    "Priestess Karima",
+    "Supreme Training Specialist Tozan"
+   ],
+   "suggested_npc": "Director Abioye Bayu",
+   "suggested_locations": [
+    "Garden of Seborhin"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:hamaseen-ingot-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Hamaseen Ingot Crate",
+   "wiki_item": "Hamaseen Ingot Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Director Abioye Bayu",
+    "Mehmet",
+    "Priestess Karima",
+    "Supreme Training Specialist Tozan"
+   ],
+   "suggested_npc": "Director Abioye Bayu",
+   "suggested_locations": [
+    "Garden of Seborhin"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:hamaseen-trophy-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Hamaseen Trophy Crate",
+   "wiki_item": "Hamaseen Trophy Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Director Abioye Bayu",
+    "Mehmet",
+    "Priestess Karima",
+    "Supreme Training Specialist Tozan"
+   ],
+   "suggested_npc": "Director Abioye Bayu",
+   "suggested_locations": [
+    "Garden of Seborhin"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:hamaseen-wood-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "Hamaseen Wood Crate",
+   "wiki_item": "Hamaseen Wood Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Director Abioye Bayu",
+    "Mehmet",
+    "Priestess Karima",
+    "Supreme Training Specialist Tozan"
+   ],
+   "suggested_npc": "Director Abioye Bayu",
+   "suggested_locations": [
+    "Garden of Seborhin"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:house-of-daoud-cloth-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "House of Daoud Cloth Crate",
+   "wiki_item": "House of Daoud Cloth Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Embalmer Boran",
+    "Follower Xunn",
+    "Mayor Kabir",
+    "Mehmet",
+    "Prince Bakkal",
+    "Veteran Choya Chief"
+   ],
+   "suggested_npc": "Embalmer Boran",
+   "suggested_locations": [
+    "The Necropolis"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:house-of-daoud-leather-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "House of Daoud Leather Crate",
+   "wiki_item": "House of Daoud Leather Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Embalmer Boran",
+    "Follower Xunn",
+    "Mayor Kabir",
+    "Mehmet",
+    "Prince Bakkal",
+    "Veteran Choya Chief"
+   ],
+   "suggested_npc": "Embalmer Boran",
+   "suggested_locations": [
+    "The Necropolis"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:house-of-daoud-ingot-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "House of Daoud Metal Crate",
+   "wiki_item": "House of Daoud Metal Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Embalmer Boran",
+    "Follower Xunn",
+    "Mayor Kabir",
+    "Mehmet",
+    "Prince Bakkal",
+    "Veteran Choya Chief"
+   ],
+   "suggested_npc": "Embalmer Boran",
+   "suggested_locations": [
+    "The Necropolis"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:house-of-daoud-trophy-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "House of Daoud Trophy Crate",
+   "wiki_item": "House of Daoud Trophy Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Embalmer Boran",
+    "Follower Xunn",
+    "Mayor Kabir",
+    "Mehmet",
+    "Prince Bakkal",
+    "Veteran Choya Chief"
+   ],
+   "suggested_npc": "Embalmer Boran",
+   "suggested_locations": [
+    "The Necropolis"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:trade-contract:house-of-daoud-wood-crate",
+   "fast_vendor": "Mehmet (Lily of the Elon) and PoF Heart Vendors",
+   "offer": "House of Daoud Wood Crate",
+   "wiki_item": "House of Daoud Wood Crate",
+   "cost": [
+    "Karma",
+    "Trade Contract"
+   ],
+   "wiki_sellers": [
+    "Embalmer Boran",
+    "Follower Xunn",
+    "Mayor Kabir",
+    "Mehmet",
+    "Prince Bakkal",
+    "Veteran Choya Chief"
+   ],
+   "suggested_npc": "Embalmer Boran",
+   "suggested_locations": [
+    "The Necropolis"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:tyrian-defense-seal:skritt-supply-box",
+   "fast_vendor": "Tactician Erlandson",
+   "offer": "Skritt Supply Box",
+   "wiki_item": "Skritt Supply Box",
+   "cost": [
+    "Tyrian Defense Seal"
+   ],
+   "wiki_sellers": [
+    "Tactician Erlandson",
+    "Tyrn Ironmaw",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Tactician Erlandson",
+   "suggested_locations": [],
+   "fast_name_ok": true
+  },
+  {
+   "key": "conv:unbound-magic:magic-warped-bundle",
+   "fast_vendor": "Ember Bay UM Vendor",
+   "offer": "Magic-Warped Bundle",
+   "wiki_item": "Magic-Warped Bundle",
+   "cost": [
+    "Coin",
+    "Unbound Magic"
+   ],
+   "wiki_sellers": [
+    "Natto",
+    "Provisioner Anlana",
+    "Quartermaster Hitchens",
+    "Scholar Surra",
+    "Slooshoo",
+    "Supplymaster Hanjo"
+   ],
+   "suggested_npc": "Natto",
+   "suggested_locations": [
+    "Pride of the Pact"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:unbound-magic:magic-warped-bundle:2",
+   "fast_vendor": "LS3 UM Vendors",
+   "offer": "Magic-Warped Bundle",
+   "wiki_item": "Magic-Warped Bundle",
+   "cost": [
+    "Coin",
+    "Unbound Magic"
+   ],
+   "wiki_sellers": [
+    "Natto",
+    "Provisioner Anlana",
+    "Quartermaster Hitchens",
+    "Scholar Surra",
+    "Slooshoo",
+    "Supplymaster Hanjo"
+   ],
+   "suggested_npc": "Natto",
+   "suggested_locations": [
+    "Pride of the Pact"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:unbound-magic:magic-warped-packet",
+   "fast_vendor": "LS3 UM Vendors",
+   "offer": "Magic-Warped Packet",
+   "wiki_item": "Magic-Warped Packet",
+   "cost": [
+    "Coin",
+    "Unbound Magic"
+   ],
+   "wiki_sellers": [
+    "Natto",
+    "Provisioner Anlana",
+    "Quartermaster Hitchens",
+    "Scholar Surra",
+    "Slooshoo",
+    "Supplymaster Hanjo"
+   ],
+   "suggested_npc": "Natto",
+   "suggested_locations": [
+    "Pride of the Pact"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:ursus-oblige:precious-lowland-shore-gear-box",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Precious Lowland Shore Gear Box",
+   "wiki_item": "Precious Lowland Shore Gear Box",
+   "cost": [
+    "Ursus Oblige"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:ursus-oblige:janthir-hoard",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Janthir Hoard",
+   "wiki_item": "Janthir Hoard",
+   "cost": [
+    "Ursus Oblige"
+   ],
+   "wiki_sellers": [
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Portable Wizard's Tower Exchange",
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:volatile-magic:trophy-shipment",
+   "fast_vendor": "LS4 Vendors",
+   "offer": "Trophy Shipment",
+   "wiki_item": "Trophy Shipment",
+   "cost": [
+    "Coin",
+    "Volatile Magic"
+   ],
+   "wiki_sellers": [
+    "Alaleh",
+    "Ethall",
+    "Karnn Fallenskull",
+    "Kynon",
+    "Mist Warden Quartermaster",
+    "Nalar",
+    "Rally Provisioner",
+    "Trader Hyacinth"
+   ],
+   "suggested_npc": "Alaleh",
+   "suggested_locations": [
+    "Chalon Docks"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:volatile-magic:leather-shipment",
+   "fast_vendor": "LS4 Vendors",
+   "offer": "Leather Shipment",
+   "wiki_item": "Leather Shipment",
+   "cost": [
+    "Coin",
+    "Volatile Magic"
+   ],
+   "wiki_sellers": [
+    "Alaleh",
+    "Ethall",
+    "Karnn Fallenskull",
+    "Kynon",
+    "Mist Warden Quartermaster",
+    "Nalar",
+    "Rally Provisioner",
+    "Trader Hyacinth"
+   ],
+   "suggested_npc": "Alaleh",
+   "suggested_locations": [
+    "Chalon Docks"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:volatile-magic:cloth-shipment",
+   "fast_vendor": "LS4 Vendors",
+   "offer": "Cloth Shipment",
+   "wiki_item": "Cloth Shipment",
+   "cost": [
+    "Coin",
+    "Volatile Magic"
+   ],
+   "wiki_sellers": [
+    "Alaleh",
+    "Ethall",
+    "Karnn Fallenskull",
+    "Kynon",
+    "Mist Warden Quartermaster",
+    "Nalar",
+    "Rally Provisioner",
+    "Trader Hyacinth"
+   ],
+   "suggested_npc": "Alaleh",
+   "suggested_locations": [
+    "Chalon Docks"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:volatile-magic:metal-shipment",
+   "fast_vendor": "LS4 Vendors",
+   "offer": "Metal Shipment",
+   "wiki_item": "Metal Shipment",
+   "cost": [
+    "Coin",
+    "Volatile Magic"
+   ],
+   "wiki_sellers": [
+    "Alaleh",
+    "Ethall",
+    "Karnn Fallenskull",
+    "Kynon",
+    "Mist Warden Quartermaster",
+    "Nalar",
+    "Rally Provisioner",
+    "Trader Hyacinth"
+   ],
+   "suggested_npc": "Alaleh",
+   "suggested_locations": [
+    "Chalon Docks"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:volatile-magic:wood-shipment",
+   "fast_vendor": "LS4 Vendors",
+   "offer": "Wood Shipment",
+   "wiki_item": "Wood Shipment",
+   "cost": [
+    "Coin",
+    "Volatile Magic"
+   ],
+   "wiki_sellers": [
+    "Alaleh",
+    "Ethall",
+    "Karnn Fallenskull",
+    "Kynon",
+    "Mist Warden Quartermaster",
+    "Nalar",
+    "Rally Provisioner",
+    "Trader Hyacinth"
+   ],
+   "suggested_npc": "Alaleh",
+   "suggested_locations": [
+    "Chalon Docks"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:eternal-ice-shard:tyrian-defense-seal",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Tyrian Defense Seal",
+   "wiki_item": "Tyrian Defense Seal",
+   "cost": [
+    "Eternal Ice Shard",
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:eternal-ice-shard:pile-of-elonian-trade-contracts",
+   "fast_vendor": "Gharr Leadclaw / Portable Wizard's Tower Exchange",
+   "offer": "Pile of Elonian Trade Contracts",
+   "wiki_item": "Pile of Elonian Trade Contracts",
+   "cost": [
+    "Eternal Ice Shard",
+    "Karma"
+   ],
+   "wiki_sellers": [
+    "Gharr Leadclaw",
+    "Portable Wizard's Tower Exchange",
+    "Wizard's Gobbler"
+   ],
+   "suggested_npc": "Gharr Leadclaw",
+   "suggested_locations": [
+    "Outer Ring"
+   ],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fractal-encryption:cracked-fractal-encryption",
+   "fast_vendor": "BUY-4373 (Deeply Discounted key)",
+   "offer": "Cracked Fractal Encryption",
+   "wiki_item": null,
+   "cost": [
+    "Coin",
+    "Fractal Encryption",
+    "Fractal Relic"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  },
+  {
+   "key": "conv:fractal-encryption:cracked-fractal-encryption:2",
+   "fast_vendor": "BUY-4373 (Discounted key)",
+   "offer": "Cracked Fractal Encryption",
+   "wiki_item": null,
+   "cost": [
+    "Coin",
+    "Fractal Encryption",
+    "Fractal Relic"
+   ],
+   "wiki_sellers": [],
+   "suggested_npc": null,
+   "suggested_locations": [],
+   "fast_name_ok": false
+  }
+ ]
+}

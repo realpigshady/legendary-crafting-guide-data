@@ -409,6 +409,39 @@ def vendor_sources(item: str, rws: list[dict], currencies: dict[str, int]) -> tu
     return out, cost_items
 
 
+MERCHANDISE_SUBPAGES = "Category:Vendor merchandise subpages"
+
+
+def trader_names(nodes: list[dict], cats_of) -> dict:
+    """The trader a player looks for, not the wiki page that lists the stock (Crafting vendor links,
+    Data 2026-12-07). Some NPCs keep their stock on subpages ("Gharr Leadclaw/Bulk Exchanges",
+    "Lionguard (Skirmish Merchant)/Others"); SMW names the subpage as "Has vendor", so the pack
+    showed and pasted the subpage. A vendor whose page is in the wiki's "Vendor merchandise
+    subpages" category takes its NPC page (the part before the first "/"); two entries for the
+    same NPC and area in one source become one. Runs after the festival tagger, which asks the
+    subpages' categories (already in snapshot/). ``cats_of(pages) -> {page: [rows]}``."""
+    pages = sorted({v["npc"] for n in nodes for s in n["sources"] for v in s.get("vendors") or [] if "/" in v["npc"]})
+    rows = cats_of(pages) if pages else {}
+    sub = {p for p, rws in rows.items() for r in rws if MERCHANDISE_SUBPAGES in (r.get("Category") or [])}
+    renamed: dict[str, str] = {}
+    for n in nodes:
+        for s in n["sources"]:
+            vs = s.get("vendors")
+            if not vs or not any(v["npc"] in sub for v in vs):
+                continue
+            seen, keep = set(), []
+            for v in vs:
+                if v["npc"] in sub:
+                    renamed[v["npc"]] = v["npc"].split("/")[0]
+                    v["npc"] = renamed[v["npc"]]
+                key = (v["npc"], tuple(v.get("locations") or []))
+                if key not in seen:
+                    seen.add(key)
+                    keep.append(v)
+            s["vendors"] = keep
+    return {"renamed": dict(sorted(renamed.items()))}
+
+
 def achievement_sources(item: str, rws: list[dict]) -> list[dict]:
     out, seen = [], set()
     for r in rws:

@@ -560,6 +560,9 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     for a in tag_acts:
         if a.get("festival") and a["id"] in final:
             final[a["id"]]["festival"] = a["festival"]
+    # trader names: a vendor merchandise subpage ("Gharr Leadclaw/Bulk Exchanges") names its NPC
+    stats["trader_names"] = wsrc.trader_names(list(nodes.values()), page_cats)
+    print(f"trader names: {len(stats['trader_names']['renamed'])} merchandise subpages -> their NPC")
     for a in final.values():
         for k in [k for k in a if k.startswith("_")]:
             del a[k]

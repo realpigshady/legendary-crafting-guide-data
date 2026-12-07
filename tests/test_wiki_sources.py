@@ -167,3 +167,25 @@ def test_range_reward_row_count_is_midpoint():
     rows = ws.activity_rows("Festival Token", [{"Rewarded by": ["Dolyak Race"], "Has rewarded item chance": ["Guaranteed"],
                                                 "Has rewarded item quantity": ["40-43"], "_subject": "Dolyak Race#r1"}], [])
     assert rows[0]["count"] == 41.5
+
+
+def test_trader_names_take_the_npc_of_a_merchandise_subpage():
+    nodes = [{"id": "item:1", "sources": [
+        {"kind": "vendor", "vendors": [
+            {"npc": "Gharr Leadclaw/Bulk Exchanges", "locations": ["Outer Ring"], "requires": []},
+            {"npc": "Gharr Leadclaw/Weekly, Map Currency & Essence", "locations": ["Outer Ring"], "requires": []},
+            {"npc": "Miyani", "locations": ["Trader's Forum"], "requires": []},
+            {"npc": "Some/Name", "locations": [], "requires": []}]},
+        {"kind": "craft", "inputs": []}]}]
+    asked = []
+
+    def cats_of(pages):
+        asked.append(pages)
+        return {p: [{"Category": ["Category:Vendor merchandise subpages"]}] for p in pages if p.startswith("Gharr")}
+
+    st = ws.trader_names(nodes, cats_of)
+    vs = nodes[0]["sources"][0]["vendors"]
+    assert [v["npc"] for v in vs] == ["Gharr Leadclaw", "Miyani", "Some/Name"]   # one Gharr per area; "/" alone is not a subpage
+    assert st["renamed"] == {"Gharr Leadclaw/Bulk Exchanges": "Gharr Leadclaw",
+                             "Gharr Leadclaw/Weekly, Map Currency & Essence": "Gharr Leadclaw"}
+    assert asked == [["Gharr Leadclaw/Bulk Exchanges", "Gharr Leadclaw/Weekly, Map Currency & Essence", "Some/Name"]]
