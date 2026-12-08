@@ -46,6 +46,7 @@ import activity_links as alinks  # noqa: E402
 import activity_matches as amatch  # noqa: E402
 import activity_categories as acats  # noqa: E402
 import audit_sources  # noqa: E402
+import laurel_sources  # noqa: E402
 import research_note_gear as rng  # noqa: E402
 
 FORMAT_VERSION = 1
@@ -557,6 +558,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     stats["audit_sources"], awarn = audit_sources.apply(final, nodes)
     warnings += awarn
     print(f"audit sources: {stats['audit_sources']}")
+    # Laurels (DATA_HANDOVER 30): the vault's weekly chest and the Bag of Laurels it sells (config/laurel_sources.json)
+    stats["laurel_sources"], lwarn = laurel_sources.apply(final, nodes, store)
+    warnings += lwarn
+    print(f"laurel sources: {stats['laurel_sources']}")
     def places(names: list[str]) -> dict[str, list[dict]]:
         try:
             return smw.get("place", names)

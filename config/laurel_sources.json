@@ -1,0 +1,33 @@
+{
+ "_comment": "DATA_HANDOVER 30 (Data D5, owner 2026-12-08 23:18): every way the game gives Laurels (currency:3) today, from the wiki and the official API, none guessed. tools/laurel_sources.py reads each amount from the wiki page named next to it (snapshot/wiki-pages); 'expect' is what the page said when this was written and is used, with a warning, only when the page is unavailable or no longer gives the amount. The Wizard's Vault purchases (listing 36, Bag of Laurels for 10 Astral Acclaim, 150 a season) and the vault's Astral Acclaim are added by the addon at run time from the account's vault (src/ui/Estimate.cpp AddVault), so the pack adds only the bag and what it holds, never the vault listing a second time.",
+ "activities": [
+  {
+   "id": "wv_weekly",
+   "name": "Wizard's Vault weekly objectives",
+   "mode": "pve",
+   "expansion": "core",
+   "est_minutes": 120,
+   "_est_minutes": "the addon's own estimate for this same activity (src/ui/Estimate.cpp AddVault, 'wv_weekly'), kept equal so the two copies agree; the wiki gives no time",
+   "max_runs_per_week": 1,
+   "page": "Wizard's Vault Weekly Completion Chest",
+   "facts": [{"item": "Laurel", "expect": 10}],
+   "wiki_page": "Wizard's Vault",
+   "guidance": "Complete 6 of the 8 weekly objectives in the Wizard's Vault (PvE objectives can be chosen; they refresh every Monday at 07:30 UTC). The Weekly Completion Chest opens by itself and gives 10 Laurels, 450 Astral Acclaim, a Tome of Knowledge and a Celebration Booster."
+  }
+ ],
+ "containers": [
+  {
+   "item_id": 68314,
+   "name": "Bag of Laurels",
+   "page": "Bag of Laurels (fine)",
+   "facts": [{"item": "Laurel", "expect": 1}],
+   "guidance": "Wizard's Vault reward (Astral Rewards: 10 Astral Acclaim each, 150 a season). Double-click to open: 1 Laurel."
+  }
+ ],
+ "left_out": [
+  {"source": "Achievement point rewards (1 to 10 Laurels at 100 points and every 500 points after, once per account per milestone)", "reason": "owner 2026-12-08 23:18: not a step the player can plan; the planner does not track achievement points, and no single milestone covers a legendary's need"},
+  {"source": "Log-in rewards (Bags of Laurels, Chest of Loyalty: Chest of Plentiful Laurels)", "reason": "historical: replaced by the Wizard's Vault on 2023-08-22 (wiki 'Login rewards')"},
+  {"source": "Daily and monthly achievements (1 and 10 Laurels)", "reason": "historical (wiki 'Laurel' Trivia)"},
+  {"source": "WvW / PvP only (on hold)", "reason": "none: the wiki lists no reward track, vendor or chest that gives Laurels only in WvW or PvP; the vault's weekly objectives can be PvE"}
+ ]
+}
