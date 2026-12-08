@@ -20,8 +20,11 @@ def _pack():
         "item:106467": node("item:106467", "Gift of Shipwreck Strand Exploration",
                             [{"kind": "vendor", "inputs": [{"node_id": "currency:1", "count": 500000}]},
                              {"kind": "activity", "inputs": [], "activity_id": "wiki:shipwreck_strand"}]),
+        "item:71655": node("item:71655", "Gift of Blood",
+                           [{"kind": "craft", "inputs": [], "recipe_id": "11736"}, {"kind": "vendor", "inputs": []}]),
     }
-    final = {"wiki:shipwreck_strand": {"id": "wiki:shipwreck_strand"}}
+    final = {"wiki:shipwreck_strand": {"id": "wiki:shipwreck_strand"},
+             "evt:core-wb:fire_elemental": {"id": "evt:core-wb:fire_elemental", "yields": []}}
     return final, nodes
 
 
@@ -45,7 +48,18 @@ def test_audit_sources():
     # the map vendor sells only after map completion (DATA_HANDOVER 10); the activity source is untouched
     v, a = nodes["item:106467"]["sources"]
     assert v["after_activity"] == "wiki:shipwreck_strand" and "after_activity" not in a
-    assert st["salvage_sources"] == 2 and st["extra_nodes"] == 75   # 13 + 62 boxes the overlay opens (Data 2026-12-04)
+    assert st["salvage_sources"] == 2 and st["extra_nodes"] == 85   # 13 + 62 boxes the overlay opens (Data 2026-12-04) + 10
+    # Matrix Cube Key: the Fire Elemental yields it, the node names that activity (DATA_HANDOVER 21)
+    assert final["evt:core-wb:fire_elemental"]["yields"] == [{"node_id": "item:19389", "count": 1}]
+    assert nodes["item:19389"]["sources"] == [{"kind": "activity", "inputs": [], "activity_id": "evt:core-wb:fire_elemental"}]
+    # recipe sheets: a vendor node at three NPCs for 10 gold, linked to the craft it teaches, not an input (DATA_HANDOVER 26)
+    sh = nodes["item:75645"]["sources"][0]
+    assert sh["inputs"] == [{"node_id": "currency:1", "count": 100000}]
+    assert [v["npc"] for v in sh["vendors"]] == ["Miyani", "Mystic Forge Attendant", "Mystic Forge Keeper"]
+    assert all(v["requires"] == [] for v in sh["vendors"])
+    g = nodes["item:71655"]["sources"]
+    assert g[0]["recipe_sheet"] == "item:75645" and g[0]["inputs"] == [] and "recipe_sheet" not in g[1]
+    assert st["activity_yields"] == 1 and st["recipe_sheets"] == 1
     # +4 Agony Infusion: the Artificer recipe (2 x +3 + 1 reagent); +5 also from INFUZ-5959 (DATA_HANDOVER 8)
     c = nodes["item:49427"]["sources"][0]
     assert c["recipe_id"] == "7853" and c["inputs"] == [{"node_id": "item:49426", "count": 2}, {"node_id": "item:46747", "count": 1}]
@@ -55,3 +69,4 @@ def test_audit_sources():
     # idempotent
     au.apply(final, nodes)
     assert len(nodes["item:71994"]["sources"]) == 2 and len(nodes["item:75066"]["sources"][0]["byproducts"]) == 1
+    assert final["evt:core-wb:fire_elemental"]["yields"] == [{"node_id": "item:19389", "count": 1}]

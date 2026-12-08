@@ -7,7 +7,9 @@ Runs after the walk and the other passes (map completion included), on the final
                         the box becomes a node when the pack has none (its sources come from the overlay's loot)
   salvage.byproducts    a sure extra result on an existing salvage source (Finite Result -> 5 Balls)
   extra_nodes           nodes no tree walks to (Fractal Research Page / Journal, Fractal Encryption, +1 to +10 Agony
-                        Infusion), with hand-written sources (vendor rows take their NPC entry from vendor_templates)
+                        Infusion, Matrix Cube Key, recipe sheets), with hand-written sources (vendor rows take their NPC
+                        entries from vendor_templates; an activity source adds the item to that activity's yields)
+  recipe_sheets         recipe_sheet = the sheet's node on the craft source of the recipe it teaches (Planner R25)
   vendor_after_activity after_activity on the vendor sources of items whose first copy an activity gives
 Missing targets are warnings, never failures.
 """
@@ -35,7 +37,8 @@ def _node(nodes: dict[str, dict], item_id: int, name: str, guidance: str, source
 
 def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[str]]:
     warn: list[str] = []
-    st = {"reward_steps": 0, "salvage_sources": 0, "salvage_byproducts": 0, "extra_nodes": 0, "vendor_after_activity": 0}
+    st = {"reward_steps": 0, "salvage_sources": 0, "salvage_byproducts": 0, "extra_nodes": 0, "vendor_after_activity": 0,
+          "activity_yields": 0, "recipe_sheets": 0}
 
     steps = {int(k): v for k, v in CONFIG["reward_steps"]["achievements"].items()}
     seen = set()
@@ -85,11 +88,38 @@ def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[st
         srcs = []
         for s in e["sources"]:
             s = json.loads(json.dumps(s))
-            if "vendor" in s:   # a hand-written vendor row: the template's NPC entry
-                s["vendors"] = [CONFIG["vendor_templates"][s.pop("vendor")]]
+            if "vendor" in s:   # a hand-written vendor row: the template's NPC entry (or entries)
+                v = s.pop("vendor")
+                s["vendors"] = [CONFIG["vendor_templates"][x] for x in (v if isinstance(v, list) else [v])]
+            if s["kind"] == "activity":   # the activity yields the item (DATA_HANDOVER 21: Matrix Cube Key)
+                count = s.pop("yield", 1)
+                act = final.get(s["activity_id"])
+                if act is None:
+                    warn.append(f"audit sources: {e['name']}: activity {s['activity_id']} not in this pack; source left out")
+                    continue
+                ys = act.setdefault("yields", [])
+                if not any(y["node_id"] == e["id"] for y in ys):
+                    ys.append({"node_id": e["id"], "count": count})
+                    st["activity_yields"] += 1
             srcs.append(s)
-        _node(nodes, e["item_id"], e["name"], e["guidance"], srcs)
+        _node(nodes, e["item_id"], e["name"], e["guidance"], srcs or [{"kind": "other", "inputs": []}])
         st["extra_nodes"] += 1
+
+    # DATA_HANDOVER 26: a recipe sheet names the craft it teaches (by API recipe id); not an input (Planner R25)
+    for c in CONFIG["recipe_sheets"]["sheets"]:
+        sheet = f"item:{c['item_id']}"
+        if sheet not in nodes:
+            warn.append(f"audit sources: {c['item']} not in this pack; recipe {c['recipe_id']} left without its sheet")
+            continue
+        hit = 0
+        for n in nodes.values():
+            for s in n["sources"]:
+                if s["kind"] == "craft" and str(s.get("recipe_id")) == str(c["recipe_id"]):
+                    s["recipe_sheet"] = sheet
+                    hit += 1
+        st["recipe_sheets"] += hit
+        if not hit:
+            warn.append(f"audit sources: no craft source with recipe {c['recipe_id']} ({c['teaches']}) for {c['item']}")
 
     for name, c in CONFIG["vendor_after_activity"]["items"].items():
         n = nodes.get(f"item:{c['item_id']}")
