@@ -54,6 +54,11 @@ tools/unlock_sources.py + config/unlock_sources.json
                        achievement gives (Ad Infinitum's Solutions), a vendor opened by an
                        achievement and a weekly hand-in (Myung-Hee, The Jade Vault), an
                        instance resolved as its entrance for waypoints (Mistlock Observatory)
+tools/research_note_gear.py + config/research_note_gear.json
+                       Research Note gear: crafted armor and weapons ranked by cost per note
+                       from the official API (lowest listing, notes by a rarity/level/type
+                       rule), the 20 cheapest in the pack as research_note_gear; the inputs
+                       of the cheapest 200 kept in snapshot/research-note-gear.json
 tests/                 parser tests (offline)
 ```
 
