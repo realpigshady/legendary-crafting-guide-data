@@ -1,0 +1,55 @@
+{
+ "key": "api:/v2/items:41448",
+ "request": {
+  "api": "/v2/items",
+  "id": "41448"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Azurite Mithril Amulet",
+  "description": "",
+  "type": "Trinket",
+  "level": 80,
+  "rarity": "Rare",
+  "vendor_value": 396,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 41448,
+  "chat_link": "[&AgHooQAA]",
+  "icon": "https://render.guildwars2.com/file/0B6261F83EF3019B70E23C2472CE19BF724ABCD5/561695.png",
+  "details": {
+   "type": "Amulet",
+   "infusion_slots": [],
+   "attribute_adjustment": 301.824,
+   "infix_upgrade": {
+    "id": 686,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 75
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 75
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 106
+     }
+    ]
+   },
+   "suffix_item_id": 42009,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

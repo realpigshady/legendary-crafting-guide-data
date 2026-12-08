@@ -1,0 +1,58 @@
+{
+ "key": "api:/v2/items:46045",
+ "request": {
+  "api": "/v2/items",
+  "id": "46045"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Assassin's Godskull Slayer",
+  "description": "<c=@flavor>Handcrafted in the style of the greatest grawl artisans</c>",
+  "type": "Weapon",
+  "level": 65,
+  "rarity": "Rare",
+  "vendor_value": 248,
+  "default_skin": 3933,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 46045,
+  "chat_link": "[&AgHdswAA]",
+  "icon": "https://render.guildwars2.com/file/6C0366BB256B4BEB7701E2AD0252005AD45A2BBD/68461.png",
+  "details": {
+   "type": "Greatsword",
+   "damage_type": "Physical",
+   "min_power": 679,
+   "max_power": 750,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 448.272,
+   "infix_upgrade": {
+    "id": 753,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 112
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 157
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 112
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

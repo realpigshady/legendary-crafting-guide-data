@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13364",
+ "request": {
+  "api": "/v2/items",
+  "id": "13364"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Amber Copper Stud",
+  "description": "",
+  "type": "Trinket",
+  "level": 10,
+  "rarity": "Fine",
+  "vendor_value": 19,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13364,
+  "chat_link": "[&AgE0NAAA]",
+  "icon": "https://render.guildwars2.com/file/C0962C01304C70DACA910D90B798980493EBE17F/340169.png",
+  "details": {
+   "type": "Accessory",
+   "infusion_slots": [],
+   "attribute_adjustment": 14.36,
+   "infix_upgrade": {
+    "id": 176,
+    "attributes": [
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 5
+     }
+    ]
+   },
+   "suffix_item_id": 24534,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

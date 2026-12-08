@@ -1,0 +1,54 @@
+{
+ "key": "api:/v2/items:10672",
+ "request": {
+  "api": "/v2/items",
+  "id": "10672"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Berserker's Barbaric Helm",
+  "description": "",
+  "type": "Armor",
+  "level": 75,
+  "rarity": "Fine",
+  "vendor_value": 77,
+  "default_skin": 235,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 10672,
+  "chat_link": "[&AgGwKQAA]",
+  "icon": "https://render.guildwars2.com/file/7894C34F10DD50750A0BDD58E29077CA6525C59D/61363.png",
+  "details": {
+   "type": "Helm",
+   "weight_class": "Heavy",
+   "defense": 84,
+   "infusion_slots": [],
+   "attribute_adjustment": 117.44,
+   "infix_upgrade": {
+    "id": 161,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 41
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 29
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 29
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

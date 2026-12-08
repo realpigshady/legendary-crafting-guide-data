@@ -1,0 +1,50 @@
+{
+ "key": "api:/v2/items:13329",
+ "request": {
+  "api": "/v2/items",
+  "id": "13329"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Topaz Gold Earring",
+  "description": "",
+  "type": "Trinket",
+  "level": 40,
+  "rarity": "Fine",
+  "vendor_value": 48,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13329,
+  "chat_link": "[&AgERNAAA]",
+  "icon": "https://render.guildwars2.com/file/B249748039519017DF62F1A40508CD16C87FB7D0/340160.png",
+  "details": {
+   "type": "Accessory",
+   "infusion_slots": [],
+   "attribute_adjustment": 60.96,
+   "infix_upgrade": {
+    "id": 144,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 15
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 21
+     }
+    ]
+   },
+   "suffix_item_id": 24506,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

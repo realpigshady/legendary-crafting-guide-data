@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:8869",
+ "request": {
+  "api": "/v2/items",
+  "id": "8869"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Potent Potion of Destroyer Slaying",
+  "type": "Consumable",
+  "level": 70,
+  "rarity": "Fine",
+  "vendor_value": 2,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 8869,
+  "chat_link": "[&AgGlIgAA]",
+  "icon": "https://render.guildwars2.com/file/5FD20F09226805DF9C08BE23F4C418442F4DAE93/222648.png",
+  "details": {
+   "type": "Utility",
+   "duration_ms": 1800000,
+   "apply_count": 1,
+   "name": "Enhancement",
+   "icon": "https://render.guildwars2.com/file/64976F59BF060718C9109D36C27AD0F40F06BB32/436368.png",
+   "description": "+9% Damage vs. Destroyers\n-8% Damage from Destroyers\n+10% Experience from Kills"
+  }
+ }
+}

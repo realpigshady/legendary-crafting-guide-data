@@ -1,0 +1,88 @@
+{
+ "key": "api:/v2/items:47943",
+ "request": {
+  "api": "/v2/items",
+  "id": "47943"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Wupwup Visage",
+  "description": "<c=@flavor>Crafted in the style of the ancient Wupwup grawl tribe.</c>",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 240,
+  "default_skin": 124,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 47943,
+  "chat_link": "[&AgFHuwAA]",
+  "icon": "https://render.guildwars2.com/file/0EBB9F33579CC54CC39F685868FFD79D7A0FEEDC/699204.png",
+  "details": {
+   "type": "Helm",
+   "weight_class": "Medium",
+   "defense": 102,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 179.256,
+   "infix_upgrade": {
+    "id": 559,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 30
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 30
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 30
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 30
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 30
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 30
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 30
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 30
+     },
+     {
+      "attribute": "ConditionDuration",
+      "modifier": 30
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

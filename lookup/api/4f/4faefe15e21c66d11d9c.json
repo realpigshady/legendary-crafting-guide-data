@@ -1,0 +1,66 @@
+{
+ "key": "api:/v2/items:47074",
+ "request": {
+  "api": "/v2/items",
+  "id": "47074"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Mathilde's Bastion",
+  "description": "<c=@flavor>Crafted in the style of the ancient Kurzick weaponsmith, Mathilde.</c>",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 10000,
+  "default_skin": 4208,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 47074,
+  "chat_link": "[&AgHitwAA]",
+  "icon": "https://render.guildwars2.com/file/0E06F2FA795A0FD3CEF3D9AFEA52B366FCA76071/632007.png",
+  "details": {
+   "type": "Shield",
+   "damage_type": "Physical",
+   "min_power": 846,
+   "max_power": 954,
+   "defense": 64,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 358.512,
+   "infix_upgrade": {
+    "id": 754,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 90
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 90
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 125
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

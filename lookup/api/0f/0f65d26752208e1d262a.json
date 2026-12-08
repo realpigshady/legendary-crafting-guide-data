@@ -1,0 +1,58 @@
+{
+ "key": "api:/v2/items:45985",
+ "request": {
+  "api": "/v2/items",
+  "id": "45985"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Magi's Pearl Conch",
+  "description": "",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "default_skin": 3978,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 45985,
+  "chat_link": "[&AgGhswAA]",
+  "icon": "https://render.guildwars2.com/file/C5483504F9F474C1CCAF060F57265D137F990A99/67762.png",
+  "details": {
+   "type": "Focus",
+   "damage_type": "Physical",
+   "min_power": 832,
+   "max_power": 883,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 156,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 85
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 85
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 120
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

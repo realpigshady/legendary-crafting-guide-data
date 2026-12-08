@@ -1,0 +1,50 @@
+{
+ "key": "api:/v2/items:13319",
+ "request": {
+  "api": "/v2/items",
+  "id": "13319"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Topaz Gold Ring",
+  "description": "",
+  "type": "Trinket",
+  "level": 40,
+  "rarity": "Fine",
+  "vendor_value": 57,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13319,
+  "chat_link": "[&AgEHNAAA]",
+  "icon": "https://render.guildwars2.com/file/EA50C6D81DB452079E98617CB72107A11DD01F7E/340150.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 73.152,
+   "infix_upgrade": {
+    "id": 144,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 18
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 26
+     }
+    ]
+   },
+   "suffix_item_id": 24506,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

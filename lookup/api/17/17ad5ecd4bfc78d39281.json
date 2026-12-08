@@ -1,0 +1,55 @@
+{
+ "key": "api:/v2/items:38146",
+ "request": {
+  "api": "/v2/items",
+  "id": "38146"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Snowflake Platinum Amulet",
+  "description": "",
+  "type": "Trinket",
+  "level": 65,
+  "rarity": "Rare",
+  "vendor_value": 330,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 38146,
+  "chat_link": "[&AgEClQAA]",
+  "icon": "https://render.guildwars2.com/file/2A3E7F281DE83774D365D6E0041AA43E481E0901/526254.png",
+  "details": {
+   "type": "Amulet",
+   "infusion_slots": [],
+   "attribute_adjustment": 224.136,
+   "infix_upgrade": {
+    "id": 625,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 78
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 56
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 56
+     }
+    ]
+   },
+   "suffix_item_id": 38141,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

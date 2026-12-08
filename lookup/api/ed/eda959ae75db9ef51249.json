@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:8878",
+ "request": {
+  "api": "/v2/items",
+  "id": "8878"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Potent Potion of Undead Slaying",
+  "type": "Consumable",
+  "level": 70,
+  "rarity": "Fine",
+  "vendor_value": 2,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 8878,
+  "chat_link": "[&AgGuIgAA]",
+  "icon": "https://render.guildwars2.com/file/41ED25550B673BE44B49200B5E2BC2021EE9C6BE/222644.png",
+  "details": {
+   "type": "Utility",
+   "duration_ms": 1800000,
+   "apply_count": 1,
+   "name": "Enhancement",
+   "icon": "https://render.guildwars2.com/file/64976F59BF060718C9109D36C27AD0F40F06BB32/436368.png",
+   "description": "+9% Damage vs. Undead\n-8% Damage from Undead\n+10% Experience from Kills"
+  }
+ }
+}

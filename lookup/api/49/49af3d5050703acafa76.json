@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:14500",
+ "request": {
+  "api": "/v2/items",
+  "id": "14500"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Cleric's Elder Wood Warhorn",
+  "description": "",
+  "type": "Weapon",
+  "level": 75,
+  "rarity": "Fine",
+  "vendor_value": 62,
+  "default_skin": 3968,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 14500,
+  "chat_link": "[&AgGkOAAA]",
+  "icon": "https://render.guildwars2.com/file/5A0593B5164DE87591029323F7D90775D716001D/65530.png",
+  "details": {
+   "type": "Warhorn",
+   "damage_type": "Physical",
+   "min_power": 570,
+   "max_power": 630,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 234.88,
+   "infix_upgrade": {
+    "id": 155,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 59
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 59
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 82
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

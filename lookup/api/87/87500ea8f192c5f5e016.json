@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:14519",
+ "request": {
+  "api": "/v2/items",
+  "id": "14519"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Knight's Hard Wood Warhorn",
+  "description": "",
+  "type": "Weapon",
+  "level": 55,
+  "rarity": "Fine",
+  "vendor_value": 48,
+  "default_skin": 3998,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 14519,
+  "chat_link": "[&AgG3OAAA]",
+  "icon": "https://render.guildwars2.com/file/5A0593B5164DE87591029323F7D90775D716001D/65530.png",
+  "details": {
+   "type": "Warhorn",
+   "damage_type": "Physical",
+   "min_power": 394,
+   "max_power": 436,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 150.464,
+   "infix_upgrade": {
+    "id": 158,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 38
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 38
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 53
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13273",
+ "request": {
+  "api": "/v2/items",
+  "id": "13273"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Garnet Copper Amulet",
+  "description": "",
+  "type": "Trinket",
+  "level": 20,
+  "rarity": "Fine",
+  "vendor_value": 48,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13273,
+  "chat_link": "[&AgHZMwAA]",
+  "icon": "https://render.guildwars2.com/file/3F773DD6A70DF8BDD8F5E254F3BA625C7A5CBB65/340126.png",
+  "details": {
+   "type": "Amulet",
+   "infusion_slots": [],
+   "attribute_adjustment": 42.112,
+   "infix_upgrade": {
+    "id": 137,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 15
+     }
+    ]
+   },
+   "suffix_item_id": 24464,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

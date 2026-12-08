@@ -1,0 +1,54 @@
+{
+ "key": "api:/v2/items:10569",
+ "request": {
+  "api": "/v2/items",
+  "id": "10569"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Valkyrie Barbaric Boots",
+  "description": "",
+  "type": "Armor",
+  "level": 70,
+  "rarity": "Fine",
+  "vendor_value": 72,
+  "default_skin": 232,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 10569,
+  "chat_link": "[&AgFJKQAA]",
+  "icon": "https://render.guildwars2.com/file/BEEA9D153C3323AC243E0BA66B37CBCE9BBCCEBF/61360.png",
+  "details": {
+   "type": "Boots",
+   "weight_class": "Heavy",
+   "defense": 114,
+   "infusion_slots": [],
+   "attribute_adjustment": 79.728,
+   "infix_upgrade": {
+    "id": 157,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 28
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 20
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 20
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

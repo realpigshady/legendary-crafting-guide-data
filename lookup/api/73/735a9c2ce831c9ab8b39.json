@@ -1,0 +1,50 @@
+{
+ "key": "api:/v2/items:13311",
+ "request": {
+  "api": "/v2/items",
+  "id": "13311"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Lapis Silver Ring",
+  "description": "",
+  "type": "Trinket",
+  "level": 30,
+  "rarity": "Fine",
+  "vendor_value": 47,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13311,
+  "chat_link": "[&AgH/MwAA]",
+  "icon": "https://render.guildwars2.com/file/AEB7D5DC7717C851B7C0BE78F7B5F43D485CE7D9/340144.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 50.16,
+   "infix_upgrade": {
+    "id": 149,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 13
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 18
+     }
+    ]
+   },
+   "suffix_item_id": 24470,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:11838",
+ "request": {
+  "api": "/v2/items",
+  "id": "11838"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Rampager's Noble Gloves",
+  "description": "",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Rare",
+  "vendor_value": 160,
+  "default_skin": 252,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 11838,
+  "chat_link": "[&AgE+LgAA]",
+  "icon": "https://render.guildwars2.com/file/04D6DAB3CCB0CF65A2CEE2F7BAA4CFC44CBA369C/61442.png",
+  "details": {
+   "type": "Gloves",
+   "weight_class": "Medium",
+   "defense": 139,
+   "infusion_slots": [],
+   "attribute_adjustment": 113.184,
+   "infix_upgrade": {
+    "id": 159,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 28
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 40
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 28
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

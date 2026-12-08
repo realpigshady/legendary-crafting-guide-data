@@ -1,0 +1,63 @@
+{
+ "key": "api:/v2/items:24650",
+ "request": {
+  "api": "/v2/items",
+  "id": "24650"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Major Sigil of Icebrood Slaying",
+  "description": "<c=@abilitytype>Element: </c>Pain<br>Double-click to apply to a weapon.",
+  "type": "UpgradeComponent",
+  "level": 39,
+  "rarity": "Rare",
+  "vendor_value": 108,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 24650,
+  "chat_link": "[&AgFKYAAA]",
+  "icon": "https://render.guildwars2.com/file/78A6F2B1540FAB9409FDD0E60003A248CBF796F6/221032.png",
+  "details": {
+   "type": "Sigil",
+   "flags": [
+    "ShortBow",
+    "Dagger",
+    "Focus",
+    "Greatsword",
+    "Hammer",
+    "Harpoon",
+    "Mace",
+    "Pistol",
+    "Rifle",
+    "Scepter",
+    "Shield",
+    "Speargun",
+    "Axe",
+    "Staff",
+    "Sword",
+    "Torch",
+    "Trident",
+    "Warhorn",
+    "LongBow"
+   ],
+   "infusion_upgrade_flags": [],
+   "attribute_adjustment": 0,
+   "infix_upgrade": {
+    "id": 296,
+    "buff": {
+     "skill_id": 9339,
+     "description": "+5% Strike Damage vs. Icebrood\n+2% Strike Damage"
+    },
+    "attributes": []
+   },
+   "suffix": "of Icebrood Slaying"
+  }
+ }
+}

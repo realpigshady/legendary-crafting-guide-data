@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/items:14964",
+ "request": {
+  "api": "/v2/items",
+  "id": "14964"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Resilient Bronze Mace",
+  "description": "",
+  "type": "Weapon",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 20,
+  "default_skin": 3945,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 14964,
+  "chat_link": "[&AgF0OgAA]",
+  "icon": "https://render.guildwars2.com/file/415D42C379B3AE75721E59D76E5F170926C416C1/65228.png",
+  "details": {
+   "type": "Mace",
+   "damage_type": "Physical",
+   "min_power": 182,
+   "max_power": 206,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 31.744,
+   "infix_upgrade": {
+    "id": 140,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 11
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

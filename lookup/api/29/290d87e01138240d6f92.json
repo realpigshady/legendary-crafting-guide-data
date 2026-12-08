@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/items:14953",
+ "request": {
+  "api": "/v2/items",
+  "id": "14953"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Precise Bronze Sword",
+  "description": "",
+  "type": "Weapon",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 20,
+  "default_skin": 4047,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 14953,
+  "chat_link": "[&AgFpOgAA]",
+  "icon": "https://render.guildwars2.com/file/D10679012504F6AD5829D1DF9F36303FE2EB46B4/64343.png",
+  "details": {
+   "type": "Sword",
+   "damage_type": "Physical",
+   "min_power": 184,
+   "max_power": 204,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 31.744,
+   "infix_upgrade": {
+    "id": 138,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 11
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

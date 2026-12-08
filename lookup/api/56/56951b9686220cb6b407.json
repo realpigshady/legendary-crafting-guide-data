@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:48696",
+ "request": {
+  "api": "/v2/items",
+  "id": "48696"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Settler's Emblazoned Shoulders",
+  "description": "",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 240,
+  "default_skin": 195,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 48696,
+  "chat_link": "[&AgE4vgAA]",
+  "icon": "https://render.guildwars2.com/file/133E6EFBE67F7D962398BA000416F9C6C54063C0/61615.png",
+  "details": {
+   "type": "Shoulders",
+   "weight_class": "Medium",
+   "defense": 97,
+   "infusion_slots": [],
+   "attribute_adjustment": 128.04,
+   "infix_upgrade": {
+    "id": 700,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 45
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 32
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 32
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

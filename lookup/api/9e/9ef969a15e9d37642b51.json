@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13271",
+ "request": {
+  "api": "/v2/items",
+  "id": "13271"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Malachite Copper Ring",
+  "description": "",
+  "type": "Trinket",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 30,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13271,
+  "chat_link": "[&AgHXMwAA]",
+  "icon": "https://render.guildwars2.com/file/6339F34317303BF8CA9B4FD7BBC5DA3BA2775525/340124.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 23.808,
+   "infix_upgrade": {
+    "id": 140,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 8
+     }
+    ]
+   },
+   "suffix_item_id": 24466,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

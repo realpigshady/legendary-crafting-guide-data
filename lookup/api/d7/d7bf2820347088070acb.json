@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/items:13731",
+ "request": {
+  "api": "/v2/items",
+  "id": "13731"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Precise Green Wood Scepter",
+  "description": "",
+  "type": "Weapon",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 20,
+  "default_skin": 3895,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 13731,
+  "chat_link": "[&AgGjNQAA]",
+  "icon": "https://render.guildwars2.com/file/2696C7FBBB99549E700204A9A11F75B0D50CEC2E/65334.png",
+  "details": {
+   "type": "Scepter",
+   "damage_type": "Physical",
+   "min_power": 182,
+   "max_power": 206,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 31.744,
+   "infix_upgrade": {
+    "id": 138,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 11
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

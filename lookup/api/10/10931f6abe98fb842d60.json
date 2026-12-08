@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:48593",
+ "request": {
+  "api": "/v2/items",
+  "id": "48593"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Shaman's Draconic Legs",
+  "description": "",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 240,
+  "default_skin": 132,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 48593,
+  "chat_link": "[&AgHRvQAA]",
+  "icon": "https://render.guildwars2.com/file/5B4F503619F5F5C659E961E76E290BAB6F234816/61566.png",
+  "details": {
+   "type": "Leggings",
+   "weight_class": "Heavy",
+   "defense": 242,
+   "infusion_slots": [],
+   "attribute_adjustment": 256.08,
+   "infix_upgrade": {
+    "id": 153,
+    "attributes": [
+     {
+      "attribute": "Vitality",
+      "modifier": 90
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 64
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 64
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

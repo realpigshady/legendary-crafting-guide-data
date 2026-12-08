@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:47976",
+ "request": {
+  "api": "/v2/items",
+  "id": "47976"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Ferratus's Striders",
+  "description": "<c=@flavor>Crafted in the style of the renowned charr armorer, Ferratus Blightaxe.</c>",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 240,
+  "default_skin": 117,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 47976,
+  "chat_link": "[&AgFouwAA]",
+  "icon": "https://render.guildwars2.com/file/33BC7FAC99DD9F5E68DFEAED70AC3145DBA707B0/699207.png",
+  "details": {
+   "type": "Boots",
+   "weight_class": "Medium",
+   "defense": 165,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 134.442,
+   "infix_upgrade": {
+    "id": 154,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 34
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 34
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 47
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

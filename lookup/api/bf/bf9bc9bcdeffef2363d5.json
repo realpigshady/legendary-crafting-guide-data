@@ -1,0 +1,68 @@
+{
+ "key": "api:/v2/items:95714",
+ "request": {
+  "api": "/v2/items",
+  "id": "95714"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Togo's Leggings",
+  "description": "<c=@flavor>Crafted in the style of the beloved headmaster, Togo.</c>",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 240,
+  "default_skin": 112,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 95714,
+  "chat_link": "[&AgHidQEA]",
+  "icon": "https://render.guildwars2.com/file/0D284759AF7E3E9454210A3E7DECF0000B7E5D7F/699203.png",
+  "details": {
+   "type": "Leggings",
+   "weight_class": "Medium",
+   "defense": 229,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 268.884,
+   "infix_upgrade": {
+    "id": 1686,
+    "attributes": [
+     {
+      "attribute": "Vitality",
+      "modifier": 81
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 81
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 44
+     },
+     {
+      "attribute": "ConditionDuration",
+      "modifier": 44
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

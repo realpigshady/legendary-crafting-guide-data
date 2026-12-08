@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:8874",
+ "request": {
+  "api": "/v2/items",
+  "id": "8874"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Potent Potion of Ice Brood Slaying",
+  "type": "Consumable",
+  "level": 70,
+  "rarity": "Fine",
+  "vendor_value": 2,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 8874,
+  "chat_link": "[&AgGqIgAA]",
+  "icon": "https://render.guildwars2.com/file/DAFCBF617A0CD468E20F911DD64BB9616195543F/63169.png",
+  "details": {
+   "type": "Utility",
+   "duration_ms": 1800000,
+   "apply_count": 1,
+   "name": "Enhancement",
+   "icon": "https://render.guildwars2.com/file/64976F59BF060718C9109D36C27AD0F40F06BB32/436368.png",
+   "description": "+9% Damage vs. Ice Brood\n-8% Damage from Ice Brood\n+10% Experience from Kills"
+  }
+ }
+}

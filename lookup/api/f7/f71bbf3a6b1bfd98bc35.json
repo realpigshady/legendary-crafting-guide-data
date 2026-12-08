@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/items:15013",
+ "request": {
+  "api": "/v2/items",
+  "id": "15013"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Precise Bronze Spear",
+  "description": "",
+  "type": "Weapon",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 30,
+  "default_skin": 3977,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 15013,
+  "chat_link": "[&AgGlOgAA]",
+  "icon": "https://render.guildwars2.com/file/9AC302D1031B5C31806D0703FBC1944C01D4A240/561998.png",
+  "details": {
+   "type": "Harpoon",
+   "damage_type": "Physical",
+   "min_power": 184,
+   "max_power": 204,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 63.488,
+   "infix_upgrade": {
+    "id": 138,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 22
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

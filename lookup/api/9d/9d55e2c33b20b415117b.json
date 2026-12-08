@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13359",
+ "request": {
+  "api": "/v2/items",
+  "id": "13359"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Tiger's Eye Copper Amulet",
+  "description": "",
+  "type": "Trinket",
+  "level": 20,
+  "rarity": "Fine",
+  "vendor_value": 48,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13359,
+  "chat_link": "[&AgEvNAAA]",
+  "icon": "https://render.guildwars2.com/file/0D57CD3405090FE1050D9556471C3906A3076777/340132.png",
+  "details": {
+   "type": "Amulet",
+   "infusion_slots": [],
+   "attribute_adjustment": 42.112,
+   "infix_upgrade": {
+    "id": 138,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 15
+     }
+    ]
+   },
+   "suffix_item_id": 24467,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

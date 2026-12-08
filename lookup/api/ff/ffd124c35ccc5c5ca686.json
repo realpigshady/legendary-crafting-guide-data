@@ -1,0 +1,58 @@
+{
+ "key": "api:/v2/items:15471",
+ "request": {
+  "api": "/v2/items",
+  "id": "15471"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Valkyrie Krait Slayer",
+  "description": "",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Rare",
+  "vendor_value": 297,
+  "default_skin": 4089,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 15471,
+  "chat_link": "[&AgFvPAAA]",
+  "icon": "https://render.guildwars2.com/file/75E8103E4106F879A35D78B1EC0ED3BE78D5450F/574992.png",
+  "details": {
+   "type": "Greatsword",
+   "damage_type": "Physical",
+   "min_power": 882,
+   "max_power": 975,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 603.648,
+   "infix_upgrade": {
+    "id": 157,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 211
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 151
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 151
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

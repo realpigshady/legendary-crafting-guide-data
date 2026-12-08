@@ -1,0 +1,69 @@
+{
+ "key": "api:/v2/items:84936",
+ "request": {
+  "api": "/v2/items",
+  "id": "84936"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "The Twins' Razor",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 10000,
+  "default_skin": 4240,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 84936,
+  "chat_link": "[&AgHISwEA]",
+  "icon": "https://render.guildwars2.com/file/65E611CD7B50615D4B19F7BA2B141E1FF853B1B9/631931.png",
+  "details": {
+   "type": "Dagger",
+   "damage_type": "Physical",
+   "min_power": 970,
+   "max_power": 1030,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 358.512,
+   "infix_upgrade": {
+    "id": 1344,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 108
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 59
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 59
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 108
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}
