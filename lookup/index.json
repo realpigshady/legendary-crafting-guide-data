@@ -223,6 +223,10 @@
   "file": "api/78/78fc262f2af84a380193.json",
   "fetched": "2026-12-08T23:10:30Z"
  },
+ "api:/v2/items:100137": {
+  "file": "api/b6/b635cc4b4d106c6cbfae.json",
+  "fetched": "2026-12-08T23:12:54Z"
+ },
  "api:/v2/items:101185": {
   "file": "api/25/252ef201834033ec5127.json",
   "fetched": "2026-12-04T00:37:08Z"
@@ -1083,6 +1087,10 @@
   "file": "api/85/850cdc8ee9b656520c03.json",
   "fetched": "2026-12-08T16:29:35Z"
  },
+ "api:/v2/items:68314": {
+  "file": "api/8d/8da5b8eed35c98dd58f2.json",
+  "fetched": "2026-12-08T23:12:54Z"
+ },
  "api:/v2/items:70064": {
   "file": "api/ae/ae4a930ce9db640d1f1d.json",
   "fetched": "2026-12-04T20:53:38Z"
@@ -1899,6 +1907,10 @@
   "file": "api/65/65c5f117ba20f93e4211.json",
   "fetched": "2026-12-04T20:53:38Z"
  },
+ "api:/v2/items:99961": {
+  "file": "api/69/693e3d3655b618092131.json",
+  "fetched": "2026-12-08T23:12:54Z"
+ },
  "api:/v2/legendaryarmory": {
   "file": "api/6f/6faa639c515317ee823e.json",
   "fetched": "2026-12-08T14:53:54Z"
@@ -2303,9 +2315,425 @@
   "file": "api/13/1378a282e75924de54ec.json",
   "fetched": "2026-12-08T11:04:40Z"
  },
+ "api:/v2/wizardsvault": {
+  "file": "api/d5/d5e35842fab368a01636.json",
+  "fetched": "2026-12-08T23:12:54Z"
+ },
  "api:/v2/wizardsvault/listings": {
   "file": "api/1a/1a8e6336287e3996be15.json",
   "fetched": "2026-12-08T23:10:31Z"
+ },
+ "api:/v2/wizardsvault/listings:1": {
+  "file": "api/87/876150dd7b2c3d128c78.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:10": {
+  "file": "api/5d/5d5bc1451efdfae25f91.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:100": {
+  "file": "api/e6/e606c75b2994bb653b18.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:101": {
+  "file": "api/6d/6d13bed54a5f775b3462.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:102": {
+  "file": "api/f8/f846a30dd508b161a2b1.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:103": {
+  "file": "api/7f/7fb1dfbf9beb651c79ca.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:11": {
+  "file": "api/d7/d72d2a1352f38e3c1dda.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:12": {
+  "file": "api/02/02c1a4827f6d477751be.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:13": {
+  "file": "api/21/21c90f63fc170ea9c567.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:14": {
+  "file": "api/7f/7f6126811de297fa26ed.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:15": {
+  "file": "api/d9/d946dbc57c3620f6d387.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:16": {
+  "file": "api/fd/fd5c3e20e2ff13e0da48.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:17": {
+  "file": "api/bf/bf296fca0f6882279acc.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:18": {
+  "file": "api/6d/6d09b025416ba81d1305.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:19": {
+  "file": "api/59/5901e5349fa40cc0c0c7.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:2": {
+  "file": "api/8a/8a67b4e7309dc39aff72.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:20": {
+  "file": "api/54/5435a610a1daed9bcbd9.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:21": {
+  "file": "api/ec/ecec9b3498115659c93d.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:22": {
+  "file": "api/5c/5cd320959c89d1725df4.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:23": {
+  "file": "api/c1/c1b7d6df3df9988538b9.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:24": {
+  "file": "api/ca/caeceb5f50067bfe6cb0.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:25": {
+  "file": "api/f3/f3944f0e9d70f643e2bc.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:26": {
+  "file": "api/51/510908bffd2368e696c0.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:27": {
+  "file": "api/ec/ecd436e8041dfeafe922.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:28": {
+  "file": "api/7b/7b29a83ba358be80af62.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:29": {
+  "file": "api/5e/5e0ca33236ba36e74346.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:3": {
+  "file": "api/86/869d0ed4a83e8ec6a68f.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:30": {
+  "file": "api/27/27b13ccd37ccff32b033.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:31": {
+  "file": "api/be/bec2bf346a7bb5e009b2.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:32": {
+  "file": "api/0e/0eee3e490a84dc6280da.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:33": {
+  "file": "api/a4/a421b13d9a6c660abdbb.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:34": {
+  "file": "api/3d/3d5f4ed1c1345c53a620.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:35": {
+  "file": "api/60/6081dd2c8ad722c4f73e.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:36": {
+  "file": "api/79/7996fd9b3a5ded599d02.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:37": {
+  "file": "api/13/139aab27a9f196e962a8.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:38": {
+  "file": "api/ba/ba562987ea981f2bc2f1.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:39": {
+  "file": "api/4f/4f01ab3f6cb7cb9c7619.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:4": {
+  "file": "api/d2/d22f4a3d574d9d15bee0.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:40": {
+  "file": "api/7d/7d711878f4e39d92d674.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:41": {
+  "file": "api/ab/abb427b2018a5144d924.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:42": {
+  "file": "api/3d/3d3a03cbe1c98f426280.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:43": {
+  "file": "api/f6/f6a8ba67f862c9ba01fd.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:44": {
+  "file": "api/5e/5e6dca92c55c6feaa602.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:45": {
+  "file": "api/e5/e58115a13fbaf34dac44.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:46": {
+  "file": "api/c4/c45682289752775e9e4e.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:47": {
+  "file": "api/7c/7cd56d2b0629f105e0e4.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:48": {
+  "file": "api/1a/1a4de241ba637aef7bd8.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:49": {
+  "file": "api/75/7597e0fb246eb9a65df0.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:5": {
+  "file": "api/cd/cdf2df16b02152308728.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:50": {
+  "file": "api/ea/ea842786f6f6595e7060.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:51": {
+  "file": "api/05/05cce3f6cae68b95b489.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:52": {
+  "file": "api/42/42f91b986084909befc9.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:53": {
+  "file": "api/d2/d219241f841131e02d27.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:54": {
+  "file": "api/dd/dd02df42eaf8d6473c57.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:55": {
+  "file": "api/0f/0ffb7dbe5b0d9cf0d0e8.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:56": {
+  "file": "api/b8/b8ff615899494372d79c.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:57": {
+  "file": "api/3d/3d711536ed07c2c35fb4.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:58": {
+  "file": "api/c1/c1fe0c871591f3034d6e.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:59": {
+  "file": "api/b7/b760992a2c8a5999840d.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:6": {
+  "file": "api/97/97ec56cf905779ae5d88.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:60": {
+  "file": "api/3f/3f2ea5c6091ddd08caf5.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:61": {
+  "file": "api/75/75fe2a340ccb79d754a2.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:62": {
+  "file": "api/57/5784561e1fa2aefb95a7.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:63": {
+  "file": "api/d5/d5212310fa067b68e239.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:64": {
+  "file": "api/81/81312e5d7daf66c5b5d8.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:65": {
+  "file": "api/80/80c4ddb1aef380e7830f.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:66": {
+  "file": "api/f7/f7021fa99111cd672c19.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:67": {
+  "file": "api/de/de6700c6186c9642e73b.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:68": {
+  "file": "api/e9/e98dac50cbc9aef55d1e.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:69": {
+  "file": "api/62/62969dc943cf0ceaef68.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:7": {
+  "file": "api/b1/b1e6c1644af434147185.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:70": {
+  "file": "api/64/648dae14798d45c53ad7.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:71": {
+  "file": "api/f6/f6d9faae74fc78e6697f.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:72": {
+  "file": "api/b9/b9df0753f0feb31aac80.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:73": {
+  "file": "api/67/67e6af43cdc3b5886657.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:74": {
+  "file": "api/c3/c3422dd90377e1df37b7.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:75": {
+  "file": "api/93/93d3bbb9085ad32e968a.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:76": {
+  "file": "api/c0/c08eca2eaf37f6c18141.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:77": {
+  "file": "api/a9/a99b5cb5ac84cbcbb2ed.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:78": {
+  "file": "api/09/09c91b4b7062954e0121.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:79": {
+  "file": "api/2f/2f8c0ad15aa7cd3556de.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:8": {
+  "file": "api/52/52f01c3c40f36fe9d7b6.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:80": {
+  "file": "api/58/583300739a0d93c9f114.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:81": {
+  "file": "api/d4/d4719f3eaddfc08c5e6a.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:82": {
+  "file": "api/ec/ece0f16473776c0c1860.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:83": {
+  "file": "api/ac/ac71142cfe6bd0c6670f.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:84": {
+  "file": "api/9d/9d44df159d4f099b6f4f.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:85": {
+  "file": "api/59/5924cfc77da421a37c6a.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:86": {
+  "file": "api/40/406d7532871b10f60072.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:87": {
+  "file": "api/10/105e6a2b9b3aaf60f7d1.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:88": {
+  "file": "api/a8/a874a0da685093bab94c.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:89": {
+  "file": "api/b5/b55e72b79c9fc1dc95e5.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:9": {
+  "file": "api/b8/b8b67abef0621b354d18.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:90": {
+  "file": "api/8a/8a604db0e44ebd5903e2.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:91": {
+  "file": "api/cc/cc6686cad1e48a09b90f.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:92": {
+  "file": "api/0f/0fb94b059df9f19c8107.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:93": {
+  "file": "api/f5/f5f361c590a3a369a33d.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:94": {
+  "file": "api/c2/c27580ac10f59cfc00bc.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:95": {
+  "file": "api/f2/f2dceee0214c66e92ffa.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:96": {
+  "file": "api/41/41d2b6e359085ba4487b.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:97": {
+  "file": "api/b7/b79f117309a04a35b4ec.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:98": {
+  "file": "api/4d/4d4ce32bfcbd9aab54fa.json",
+  "fetched": "2026-12-08T23:12:52Z"
+ },
+ "api:/v2/wizardsvault/listings:99": {
+  "file": "api/a4/a41b72770a7336136013.json",
+  "fetched": "2026-12-08T23:12:52Z"
  },
  "api:/v2/wizardsvault/listings:all": {
   "file": "api/23/236dc62fa87b455fe1b0.json",
