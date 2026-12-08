@@ -53,7 +53,7 @@ def test_audit_sources():
     assert st["salvage_sources"] == 2 and st["extra_nodes"] == 85   # 13 + 62 boxes the overlay opens (Data 2026-12-04) + 10
     # Matrix Cube Key: the Fire Elemental yields it, the node names that activity (DATA_HANDOVER 21)
     assert final["evt:core-wb:fire_elemental"]["yields"] == [{"node_id": "item:19389", "count": 1}]
-    assert nodes["item:19389"]["sources"] == [{"kind": "activity", "inputs": [], "activity_id": "evt:core-wb:fire_elemental"}]
+    assert nodes["item:19389"]["sources"] == [{"kind": "activity", "inputs": [], "activity_id": "evt:core-wb:fire_elemental", "extra_minutes": 30}]
     # recipe sheets: a vendor node at three NPCs for 10 gold, linked to the craft it teaches, not an input (DATA_HANDOVER 26)
     sh = nodes["item:75645"]["sources"][0]
     assert sh["inputs"] == [{"node_id": "currency:1", "count": 100000}]

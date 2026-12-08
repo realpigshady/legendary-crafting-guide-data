@@ -220,6 +220,11 @@
                   "minimum": 0,
                   "description": "reward: minutes per step (0/absent = default estimate)"
                 },
+                "extra_minutes": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "activity: minutes the item takes on top of the run (charging the Matrix Cube Key: 30); the addon ignores it until Planner reads it"
+                },
                 "steps_per_day": {
                   "type": "integer",
                   "minimum": 1,
