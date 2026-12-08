@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:87038",
+ "request": {
+  "api": "/v2/items",
+  "id": "87038"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Simple Olmakhan Bandolier",
+  "description": "20 slots. If possible, containers and consumable items will fill this box before other empty spaces. The contents of this box will not move when inventory is sorted.",
+  "type": "Bag",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 128,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 87038,
+  "chat_link": "[&AgH+UwEA]",
+  "icon": "https://render.guildwars2.com/file/1EF0A5CD53D803C9479AAA58C7C05DECAB1B033D/1947047.png",
+  "details": {
+   "no_sell_or_sort": false,
+   "size": 20
+  }
+ }
+}

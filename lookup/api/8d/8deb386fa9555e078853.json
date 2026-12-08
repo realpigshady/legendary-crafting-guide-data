@@ -1,0 +1,88 @@
+{
+ "key": "api:/v2/achievements:4708",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4708"
+ },
+ "fetched": "2026-12-08T13:48:21Z",
+ "source": "api",
+ "reply": {
+  "id": 4708,
+  "name": "Championship Bout",
+  "description": "",
+  "requirement": "Defeat all champions in Dragonfall.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Ley-Infused Branded Air Elemental"
+   },
+   {
+    "type": "Text",
+    "text": "Ley-Infused Branded Devourer"
+   },
+   {
+    "type": "Text",
+    "text": "Ley-Infused Hydra"
+   },
+   {
+    "type": "Text",
+    "text": "Ley-Infused Nature Elemental"
+   },
+   {
+    "type": "Text",
+    "text": "Ley-Infused Shadow Elemental"
+   },
+   {
+    "type": "Text",
+    "text": "Champion Abyssal"
+   },
+   {
+    "type": "Text",
+    "text": "Champion Nature Elemental"
+   },
+   {
+    "type": "Text",
+    "text": "Arbiter of the Dead"
+   },
+   {
+    "type": "Text",
+    "text": "Ley-Infused Branded Forgotten Priest"
+   },
+   {
+    "type": "Text",
+    "text": "Ley-Infused Branded Hydra"
+   },
+   {
+    "type": "Text",
+    "text": "Ley-Infused Branded Ogre"
+   },
+   {
+    "type": "Text",
+    "text": "Ley-Infused Ghost Flayer"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 12,
+    "points": 4
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 90534,
+    "count": 1
+   }
+  ]
+ }
+}
