@@ -1,3 +1,71 @@
+# Night 2026-12-08  (status: open)
+Runs: data https://claude.ai/code/session_01T6dtVnZKJ5T861AjNy25nH 23:57 (7 December)-running London
+
+Start of the night: the 2026-12-07 report says "Promoted", so data `night` was reset to data `main` (8722a83) and the lock put back on top. The night is named after the morning it ends on (2026-12-08), as last night's was; the run started at 23:57 on 7 December, three minutes before the night cap.
+
+## Rule changes
+- None.
+
+## Items
+
+### D2 Raid wings and challenge-mode rows into the night pack: done
+- Branch `night-2026-12-08-D2` (data repo): merge of `raid-wings` f90b044; merged into `night` as 6651c76. The night-pack publish committed its snapshot to `night` as eba4bcf.
+- Gate: data tests 143 passed. Offline build: 206 legendaries, 1,916 nodes, 825 activities (was 819), warnings unchanged (148 lines). Addon regression on addon `main` 7b13c03 with `--pack data:f90b044`: run 47949577791, exit 0, all_v2 0 failed, sets_v2 0 failed, native tests passed. Full new baselines from accept run 47950275251 (same commit and pack), used only to explain the moves below and not committed: the data lane does not edit the addon repo; N5 accepts its own baselines against this pack.
+- Night pack: published as `night-pack`, run 47954310309 (success; "Offline rebuild matches" green; `Publish` to `latest` skipped). This was the first second publish of `night-pack`: the same release (id 471699055) is still a pre-release, not a draft, not latest, 12 files; its `pack.json` was replaced (2,481,718 B, sha256 d404284697d1...), and the file served at `releases/download/night-pack/pack.json` has that sha256 and matches `pack.json.sha256`. The published pack equals the offline build of 6651c76 except `generated_at` and `stale_sources`. `latest` untouched: release 472190245, all 11 files with the same ids and sizes before and after; it is still the repo's Latest.
+
+What the pack now has (category in brackets):
+
+| Row | Category | Time | Magnetite Shards | Legendary Insight | Week limit |
+|---|---|---|---|---|---|
+| Spirit Vale | Raids | 45 min | 38 | 4 | 1 |
+| Salvation Pass | Raids | 45 min | 42 | 3 | 1 |
+| Stronghold of the Faithful | Raids | 45 min | 34 | 4 | 1, shared with its CM row |
+| Bastion of the Penitent | Raids | 45 min | 52 | 4 | 1, shared with its CM row |
+| Hall of Chains | Raids | 45 min | 58 | 4 | 1, shared with its CM row |
+| Mythwright Gambit | Raids | 45 min | 50 | 3 | 1, shared with its CM row |
+| The Key of Ahdashim | Raids | 45 min | 46 | 3 | 1, shared with its CM row |
+| Mount Balrior | Raids | 45 min | 55 | 3 | 1, shared with its CM row |
+| Stronghold of the Faithful (challenge mode) | CM Raids | 67.5 min | 44 | 4 | shared |
+| Bastion of the Penitent (challenge mode) | CM Raids | 67.5 min | 92 | 4 | shared |
+| Hall of Chains (challenge mode) | CM Raids | 67.5 min | 78 | 4 | shared |
+| Mythwright Gambit (challenge mode) | CM Raids | 67.5 min | 80 | 3 | shared |
+| The Key of Ahdashim (challenge mode) | CM Raids | 67.5 min | 76 | 3 | shared |
+| Mount Balrior (challenge mode) | CM Raids | 67.5 min | 85 | 3 | shared |
+| Daily raid bounties (4 encounters) | Raids | 45 min | (bounty yields) | | once a day |
+
+Category counts: Raids 10 (the 8 wings, the daily raid bounties and Forsaken Thicket, an older place row with no time or yields), CM Raids 6; every other category unchanged. Pack nodes: only Magnetite Shard (13 new activity sources) and Legendary Insight (6 new, the CM rows) changed.
+
+Plan moves (all small; largest first). The cause of all of them is the same: raid wings now have a time and their shard and Insight yields, and the CM rows are new, so plans that need Magnetite Shards or Legendary Insight can clear whole wings once a week.
+1. Aurora (all legendaries list), Balanced and Fastest: 34 -> 33 days, 135 -> 129 h, gold unchanged. A single-goal run (pack-check run 47954109775) shows the plan clearing Bastion of the Penitent (CM), Mount Balrior (CM) and Hall of Chains once a week for 5 weeks: 1,175 shards and 55 Insight for 15 h. Aurora Cheapest: 85 -> 84 days, 337 -> 334 h, +1g.
+2. Five Cheapest plans finish one day later (Flames of War +4 h -4g; The Shining Blade and Claw of the Khan-Ur +2 h -4g; Eureka +2 h; Pharus +1 h; Meteorlogicus +0 h -1g): the cheaper raid shards change which weekly sources fill the last week, and whole runs a day round to one more day.
+3. Perfected Envoy (Heavy) full set, Balanced and Fastest: 80 -> 79 h, +22g; (Light): 79 -> 80 h, -8g; (Medium) small. Envoy armor needs Legendary Insight, which the wings now give with a time.
+4. Everything else: 87 of 196 legendary lines and 3 of 15 set lines changed, almost all Fastest gold by a few gold (overall +92g summed over 103 strategy moves, -6 h summed); 3 plans one day sooner, 6 one day later.
+5. Schedule slips: legendaries still 26 of 618 plans end after their finish day (HOPE Cheapest no longer slips, Aurene's Claw Cheapest now ends 7 days after its finish, the worst is 7 days, was 6); sets 0 -> 4 of 63 (Envoy Heavy and Light, Balanced and Fastest, by 1 day). Aurora single-goal: Fastest's schedule now takes 7 days for a +7 finish (was 6).
+6. Aurora gate test (aurora_v2): Balanced 24.1 -> 24.2 h, Fastest 24.2 -> 24.3 h, Trading Post +0.17g; salvage counts move by a few pieces.
+
+Known gap until N5: the addon's per-boss raid records are still in the overlay, so these plans can clear a wing and also one of its bosses in the same week. The Aurora Balanced plan above runs Bastion of the Penitent (CM) and Deimos, Hall of Chains and Dhuum, Mount Balrior (CM) and Ura, 5 times each: that boss's weekly loot is counted twice. Part of the gains in moves 1 and 3 may disappear when N5 folds the per-boss records. Only the night DLL reads this pack.
+
+Decision log:
+- D2.1 What to call tonight's night (branch names and report section)?
+  - Options: a) 2026-12-08, the morning it ends on; b) 2026-12-07, the evening it started on.
+  - Pick: a, because last night's report and branches were named after the morning date (its run was at 02:30 on 7 December), and b would clash with the 2026-12-07 section and the addon's `night-2026-12-07-*` branches. Confidence high.
+  - Impact: branch `night-2026-12-08-D2`, this section's title.
+  - Undo: rename only; no data effect.
+- D2.2 Merge conflict in `lookup/index.json` (the queue expected a clean merge).
+  - Options: a) keep every cache entry of both sides (union; on a shared key the newer fetch); b) keep `night`'s index and re-index; c) keep `raid-wings`' index.
+  - Pick: a, because both sides only added entries next to each other in the sorted index (5 wing pages and 1 raid-bounty template call from `raid-wings`, the trader pages from `main`); the result is written in `tools/lookup.py`'s own format and all 340 entries point at files that exist. Confidence high.
+  - Impact: none on the pack (the lookup cache is not read by the build).
+  - Undo: commit f90b044 (the merge).
+- D2.3 Merge although plans move and the per-boss raid records can double count.
+  - Options: a) merge and publish the night pack, report the moves and the gap; b) hold D2 until N5 folds the per-boss records.
+  - Pick: a, because the queue says N5 gates against this pack (N5 cannot start without it), only the night DLL reads `night-pack`, regression exit 0 with 0 failed, and every move traces to the raid rows. Confidence medium (the double count makes some moves look better than they will be).
+  - Impact: night pack has the raid wings; N5 can start.
+  - Undo: revert merge 6651c76 on `night` and republish the night pack.
+
+## For the owner
+- The regression for D2 started at 23:59, a minute before the night cap, so it used the full runner (18 processes); every later job tonight ran under the cap.
+- `raid-wings` did not merge cleanly into `night` as the queue said: `lookup/index.json` conflicted (both sides added cache entries). Resolved as decision D2.2.
+
 # Night 2026-12-07  (status: Promoted 2026-12-07)
 
 Promoted by Lead with the owner at 07:00 London: data `night` (the night-pack publish choice in `build-pack.yml`, which the owner reviewed and accepted, and the 2026-12-07 snapshot) fast-forwarded into data `main`. D1 stays on `raid-wings` as planned; the owner accepted its decisions D1.1 to D1.8, and it ships with the Planner rule that never plans a single raid boss.
