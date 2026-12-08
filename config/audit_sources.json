@@ -1,7 +1,7 @@
 {
   "_note": "Goal audit facts (owner 2026-11-29, addon repo docs/audit/DATA_HANDOVER.md and docs/GOAL_AUDIT.md). Applied by tools/audit_sources.py after the walk, map completion and the other passes. Every id here was checked against the official API (/v2/items, /v2/achievements) on 2026-11-30.",
   "reward_steps": {
-    "_note": "Reward sources whose achievement time the API step count gets wrong. steps x step_minutes is the planned time. DATA_HANDOVER 2: the five (Bonus) Strike Back achievements that give a Chest of Legendary Crafting Materials (item 68352): one step of 20 minutes each (owner, from experience). DATA_HANDOVER 12: Shipwreck Strand Mastery (8880, reward Survivor's Enchanted Compass 106370) and Starlit Weald Mastery (9057, reward Seer Wreath of Service 106627): 2-5 hours of play, planned at 5 hours in 30-60 minute sessions, so 6 steps of 50 minutes.",
+    "_note": "Reward sources whose achievement time the API step count gets wrong. steps x step_minutes is the planned time. DATA_HANDOVER 2: the five (Bonus) Strike Back achievements that give a Chest of Legendary Crafting Materials (item 68352): one step of 20 minutes each (owner, from experience). DATA_HANDOVER 12: Shipwreck Strand Mastery (8880, reward Survivor's Enchanted Compass 106370) and Starlit Weald Mastery (9057, reward Seer Wreath of Service 106627): 2-5 hours of play, planned at 5 hours in 30-60 minute sessions, so 6 steps of 50 minutes. DATA_HANDOVER 24 (owner 2026-12-08: \"we'll go with these time estimates\"; provisional, the owner will replace them with his own times as he plays Vision from the addon's guide): the achievement chains behind Vision's collection parts. Map masteries \"Daybreak\" 12 x 50, \"A Bug in the System\" 13 x 50, \"Long Live the Lich\" 15 x 50, \"A Star to Guide Us\" 15 x 50, \"All or Nothing\" 12 x 50, \"War Eternal\" 5 x 50; Rude Awakening 1 x 30; the three Lasting Bonds collections 1 x 50 each; The Convergence of Sorrow I: Elegy 2 x 45; the six Mist Shard armor achievements Chasing Waterfalls 1 x 30, Putting Out Fires, Life in the Underworld and Cutting Weeds 1 x 40 each, Championship Bout 3 x 30, My Beautiful Infrastructure 2 x 30; Brandstone Research 7 x 15 with steps_per_day 1 (one task a day, wiki revid 3105886; the addon ignores steps_per_day until Planner reads it).",
     "achievements": {
       "5872": {
         "name": "(Bonus) Strike Back: Shiverpeaks Pass",
@@ -37,6 +37,348 @@
         "name": "Starlit Weald Mastery",
         "steps": 6,
         "step_minutes": 50
+      },
+      "4000": {
+        "name": "Brandstone Research",
+        "steps": 7,
+        "step_minutes": 15,
+        "steps_per_day": 1
+      },
+      "4359": {
+        "name": "\"A Star to Guide Us\" Mastery",
+        "steps": 15,
+        "step_minutes": 50
+      },
+      "4376": {
+        "name": "The Convergence of Sorrow I: Elegy",
+        "steps": 2,
+        "step_minutes": 45
+      },
+      "3988": {
+        "name": "\"Daybreak\" Mastery",
+        "steps": 12,
+        "step_minutes": 50
+      },
+      "4093": {
+        "name": "\"A Bug in the System\" Mastery",
+        "steps": 13,
+        "step_minutes": 50
+      },
+      "4195": {
+        "name": "\"Long Live the Lich\" Mastery",
+        "steps": 15,
+        "step_minutes": 50
+      },
+      "4544": {
+        "name": "\"All or Nothing\" Mastery",
+        "steps": 12,
+        "step_minutes": 50
+      },
+      "4689": {
+        "name": "\"War Eternal\" Mastery",
+        "steps": 5,
+        "step_minutes": 50
+      },
+      "4235": {
+        "name": "Rude Awakening",
+        "steps": 1,
+        "step_minutes": 30
+      },
+      "4144": {
+        "name": "Lasting Bonds: Where We Come From",
+        "steps": 1,
+        "step_minutes": 50
+      },
+      "4106": {
+        "name": "Lasting Bonds: What We Do Here",
+        "steps": 1,
+        "step_minutes": 50
+      },
+      "4112": {
+        "name": "Lasting Bonds: What Comes Next",
+        "steps": 1,
+        "step_minutes": 50
+      },
+      "4686": {
+        "name": "Chasing Waterfalls",
+        "steps": 1,
+        "step_minutes": 30
+      },
+      "4740": {
+        "name": "Putting Out Fires",
+        "steps": 1,
+        "step_minutes": 40
+      },
+      "4723": {
+        "name": "Life in the Underworld",
+        "steps": 1,
+        "step_minutes": 40
+      },
+      "4715": {
+        "name": "Cutting Weeds",
+        "steps": 1,
+        "step_minutes": 40
+      },
+      "4708": {
+        "name": "Championship Bout",
+        "steps": 3,
+        "step_minutes": 30
+      },
+      "4687": {
+        "name": "My Beautiful Infrastructure",
+        "steps": 2,
+        "step_minutes": 30
+      }
+    }
+  },
+  "reward_inputs": {
+    "_note": "DATA_HANDOVER 24: Efi's Lasting Bonds collections take the bandolier the previous one gave (wiki Lasting Bonds: Where We Come From revid 3135683, What We Do Here revid 3135857, What Comes Next revid 3061193): Where We Come From takes the Simple Olmakhan Bandolier (The Charge's Box of Inquest Spoils) and gives the Handwoven one, What We Do Here takes the Handwoven and gives the Pocketed, What Comes Next takes the Pocketed and gives the Reinforced Olmakhan Bandolier.",
+    "achievements": {
+      "4144": {
+        "name": "Lasting Bonds: Where We Come From",
+        "inputs": [
+          {
+            "node_id": "item:87038",
+            "count": 1
+          }
+        ]
+      },
+      "4106": {
+        "name": "Lasting Bonds: What We Do Here",
+        "inputs": [
+          {
+            "node_id": "item:87217",
+            "count": 1
+          }
+        ]
+      },
+      "4112": {
+        "name": "Lasting Bonds: What Comes Next",
+        "inputs": [
+          {
+            "node_id": "item:86993",
+            "count": 1
+          }
+        ]
+      }
+    }
+  },
+  "walk_roots": {
+    "_note": "DATA_HANDOVER 24 (owner 2026-12-07 23:04, Vision group 1 option a; rule R23): a collection part's prerequisites are inputs of the collection, so their items must be pack nodes. tools/build_pack.py walks these pages like a family after the legendaries (recipes, vendors, Trading Post and containers from the wiki and API). Astral and Dragonsblood weapons: the collection asks six different ones; the six whose two Trading Post components cost least (sell listings 2026-12-08, lookup cache /v2/commerce/prices) are the same six types for both sets: focus, torch, rifle, warhorn, shield, axe (API recipes 12492 / 12475 / 12502 / 12462 / 12512 / 12473 and 13027 / 13123 / 13068 / 13109 / 13095 / 13093). Mist Shard armor: the light pieces (any one weight class completes the collection; wiki Vision of Equipment: Dragon Champion Armor revid 3065588); each comes from its Dragonfall achievement's box.",
+    "roots": [
+      "Memory Essence Encapsulator",
+      "Marshal's Astral Apparatus",
+      "Marshal's Astral Beacon",
+      "Marshal's Astral Cannon",
+      "Marshal's Astral Harbinger",
+      "Marshal's Astral Disk",
+      "Marshal's Astral Cleaver",
+      "Recipe: Kralkatite Ingot",
+      "Recipe: Astral Apparatus",
+      "Recipe: Astral Beacon",
+      "Recipe: Astral Cannon",
+      "Recipe: Astral Harbinger",
+      "Recipe: Astral Disk",
+      "Recipe: Astral Cleaver",
+      "Banner of the Commander",
+      "Recipe: Banner of the Commander",
+      "Recipe: Banner Pennon",
+      "Dragonsblood Focus",
+      "Dragonsblood Torch",
+      "Dragonsblood Rifle",
+      "Dragonsblood Warhorn",
+      "Dragonsblood Shield",
+      "Dragonsblood Axe",
+      "Dragonsblood Weapon Recipe Book",
+      "Recipe: Diviner's Orichalcum-Imbued Inscription",
+      "Diviner's Mist Shard Coronet",
+      "Diviner's Mist Shard Epaulets",
+      "Diviner's Mist Shard Gambeson",
+      "Diviner's Mist Shard Gloves",
+      "Diviner's Mist Shard Breeches",
+      "Diviner's Mist Shard Walkers",
+      "Reinforced Olmakhan Bandolier"
+    ]
+  },
+  "source_fixes": {
+    "_note": "DATA_HANDOVER 24: Exquisite Serpentite Jewel's jeweler recipe (13122) is in a wiki comment, \"recipe for future reference, not available yet\" (revid 2676963); the walk reads it as an \"other\" source with inputs. Dropped: the jewel comes from the Trading Post (and Thunderhead Peaks drops).",
+    "nodes": {
+      "item:89696": {
+        "name": "Exquisite Serpentite Jewel",
+        "drop_recipe_ids": [
+          "13122"
+        ]
+      }
+    }
+  },
+  "vendor_rows": {
+    "_note": "DATA_HANDOVER 24: vendor rows on the wiki's NPC pages that its vendor data (SMW) does not return. Lady Camilla (revid 3221576): Lacquered Banner Pole for 1 Vial of Awakened Blood + 10 Glob of Ectoplasm + 10 Ancient Wood Log + 100 Inscribed Shard; Recipe: Banner Pennon for 100 Inscribed Shard; Recipe: Banner of the Commander for 1 gold. Kynon (revid 3091858) and Forge Master Hilina (revid 2485738): Dragonsblood Weapon Recipe Book for 500 Volatile Magic + 5 Laurel, requirement Dragonsblood (the story step).",
+    "nodes": {
+      "item:87668": {
+        "name": "Lacquered Banner Pole",
+        "rows": [
+          {
+            "vendors": [
+              "Lady Camilla"
+            ],
+            "inputs": [
+              {
+                "node_id": "item:88023",
+                "count": 1
+              },
+              {
+                "node_id": "item:19721",
+                "count": 10
+              },
+              {
+                "node_id": "item:19725",
+                "count": 10
+              },
+              {
+                "node_id": "item:87645",
+                "count": 100
+              }
+            ]
+          }
+        ]
+      },
+      "item:87988": {
+        "name": "Recipe: Banner Pennon",
+        "rows": [
+          {
+            "vendors": [
+              "Lady Camilla"
+            ],
+            "inputs": [
+              {
+                "node_id": "item:87645",
+                "count": 100
+              }
+            ]
+          }
+        ]
+      },
+      "item:87865": {
+        "name": "Recipe: Banner of the Commander",
+        "rows": [
+          {
+            "vendors": [
+              "Lady Camilla"
+            ],
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 10000
+              }
+            ]
+          }
+        ]
+      },
+      "item:89541": {
+        "name": "Dragonsblood Weapon Recipe Book",
+        "rows": [
+          {
+            "vendors": [
+              "Kynon (Dragonsblood)",
+              "Forge Master Hilina"
+            ],
+            "inputs": [
+              {
+                "node_id": "currency:45",
+                "count": 500
+              },
+              {
+                "node_id": "currency:3",
+                "count": 5
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "reward_sources": {
+    "_note": "DATA_HANDOVER 24 (owner 2026-12-07, Vision group 1: the six Dragonfall achievement boxes first): each light Mist Shard armor piece is the pick from its Dragonfall achievement's box (wiki Mist Shard armor revid 3088502; API /v2/achievements rewards: Chasing Waterfalls 4686 Mist Shard Helm Box 90678, Putting Out Fires 4740 Shoulders Box 90332, Championship Bout 4708 Coat Box 90534, My Beautiful Infrastructure 4687 Glove Box 90195, Life in the Underworld 4723 Leggings Box 90311, Cutting Weeds 4715 Boot Box 90884). The walk's craft sources (25 Mistborn Motes + two Gossamer parts) are replaced: their recipes come from the same achievements, so the first piece of each slot is always the box's (crafts are for other weights only). The Handwoven, Pocketed and Reinforced Olmakhan Bandoliers likewise: each is Efi's reward for a Lasting Bonds collection (reward_inputs), and their recipes come from those collections (research Vision 03-sandswept-isles steps; wiki revids 3135683, 3135857, 3061193), so the walk's craft sources go and only the reward stays (the Simple one keeps its crafts: The Charge teaches them). Simple Olmakhan Bandolier: the Box of Inquest Spoils (87011, reward of The Charge, story achievement 4091; wiki revid 3005374, The Charge revid 3052490) holds the first one, and receiving it is what opens Lasting Bonds (wiki revid 3135683). Its crafts stay (each needs an Olmakhan Charm, whose Fury-Scorched Stones come only from Gathering Storms events with no run time in the pack). One step, minutes left to the planner's default estimate (no owner time yet).",
+    "nodes": {
+      "item:90708": {
+        "name": "Diviner's Mist Shard Coronet",
+        "achievement_id": 4686,
+        "achievement_name": "Chasing Waterfalls",
+        "wiki_page": "Chasing Waterfalls",
+        "replace": true,
+        "guidance": "Complete Chasing Waterfalls in Dragonfall and pick Diviner's Mist Shard Coronet (light) from the Mist Shard Helm Box."
+      },
+      "item:90931": {
+        "name": "Diviner's Mist Shard Epaulets",
+        "achievement_id": 4740,
+        "achievement_name": "Putting Out Fires",
+        "wiki_page": "Putting Out Fires",
+        "replace": true,
+        "guidance": "Complete Putting Out Fires in Dragonfall and pick Diviner's Mist Shard Epaulets (light) from the Mist Shard Shoulders Box."
+      },
+      "item:90620": {
+        "name": "Diviner's Mist Shard Gambeson",
+        "achievement_id": 4708,
+        "achievement_name": "Championship Bout",
+        "wiki_page": "Championship Bout",
+        "replace": true,
+        "guidance": "Complete Championship Bout in Dragonfall and pick Diviner's Mist Shard Gambeson (light) from the Mist Shard Coat Box."
+      },
+      "item:90936": {
+        "name": "Diviner's Mist Shard Gloves",
+        "achievement_id": 4687,
+        "achievement_name": "My Beautiful Infrastructure",
+        "wiki_page": "My Beautiful Infrastructure",
+        "replace": true,
+        "guidance": "Complete My Beautiful Infrastructure in Dragonfall and pick Diviner's Mist Shard Gloves (light) from the Mist Shard Glove Box."
+      },
+      "item:90847": {
+        "name": "Diviner's Mist Shard Breeches",
+        "achievement_id": 4723,
+        "achievement_name": "Life in the Underworld",
+        "wiki_page": "Life in the Underworld",
+        "replace": true,
+        "guidance": "Complete Life in the Underworld in Dragonfall and pick Diviner's Mist Shard Breeches (light) from the Mist Shard Leggings Box."
+      },
+      "item:90432": {
+        "name": "Diviner's Mist Shard Walkers",
+        "achievement_id": 4715,
+        "achievement_name": "Cutting Weeds",
+        "wiki_page": "Cutting Weeds",
+        "replace": true,
+        "guidance": "Complete Cutting Weeds in Dragonfall and pick Diviner's Mist Shard Walkers (light) from the Mist Shard Boot Box."
+      },
+      "item:87217": {
+        "name": "Handwoven Olmakhan Bandolier",
+        "achievement_id": 4144,
+        "achievement_name": "Lasting Bonds: Where We Come From",
+        "wiki_page": "Lasting Bonds: Where We Come From",
+        "replace": true,
+        "guidance": "Efi's reward for Lasting Bonds: Where We Come From (Atholma, Sandswept Isles), for the Simple Olmakhan Bandolier."
+      },
+      "item:86993": {
+        "name": "Pocketed Olmakhan Bandolier",
+        "achievement_id": 4106,
+        "achievement_name": "Lasting Bonds: What We Do Here",
+        "wiki_page": "Lasting Bonds: What We Do Here",
+        "replace": true,
+        "guidance": "Efi's reward for Lasting Bonds: What We Do Here, for the Handwoven Olmakhan Bandolier."
+      },
+      "item:87225": {
+        "name": "Reinforced Olmakhan Bandolier",
+        "achievement_id": 4112,
+        "achievement_name": "Lasting Bonds: What Comes Next",
+        "wiki_page": "Lasting Bonds: What Comes Next",
+        "replace": true,
+        "guidance": "Efi's reward for Lasting Bonds: What Comes Next, for the Pocketed Olmakhan Bandolier."
+      },
+      "item:87038": {
+        "name": "Simple Olmakhan Bandolier",
+        "achievement_id": 4091,
+        "achievement_name": "The Charge",
+        "wiki_page": "The Charge",
+        "steps": 1,
+        "guidance": "The first one comes in the Box of Inquest Spoils for The Charge, the last story step of A Bug in the System; receiving it opens Lasting Bonds: Where We Come From. More can be crafted (recipes from the same box)."
       }
     }
   },
@@ -100,7 +442,7 @@
     "chest_guidance": "Ascended chest from fractal reward chests, raids, strikes and loot boxes: open it and take any piece of ascended gear to salvage."
   },
   "extra_nodes": {
-    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack. DATA_HANDOVER 6: Fractal Encryption (75919, tradeable per the API, dropped by fractal reward chests; the [fast] overlay opens it with BUY-4373's keys). DATA_HANDOVER 8: +1 to +10 Agony Infusion (49424-49433, API). +1 drops from fractal reward chests and Cracked Fractal Encryptions ([fast] loot); each higher tier is the Artificer recipe 2 x the tier below + 1 Thermocatalytic Reagent (recipes 7851-7859, rating 100, API); INFUZ-5959 sells the odd tiers for lower-tier infusions and coin (wiki INFUZ-5959, probe 2026-11-30). Left out: Infusion Deconstruction (one tier into two of the tier below) would make a cycle with the recipes and is never a way up. Crafting bags (ChatGPT Q39, Data 2026-12-04): the five bags the planner opens for gold ([fast] conversion names, matched by exact name so the Today / Shopping row shows the box icon; no tree uses them and no source plans them). Ids and contents from the wiki item pages (lookup cache, probe runs 47400222020 / 47400369860): Light Crafting Bag 39121 (revid 2668515), Medium Crafting Bag 39122 (revid 2675889), Heavy Crafting Bag 39124 (revid 2717710), Medium Karmic Crafting Bag 67245 (revid 2986734; also 76674 from Ley-Energy, Sigurlina, Gharr Leadclaw), Heavy Karmic Crafting Bag 67248 (revid 2394456; also 74407 from Sigurlina); names and icons confirmed by /v2/items (the Karmic variants share the plain bags' icons). The wiki's vendor list (SMW Sells item) has Gharr Leadclaw and the Portable Wizard's Tower Exchange selling the Karmic bags and the Fractal Reliquary the plain ones, the other way round from the [fast] names; contents are the same tier either way, so the icon is right; the box-open record (DRF) keys on the id named here. Every other box the overlay opens (Data 2026-12-04, owner: add the whole family, not one bag at a time): 57 more nodes, one per [fast] conversion name that was not a pack node, id from the wiki item page (revid in the node's guidance) and name + type checked against /v2/items; the rarity variants (Sigil Bag (Rare), Trophy Bag (Fine/Masterwork/Rare)) keep the [fast] name, the API calls them Sigil Bag / Trophy Bag. Left out: Vigil Emissary Chest (a chest in the world, no item id), the ten Tyrian Exchange Voucher: <choice> rows (one item, 86804, picked as a choice; currency outputs, never a gold-only row), offer labels such as \"10 Geode\" and the Research Notes gear (priced live, not boxes). The addon's --conversions-report lists any new box without a pack node. DATA_HANDOVER 21 (2026-12-08): Matrix Cube Key (19389; the wiki lists 16 ids, one per charge state, the API's 19389 is the uncharged key, Trophy, SoulbindOnAcquire, Unique). Wiki Matrix Cube Key (revid 3183112): the key spawns on the ground in the Thaumanova Reactor (Metrica Province), free to pick up; it is charged with Ice, Water and Earth at three hidden chargers in the reactor and with Fire from the C.L.E.A.N. 5000's remains after the Fire Elemental world boss (Thaumanova Reactor Fallout meta), then used at the console to open the hole (wiki Charged Archdiviner's Mallet, revid 3175967). Its source is the Fire Elemental event (evt:core-wb:fire_elemental, timed, once a day), which yields one key; the chargers' jumping puzzles add time the event's 15 minutes do not hold (proposed to the owner with DATA_HANDOVER 24's minutes). DATA_HANDOVER 26 (2026-12-08): the nine recipe sheets Vision's researched crafts need (Recipe: Gift of Blood / Venom / Totems / Dust / Claws / Scales / Bones / Fangs and Recipe: Gift of Energy): ids and the recipe each teaches from the official API (/v2/items details.recipe_id), price from the wiki's vendor rows (Miyani, Mystic Forge Attendant and Mystic Forge Keeper, 100,000 coin each, no requirement, no purchase cap; SMW ask in the lookup cache, 2026-12-08). The sheet is linked to the craft it teaches by recipe_sheets below, not as an input: Planner's R25 makes it a one-off cost while the account lacks the recipe.",
+    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack. DATA_HANDOVER 6: Fractal Encryption (75919, tradeable per the API, dropped by fractal reward chests; the [fast] overlay opens it with BUY-4373's keys). DATA_HANDOVER 8: +1 to +10 Agony Infusion (49424-49433, API). +1 drops from fractal reward chests and Cracked Fractal Encryptions ([fast] loot); each higher tier is the Artificer recipe 2 x the tier below + 1 Thermocatalytic Reagent (recipes 7851-7859, rating 100, API); INFUZ-5959 sells the odd tiers for lower-tier infusions and coin (wiki INFUZ-5959, probe 2026-11-30). Left out: Infusion Deconstruction (one tier into two of the tier below) would make a cycle with the recipes and is never a way up. Crafting bags (ChatGPT Q39, Data 2026-12-04): the five bags the planner opens for gold ([fast] conversion names, matched by exact name so the Today / Shopping row shows the box icon; no tree uses them and no source plans them). Ids and contents from the wiki item pages (lookup cache, probe runs 47400222020 / 47400369860): Light Crafting Bag 39121 (revid 2668515), Medium Crafting Bag 39122 (revid 2675889), Heavy Crafting Bag 39124 (revid 2717710), Medium Karmic Crafting Bag 67245 (revid 2986734; also 76674 from Ley-Energy, Sigurlina, Gharr Leadclaw), Heavy Karmic Crafting Bag 67248 (revid 2394456; also 74407 from Sigurlina); names and icons confirmed by /v2/items (the Karmic variants share the plain bags' icons). The wiki's vendor list (SMW Sells item) has Gharr Leadclaw and the Portable Wizard's Tower Exchange selling the Karmic bags and the Fractal Reliquary the plain ones, the other way round from the [fast] names; contents are the same tier either way, so the icon is right; the box-open record (DRF) keys on the id named here. Every other box the overlay opens (Data 2026-12-04, owner: add the whole family, not one bag at a time): 57 more nodes, one per [fast] conversion name that was not a pack node, id from the wiki item page (revid in the node's guidance) and name + type checked against /v2/items; the rarity variants (Sigil Bag (Rare), Trophy Bag (Fine/Masterwork/Rare)) keep the [fast] name, the API calls them Sigil Bag / Trophy Bag. Left out: Vigil Emissary Chest (a chest in the world, no item id), the ten Tyrian Exchange Voucher: <choice> rows (one item, 86804, picked as a choice; currency outputs, never a gold-only row), offer labels such as \"10 Geode\" and the Research Notes gear (priced live, not boxes). The addon's --conversions-report lists any new box without a pack node. DATA_HANDOVER 21 (2026-12-08): Matrix Cube Key (19389; the wiki lists 16 ids, one per charge state, the API's 19389 is the uncharged key, Trophy, SoulbindOnAcquire, Unique). Wiki Matrix Cube Key (revid 3183112): the key spawns on the ground in the Thaumanova Reactor (Metrica Province), free to pick up; it is charged with Ice, Water and Earth at three hidden chargers in the reactor and with Fire from the C.L.E.A.N. 5000's remains after the Fire Elemental world boss (Thaumanova Reactor Fallout meta), then used at the console to open the hole (wiki Charged Archdiviner's Mallet, revid 3175967). Its source is the Fire Elemental event (evt:core-wb:fire_elemental, timed, once a day), which yields one key; the chargers' jumping puzzles add time the event's 15 minutes do not hold (proposed to the owner with DATA_HANDOVER 24's minutes). DATA_HANDOVER 26 (2026-12-08): the nine recipe sheets Vision's researched crafts need (Recipe: Gift of Blood / Venom / Totems / Dust / Claws / Scales / Bones / Fangs and Recipe: Gift of Energy): ids and the recipe each teaches from the official API (/v2/items details.recipe_id), price from the wiki's vendor rows (Miyani, Mystic Forge Attendant and Mystic Forge Keeper, 100,000 coin each, no requirement, no purchase cap; SMW ask in the lookup cache, 2026-12-08). The sheet is linked to the craft it teaches by recipe_sheets below, not as an input: Planner's R25 makes it a one-off cost while the account lacks the recipe. DATA_HANDOVER 24: achievement nodes (achievement_id, id ach:<id>) for the achievements a Vision collection part needs that give no item the plan uses: Brandstone Research (4000, Astral weapon recipes), \"A Star to Guide Us\" Mastery (4359, Updated Record of Joko's Deeds), The Convergence of Sorrow I: Elegy (4376, Elegy trophy) and the five map masteries that unlock the Heavy Corsair / Olmakhan skins (3988, 4093, 4195, 4544, 4689); ids and names from the API (/v2/achievements, lookup cache 2026-12-08) and wiki SMW (Has game id). Their minutes are in reward_steps. DATA_HANDOVER 24 (item 21 follow-up, owner 2026-12-08): charging the Matrix Cube Key takes about 30 minutes on top of the Fire Elemental run (owner-approved estimate, provisional): extra_minutes on its activity source; the addon ignores the field until Planner reads it. Vial of Awakened Blood (88023, Lacquered Banner Pole's hand-in): reward of Rude Awakening (4235; API rewards, wiki SMW Gives item), re-bought from Lady Camilla for 1 gold after it (revid 3221576).",
     "nodes": [
       {
         "id": "item:73834",
@@ -1296,7 +1638,8 @@
             "kind": "activity",
             "inputs": [],
             "activity_id": "evt:core-wb:fire_elemental",
-            "yield": 1
+            "yield": 1,
+            "extra_minutes": 30
           }
         ]
       },
@@ -1506,6 +1849,88 @@
             ]
           }
         ]
+      },
+      {
+        "id": "ach:4000",
+        "achievement_id": 4000,
+        "name": "Brandstone Research",
+        "wiki_page": "Brandstone Research",
+        "guidance": "Seven tasks for Yasna at the Astralarium (Domain of Istan), one a day; opens her Astral weapon recipes. Wiki Brandstone Research revid 3105886."
+      },
+      {
+        "id": "ach:4359",
+        "achievement_id": 4359,
+        "name": "\"A Star to Guide Us\" Mastery",
+        "wiki_page": "A Star to Guide Us (achievements)",
+        "guidance": "38 of the Jahai Bluffs (A Star to Guide Us) achievements; Trader Hyacinth then sells Updated Record of Joko's Deeds. Wiki revid 3207809."
+      },
+      {
+        "id": "ach:4376",
+        "achievement_id": 4376,
+        "name": "The Convergence of Sorrow I: Elegy",
+        "wiki_page": "The Convergence of Sorrow I: Elegy",
+        "guidance": "The first Elegy armor collection (Jahai Bluffs); Amira then sells Vision of Equipment: Elegy Armor. Wiki revid 3146918."
+      },
+      {
+        "id": "ach:3988",
+        "achievement_id": 3988,
+        "name": "\"Daybreak\" Mastery",
+        "wiki_page": "Daybreak (achievements)",
+        "guidance": "30 of the Domain of Istan (Daybreak) achievements; unlocks the Heavy Corsair Turban skin. Wiki revid 2819261."
+      },
+      {
+        "id": "ach:4093",
+        "achievement_id": 4093,
+        "name": "\"A Bug in the System\" Mastery",
+        "wiki_page": "A Bug in the System (achievements)",
+        "guidance": "35 of the Sandswept Isles (A Bug in the System) achievements; unlocks the Olmakhan Mantle skin. Wiki revid 2838475."
+      },
+      {
+        "id": "ach:4195",
+        "achievement_id": 4195,
+        "name": "\"Long Live the Lich\" Mastery",
+        "wiki_page": "Long Live the Lich (achievements)",
+        "guidance": "38 of the Domain of Kourna (Long Live the Lich) achievements; unlocks the Heavy Corsair Jerkin skin. Wiki revid 2819427."
+      },
+      {
+        "id": "ach:4544",
+        "achievement_id": 4544,
+        "name": "\"All or Nothing\" Mastery",
+        "wiki_page": "All or Nothing (achievements)",
+        "guidance": "30 of the Thunderhead Peaks (All or Nothing) achievements; unlocks the Heavy Corsair Leggings skin. Wiki revid 3084346."
+      },
+      {
+        "id": "ach:4689",
+        "achievement_id": 4689,
+        "name": "\"War Eternal\" Mastery",
+        "wiki_page": "War Eternal (achievements)",
+        "guidance": "All 18 Dragonfall (War Eternal) achievements; unlocks the Heavy Corsair Boots skin. Wiki revid 3086848."
+      },
+      {
+        "id": "item:88023",
+        "name": "Vial of Awakened Blood",
+        "item_id": 88023,
+        "guidance": "Reward of Rude Awakening (talk to Lady Camilla at Zelbahn Garrison in the Allied Encampment, Domain of Kourna, to start it); Lady Camilla sells another for 1 gold once it is done.",
+        "sources": [
+          {
+            "kind": "reward",
+            "inputs": [],
+            "achievement_id": 4235,
+            "achievement_name": "Rude Awakening",
+            "wiki_page": "Rude Awakening"
+          },
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 10000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Lady Camilla (after Rude Awakening)"
+          }
+        ]
       }
     ]
   },
@@ -1527,7 +1952,7 @@
     }
   },
   "vendor_templates": {
-    "_note": "Vendor entries for hand-written sources (copied from the walk's own INFUZ-5959 entry for Agonized Essence). Miyani / Mystic Forge Attendant / Mystic Forge Keeper (sheets): the walk's own entries for these NPCs (Mystic Runestone's vendors) without its Scholar of Secrets requirement, which the wiki puts on the Mystic Runestone rows only; the recipe sheet rows have none (DATA_HANDOVER 26).",
+    "_note": "Vendor entries for hand-written sources (copied from the walk's own INFUZ-5959 entry for Agonized Essence). Miyani / Mystic Forge Attendant / Mystic Forge Keeper (sheets): the walk's own entries for these NPCs (Mystic Runestone's vendors) without its Scholar of Secrets requirement, which the wiki puts on the Mystic Runestone rows only; the recipe sheet rows have none (DATA_HANDOVER 26). DATA_HANDOVER 24: Lady Camilla (wiki revid 3221576: Allied Encampment, Domain of Kourna; the walk's own entries for Nalar there give the map and waypoint), Kynon (the walk's own entry) and Forge Master Hilina (wiki revid 2485738: The Forge, same waypoint as Kynon) for the rows the wiki's vendor data lacks; requirement names as the wiki's vendor tables give them.",
     "INFUZ-5959": {
       "npc": "INFUZ-5959",
       "locations": [
@@ -1586,10 +2011,60 @@
       "map": "Heart of the Mists",
       "waypoint_name": "PvP Lobby Waypoint",
       "waypoint_chat_code": "[&BBYEAAA=]"
+    },
+    "Lady Camilla": {
+      "npc": "Lady Camilla",
+      "locations": [
+        "Allied Encampment"
+      ],
+      "requires": [],
+      "map_id": 1288,
+      "map": "Domain of Kourna",
+      "waypoint_name": "Allied Encampment Waypoint",
+      "waypoint_chat_code": "[&BFcLAAA=]"
+    },
+    "Lady Camilla (after Rude Awakening)": {
+      "npc": "Lady Camilla",
+      "locations": [
+        "Allied Encampment"
+      ],
+      "requires": [
+        "Rude Awakening"
+      ],
+      "map_id": 1288,
+      "map": "Domain of Kourna",
+      "waypoint_name": "Allied Encampment Waypoint",
+      "waypoint_chat_code": "[&BFcLAAA=]"
+    },
+    "Kynon (Dragonsblood)": {
+      "npc": "Kynon",
+      "locations": [
+        "The Forge"
+      ],
+      "requires": [
+        "Dragonsblood"
+      ],
+      "map_id": 1310,
+      "map": "Thunderhead Peaks",
+      "waypoint_name": "Observation Deck Waypoint",
+      "waypoint_chat_code": "[&BLkLAAA=]"
+    },
+    "Forge Master Hilina": {
+      "npc": "Forge Master Hilina",
+      "locations": [
+        "The Forge"
+      ],
+      "requires": [
+        "Dragonsblood"
+      ],
+      "map_id": 1310,
+      "map": "Thunderhead Peaks",
+      "waypoint_name": "Observation Deck Waypoint",
+      "waypoint_chat_code": "[&BLkLAAA=]"
     }
   },
   "recipe_sheets": {
-    "_note": "DATA_HANDOVER 26 (owner 2026-12-07 23:13, Vision group 4 option a; rule R25): each sheet's node id goes on the craft source of the recipe it teaches as recipe_sheet (API /v2/items details.recipe_id = the source's recipe_id). Not an input: Planner's R25 adds the sheet as a one-off cost of the first craft while the account has not learned the recipe; the addon ignores the field until then.",
+    "_note": "DATA_HANDOVER 26 (owner 2026-12-07 23:13, Vision group 4 option a; rule R25): each sheet's node id goes on the craft source of the recipe it teaches as recipe_sheet (API /v2/items details.recipe_id = the source's recipe_id). Not an input: Planner's R25 adds the sheet as a one-off cost of the first craft while the account has not learned the recipe; the addon ignores the field until then. DATA_HANDOVER 24: the sheets of Vision's collection crafts: Recipe: Kralkatite Ingot and the six Astral weapon recipes (Yasna, 10 Kralkatite Ore each after Brandstone Research), Recipe: Banner Pennon and Recipe: Banner of the Commander (Lady Camilla), Recipe: Diviner's Orichalcum-Imbued Inscription (Kynon), and the Dragonsblood Weapon Recipe Book, one book per weapon recipe (a choice of one of 16; wiki revid 2560117).",
     "sheets": [
       {
         "item": "Recipe: Gift of Blood",
@@ -1644,6 +2119,102 @@
         "item_id": 9618,
         "recipe_id": 4315,
         "teaches": "Gift of Energy"
+      },
+      {
+        "item": "Recipe: Kralkatite Ingot",
+        "item_id": 86283,
+        "recipe_id": 12481,
+        "teaches": "Kralkatite Ingot"
+      },
+      {
+        "item": "Recipe: Astral Apparatus",
+        "item_id": 85726,
+        "recipe_id": 12492,
+        "teaches": "Marshal's Astral Apparatus"
+      },
+      {
+        "item": "Recipe: Astral Beacon",
+        "item_id": 85818,
+        "recipe_id": 12475,
+        "teaches": "Marshal's Astral Beacon"
+      },
+      {
+        "item": "Recipe: Astral Cannon",
+        "item_id": 86214,
+        "recipe_id": 12502,
+        "teaches": "Marshal's Astral Cannon"
+      },
+      {
+        "item": "Recipe: Astral Harbinger",
+        "item_id": 86321,
+        "recipe_id": 12462,
+        "teaches": "Marshal's Astral Harbinger"
+      },
+      {
+        "item": "Recipe: Astral Disk",
+        "item_id": 85985,
+        "recipe_id": 12512,
+        "teaches": "Marshal's Astral Disk"
+      },
+      {
+        "item": "Recipe: Astral Cleaver",
+        "item_id": 85820,
+        "recipe_id": 12473,
+        "teaches": "Marshal's Astral Cleaver"
+      },
+      {
+        "item": "Recipe: Banner Pennon",
+        "item_id": 87988,
+        "recipe_id": 12706,
+        "teaches": "Banner Pennon"
+      },
+      {
+        "item": "Recipe: Banner of the Commander",
+        "item_id": 87865,
+        "recipe_id": 12700,
+        "teaches": "Banner of the Commander"
+      },
+      {
+        "item": "Recipe: Diviner's Orichalcum-Imbued Inscription",
+        "item_id": 89756,
+        "recipe_id": 13035,
+        "teaches": "Diviner's Orichalcum-Imbued Inscription"
+      },
+      {
+        "item": "Dragonsblood Weapon Recipe Book",
+        "item_id": 89541,
+        "recipe_id": 13027,
+        "teaches": "Dragonsblood Focus"
+      },
+      {
+        "item": "Dragonsblood Weapon Recipe Book",
+        "item_id": 89541,
+        "recipe_id": 13123,
+        "teaches": "Dragonsblood Torch"
+      },
+      {
+        "item": "Dragonsblood Weapon Recipe Book",
+        "item_id": 89541,
+        "recipe_id": 13068,
+        "teaches": "Dragonsblood Rifle"
+      },
+      {
+        "item": "Dragonsblood Weapon Recipe Book",
+        "item_id": 89541,
+        "recipe_id": 13109,
+        "teaches": "Dragonsblood Warhorn"
+      },
+      {
+        "item": "Dragonsblood Weapon Recipe Book",
+        "item_id": 89541,
+        "recipe_id": 13095,
+        "teaches": "Dragonsblood Shield"
+      },
+      {
+        "item": "Dragonsblood Weapon Recipe Book",
+        "item_id": 89541,
+        "recipe_id": 13093,
+        "teaches": "Dragonsblood Axe"
       }
     ]
   }

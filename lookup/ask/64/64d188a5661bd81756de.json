@@ -1,0 +1,155 @@
+{
+ "key": "ask:[[Gives item::Vial of Awakened Blood||Box of Inquest Spoils]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical",
+ "request": {
+  "ask": "[[Gives item::Vial of Awakened Blood||Box of Inquest Spoils]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical"
+ },
+ "fetched": "2026-12-08T13:52:37Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Gives item",
+     "key": "Gives_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Gives item quantity",
+     "key": "Gives_item_quantity",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has canonical name",
+     "key": "Has_canonical_name",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has achievement page",
+     "key": "Has_achievement_page",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "A Bug in the System (achievements)#achievement4091": {
+     "printouts": {
+      "Gives item": [
+       {
+        "fulltext": "Box of Inquest Spoils",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Inquest_Spoils",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Gives item quantity": [],
+      "Has game id": [
+       4091
+      ],
+      "Has canonical name": [
+       "The Charge"
+      ],
+      "Has achievement page": [
+       {
+        "fulltext": "The Charge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Charge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "A Bug in the System (achievements)#achievement4091",
+     "fullurl": "https://wiki.guildwars2.com/wiki/A_Bug_in_the_System_(achievements)#achievement4091",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Long Live the Lich (achievements)#achievement4235": {
+     "printouts": {
+      "Gives item": [
+       {
+        "fulltext": "Vial of Awakened Blood",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vial_of_Awakened_Blood",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Gives item quantity": [],
+      "Has game id": [
+       4235
+      ],
+      "Has canonical name": [
+       "Rude Awakening"
+      ],
+      "Has achievement page": [
+       {
+        "fulltext": "Lady Camilla",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lady_Camilla",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Long Live the Lich (achievements)#achievement4235",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Long_Live_the_Lich_(achievements)#achievement4235",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "d586dac9038ff0be530e6ae4184593ae",
+    "count": 2,
+    "offset": 0,
+    "source": "",
+    "time": "0.040468"
+   }
+  }
+ }
+}

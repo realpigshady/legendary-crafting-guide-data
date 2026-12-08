@@ -1,15 +1,27 @@
 """Goal audit facts (owner 2026-11-29; addon repo docs/audit/DATA_HANDOVER.md), from config/audit_sources.json.
 
 Runs after the walk and the other passes (map completion included), on the final nodes and activities:
-  reward_steps          steps / step_minutes on every reward source of the listed achievements
+  walk_roots            (read by build_pack.py, not here) item pages walked like a family after the legendaries:
+                        collection prerequisites no tree walks to (DATA_HANDOVER 24, R23)
+  reward_steps          steps / step_minutes (and steps_per_day) on every reward source of the listed achievements,
+                        applied after extra_nodes so hand-written achievement nodes get theirs too
+  reward_inputs         items turned in for an achievement's reward (Lasting Bonds: each bandolier given to Efi
+                        for the next): inputs of every reward source of that achievement
   salvage.sources       a salvage source (kind vendor, open_container + salvage) for an item from a box the
                         planner meets as loot (Ball of Dark Energy from the ascended armor and weapon chests);
                         the box becomes a node when the pack has none (its sources come from the overlay's loot)
   salvage.byproducts    a sure extra result on an existing salvage source (Finite Result -> 5 Balls)
   extra_nodes           nodes no tree walks to (Fractal Research Page / Journal, Fractal Encryption, +1 to +10 Agony
                         Infusion, Matrix Cube Key, recipe sheets), with hand-written sources (vendor rows take their NPC
-                        entries from vendor_templates; an activity source adds the item to that activity's yields)
+                        entries from vendor_templates; an activity source adds the item to that activity's yields);
+                        an entry with achievement_id instead of item_id is an "ach:<id>" achievement node whose
+                        reward source is the achievement itself (map masteries, Brandstone Research: DATA_HANDOVER 24)
   recipe_sheets         recipe_sheet = the sheet's node on the craft source of the recipe it teaches (Planner R25)
+  source_fixes          sources the walk reads wrongly, dropped by recipe id (a recipe the wiki keeps in a comment)
+  vendor_rows           vendor rows the wiki's vendor data lacks (Lady Camilla, the Dragonsblood recipe book) on walked
+                        nodes, in place of "other"
+  reward_sources        an achievement reward on a walked node (Mist Shard armor from the Dragonfall boxes); replace:
+                        true keeps only the reward (the recipes come from the same achievement: first copy from the box)
   vendor_after_activity after_activity on the vendor sources of items whose first copy an activity gives
 Missing targets are warnings, never failures.
 """
@@ -35,23 +47,24 @@ def _node(nodes: dict[str, dict], item_id: int, name: str, guidance: str, source
     return nodes[nid]
 
 
+def _ach_node(nodes: dict[str, dict], e: dict) -> dict:
+    """An achievement as a node of its own (no item reward the plan needs): its reward source is the achievement."""
+    nid = f"ach:{e['achievement_id']}"
+    if nid not in nodes:
+        nodes[nid] = {"id": nid, "type": "achievement", "name": e["name"], "item_id": None,
+                      "achievement_id": e["achievement_id"],
+                      "sources": [{"kind": "reward", "inputs": [], "achievement_id": e["achievement_id"],
+                                   "achievement_name": e["name"], "wiki_page": e.get("wiki_page", e["name"])}],
+                      "guidance": {"wiki_url": _wiki(e.get("wiki_page", e["name"])), "text": e["guidance"],
+                                   "waypoint_chat_code": None}}
+    return nodes[nid]
+
+
 def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[str]]:
     warn: list[str] = []
-    st = {"reward_steps": 0, "salvage_sources": 0, "salvage_byproducts": 0, "extra_nodes": 0, "vendor_after_activity": 0,
-          "activity_yields": 0, "recipe_sheets": 0}
-
-    steps = {int(k): v for k, v in CONFIG["reward_steps"]["achievements"].items()}
-    seen = set()
-    for n in nodes.values():
-        for s in n["sources"]:
-            v = steps.get(s.get("achievement_id")) if s["kind"] == "reward" else None
-            if v:
-                s["steps"] = v["steps"]
-                s["step_minutes"] = v["step_minutes"]
-                seen.add(s["achievement_id"])
-                st["reward_steps"] += 1
-    for a in sorted(set(steps) - seen):
-        warn.append(f"audit sources: achievement {a} ({steps[a]['name']}) is no reward source in this pack")
+    st = {"reward_steps": 0, "reward_inputs": 0, "salvage_sources": 0, "salvage_byproducts": 0, "extra_nodes": 0,
+          "achievement_nodes": 0, "vendor_after_activity": 0, "activity_yields": 0, "recipe_sheets": 0,
+          "source_fixes": 0, "vendor_rows": 0, "reward_sources": 0}
 
     sv = CONFIG["salvage"]
     for c in sv["sources"]:
@@ -85,6 +98,10 @@ def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[st
     for e in CONFIG["extra_nodes"]["nodes"]:
         if e["id"] in nodes:
             continue
+        if "achievement_id" in e:
+            _ach_node(nodes, e)
+            st["achievement_nodes"] += 1
+            continue
         srcs = []
         for s in e["sources"]:
             s = json.loads(json.dumps(s))
@@ -104,6 +121,78 @@ def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[st
             srcs.append(s)
         _node(nodes, e["item_id"], e["name"], e["guidance"], srcs or [{"kind": "other", "inputs": []}])
         st["extra_nodes"] += 1
+
+    # DATA_HANDOVER 24: walked nodes the wiki's data gets wrong or incomplete
+    for nid, c in CONFIG["source_fixes"]["nodes"].items():
+        n = nodes.get(nid)
+        if n is None:
+            continue
+        keep = [x for x in n["sources"] if str(x.get("recipe_id")) not in c["drop_recipe_ids"]]
+        if len(keep) != len(n["sources"]):
+            n["sources"] = keep or [{"kind": "other", "inputs": []}]
+            st["source_fixes"] += 1
+    for nid, c in CONFIG["vendor_rows"]["nodes"].items():
+        n = nodes.get(nid)
+        if n is None:
+            continue
+        for row in c["rows"]:
+            src = {"kind": "vendor", "inputs": [dict(g) for g in row["inputs"]], "output_count": 1,
+                   "vendors": [json.loads(json.dumps(CONFIG["vendor_templates"][v])) for v in row["vendors"]]}
+            if any(g["node_id"] not in nodes for g in src["inputs"]):
+                warn.append(f"audit sources: {c['name']}: a cost of the {row['vendors'][0]} row is not in this pack; row left out")
+                continue
+            if not any(x["kind"] == "vendor" and x["inputs"] == src["inputs"] for x in n["sources"]):
+                n["sources"] = [x for x in n["sources"] if x["kind"] != "other"] + [src]
+                st["vendor_rows"] += 1
+    for nid, c in CONFIG["reward_sources"]["nodes"].items():
+        n = nodes.get(nid)
+        if n is None:
+            continue
+        mine = [x for x in n["sources"] if x["kind"] == "reward" and x.get("achievement_id") == c["achievement_id"]]
+        rest = [x for x in n["sources"] if x not in mine and x["kind"] != "other"]
+        if not mine:
+            mine = [{"kind": "reward", "inputs": [], "achievement_id": c["achievement_id"],
+                     "achievement_name": c["achievement_name"], "wiki_page": c.get("wiki_page", c["achievement_name"])}]
+            if c.get("steps"):   # step count only: minutes stay the planner's flagged default estimate
+                mine[0]["steps"] = c["steps"]
+        new = mine + ([] if c.get("replace") else rest)
+        if new != n["sources"]:
+            n["sources"] = new
+            if c.get("guidance"):
+                n["guidance"]["text"] = c["guidance"]
+            st["reward_sources"] += 1
+
+    # after extra_nodes: hand-written achievement nodes get their steps too (DATA_HANDOVER 24)
+    steps = {int(k): v for k, v in CONFIG["reward_steps"]["achievements"].items()}
+    seen = set()
+    for n in nodes.values():
+        for s in n["sources"]:
+            v = steps.get(s.get("achievement_id")) if s["kind"] == "reward" else None
+            if v:
+                s["steps"] = v["steps"]
+                s["step_minutes"] = v["step_minutes"]
+                if v.get("steps_per_day"):
+                    s["steps_per_day"] = v["steps_per_day"]
+                seen.add(s["achievement_id"])
+                st["reward_steps"] += 1
+    for a in sorted(set(steps) - seen):
+        warn.append(f"audit sources: achievement {a} ({steps[a]['name']}) is no reward source in this pack")
+
+    # DATA_HANDOVER 24: what an achievement takes in for its reward (each Lasting Bonds bandolier given to Efi)
+    for a, c in CONFIG["reward_inputs"]["achievements"].items():
+        hit = 0
+        for n in nodes.values():
+            for s in n["sources"]:
+                if s["kind"] == "reward" and s.get("achievement_id") == int(a):
+                    for g in c["inputs"]:
+                        if g["node_id"] not in nodes:
+                            warn.append(f"audit sources: {c['name']}: input {g['node_id']} not in this pack")
+                        elif not any(i["node_id"] == g["node_id"] for i in s["inputs"]):
+                            s["inputs"].append({"node_id": g["node_id"], "count": g["count"]})
+                            st["reward_inputs"] += 1
+                    hit += 1
+        if not hit:
+            warn.append(f"audit sources: achievement {a} ({c['name']}) is no reward source in this pack; inputs left out")
 
     # DATA_HANDOVER 26: a recipe sheet names the craft it teaches (by API recipe id); not an input (Planner R25)
     for c in CONFIG["recipe_sheets"]["sheets"]:

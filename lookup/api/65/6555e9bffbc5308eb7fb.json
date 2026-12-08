@@ -1,0 +1,59 @@
+{
+ "key": "api:/v2/items:90936",
+ "request": {
+  "api": "/v2/items",
+  "id": "90936"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Diviner's Mist Shard Gloves",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 8715,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90936,
+  "chat_link": "[&AgE4YwEA]",
+  "icon": "https://render.guildwars2.com/file/4A0223DD906B51CA44974D58C1B6DC7FAF0E0E65/2140916.png",
+  "details": {
+   "type": "Gloves",
+   "weight_class": "Light",
+   "defense": 133,
+   "infusion_slots": [],
+   "attribute_adjustment": 128.04,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 38
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 21
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 21
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 38
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

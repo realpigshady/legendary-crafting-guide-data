@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12936",
+ "request": {
+  "api": "/v2/items",
+  "id": "12936"
+ },
+ "fetched": "2026-12-08T13:54:37Z",
+ "source": "api",
+ "reply": {
+  "name": "Orichalcum Horn",
+  "description": "Used to craft Warhorns.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12936,
+  "chat_link": "[&AgGIMgAA]",
+  "icon": "https://render.guildwars2.com/file/A59CE52B76E43B60F70F2AD878B9BB30B70B9E32/340044.png"
+ }
+}

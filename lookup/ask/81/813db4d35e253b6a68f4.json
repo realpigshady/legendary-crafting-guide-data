@@ -1,0 +1,87 @@
+{
+ "key": "ask:[[Contains item::Diviner's Mist Shard Coronet||Diviner's Mist Shard Gambeson]]|?Contains item|?Has canonical name|limit=50",
+ "request": {
+  "ask": "[[Contains item::Diviner's Mist Shard Coronet||Diviner's Mist Shard Gambeson]]|?Contains item|?Has canonical name|limit=50"
+ },
+ "fetched": "2026-12-08T13:52:41Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has canonical name",
+     "key": "Has_canonical_name",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Mist Shard Coat Box#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Diviner's Mist Shard Gambeson",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Diviner%27s_Mist_Shard_Gambeson",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has canonical name": []
+     },
+     "fulltext": "Mist Shard Coat Box#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Shard_Coat_Box#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mist Shard Helm Box#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Diviner's Mist Shard Coronet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Diviner%27s_Mist_Shard_Coronet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has canonical name": []
+     },
+     "fulltext": "Mist Shard Helm Box#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Shard_Helm_Box#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "48cf6cbf92745d32f9f875e6bb5f36ce",
+    "count": 2,
+    "offset": 0,
+    "source": "",
+    "time": "0.016266"
+   }
+  }
+ }
+}

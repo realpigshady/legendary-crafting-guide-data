@@ -424,6 +424,29 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
                     **(armor_set_fields(title, item) if fam_id == "armor" else {}),
                 })
 
+    # collection prerequisites no legendary tree walks to (DATA_HANDOVER 24, rule R23: Vision's Memory Essence
+    # Encapsulator, Astral and Dragonsblood weapons, Banner of the Commander, Mist Shard armor, Reinforced Olmakhan
+    # Bandolier): walked like a family, so every recipe, vendor and Trading Post source is the wiki's and the API's
+    roots = audit_sources.CONFIG["walk_roots"]["roots"]
+    if roots:
+        try:
+            tree = wp.walk(store, roots, currencies, lambda ids_: untradeable_ids(http, ids_), expand, sources=smw)
+        except (wp.WikiDown, wsrc.WikiSourcesDown) as e:
+            raise SourceDown(str(e)) from e
+        before = len(nodes)
+        for n in tree.nodes.values():
+            nodes.setdefault(n["id"], n)
+        for a in tree.activities.values():
+            acts.setdefault(a["id"], a)
+        for k, v in tree.random_seen.items():
+            random_seen.setdefault(k, v)
+        warnings += [f"walk roots: {w_}" for w_ in tree.warnings]
+        missing = [r for r in roots if not any(n["name"] == r for n in tree.nodes.values())]
+        warnings += [f"walk roots: no node for {r}" for r in missing]
+        stats["walk_roots"] = {"roots": len(roots), "walked_nodes": len(tree.nodes), "new_nodes": len(nodes) - before,
+                               "activities": len(tree.activities), "missing": missing}
+        print(f"walk roots: {stats['walk_roots']}")
+
     # collection-gated gifts (Data 4o (2)(a)): the collection's items, walked, as the gift's inputs
     cstats, cwarn = cgift.apply(nodes, acts, random_seen, http.get_json, store, smw, currencies,
                                 lambda ids_: untradeable_ids(http, ids_), expand)

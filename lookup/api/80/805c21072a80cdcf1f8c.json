@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:13093",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "13093"
+ },
+ "fetched": "2026-12-08T13:52:09Z",
+ "source": "api",
+ "reply": {
+  "id": 13093,
+  "type": "Axe",
+  "output_item_id": 89651,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Weaponsmith"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 89735,
+    "count": 1
+   },
+   {
+    "item_id": 12852,
+    "count": 1
+   },
+   {
+    "item_id": 12892,
+    "count": 1
+   },
+   {
+    "item_id": 89537,
+    "count": 10
+   }
+  ],
+  "chat_link": "[&CSUzAAA=]",
+  "guild_ingredients": []
+ }
+}

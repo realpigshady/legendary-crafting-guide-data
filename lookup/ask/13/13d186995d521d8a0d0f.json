@@ -1,0 +1,64 @@
+{
+ "key": "ask:[[Has canonical name::The Convergence of Sorrow I: Elegy]]|?Has game id|?Has canonical name",
+ "request": {
+  "ask": "[[Has canonical name::The Convergence of Sorrow I: Elegy]]|?Has game id|?Has canonical name"
+ },
+ "fetched": "2026-12-08T13:52:35Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has canonical name",
+     "key": "Has_canonical_name",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "A Star to Guide Us (achievements)#achievement4376": {
+     "printouts": {
+      "Has game id": [
+       4376
+      ],
+      "Has canonical name": [
+       "The Convergence of Sorrow I: Elegy"
+      ]
+     },
+     "fulltext": "A Star to Guide Us (achievements)#achievement4376",
+     "fullurl": "https://wiki.guildwars2.com/wiki/A_Star_to_Guide_Us_(achievements)#achievement4376",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "b84034c0124f061306f1ef9624b0c095",
+    "count": 1,
+    "offset": 0,
+    "source": "",
+    "time": "0.009016"
+   }
+  }
+ }
+}

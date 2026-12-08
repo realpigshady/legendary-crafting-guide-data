@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/recipes:12650",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "12650"
+ },
+ "fetched": "2026-12-08T13:52:09Z",
+ "source": "api",
+ "reply": {
+  "id": 12650,
+  "type": "Bag",
+  "output_item_id": 87038,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Armorsmith"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 19685,
+    "count": 10
+   },
+   {
+    "item_id": 13009,
+    "count": 1
+   },
+   {
+    "item_id": 87150,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CWoxAAA=]",
+  "guild_ingredients": []
+ }
+}

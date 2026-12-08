@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:90975",
+ "request": {
+  "api": "/v2/items",
+  "id": "90975"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Vision of Equipment: Astral Weapons",
+  "description": "Craft six Astral or Stellar weapons.\n<c=@Reminder>Scholar Yasna seeks knowledge and mastery.</c>",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 1000,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90975,
+  "chat_link": "[&AgFfYwEA]",
+  "icon": "https://render.guildwars2.com/file/A378027AE5CDF05F07435ACB04F84E28C02FC35C/2149886.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

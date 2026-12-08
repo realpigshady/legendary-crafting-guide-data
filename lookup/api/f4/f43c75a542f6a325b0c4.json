@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:13255",
+ "request": {
+  "api": "/v2/items",
+  "id": "13255"
+ },
+ "fetched": "2026-12-08T13:54:37Z",
+ "source": "api",
+ "reply": {
+  "name": "Ancient Scepter Core",
+  "description": "Used to craft Scepters.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 13255,
+  "chat_link": "[&AgHHMwAA]",
+  "icon": "https://render.guildwars2.com/file/AD0C90FEEAD2A4FC660FB932C407DBF6485D190B/219686.png"
+ }
+}

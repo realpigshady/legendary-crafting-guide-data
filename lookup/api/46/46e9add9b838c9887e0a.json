@@ -1,0 +1,59 @@
+{
+ "key": "api:/v2/items:90847",
+ "request": {
+  "api": "/v2/items",
+  "id": "90847"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Diviner's Mist Shard Breeches",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 8745,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90847,
+  "chat_link": "[&AgHfYgEA]",
+  "icon": "https://render.guildwars2.com/file/070202A8490DAE46F979101DB10544B41306154F/2140918.png",
+  "details": {
+   "type": "Leggings",
+   "weight_class": "Light",
+   "defense": 194,
+   "infusion_slots": [],
+   "attribute_adjustment": 256.08,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 77
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 42
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 42
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 77
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

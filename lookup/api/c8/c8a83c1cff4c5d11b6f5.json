@@ -1,0 +1,50 @@
+{
+ "key": "api:/v2/achievements:4359",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4359"
+ },
+ "fetched": "2026-12-08T13:48:21Z",
+ "source": "api",
+ "reply": {
+  "id": 4359,
+  "name": "\"A Star to Guide Us\" Mastery",
+  "description": "",
+  "requirement": "Complete all  \"A Star to Guide Us\" achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 10,
+    "points": 6
+   },
+   {
+    "count": 20,
+    "points": 7
+   },
+   {
+    "count": 30,
+    "points": 8
+   },
+   {
+    "count": 38,
+    "points": 9
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 88607,
+    "count": 1
+   },
+   {
+    "type": "Title",
+    "id": 586
+   }
+  ]
+ }
+}

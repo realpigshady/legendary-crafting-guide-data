@@ -1,0 +1,87 @@
+{
+ "key": "api:/v2/achievements:4106",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4106"
+ },
+ "fetched": "2026-12-08T14:06:44Z",
+ "source": "api",
+ "reply": {
+  "id": 4106,
+  "name": "Lasting Bonds: What We Do Here",
+  "description": "",
+  "requirement": "Collect  items to help Efi.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 87217,
+    "text": "Awarded from Lasting Bonds: Where We Come From."
+   },
+   {
+    "type": "Item",
+    "id": 86992,
+    "text": "Turn in a handwoven Olmakhan bandolier to Efi, near the southern gate of Atholma."
+   },
+   {
+    "type": "Item",
+    "id": 87187,
+    "text": "Defeat and collect the bounty for the gazelle Old Stonehoof."
+   },
+   {
+    "type": "Item",
+    "id": 87173,
+    "text": "Defeat and collect the bounty for the karka Ironshell."
+   },
+   {
+    "type": "Item",
+    "id": 87197,
+    "text": "Defeat the Spirit of the Storm in the Ruined Paths."
+   },
+   {
+    "type": "Item",
+    "id": 87161,
+    "text": "Defeat the elementals roaming the Hunting Grounds."
+   },
+   {
+    "type": "Item",
+    "id": 87014,
+    "text": "Collect from driftwood that washes up after the storm."
+   },
+   {
+    "type": "Item",
+    "id": 87163,
+    "text": "Find the location where Zohaqan would watch the sunrise."
+   },
+   {
+    "type": "Item",
+    "id": 87064,
+    "text": "Purchase from Researcher Thale near the Magnetics Lab."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 9,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 86993,
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "key": "api:/v2/items:90708",
+ "request": {
+  "api": "/v2/items",
+  "id": "90708"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Diviner's Mist Shard Coronet",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 8721,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90708,
+  "chat_link": "[&AgFUYgEA]",
+  "icon": "https://render.guildwars2.com/file/0A08FEFDD8015376AA72093AB320C1B8909A542D/2140917.png",
+  "details": {
+   "type": "Helm",
+   "weight_class": "Light",
+   "defense": 73,
+   "infusion_slots": [],
+   "attribute_adjustment": 170.72,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 51
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 28
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 28
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 51
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

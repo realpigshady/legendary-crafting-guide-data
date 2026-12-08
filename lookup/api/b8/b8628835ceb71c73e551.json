@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:86993",
+ "request": {
+  "api": "/v2/items",
+  "id": "86993"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Pocketed Olmakhan Bandolier",
+  "description": "28 slots. If possible, containers and consumable items will fill this box before other empty spaces. The contents of this box will not move when inventory is sorted.",
+  "type": "Bag",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 256,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "DeleteWarning",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86993,
+  "chat_link": "[&AgHRUwEA]",
+  "icon": "https://render.guildwars2.com/file/57B00DE858E6DC4CE4E90B67432BAAAD0CD8AB7F/1947049.png",
+  "details": {
+   "no_sell_or_sort": false,
+   "size": 28
+  }
+ }
+}

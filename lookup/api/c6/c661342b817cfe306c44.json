@@ -1,0 +1,59 @@
+{
+ "key": "api:/v2/items:90715",
+ "request": {
+  "api": "/v2/items",
+  "id": "90715"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Diviner's Mist Shard Boots",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 8732,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90715,
+  "chat_link": "[&AgFbYgEA]",
+  "icon": "https://render.guildwars2.com/file/E00758C80DA80C905F02DC43DE6030037CD80519/2140928.png",
+  "details": {
+   "type": "Boots",
+   "weight_class": "Medium",
+   "defense": 157,
+   "infusion_slots": [],
+   "attribute_adjustment": 128.04,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 38
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 21
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 21
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 38
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

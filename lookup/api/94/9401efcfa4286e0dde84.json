@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:90884",
+ "request": {
+  "api": "/v2/items",
+  "id": "90884"
+ },
+ "fetched": "2026-12-08T14:06:43Z",
+ "source": "api",
+ "reply": {
+  "name": "Mist Shard Boot Box",
+  "description": "Contains Mist Shard boots recipes and a choice of exotic Mist Shard boots.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90884,
+  "chat_link": "[&AgEEYwEA]",
+  "icon": "https://render.guildwars2.com/file/A5326C00C6B51A80D5365933C49402025F019A24/2140919.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/achievements:4235",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4235"
+ },
+ "fetched": "2026-12-08T13:48:21Z",
+ "source": "api",
+ "reply": {
+  "id": 4235,
+  "name": "Rude Awakening",
+  "description": "",
+  "requirement": "Kill Awakened and collect their blood.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 5,
+    "points": 1
+   },
+   {
+    "count": 15,
+    "points": 1
+   },
+   {
+    "count": 25,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 88023,
+    "count": 1
+   }
+  ]
+ }
+}

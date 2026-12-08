@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:85857",
+ "request": {
+  "api": "/v2/items",
+  "id": "85857"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Astral Short Bow",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 7856,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 85857,
+  "chat_link": "[&AgFhTwEA]",
+  "icon": "https://render.guildwars2.com/file/1933F81D33184554D148CC21FC9401360FAFF4B7/1894589.png",
+  "details": {
+   "type": "ShortBow",
+   "damage_type": "Physical",
+   "min_power": 905,
+   "max_power": 1000,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 682.88,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 205
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 113
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 205
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 113
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

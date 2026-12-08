@@ -1,0 +1,73 @@
+{
+ "key": "api:/v2/achievements:4000",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4000"
+ },
+ "fetched": "2026-12-08T14:06:44Z",
+ "source": "api",
+ "reply": {
+  "id": 4000,
+  "name": "Brandstone Research",
+  "description": "Istan is being bombarded by Brandstones, which may have unique and useful properties.",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 85639,
+    "text": "Assist Yasna with her research in the Astralarium."
+   },
+   {
+    "type": "Item",
+    "id": 85663,
+    "text": "Assist Yasna with her research in the Astralarium."
+   },
+   {
+    "type": "Item",
+    "id": 86126,
+    "text": "Assist Yasna with her research in the Astralarium."
+   },
+   {
+    "type": "Item",
+    "id": 85851,
+    "text": "Assist Yasna with her research in the Astralarium."
+   },
+   {
+    "type": "Item",
+    "id": 86386,
+    "text": "Assist Yasna with her research in the Astralarium."
+   },
+   {
+    "type": "Item",
+    "id": 86078,
+    "text": "Assist Yasna with her research in the Astralarium."
+   },
+   {
+    "type": "Item",
+    "id": 85973,
+    "text": "Assist Yasna with her research in the Astralarium."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 7,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 86069,
+    "count": 50
+   }
+  ]
+ }
+}

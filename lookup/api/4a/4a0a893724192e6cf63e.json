@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12888",
+ "request": {
+  "api": "/v2/items",
+  "id": "12888"
+ },
+ "fetched": "2026-12-08T13:54:37Z",
+ "source": "api",
+ "reply": {
+  "name": "Orichalcum Greatsword Hilt",
+  "description": "Used to craft Greatswords.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12888,
+  "chat_link": "[&AgFYMgAA]",
+  "icon": "https://render.guildwars2.com/file/CAF35717609331E34B93090958B4C8E5041DEFE6/340030.png"
+ }
+}

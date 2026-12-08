@@ -1,0 +1,64 @@
+{
+ "key": "ask:[[Has canonical name::Brandstone Research]]|?Has game id|?Has canonical name",
+ "request": {
+  "ask": "[[Has canonical name::Brandstone Research]]|?Has game id|?Has canonical name"
+ },
+ "fetched": "2026-12-08T13:52:27Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has canonical name",
+     "key": "Has_canonical_name",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Daybreak (achievements)#achievement4000": {
+     "printouts": {
+      "Has game id": [
+       4000
+      ],
+      "Has canonical name": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Daybreak (achievements)#achievement4000",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Daybreak_(achievements)#achievement4000",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "b1428c25b7255886dbbb17793429c195",
+    "count": 1,
+    "offset": 0,
+    "source": "",
+    "time": "0.007111"
+   }
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "key": "api:/v2/items:89774",
+ "request": {
+  "api": "/v2/items",
+  "id": "89774"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Dragonsblood Dagger",
+  "description": "A dagger roughly forged from Brand crystal using techniques learned from Forge Master Hilina.",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "default_skin": 8597,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 89774,
+  "chat_link": "[&AgGuXgEA]",
+  "icon": "https://render.guildwars2.com/file/E9D746E330163D35D9301F2B6603AB2A02BBC0FA/2083196.png",
+  "details": {
+   "type": "Dagger",
+   "damage_type": "Choking",
+   "min_power": 924,
+   "max_power": 981,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 56
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 102
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}
