@@ -220,6 +220,15 @@
                   "minimum": 0,
                   "description": "reward: minutes per step (0/absent = default estimate)"
                 },
+                "steps_per_day": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "description": "reward: at most this many steps a day (Brandstone Research: one task a day); the addon ignores it until Planner reads it"
+                },
+                "recipe_sheet": {
+                  "type": "string",
+                  "description": "craft: node id of the recipe sheet that teaches this recipe (Planner R25: a one-off cost while the account lacks the recipe); not an input"
+                },
                 "after_activity": {
                   "type": "string",
                   "description": "vendor: sells the item only after the player has done this activity once (the activity gives the first copy: Gift of Shipwreck Strand Exploration after Map completion: Shipwreck Strand)"

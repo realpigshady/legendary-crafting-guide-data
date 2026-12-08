@@ -22,6 +22,8 @@ def _pack():
                              {"kind": "activity", "inputs": [], "activity_id": "wiki:shipwreck_strand"}]),
         "item:71655": node("item:71655", "Gift of Blood",
                            [{"kind": "craft", "inputs": [], "recipe_id": "11736"}, {"kind": "vendor", "inputs": []}]),
+        "item:87217": node("item:87217", "Handwoven Olmakhan Bandolier", [{"kind": "reward", "inputs": [], "achievement_id": 4144}]),
+        "item:87038": node("item:87038", "Simple Olmakhan Bandolier", [{"kind": "craft", "inputs": []}]),
     }
     final = {"wiki:shipwreck_strand": {"id": "wiki:shipwreck_strand"},
              "evt:core-wb:fire_elemental": {"id": "evt:core-wb:fire_elemental", "yields": []}}
@@ -60,6 +62,18 @@ def test_audit_sources():
     g = nodes["item:71655"]["sources"]
     assert g[0]["recipe_sheet"] == "item:75645" and g[0]["inputs"] == [] and "recipe_sheet" not in g[1]
     assert st["activity_yields"] == 1 and st["recipe_sheets"] == 1
+    # DATA_HANDOVER 24: achievement nodes with their minutes; Brandstone Research one task a day; Efi takes the bandolier
+    m = nodes["ach:4359"]
+    assert m["type"] == "achievement" and m["achievement_id"] == 4359 and m["item_id"] is None
+    assert m["sources"][0]["kind"] == "reward" and (m["sources"][0]["steps"], m["sources"][0]["step_minutes"]) == (15, 50)
+    b = nodes["ach:4000"]["sources"][0]
+    assert (b["steps"], b["step_minutes"], b["steps_per_day"]) == (7, 15, 1)
+    assert "steps_per_day" not in m["sources"][0]
+    assert st["achievement_nodes"] == 8
+    h = nodes["item:87217"]["sources"][0]
+    assert h["inputs"] == [{"node_id": "item:87038", "count": 1}] and (h["steps"], h["step_minutes"]) == (1, 50)
+    assert st["reward_inputs"] == 1
+    assert any("4106" in w for w in warn) and any("4112" in w for w in warn)   # not in this small pack
     # +4 Agony Infusion: the Artificer recipe (2 x +3 + 1 reagent); +5 also from INFUZ-5959 (DATA_HANDOVER 8)
     c = nodes["item:49427"]["sources"][0]
     assert c["recipe_id"] == "7853" and c["inputs"] == [{"node_id": "item:49426", "count": 2}, {"node_id": "item:46747", "count": 1}]
@@ -70,3 +84,4 @@ def test_audit_sources():
     au.apply(final, nodes)
     assert len(nodes["item:71994"]["sources"]) == 2 and len(nodes["item:75066"]["sources"][0]["byproducts"]) == 1
     assert final["evt:core-wb:fire_elemental"]["yields"] == [{"node_id": "item:19389", "count": 1}]
+    assert nodes["item:87217"]["sources"][0]["inputs"] == [{"node_id": "item:87038", "count": 1}]

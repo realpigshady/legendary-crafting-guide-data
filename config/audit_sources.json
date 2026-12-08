@@ -1,7 +1,7 @@
 {
   "_note": "Goal audit facts (owner 2026-11-29, addon repo docs/audit/DATA_HANDOVER.md and docs/GOAL_AUDIT.md). Applied by tools/audit_sources.py after the walk, map completion and the other passes. Every id here was checked against the official API (/v2/items, /v2/achievements) on 2026-11-30.",
   "reward_steps": {
-    "_note": "Reward sources whose achievement time the API step count gets wrong. steps x step_minutes is the planned time. DATA_HANDOVER 2: the five (Bonus) Strike Back achievements that give a Chest of Legendary Crafting Materials (item 68352): one step of 20 minutes each (owner, from experience). DATA_HANDOVER 12: Shipwreck Strand Mastery (8880, reward Survivor's Enchanted Compass 106370) and Starlit Weald Mastery (9057, reward Seer Wreath of Service 106627): 2-5 hours of play, planned at 5 hours in 30-60 minute sessions, so 6 steps of 50 minutes.",
+    "_note": "Reward sources whose achievement time the API step count gets wrong. steps x step_minutes is the planned time. DATA_HANDOVER 2: the five (Bonus) Strike Back achievements that give a Chest of Legendary Crafting Materials (item 68352): one step of 20 minutes each (owner, from experience). DATA_HANDOVER 12: Shipwreck Strand Mastery (8880, reward Survivor's Enchanted Compass 106370) and Starlit Weald Mastery (9057, reward Seer Wreath of Service 106627): 2-5 hours of play, planned at 5 hours in 30-60 minute sessions, so 6 steps of 50 minutes. DATA_HANDOVER 24 (owner 2026-12-08: \"we'll go with these time estimates\"; provisional, the owner will replace them with his own times as he plays Vision from the addon's guide): the achievement chains behind Vision's collection parts. Map masteries \"Daybreak\" 12 x 50, \"A Bug in the System\" 13 x 50, \"Long Live the Lich\" 15 x 50, \"A Star to Guide Us\" 15 x 50, \"All or Nothing\" 12 x 50, \"War Eternal\" 5 x 50; Rude Awakening 1 x 30; the three Lasting Bonds collections 1 x 50 each; The Convergence of Sorrow I: Elegy 2 x 45; the six Mist Shard armor achievements Chasing Waterfalls 1 x 30, Putting Out Fires, Life in the Underworld and Cutting Weeds 1 x 40 each, Championship Bout 3 x 30, My Beautiful Infrastructure 2 x 30; Brandstone Research 7 x 15 with steps_per_day 1 (one task a day, wiki revid 3105886; the addon ignores steps_per_day until Planner reads it).",
     "achievements": {
       "5872": {
         "name": "(Bonus) Strike Back: Shiverpeaks Pass",
@@ -37,8 +37,168 @@
         "name": "Starlit Weald Mastery",
         "steps": 6,
         "step_minutes": 50
+      },
+      "4000": {
+        "name": "Brandstone Research",
+        "steps": 7,
+        "step_minutes": 15,
+        "steps_per_day": 1
+      },
+      "4359": {
+        "name": "\"A Star to Guide Us\" Mastery",
+        "steps": 15,
+        "step_minutes": 50
+      },
+      "4376": {
+        "name": "The Convergence of Sorrow I: Elegy",
+        "steps": 2,
+        "step_minutes": 45
+      },
+      "3988": {
+        "name": "\"Daybreak\" Mastery",
+        "steps": 12,
+        "step_minutes": 50
+      },
+      "4093": {
+        "name": "\"A Bug in the System\" Mastery",
+        "steps": 13,
+        "step_minutes": 50
+      },
+      "4195": {
+        "name": "\"Long Live the Lich\" Mastery",
+        "steps": 15,
+        "step_minutes": 50
+      },
+      "4544": {
+        "name": "\"All or Nothing\" Mastery",
+        "steps": 12,
+        "step_minutes": 50
+      },
+      "4689": {
+        "name": "\"War Eternal\" Mastery",
+        "steps": 5,
+        "step_minutes": 50
+      },
+      "4235": {
+        "name": "Rude Awakening",
+        "steps": 1,
+        "step_minutes": 30
+      },
+      "4144": {
+        "name": "Lasting Bonds: Where We Come From",
+        "steps": 1,
+        "step_minutes": 50
+      },
+      "4106": {
+        "name": "Lasting Bonds: What We Do Here",
+        "steps": 1,
+        "step_minutes": 50
+      },
+      "4112": {
+        "name": "Lasting Bonds: What Comes Next",
+        "steps": 1,
+        "step_minutes": 50
+      },
+      "4686": {
+        "name": "Chasing Waterfalls",
+        "steps": 1,
+        "step_minutes": 30
+      },
+      "4740": {
+        "name": "Putting Out Fires",
+        "steps": 1,
+        "step_minutes": 40
+      },
+      "4723": {
+        "name": "Life in the Underworld",
+        "steps": 1,
+        "step_minutes": 40
+      },
+      "4715": {
+        "name": "Cutting Weeds",
+        "steps": 1,
+        "step_minutes": 40
+      },
+      "4708": {
+        "name": "Championship Bout",
+        "steps": 3,
+        "step_minutes": 30
+      },
+      "4687": {
+        "name": "My Beautiful Infrastructure",
+        "steps": 2,
+        "step_minutes": 30
       }
     }
+  },
+  "reward_inputs": {
+    "_note": "DATA_HANDOVER 24: Efi's Lasting Bonds collections take the bandolier the previous one gave (wiki Lasting Bonds: Where We Come From revid 3135683, What We Do Here revid 3135857, What Comes Next revid 3061193): Where We Come From takes the Simple Olmakhan Bandolier (The Charge's Box of Inquest Spoils) and gives the Handwoven one, What We Do Here takes the Handwoven and gives the Pocketed, What Comes Next takes the Pocketed and gives the Reinforced Olmakhan Bandolier.",
+    "achievements": {
+      "4144": {
+        "name": "Lasting Bonds: Where We Come From",
+        "inputs": [
+          {
+            "node_id": "item:87038",
+            "count": 1
+          }
+        ]
+      },
+      "4106": {
+        "name": "Lasting Bonds: What We Do Here",
+        "inputs": [
+          {
+            "node_id": "item:87217",
+            "count": 1
+          }
+        ]
+      },
+      "4112": {
+        "name": "Lasting Bonds: What Comes Next",
+        "inputs": [
+          {
+            "node_id": "item:86993",
+            "count": 1
+          }
+        ]
+      }
+    }
+  },
+  "walk_roots": {
+    "_note": "DATA_HANDOVER 24 (owner 2026-12-07 23:04, Vision group 1 option a; rule R23): a collection part's prerequisites are inputs of the collection, so their items must be pack nodes. tools/build_pack.py walks these pages like a family after the legendaries (recipes, vendors, Trading Post and containers from the wiki and API). Astral and Dragonsblood weapons: the collection asks six different ones; the six whose two Trading Post components cost least (sell listings 2026-12-08, lookup cache /v2/commerce/prices) are the same six types for both sets: focus, torch, rifle, warhorn, shield, axe (API recipes 12492 / 12475 / 12502 / 12462 / 12512 / 12473 and 13027 / 13123 / 13068 / 13109 / 13095 / 13093). Mist Shard armor: the light pieces (any one weight class completes the collection; wiki Vision of Equipment: Dragon Champion Armor revid 3065588); each comes from its Dragonfall achievement's box.",
+    "roots": [
+      "Memory Essence Encapsulator",
+      "Marshal's Astral Apparatus",
+      "Marshal's Astral Beacon",
+      "Marshal's Astral Cannon",
+      "Marshal's Astral Harbinger",
+      "Marshal's Astral Disk",
+      "Marshal's Astral Cleaver",
+      "Recipe: Kralkatite Ingot",
+      "Recipe: Astral Apparatus",
+      "Recipe: Astral Beacon",
+      "Recipe: Astral Cannon",
+      "Recipe: Astral Harbinger",
+      "Recipe: Astral Disk",
+      "Recipe: Astral Cleaver",
+      "Banner of the Commander",
+      "Recipe: Banner of the Commander",
+      "Recipe: Banner Pennon",
+      "Dragonsblood Focus",
+      "Dragonsblood Torch",
+      "Dragonsblood Rifle",
+      "Dragonsblood Warhorn",
+      "Dragonsblood Shield",
+      "Dragonsblood Axe",
+      "Dragonsblood Weapon Recipe Book",
+      "Recipe: Diviner's Orichalcum-Imbued Inscription",
+      "Diviner's Mist Shard Coronet",
+      "Diviner's Mist Shard Epaulets",
+      "Diviner's Mist Shard Gambeson",
+      "Diviner's Mist Shard Gloves",
+      "Diviner's Mist Shard Breeches",
+      "Diviner's Mist Shard Boots",
+      "Reinforced Olmakhan Bandolier"
+    ]
   },
   "salvage": {
     "_note": "DATA_HANDOVER 1: Ball of Dark Energy (71994). Wiki Ball of Dark Energy, Acquisition: ascended weapons and armor salvaged with an Ascended Salvage Kit or Tool give one, guaranteed. The planner meets ascended gear as the Ascended Armor Chest (49208) and Ascended Weapon Chest (71413) that fractal chests, raids and loot boxes drop ([fast] loot): open the chest, take any piece, salvage it. The kit is not part of the cost (as for luck from salvage, owner 2026-11-24). Byproducts: the guaranteed Balls from salvaging Finite Result (5) and Upper Bound (9) for their Spirits (same wiki section). Byproducts of the chest salvage from the wiki's Ball of Dark Energy/Salvage Rate research (probe 2026-11-30, modern entries): armor 1.000 Ball, 0.77 Lesser Vision Crystal, 0.23 Vision Crystal a piece (111 pieces); weapons 1.000 Ball, 1.00 Vision Crystal (148 pieces).",
@@ -100,7 +260,7 @@
     "chest_guidance": "Ascended chest from fractal reward chests, raids, strikes and loot boxes: open it and take any piece of ascended gear to salvage."
   },
   "extra_nodes": {
-    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack. DATA_HANDOVER 6: Fractal Encryption (75919, tradeable per the API, dropped by fractal reward chests; the [fast] overlay opens it with BUY-4373's keys). DATA_HANDOVER 8: +1 to +10 Agony Infusion (49424-49433, API). +1 drops from fractal reward chests and Cracked Fractal Encryptions ([fast] loot); each higher tier is the Artificer recipe 2 x the tier below + 1 Thermocatalytic Reagent (recipes 7851-7859, rating 100, API); INFUZ-5959 sells the odd tiers for lower-tier infusions and coin (wiki INFUZ-5959, probe 2026-11-30). Left out: Infusion Deconstruction (one tier into two of the tier below) would make a cycle with the recipes and is never a way up. Crafting bags (ChatGPT Q39, Data 2026-12-04): the five bags the planner opens for gold ([fast] conversion names, matched by exact name so the Today / Shopping row shows the box icon; no tree uses them and no source plans them). Ids and contents from the wiki item pages (lookup cache, probe runs 47400222020 / 47400369860): Light Crafting Bag 39121 (revid 2668515), Medium Crafting Bag 39122 (revid 2675889), Heavy Crafting Bag 39124 (revid 2717710), Medium Karmic Crafting Bag 67245 (revid 2986734; also 76674 from Ley-Energy, Sigurlina, Gharr Leadclaw), Heavy Karmic Crafting Bag 67248 (revid 2394456; also 74407 from Sigurlina); names and icons confirmed by /v2/items (the Karmic variants share the plain bags' icons). The wiki's vendor list (SMW Sells item) has Gharr Leadclaw and the Portable Wizard's Tower Exchange selling the Karmic bags and the Fractal Reliquary the plain ones, the other way round from the [fast] names; contents are the same tier either way, so the icon is right; the box-open record (DRF) keys on the id named here. Every other box the overlay opens (Data 2026-12-04, owner: add the whole family, not one bag at a time): 57 more nodes, one per [fast] conversion name that was not a pack node, id from the wiki item page (revid in the node's guidance) and name + type checked against /v2/items; the rarity variants (Sigil Bag (Rare), Trophy Bag (Fine/Masterwork/Rare)) keep the [fast] name, the API calls them Sigil Bag / Trophy Bag. Left out: Vigil Emissary Chest (a chest in the world, no item id), the ten Tyrian Exchange Voucher: <choice> rows (one item, 86804, picked as a choice; currency outputs, never a gold-only row), offer labels such as \"10 Geode\" and the Research Notes gear (priced live, not boxes). The addon's --conversions-report lists any new box without a pack node. DATA_HANDOVER 21 (2026-12-08): Matrix Cube Key (19389; the wiki lists 16 ids, one per charge state, the API's 19389 is the uncharged key, Trophy, SoulbindOnAcquire, Unique). Wiki Matrix Cube Key (revid 3183112): the key spawns on the ground in the Thaumanova Reactor (Metrica Province), free to pick up; it is charged with Ice, Water and Earth at three hidden chargers in the reactor and with Fire from the C.L.E.A.N. 5000's remains after the Fire Elemental world boss (Thaumanova Reactor Fallout meta), then used at the console to open the hole (wiki Charged Archdiviner's Mallet, revid 3175967). Its source is the Fire Elemental event (evt:core-wb:fire_elemental, timed, once a day), which yields one key; the chargers' jumping puzzles add time the event's 15 minutes do not hold (proposed to the owner with DATA_HANDOVER 24's minutes). DATA_HANDOVER 26 (2026-12-08): the nine recipe sheets Vision's researched crafts need (Recipe: Gift of Blood / Venom / Totems / Dust / Claws / Scales / Bones / Fangs and Recipe: Gift of Energy): ids and the recipe each teaches from the official API (/v2/items details.recipe_id), price from the wiki's vendor rows (Miyani, Mystic Forge Attendant and Mystic Forge Keeper, 100,000 coin each, no requirement, no purchase cap; SMW ask in the lookup cache, 2026-12-08). The sheet is linked to the craft it teaches by recipe_sheets below, not as an input: Planner's R25 makes it a one-off cost while the account lacks the recipe.",
+    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack. DATA_HANDOVER 6: Fractal Encryption (75919, tradeable per the API, dropped by fractal reward chests; the [fast] overlay opens it with BUY-4373's keys). DATA_HANDOVER 8: +1 to +10 Agony Infusion (49424-49433, API). +1 drops from fractal reward chests and Cracked Fractal Encryptions ([fast] loot); each higher tier is the Artificer recipe 2 x the tier below + 1 Thermocatalytic Reagent (recipes 7851-7859, rating 100, API); INFUZ-5959 sells the odd tiers for lower-tier infusions and coin (wiki INFUZ-5959, probe 2026-11-30). Left out: Infusion Deconstruction (one tier into two of the tier below) would make a cycle with the recipes and is never a way up. Crafting bags (ChatGPT Q39, Data 2026-12-04): the five bags the planner opens for gold ([fast] conversion names, matched by exact name so the Today / Shopping row shows the box icon; no tree uses them and no source plans them). Ids and contents from the wiki item pages (lookup cache, probe runs 47400222020 / 47400369860): Light Crafting Bag 39121 (revid 2668515), Medium Crafting Bag 39122 (revid 2675889), Heavy Crafting Bag 39124 (revid 2717710), Medium Karmic Crafting Bag 67245 (revid 2986734; also 76674 from Ley-Energy, Sigurlina, Gharr Leadclaw), Heavy Karmic Crafting Bag 67248 (revid 2394456; also 74407 from Sigurlina); names and icons confirmed by /v2/items (the Karmic variants share the plain bags' icons). The wiki's vendor list (SMW Sells item) has Gharr Leadclaw and the Portable Wizard's Tower Exchange selling the Karmic bags and the Fractal Reliquary the plain ones, the other way round from the [fast] names; contents are the same tier either way, so the icon is right; the box-open record (DRF) keys on the id named here. Every other box the overlay opens (Data 2026-12-04, owner: add the whole family, not one bag at a time): 57 more nodes, one per [fast] conversion name that was not a pack node, id from the wiki item page (revid in the node's guidance) and name + type checked against /v2/items; the rarity variants (Sigil Bag (Rare), Trophy Bag (Fine/Masterwork/Rare)) keep the [fast] name, the API calls them Sigil Bag / Trophy Bag. Left out: Vigil Emissary Chest (a chest in the world, no item id), the ten Tyrian Exchange Voucher: <choice> rows (one item, 86804, picked as a choice; currency outputs, never a gold-only row), offer labels such as \"10 Geode\" and the Research Notes gear (priced live, not boxes). The addon's --conversions-report lists any new box without a pack node. DATA_HANDOVER 21 (2026-12-08): Matrix Cube Key (19389; the wiki lists 16 ids, one per charge state, the API's 19389 is the uncharged key, Trophy, SoulbindOnAcquire, Unique). Wiki Matrix Cube Key (revid 3183112): the key spawns on the ground in the Thaumanova Reactor (Metrica Province), free to pick up; it is charged with Ice, Water and Earth at three hidden chargers in the reactor and with Fire from the C.L.E.A.N. 5000's remains after the Fire Elemental world boss (Thaumanova Reactor Fallout meta), then used at the console to open the hole (wiki Charged Archdiviner's Mallet, revid 3175967). Its source is the Fire Elemental event (evt:core-wb:fire_elemental, timed, once a day), which yields one key; the chargers' jumping puzzles add time the event's 15 minutes do not hold (proposed to the owner with DATA_HANDOVER 24's minutes). DATA_HANDOVER 26 (2026-12-08): the nine recipe sheets Vision's researched crafts need (Recipe: Gift of Blood / Venom / Totems / Dust / Claws / Scales / Bones / Fangs and Recipe: Gift of Energy): ids and the recipe each teaches from the official API (/v2/items details.recipe_id), price from the wiki's vendor rows (Miyani, Mystic Forge Attendant and Mystic Forge Keeper, 100,000 coin each, no requirement, no purchase cap; SMW ask in the lookup cache, 2026-12-08). The sheet is linked to the craft it teaches by recipe_sheets below, not as an input: Planner's R25 makes it a one-off cost while the account lacks the recipe. DATA_HANDOVER 24: achievement nodes (achievement_id, id ach:<id>) for the achievements a Vision collection part needs that give no item the plan uses: Brandstone Research (4000, Astral weapon recipes), \"A Star to Guide Us\" Mastery (4359, Updated Record of Joko's Deeds), The Convergence of Sorrow I: Elegy (4376, Elegy trophy) and the five map masteries that unlock the Heavy Corsair / Olmakhan skins (3988, 4093, 4195, 4544, 4689); ids and names from the API (/v2/achievements, lookup cache 2026-12-08) and wiki SMW (Has game id). Their minutes are in reward_steps.",
     "nodes": [
       {
         "id": "item:73834",
@@ -1506,6 +1666,62 @@
             ]
           }
         ]
+      },
+      {
+        "id": "ach:4000",
+        "achievement_id": 4000,
+        "name": "Brandstone Research",
+        "wiki_page": "Brandstone Research",
+        "guidance": "Seven tasks for Yasna at the Astralarium (Domain of Istan), one a day; opens her Astral weapon recipes. Wiki Brandstone Research revid 3105886."
+      },
+      {
+        "id": "ach:4359",
+        "achievement_id": 4359,
+        "name": "\"A Star to Guide Us\" Mastery",
+        "wiki_page": "A Star to Guide Us (achievements)",
+        "guidance": "38 of the Jahai Bluffs (A Star to Guide Us) achievements; Trader Hyacinth then sells Updated Record of Joko's Deeds. Wiki revid 3207809."
+      },
+      {
+        "id": "ach:4376",
+        "achievement_id": 4376,
+        "name": "The Convergence of Sorrow I: Elegy",
+        "wiki_page": "The Convergence of Sorrow I: Elegy",
+        "guidance": "The first Elegy armor collection (Jahai Bluffs); Amira then sells Vision of Equipment: Elegy Armor. Wiki revid 3146918."
+      },
+      {
+        "id": "ach:3988",
+        "achievement_id": 3988,
+        "name": "\"Daybreak\" Mastery",
+        "wiki_page": "Daybreak (achievements)",
+        "guidance": "30 of the Domain of Istan (Daybreak) achievements; unlocks the Heavy Corsair Turban skin. Wiki revid 2819261."
+      },
+      {
+        "id": "ach:4093",
+        "achievement_id": 4093,
+        "name": "\"A Bug in the System\" Mastery",
+        "wiki_page": "A Bug in the System (achievements)",
+        "guidance": "35 of the Sandswept Isles (A Bug in the System) achievements; unlocks the Olmakhan Mantle skin. Wiki revid 2838475."
+      },
+      {
+        "id": "ach:4195",
+        "achievement_id": 4195,
+        "name": "\"Long Live the Lich\" Mastery",
+        "wiki_page": "Long Live the Lich (achievements)",
+        "guidance": "38 of the Domain of Kourna (Long Live the Lich) achievements; unlocks the Heavy Corsair Jerkin skin. Wiki revid 2819427."
+      },
+      {
+        "id": "ach:4544",
+        "achievement_id": 4544,
+        "name": "\"All or Nothing\" Mastery",
+        "wiki_page": "All or Nothing (achievements)",
+        "guidance": "30 of the Thunderhead Peaks (All or Nothing) achievements; unlocks the Heavy Corsair Leggings skin. Wiki revid 3084346."
+      },
+      {
+        "id": "ach:4689",
+        "achievement_id": 4689,
+        "name": "\"War Eternal\" Mastery",
+        "wiki_page": "War Eternal (achievements)",
+        "guidance": "All 18 Dragonfall (War Eternal) achievements; unlocks the Heavy Corsair Boots skin. Wiki revid 3086848."
       }
     ]
   },
