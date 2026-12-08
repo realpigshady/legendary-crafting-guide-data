@@ -771,6 +771,28 @@
           }
         }
       }
+    },
+    "research_note_gear": {
+      "type": "object",
+      "description": "Crafted gear cheapest per Research Note today (tools/research_note_gear.py, SPEC §6.7 'Research Note gear: daily top 20'), cheapest first. The addon buys an item on the Trading Post and researches it for its notes, pricing it live; price is what it cost when ranked.",
+      "required": ["ranked_at", "items"],
+      "properties": {
+        "ranked_at": {"type": "string", "format": "date-time", "description": "when the API prices were read"},
+        "price_rule": {"type": "string"},
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "notes", "price"],
+            "properties": {
+              "id": {"type": "integer", "description": "API item id"},
+              "name": {"type": "string"},
+              "notes": {"type": "number", "exclusiveMinimum": 0, "description": "Research Notes one item gives on average (rule by rarity, level and item type, config/research_note_gear.json)"},
+              "price": {"type": "integer", "minimum": 1, "description": "copper per item it ranked on: top buy order + 1, else the lowest listing"}
+            }
+          }
+        }
+      }
     }
   }
 }

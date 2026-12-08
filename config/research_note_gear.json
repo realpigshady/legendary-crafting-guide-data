@@ -1,0 +1,27 @@
+{
+  "about": "Research Note gear: daily top 20 (owner 2026-12-07 16:20, addon SPEC §6.7). tools/research_note_gear.py ranks crafted armor and weapons on the Trading Post by cost per Research Note from the official API (/v2/recipes, /v2/items, /v2/commerce/prices) and puts the cheapest in the pack as research_note_gear. PEU and [fast] are never read on a schedule.",
+  "top": 20,
+  "keep_prices": 200,
+  "keep_prices_about": "snapshot/research-note-gear.json keeps the cheapest keep_prices candidates per note (attributes and prices) so an offline rebuild ranks the same top list; the full candidate list is fetched again each run.",
+  "min_sell_quantity": 10,
+  "min_sell_quantity_about": "An item with fewer listings than this is left out: a plan needs many copies (500 notes is 100+ items at 5 notes), and a one-off listing would rank first and supply nothing.",
+  "price_rule": "top buy order + 1 copper, else the lowest listing (what the addon pays: tools/fast_overlay.py exchanges, MergeOverlay price function)",
+  "kinds": {
+    "about": "Item types researched for notes: the wiki's Research Kit page lists crafted armor and weapons (trinkets and back items are not on it). API item type -> details.type values; toys and bundles are not gear.",
+    "Armor": ["Boots", "Coat", "Gloves", "Helm", "HelmAquatic", "Leggings", "Shoulders"],
+    "Weapon": ["Axe", "Dagger", "Mace", "Pistol", "Scepter", "Sword", "Focus", "Shield", "Torch", "Warhorn",
+               "Greatsword", "Hammer", "LongBow", "Rifle", "ShortBow", "Staff", "Harpoon", "Speargun", "Trident"]
+  },
+  "untradeable_flags": ["AccountBound", "SoulbindOnAcquire"],
+  "notes_rule": {
+    "about": "Notes per item by rarity, level and item type. The wiki (Research Note: 'depends on the level and rarity'; table Research Note/Salvage research) and the PEU averages on file (addon data/fast/research_note_gear.json, 2026-11-16) agree: crafted exotic armor 75 (wiki 13 rows 75-78.6, PEU 75 and 75), exotic weapons 45 (wiki 40-50, PEU 45); basic to rare gear about 1 below level 30, 3 at level 30-39 (PEU 3.2, wiki 3.14) and 5 from level 40 (PEU 5.0 and 5.5, wiki 5.0-10.5). Each value is at or under every PEU average and within 10% of it (tests/test_research_note_gear.py), so a plan never counts more notes than the item gives on average. Ascended gear is account bound (never on the Trading Post); exotic gear below level 80 and legendary gear get no value.",
+    "exotic_level": 80,
+    "exotic": {"Armor": 75, "Weapon": 45},
+    "band_rarities": ["Basic", "Fine", "Masterwork", "Rare"],
+    "bands": [
+      {"below_level": 30, "notes": 1},
+      {"below_level": 40, "notes": 3},
+      {"notes": 5}
+    ]
+  }
+}

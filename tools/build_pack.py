@@ -46,6 +46,7 @@ import activity_links as alinks  # noqa: E402
 import activity_matches as amatch  # noqa: E402
 import activity_categories as acats  # noqa: E402
 import audit_sources  # noqa: E402
+import research_note_gear as rng  # noqa: E402
 
 FORMAT_VERSION = 1
 GW2_API = "https://api.guildwars2.com"
@@ -155,7 +156,7 @@ class Http:
             return 0
         removed = 0
         for p in self.dir.rglob("*.json"):
-            if p == self._index_path or p.name in ("item-flags.json", "activity-catalog.json", "map-index.json") or p.relative_to(self.dir).parts[0] in ("wiki-pages", "wiki-sources"):
+            if p == self._index_path or p.name in ("item-flags.json", "activity-catalog.json", "map-index.json", rng.SNAPSHOT_NAME) or p.relative_to(self.dir).parts[0] in ("wiki-pages", "wiki-sources"):
                 continue   # wiki-pages/ belongs to the PageStore (revision-checked, not URL-keyed)
             key = self._key(p)
             if key not in self._used:
@@ -607,6 +608,11 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
         print(f"festival {f}: {v['activities']} activities, {v['vendor_sources']} vendor sources, {nwin.get(f, 0)} windows")
     for f, n in stats["festivals"]["unknown_festivals"].items():
         warnings.append(f"festivals: vendor requirement names unknown festival '{f}' ({n}x): add it to config/festivals.json")
+    # Research Note gear: the crafted gear cheapest per note today, from the official API (SPEC §6.7 daily top 20)
+    rn_gear, rwarn, rn_stale = rng.pack_section(http.dir, http.offline)
+    warnings += rwarn
+    if rn_gear:
+        print(f"research note gear: {len(rn_gear['items'])} items, ranked {rn_gear['ranked_at']}")
     act_list = sorted(final.values(), key=lambda a: a["id"])
     timed_n = sum(1 for a in act_list if a.get("est_minutes"))
     print(f"activities: {len(act_list)} ({timed_n} timed, {sum(1 for a in act_list if a['yields'])} with yields for these trees)")
@@ -620,8 +626,11 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
         "festivals": festivals,   # windows per festival; sources with "festival" are planned only inside one
         # Hosts that were down this run and served from snapshot instead.
         # The addon shows "wiki data from snapshot" when non-empty.
-        "stale_sources": sorted(set(http.stale) | ({"wiki.guildwars2.com"} if store.stale or smw.down else set())),
+        "stale_sources": sorted(set(http.stale) | ({"wiki.guildwars2.com"} if store.stale or smw.down else set())
+                                | ({"api.guildwars2.com"} if rn_stale else set())),
     }
+    if rn_gear:
+        pack["research_note_gear"] = rn_gear   # top 20 by cost per note: item id, notes per item, price ranked on
     if smw.down:
         warnings.insert(0, f"STALE: wiki item sources (vendors, achievements, rewards) from snapshot ({smw.stale})")
     if http.stale or store.stale:
