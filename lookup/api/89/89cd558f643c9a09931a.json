@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:90332",
+ "request": {
+  "api": "/v2/items",
+  "id": "90332"
+ },
+ "fetched": "2026-12-08T14:06:43Z",
+ "source": "api",
+ "reply": {
+  "name": "Mist Shard Shoulders Box",
+  "description": "Contains Mist Shard shoulders recipes and a choice of exotic Mist Shard shoulders.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90332,
+  "chat_link": "[&AgHcYAEA]",
+  "icon": "https://render.guildwars2.com/file/761B34E391C59EF9F44A194CA970F4C25B320120/2140933.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}
