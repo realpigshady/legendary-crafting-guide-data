@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:86355",
+ "request": {
+  "api": "/v2/items",
+  "id": "86355"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Astral Scepter",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 7837,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86355,
+  "chat_link": "[&AgFTUQEA]",
+  "icon": "https://render.guildwars2.com/file/A0DCD0D63DFEA201B5012A1DF9460849B2A20EA1/1894585.png",
+  "details": {
+   "type": "Scepter",
+   "damage_type": "Physical",
+   "min_power": 895,
+   "max_power": 1010,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 102
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 56
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

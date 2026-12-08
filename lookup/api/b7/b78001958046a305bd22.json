@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:86012",
+ "request": {
+  "api": "/v2/items",
+  "id": "86012"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Astral Spire",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 7901,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86012,
+  "chat_link": "[&AgH8TwEA]",
+  "icon": "https://render.guildwars2.com/file/0607E64EFB94FB62CFD80122E00680105B10553B/1894591.png",
+  "details": {
+   "type": "Staff",
+   "damage_type": "Physical",
+   "min_power": 985,
+   "max_power": 1111,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 682.88,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 205
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 113
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 205
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 113
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

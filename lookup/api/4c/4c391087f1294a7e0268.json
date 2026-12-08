@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:85919",
+ "request": {
+  "api": "/v2/items",
+  "id": "85919"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Astral Longbow",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 7891,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 85919,
+  "chat_link": "[&AgGfTwEA]",
+  "icon": "https://render.guildwars2.com/file/110850B27BE7F1E8EF41212B77AA6241034237EA/1894569.png",
+  "details": {
+   "type": "LongBow",
+   "damage_type": "Physical",
+   "min_power": 920,
+   "max_power": 1080,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 682.88,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 205
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 113
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 205
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 113
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

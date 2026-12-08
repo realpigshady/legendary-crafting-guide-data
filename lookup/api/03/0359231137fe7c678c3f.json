@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/recipes:13216",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "13216"
+ },
+ "fetched": "2026-12-08T13:52:09Z",
+ "source": "api",
+ "reply": {
+  "id": 13216,
+  "type": "Helm",
+  "output_item_id": 90708,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Tailor"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 90783,
+    "count": 25
+   },
+   {
+    "item_id": 13204,
+    "count": 1
+   },
+   {
+    "item_id": 13203,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CaAzAAA=]",
+  "guild_ingredients": []
+ }
+}

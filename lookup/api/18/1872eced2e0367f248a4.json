@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:86066",
+ "request": {
+  "api": "/v2/items",
+  "id": "86066"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Astral Khopesh",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 7859,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86066,
+  "chat_link": "[&AgEyUAEA]",
+  "icon": "https://render.guildwars2.com/file/80B2513819E329A3537EB8CD0E04D0B4664EB907/1894593.png",
+  "details": {
+   "type": "Sword",
+   "damage_type": "Physical",
+   "min_power": 905,
+   "max_power": 1000,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 102
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 56
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

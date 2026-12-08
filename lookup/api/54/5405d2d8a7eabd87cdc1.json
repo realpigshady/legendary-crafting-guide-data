@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:13125",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "13125"
+ },
+ "fetched": "2026-12-08T13:52:09Z",
+ "source": "api",
+ "reply": {
+  "id": 13125,
+  "type": "Sword",
+  "output_item_id": 89590,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Weaponsmith"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 89537,
+    "count": 10
+   },
+   {
+    "item_id": 89735,
+    "count": 1
+   },
+   {
+    "item_id": 12870,
+    "count": 1
+   },
+   {
+    "item_id": 12846,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CUUzAAA=]",
+  "guild_ingredients": []
+ }
+}
