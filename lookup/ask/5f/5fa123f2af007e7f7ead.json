@@ -1,0 +1,3763 @@
+{
+ "key": "ask:[[Has vendor::Manfred Njallson]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::Manfred Njallson]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:36:44Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Manfred Njallson#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Glorious Raiders Cache",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Glorious_Raiders_Cache",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "75"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Clover",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Clover",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "30"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mystic Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Glob of Ectoplasm"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Spirit Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       15
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Coin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Coin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Spirit Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       10
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tiny Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tiny_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       5
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Small Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Small_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       5
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Light Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       5
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       5
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Large Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Large_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       5
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       5
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fine Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fine_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       25
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Masterwork Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Masterwork_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       15
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Masterful Writ Container",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Masterful_Writ_Container",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "75"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       5
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Rare Rift Essence",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rare_Rift_Essence",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "15"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       10
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Winterberry Strongbox",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Winterberry_Strongbox",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       6
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Orrian Pearl Strongbox",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Orrian_Pearl_Strongbox",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       6
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Jade Shard Strongbox",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jade_Shard_Strongbox",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       6
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Blood Ruby Strongbox",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Blood_Ruby_Strongbox",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       6
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fire Orchid Strongbox",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fire_Orchid_Strongbox",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       6
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sack of Petrified Wood",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sack_of_Petrified_Wood",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       6
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Season 4 Material Chest (Raid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Season_4_Material_Chest_(Raid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       6
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Infinite Utility Primer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Infinite_Utility_Primer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Infinite Metabolic Primer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Infinite_Metabolic_Primer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Core Relic Chest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Core_Relic_Chest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       2
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Raid Expert's Portable Magnetite Shard Exchange",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Raid_Expert%27s_Portable_Magnetite_Shard_Exchange",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unlock Mystic Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unlock_Mystic_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor32": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unlock Armorsmithing Station (Raid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unlock_Armorsmithing_Station_(Raid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor32",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor32",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unlock Artificing Station (Raid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unlock_Artificing_Station_(Raid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor34": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unlock Cooking Station (Raid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unlock_Cooking_Station_(Raid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor34",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor34",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor35": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unlock Huntsman's Station (Raid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unlock_Huntsman%27s_Station_(Raid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor35",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor35",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor36": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unlock Jeweling Station (Raid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unlock_Jeweling_Station_(Raid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor36",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor36",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor37": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unlock Leatherworking Station (Raid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unlock_Leatherworking_Station_(Raid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor37",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor37",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor38": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unlock Tailor Station (Raid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unlock_Tailor_Station_(Raid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor38",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor38",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor39": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unlock Weaponsmithing Station (Raid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unlock_Weaponsmithing_Station_(Raid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor39",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor39",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Guild Heroes Banner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Guild_Heroes_Banner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       2
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor40": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Aetherblade Hideout Banner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Aetherblade_Hideout_Banner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor40",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor40",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor41": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Deimos Statue",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Deimos_Statue",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor41",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor41",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor42": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Dhuum's Torch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Dhuum%27s_Torch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor42",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor42",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor43": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Earth Elemental Left Hand",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Earth_Elemental_Left_Hand",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor43",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor43",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor44": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Earth Elemental Right Hand",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Earth_Elemental_Right_Hand",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor44",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor44",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor45": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Decima Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Decima_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor45",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor45",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Largos Platform",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Largos_Platform",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor47": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Resurrection Tablet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Resurrection_Tablet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor47",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor47",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Maddening Tower",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Maddening_Tower",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor49": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Mythwright Gambit Pillar",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Mythwright_Gambit_Pillar",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor49",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor49",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Spirit Banner",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Spirit_Banner",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       2
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor50": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Qadim Pylon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Qadim_Pylon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor50",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor50",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor51": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Samarog's Door",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Samarog%27s_Door",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor51",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor51",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor52": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Slothasor Blue Mushroom",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Slothasor_Blue_Mushroom",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor52",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor52",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor53": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Fancy Desert Sofa",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Fancy_Desert_Sofa",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor53",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor53",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor54": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Desert Sofa",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Desert_Sofa",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor54",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor54",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stained Glass",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stained_Glass",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Vale Guardian Pylon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Vale_Guardian_Pylon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor57": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: White Mantle Statue",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_White_Mantle_Statue",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor57",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor57",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor58": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: White Mantle Turret",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_White_Mantle_Turret",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor58",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor58",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor59": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Teleporter Entrance",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Teleporter_Entrance",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor59",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor59",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tome of Knowledge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tome_of_Knowledge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "15"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       10
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor60": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Teleporter Exit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Teleporter_Exit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Manfred Njallson#vendor60",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor60",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Black Lion Salvage Kit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Black_Lion_Salvage_Kit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ascended Salvage Kit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ascended_Salvage_Kit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Manfred Njallson#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tyrian Exchange Voucher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tyrian_Exchange_Voucher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       2
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Manfred Njallson#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Manfred_Njallson#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "165ce9f39f6408aaf5b69c46d3f185b1",
+    "count": 60,
+    "offset": 0,
+    "source": "",
+    "time": "0.354334"
+   }
+  }
+ }
+}
