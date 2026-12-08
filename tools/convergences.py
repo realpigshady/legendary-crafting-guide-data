@@ -73,7 +73,12 @@ def qty(raw: str | None) -> float:
 
 def first_listing(text: str, item: str, mastery: bool = True) -> float | None:
     """The guaranteed quantity at the item's first {{rewards item}} in the Rewards section (the success
-    / daily table); with ``mastery`` the "N with [[Convergence Mastery]]" amount when the line gives one."""
+    / daily table); with ``mastery`` the "N with [[Convergence Mastery]]" amount when the line gives one.
+    A listing noted as a failure reward (``notes=Failure``) is never the success amount: since revid
+    3223941 (2026-12-08) the Nexus of Eternity page lists its map meta tiers in one table, failure tiers
+    first (Tier 2: 8 Fine, 3 Masterwork, guaranteed), so with ``mastery`` the first line that carries the
+    Convergence Mastery note wins over an earlier plain listing."""
+    found = []   # (has the mastery note, amount), in page order
     for line in cs._section(cs._COMMENT.sub("", text)).splitlines():
         for m in cs._ITEM_T.finditer(line):
             parts = [p.strip() for p in m.group(1).split("|")]
@@ -82,9 +87,13 @@ def first_listing(text: str, item: str, mastery: bool = True) -> float | None:
             kv = _kv(parts[1:])
             if kv.get("chance") and kv["chance"].lower() != "guaranteed":
                 continue
+            if kv.get("notes", "").strip().lower().startswith("failure"):
+                continue
             mm = _MASTERY.search(line) if mastery else None
-            return qty(mm.group(1).replace(" ", "")) if mm else qty(kv.get("qty"))
-    return None
+            found.append((bool(mm), qty(mm.group(1).replace(" ", "")) if mm else qty(kv.get("qty"))))
+    if not found:
+        return None
+    return next((v for has, v in found if has), found[0][1])
 
 
 def contains(text: str, chance: str) -> dict[str, float]:

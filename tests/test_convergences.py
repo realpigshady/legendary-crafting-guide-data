@@ -63,3 +63,22 @@ def test_gold_sizes_by_section():
     small = next(v for k, v in got.items() if "Demon Knight" in k)
     large = next(v for k, v in got.items() if "Umbriel" in k)
     assert small == {"fineriftessence": 37.0} and large == {"fineriftessence": 111.0}
+
+
+def test_failure_tier_listed_first_is_skipped():
+    # Nexus of Eternity since revid 3223941 (2026-12-08): one map meta table, failure tiers first
+    page = """== Rewards ==
+;Daily [[Bonus Chest]]
+* {{rewards item|Spirit Shard}}
+! Tier 2
+* {{rewards item|Fine Rift Essence|qty=8|chance=guaranteed|notes=Failure|hide notes=y}}
+* {{rewards item|Masterwork Rift Essence|qty=3|chance=guaranteed|notes=Failure|hide notes=y}}
+! Tier 4
+* {{rewards item|Fine Rift Essence|qty=12-25|notes=25-50 with [[Convergence Mastery]]}}
+* {{rewards item|Masterwork Rift Essence|qty=5-10|notes=10-20 with [[Convergence Mastery]]}}
+== Walkthrough ==
+"""
+    assert cv.first_listing(page, "Fine Rift Essence") == 37.5
+    assert cv.first_listing(page, "Masterwork Rift Essence") == 15
+    assert cv.first_listing(page, "Fine Rift Essence", mastery=False) == 18.5
+    assert cv.first_listing(page, "Spirit Shard") == 1
