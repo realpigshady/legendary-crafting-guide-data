@@ -1,0 +1,55 @@
+{
+ "key": "api:/v2/items:67621",
+ "request": {
+  "api": "/v2/items",
+  "id": "67621"
+ },
+ "fetched": "2026-12-08T16:29:35Z",
+ "source": "api",
+ "reply": {
+  "name": "Sinister Exalted Mantle",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 240,
+  "default_skin": 169,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 67621,
+  "chat_link": "[&AgElCAEA]",
+  "icon": "https://render.guildwars2.com/file/CB1168666B9D67CBF119DF365333327B72226E06/61525.png",
+  "details": {
+   "type": "Shoulders",
+   "weight_class": "Light",
+   "defense": 73,
+   "infusion_slots": [],
+   "attribute_adjustment": 128.04,
+   "infix_upgrade": {
+    "id": 1067,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 32
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 32
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 45
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}
