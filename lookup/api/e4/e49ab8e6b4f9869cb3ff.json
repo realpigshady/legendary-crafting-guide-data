@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/items:46742",
+ "request": {
+  "api": "/v2/items",
+  "id": "46742"
+ },
+ "fetched": "2026-12-08T11:04:41Z",
+ "source": "api",
+ "reply": {
+  "name": "Lump of Mithrillium",
+  "description": "Used in the refinement of deldrimor steel.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 80,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 46742,
+  "chat_link": "[&AgGWtgAA]",
+  "icon": "https://render.guildwars2.com/file/BAF140ED460135E04101146CC8CE9EFB5698F077/631490.png"
+ }
+}

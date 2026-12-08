@@ -1,0 +1,139 @@
+{
+ "key": "wiki:{\"action\": \"query\", \"prop\": \"revisions\", \"rvlimit\": \"15\", \"rvprop\": \"ids|timestamp|user|comment\", \"titles\": \"Rojan the Penitent\"}",
+ "request": {
+  "wiki": {
+   "action": "query",
+   "prop": "revisions",
+   "rvlimit": "15",
+   "rvprop": "ids|timestamp|user|comment",
+   "titles": "Rojan the Penitent"
+  }
+ },
+ "fetched": "2026-12-08T11:04:50Z",
+ "source": "wiki",
+ "reply": {
+  "continue": {
+   "rvcontinue": "20220301222649|2407498",
+   "continue": "||"
+  },
+  "query": {
+   "pages": [
+    {
+     "pageid": 56481,
+     "ns": 0,
+     "title": "Rojan the Penitent",
+     "revisions": [
+      {
+       "revid": 3120247,
+       "parentid": 2749863,
+       "user": "Kumiponi",
+       "timestamp": "2026-03-26T10:38:10Z",
+       "comment": "/* Dialogue */"
+      },
+      {
+       "revid": 2749863,
+       "parentid": 2749836,
+       "user": "Sleepydragn1",
+       "timestamp": "2023-10-09T08:40:35Z",
+       "comment": "Corrected direction from the waypoint, added period"
+      },
+      {
+       "revid": 2749836,
+       "parentid": 2744316,
+       "user": "64.50.246.224",
+       "anon": true,
+       "timestamp": "2023-10-09T02:30:11Z",
+       "comment": "Updated to reflect vendor's actual location east of Earthshake Waypoint (NOT Slough of Desmond Waypoint)"
+      },
+      {
+       "revid": 2744316,
+       "parentid": 2744315,
+       "user": "Sime",
+       "timestamp": "2023-09-26T14:03:16Z",
+       "comment": "/* Exchanges */"
+      },
+      {
+       "revid": 2744315,
+       "parentid": 2738527,
+       "user": "Sime",
+       "timestamp": "2023-09-26T14:02:28Z",
+       "comment": ""
+      },
+      {
+       "revid": 2738527,
+       "parentid": 2729975,
+       "user": "Aireil",
+       "timestamp": "2023-09-12T16:20:44Z",
+       "comment": "Add new exchange"
+      },
+      {
+       "revid": 2729975,
+       "parentid": 2729974,
+       "user": "47.222.176.246",
+       "anon": true,
+       "timestamp": "2023-08-29T21:08:54Z",
+       "comment": "/* Getting there */"
+      },
+      {
+       "revid": 2729974,
+       "parentid": 2693963,
+       "user": "47.222.176.246",
+       "anon": true,
+       "timestamp": "2023-08-29T21:08:31Z",
+       "comment": "/* Getting there */"
+      },
+      {
+       "revid": 2693963,
+       "parentid": 2669011,
+       "user": "Sime",
+       "timestamp": "2023-07-06T20:11:13Z",
+       "comment": "/* Items offered */"
+      },
+      {
+       "revid": 2669011,
+       "parentid": 2669008,
+       "user": "Kvothe",
+       "timestamp": "2023-03-25T13:37:45Z",
+       "comment": "correct template"
+      },
+      {
+       "revid": 2669008,
+       "parentid": 2657716,
+       "user": "Davidds0",
+       "timestamp": "2023-03-25T13:12:38Z",
+       "comment": "Added \"Getting there\" section with waypoint code"
+      },
+      {
+       "revid": 2657716,
+       "parentid": 2645938,
+       "user": "Medyro",
+       "timestamp": "2023-02-23T16:14:10Z",
+       "comment": "/* Items offered */ I purchased 2x 100 on a single day a few days ago, so 100 per day isn't entirely accurate for this. As this is the only vendor i'm aware of with such a transaction limit, and i'm not sure about adding a new parameter to the template for a single offer, here's a bit of text instead."
+      },
+      {
+       "revid": 2645938,
+       "parentid": 2645934,
+       "user": "Sime",
+       "timestamp": "2023-02-02T18:30:00Z",
+       "comment": "/* Items offered */"
+      },
+      {
+       "revid": 2645934,
+       "parentid": 2425714,
+       "user": "Sime",
+       "timestamp": "2023-02-02T17:16:38Z",
+       "comment": ""
+      },
+      {
+       "revid": 2425714,
+       "parentid": 2407498,
+       "user": "AWB Alex",
+       "timestamp": "2022-03-06T15:38:22Z",
+       "comment": "/* top */+Update coordinates."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

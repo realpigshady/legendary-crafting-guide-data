@@ -1,0 +1,140 @@
+{
+ "key": "wiki:{\"action\": \"query\", \"prop\": \"revisions\", \"rvlimit\": \"15\", \"rvprop\": \"ids|timestamp|user|comment\", \"titles\": \"Mystic Runestone\"}",
+ "request": {
+  "wiki": {
+   "action": "query",
+   "prop": "revisions",
+   "rvlimit": "15",
+   "rvprop": "ids|timestamp|user|comment",
+   "titles": "Mystic Runestone"
+  }
+ },
+ "fetched": "2026-12-08T11:04:51Z",
+ "source": "wiki",
+ "reply": {
+  "continue": {
+   "rvcontinue": "20170726051855|1470036",
+   "continue": "||"
+  },
+  "query": {
+   "pages": [
+    {
+     "pageid": 189778,
+     "ns": 0,
+     "title": "Mystic Runestone",
+     "revisions": [
+      {
+       "revid": 3207875,
+       "parentid": 3160299,
+       "user": "Sunlion",
+       "timestamp": "2026-10-04T04:56:29Z",
+       "comment": ""
+      },
+      {
+       "revid": 3160299,
+       "parentid": 3160200,
+       "user": "Sime",
+       "timestamp": "2026-06-15T20:50:29Z",
+       "comment": "Undo revision 3160200 by [[Special:Contributions/88.27.199.99|88.27.199.99]] ([[User talk:88.27.199.99|Talk]])"
+      },
+      {
+       "revid": 3160200,
+       "parentid": 2978977,
+       "user": "88.27.199.99",
+       "anon": true,
+       "timestamp": "2026-06-15T20:36:58Z",
+       "comment": "/* Acquisition */"
+      },
+      {
+       "revid": 2978977,
+       "parentid": 2975135,
+       "user": "Sunlion",
+       "timestamp": "2025-06-10T07:57:24Z",
+       "comment": ""
+      },
+      {
+       "revid": 2975135,
+       "parentid": 2900321,
+       "user": "DiegoDeLaHouska",
+       "timestamp": "2025-06-04T20:34:52Z",
+       "comment": ""
+      },
+      {
+       "revid": 2900321,
+       "parentid": 2591988,
+       "user": "Kristak",
+       "timestamp": "2024-11-21T17:36:59Z",
+       "comment": "Updated to New Legendary"
+      },
+      {
+       "revid": 2591988,
+       "parentid": 2591978,
+       "user": "Sime",
+       "timestamp": "2022-09-16T16:41:54Z",
+       "comment": "Undo revision 2591978 by [[Special:Contributions/94.246.228.83|94.246.228.83]] ([[User talk:94.246.228.83|Talk]]) See the Notification at the top of the page."
+      },
+      {
+       "revid": 2591978,
+       "parentid": 2591977,
+       "user": "94.246.228.83",
+       "anon": true,
+       "timestamp": "2022-09-16T16:01:39Z",
+       "comment": "/* Acquisition */"
+      },
+      {
+       "revid": 2591977,
+       "parentid": 2591976,
+       "user": "94.246.228.83",
+       "anon": true,
+       "timestamp": "2022-09-16T16:00:53Z",
+       "comment": "/* Acquisition */"
+      },
+      {
+       "revid": 2591976,
+       "parentid": 2336054,
+       "user": "94.246.228.83",
+       "anon": true,
+       "timestamp": "2022-09-16T16:00:32Z",
+       "comment": "/* Acquisition */"
+      },
+      {
+       "revid": 2336054,
+       "parentid": 2289959,
+       "user": "Sunlion",
+       "timestamp": "2021-09-21T04:24:29Z",
+       "comment": "/* Acquisition */"
+      },
+      {
+       "revid": 2289959,
+       "parentid": 1786302,
+       "user": "AWB Alex",
+       "timestamp": "2021-07-10T15:07:58Z",
+       "comment": "/* Acquisition */+Update template name."
+      },
+      {
+       "revid": 1786302,
+       "parentid": 1747485,
+       "user": "J.A.R.V.I.S.",
+       "timestamp": "2018-11-23T03:50:26Z",
+       "comment": "/* top */bot edit - > switching release to requires"
+      },
+      {
+       "revid": 1747485,
+       "parentid": 1471233,
+       "user": "Diazul",
+       "timestamp": "2018-09-20T05:41:06Z",
+       "comment": "See Also section"
+      },
+      {
+       "revid": 1471233,
+       "parentid": 1470036,
+       "user": "AWB Alex",
+       "timestamp": "2017-07-26T23:01:35Z",
+       "comment": "/* top */+Adding material storage section to infobox."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

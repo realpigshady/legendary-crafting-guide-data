@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/items:87925",
+ "request": {
+  "api": "/v2/items",
+  "id": "87925"
+ },
+ "fetched": "2026-12-08T11:04:41Z",
+ "source": "api",
+ "reply": {
+  "name": "Banner Pennon",
+  "description": "Crafted by armorsmiths, leatherworkers, or tailors from a recipe traded by Lady Camilla.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 87925,
+  "chat_link": "[&AgF1VwEA]",
+  "icon": "https://render.guildwars2.com/file/1B0C2530AD290770EA26336FD839709ADFD34F0F/1998796.png"
+ }
+}
