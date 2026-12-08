@@ -1,0 +1,3937 @@
+{
+ "key": "ask:[[Has vendor::BUY-4373]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::BUY-4373]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:36:51Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "BUY-4373#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Prototype Fractal Capacitor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Prototype_Fractal_Capacitor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1350"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2112"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Unbound",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Unbound",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Clover",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Clover",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mystic Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Glob of Ectoplasm"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Spirit Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       10
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ascended Salvage Tool",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ascended_Salvage_Tool",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ascended Salvage Kit (5 uses)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ascended_Salvage_Kit_(5_uses)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ascended Salvage Kit (5 uses)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ascended_Salvage_Kit_(5_uses)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ascended Salvage Tool"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ascended Salvage Kit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ascended_Salvage_Kit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Deeply Discounted Fractal Encryption Key",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Deeply_Discounted_Fractal_Encryption_Key",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [
+       30
+      ],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Discounted Fractal Encryption Key",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Discounted_Fractal_Encryption_Key",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2504"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [
+       30
+      ],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fractal Encryption Key",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Encryption_Key",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fractal Encryption Key",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Encryption_Key",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Stabilizing Matrix"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Ascension",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Ascension",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2520"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fractal Encryption Key",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Encryption_Key",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Integrated Fractal Matrix"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Charr-Nip",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Charr-Nip",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "8000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Glob of Molten Fire",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Glob_of_Molten_Fire",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "8000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Essence of Subject 2",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Essence_of_Subject_2",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "8000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Aetherblade Airship Steering Wheel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Aetherblade_Airship_Steering_Wheel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "8000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ahamid's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ahamid%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ahamid's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ahamid%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ahamid's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ahamid%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Angchu Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Angchu_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Angchu Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Angchu_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "20 Slot Fractal Exotic Equipment Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/20_Slot_Fractal_Exotic_Equipment_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2016"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Angchu Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Angchu_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Beigarth's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Beigarth%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor32": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Beigarth's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Beigarth%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor32",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor32",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Beigarth's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Beigarth%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor34": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ferratus's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ferratus%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor34",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor34",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor35": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ferratus's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ferratus%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor35",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor35",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor36": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ferratus's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ferratus%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor36",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor36",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor37": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Forgemaster's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Forgemaster%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor37",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor37",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor38": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Forgemaster's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Forgemaster%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor38",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor38",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor39": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Forgemaster's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Forgemaster%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor39",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor39",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "20 Slot Fractal Rare Equipment Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/20_Slot_Fractal_Rare_Equipment_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1512"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor40": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gobrech's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gobrech%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor40",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor40",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor41": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gobrech's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gobrech%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor41",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor41",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor42": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gobrech's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gobrech%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor42",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor42",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor43": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Hronk's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Hronk%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor43",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor43",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor44": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Hronk's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Hronk%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor44",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor44",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor45": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Hronk's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Hronk%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor45",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor45",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Leftpaw's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Leftpaw%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor47": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Leftpaw's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Leftpaw%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor47",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor47",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Leftpaw's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Leftpaw%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor49": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Keeper's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Keeper%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor49",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor49",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "20 Slot Fractal Uncommon Equipment Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/20_Slot_Fractal_Uncommon_Equipment_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1008"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor50": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Keeper's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Keeper%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor50",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor50",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor51": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Keeper's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Keeper%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor51",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor51",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor52": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Morbach's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Morbach%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor52",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor52",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor53": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Morbach's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Morbach%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor53",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor53",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor54": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Morbach's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Morbach%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor54",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor54",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Occam's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Occam%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Occam's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Occam%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor57": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Occam's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Occam%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor57",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor57",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor58": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Saphir's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Saphir%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor58",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor58",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor59": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Saphir's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Saphir%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor59",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor59",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Dessa's Experiment Journal",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dessa%27s_Experiment_Journal",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1008"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor60": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Saphir's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Saphir%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor60",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor60",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor61": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Tateos's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Tateos%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor61",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor61",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor62": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Tateos's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Tateos%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor62",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor62",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor63": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Tateos's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Tateos%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor63",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor63",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor64": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Veldrunner Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Veldrunner_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor64",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor64",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor65": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Veldrunner Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Veldrunner_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor65",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor65",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor66": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Veldrunner Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Veldrunner_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor66",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor66",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor67": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ventari's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ventari%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor67",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor67",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor68": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ventari's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ventari%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor68",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor68",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor69": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ventari's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ventari%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor69",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor69",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Obsidian Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Obsidian_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "30"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "96"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor70": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Verata's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Verata%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor70",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor70",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor71": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Verata's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Verata%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor71",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor71",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor72": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Verata's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Verata%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor72",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor72",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor73": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Wei Qi's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Wei_Qi%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor73",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor73",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor74": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Wei Qi's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Wei_Qi%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor74",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor74",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor75": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Wei Qi's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Wei_Qi%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor75",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor75",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor76": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Wupwup Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Wupwup_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor76",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor76",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor77": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Wupwup Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Wupwup_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor77",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor77",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor78": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Wupwup Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Wupwup_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor78",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor78",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor79": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Zintl Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Zintl_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor79",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor79",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Finite Result",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Finite_Result",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor80": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Zintl Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Zintl_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor80",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor80",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor81": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Zintl Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Zintl_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor81",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor81",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor82": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Zojja's Cloth Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Zojja%27s_Cloth_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor82",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor82",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor83": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Zojja's Leather Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Zojja%27s_Leather_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor83",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor83",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor84": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Zojja's Metal Breather",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Zojja%27s_Metal_Breather",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor84",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor84",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-4373#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Upper Bound",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Upper_Bound",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-4373#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-4373#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "2372e7527f2a35983a0c0211bd653398",
+    "count": 84,
+    "offset": 0,
+    "source": "",
+    "time": "0.597039"
+   }
+  }
+ }
+}

@@ -1,0 +1,3091 @@
+{
+ "key": "ask:[[Has vendor::Festival Rewards Vendor (Festival Rewards)]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::Festival Rewards Vendor (Festival Rewards)]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:37:12Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Festival Rewards Vendor (Festival Rewards)#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Plush Kralky Backpack",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Plush_Kralky_Backpack",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Grand Sun Catcher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grand_Sun_Catcher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Grand Lightning Catcher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grand_Lightning_Catcher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Light Zephyrite Lightning Helm Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Zephyrite_Lightning_Helm_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Light Zephyrite Sun Helm Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Zephyrite_Sun_Helm_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Light Zephyrite Wind Helm Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Zephyrite_Wind_Helm_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Zephyrite Lightning Helm Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Zephyrite_Lightning_Helm_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Zephyrite Sun Helm Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Zephyrite_Sun_Helm_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Zephyrite Wind Helm Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Zephyrite_Wind_Helm_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Zephyrite Lightning Helm Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Zephyrite_Lightning_Helm_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Zephyrite Sun Helm Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Zephyrite_Sun_Helm_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cloud Cuirass",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cloud_Cuirass",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Zephyrite Wind Helm Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Zephyrite_Wind_Helm_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Plush Kralky",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Plush_Kralky",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Ellen Kiel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Ellen_Kiel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Evon Gnashblade",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Evon_Gnashblade",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Watchknight",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Watchknight",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Toxic Nimross",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Toxic_Nimross",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Panda",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Panda",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Lightning Crystal",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Lightning_Crystal",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Garenhoff Forest Cat",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Garenhoff_Forest_Cat",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Sea Turtle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Sea_Turtle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Beach Trunks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Beach_Trunks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Pack Bull",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Pack_Bull",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Rottweiler",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Rottweiler",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor32": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Siamese Cat",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Siamese_Cat",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor32",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor32",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Prisca",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Prisca",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor34": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Efram Greetsglory",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Efram_Greetsglory",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor34",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor34",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor35": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Watchknight Mk II",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Watchknight_Mk_II",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor35",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor35",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor36": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Krait Obelisk Shard (item)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Krait_Obelisk_Shard_(item)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor36",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor36",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor37": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Quartz",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Quartz",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor37",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor37",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor38": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Sprockets",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Sprockets",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor38",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor38",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor39": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Leviathan Tempering Oil",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Leviathan_Tempering_Oil",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor39",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor39",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Zephyrite Headband",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Zephyrite_Headband",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor40": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Zephyrite Fish Jerky",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Zephyrite_Fish_Jerky",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor40",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor40",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor41": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Fried Banana Chips",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Fried_Banana_Chips",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor41",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor41",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor42": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Tuning Crystal Station",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Tuning_Crystal_Station",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor42",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor42",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor43": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Sharpening Stone Station",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Sharpening_Stone_Station",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor43",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor43",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor44": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Maintenance Oil Station",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Maintenance_Oil_Station",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor44",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor44",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor45": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Endless Dolyak Calf Tonic",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Endless_Dolyak_Calf_Tonic",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor45",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor45",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Infinite Watchknight Mk II Tonic",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Infinite_Watchknight_Mk_II_Tonic",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor47": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Infinite Watchknight Tonic",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Infinite_Watchknight_Tonic",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor47",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor47",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Zephyr Sanctum Model",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Zephyr_Sanctum_Model",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor49": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Hot Air Balloon Souvenir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hot_Air_Balloon_Souvenir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor49",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor49",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Zephyrite Shawl",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Zephyrite_Shawl",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor50": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tome of Knowledge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tome_of_Knowledge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor50",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor50",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor51": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor51",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor51",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor52": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Obsidian Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Obsidian_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor52",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor52",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor53": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Equipment Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Equipment_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor53",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor53",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor54": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Twisted Watchwork Shoulder Scrap",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Twisted_Watchwork_Shoulder_Scrap",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "64"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor54",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor54",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fervid Censer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fervid_Censer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Horns of the Dragon Helm Set",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Horns_of_the_Dragon_Helm_Set",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor57": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mask of the Night Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mask_of_the_Night_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor57",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor57",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor58": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fused Gauntlet Ticket",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fused_Gauntlet_Ticket",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor58",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor58",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor59": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gas Mask Skin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gas_Mask_Skin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor59",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor59",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Zephyrite Traveling Boots",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Zephyrite_Traveling_Boots",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor60": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sclerite Karka Shell",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sclerite_Karka_Shell",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor60",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor60",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor61": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Slickpack",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Slickpack",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor61",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor61",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor62": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Candy Corn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Candy_Corn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor62",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor62",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sun-Blessed Vision",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sun-Blessed_Vision",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Diviner's Winged Lantern",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Diviner%27s_Winged_Lantern",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Festival Rewards Vendor (Festival Rewards)#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Grand Wind Catcher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grand_Wind_Catcher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "800"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Festival Token"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Favor of the Festival"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Festival Rewards Vendor (Festival Rewards)#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Festival_Rewards_Vendor_(Festival_Rewards)#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "7e19e59fca1831392b062025ec043d46",
+    "count": 62,
+    "offset": 0,
+    "source": "",
+    "time": "0.167404"
+   }
+  }
+ }
+}

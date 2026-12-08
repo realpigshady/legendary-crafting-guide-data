@@ -1,0 +1,1186 @@
+{
+ "key": "ask:[[Has vendor::Ash Legion Provisioner]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::Ash Legion Provisioner]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:36:52Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Ash Legion Provisioner#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Obsidian Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       7
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Focus",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Focus",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Greatsword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Greatsword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Hammer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Hammer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Spear",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Spear",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Longbow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Longbow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Mace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Mace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Pistol",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Pistol",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Rifle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Rifle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Scepter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Scepter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Shield",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Shield",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Large Skull"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       7
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Short Bow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Short_Bow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Harpoon Gun",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Harpoon_Gun",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Staff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Staff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Sword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Sword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Trident",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Trident",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Torch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Torch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Warhorn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Warhorn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Adjuster",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Adjuster",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "12"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Superior Rune of the Citadel"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       7
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Polished Aurillium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Polished_Aurillium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Exotic Equipment Satchel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Exotic_Equipment_Satchel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Craftsmanship",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Craftsmanship",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Axe",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Axe",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ash Legion Provisioner#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Dagger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Dagger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ash Legion Provisioner#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ash_Legion_Provisioner#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "1de38150b4439989dceee822f0fd3fdf",
+    "count": 27,
+    "offset": 0,
+    "source": "",
+    "time": "0.190517"
+   }
+  }
+ }
+}
