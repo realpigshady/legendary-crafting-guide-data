@@ -443,7 +443,7 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
         warnings += [f"walk roots: {w_}" for w_ in tree.warnings]
         missing = [r for r in roots if not any(n["name"] == r for n in tree.nodes.values())]
         warnings += [f"walk roots: no node for {r}" for r in missing]
-        stats["walk_roots"] = {"roots": len(roots), "nodes": len(tree.nodes), "new_nodes": len(nodes) - before,
+        stats["walk_roots"] = {"roots": len(roots), "walked_nodes": len(tree.nodes), "new_nodes": len(nodes) - before,
                                "activities": len(tree.activities), "missing": missing}
         print(f"walk roots: {stats['walk_roots']}")
 

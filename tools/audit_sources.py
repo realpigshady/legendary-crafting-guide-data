@@ -17,6 +17,11 @@ Runs after the walk and the other passes (map completion included), on the final
                         an entry with achievement_id instead of item_id is an "ach:<id>" achievement node whose
                         reward source is the achievement itself (map masteries, Brandstone Research: DATA_HANDOVER 24)
   recipe_sheets         recipe_sheet = the sheet's node on the craft source of the recipe it teaches (Planner R25)
+  source_fixes          sources the walk reads wrongly, dropped by recipe id (a recipe the wiki keeps in a comment)
+  vendor_rows           vendor rows the wiki's vendor data lacks (Lady Camilla, the Dragonsblood recipe book) on walked
+                        nodes, in place of "other"
+  reward_sources        an achievement reward on a walked node (Mist Shard armor from the Dragonfall boxes); replace:
+                        true keeps only the reward (the recipes come from the same achievement: first copy from the box)
   vendor_after_activity after_activity on the vendor sources of items whose first copy an activity gives
 Missing targets are warnings, never failures.
 """
@@ -58,7 +63,8 @@ def _ach_node(nodes: dict[str, dict], e: dict) -> dict:
 def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[str]]:
     warn: list[str] = []
     st = {"reward_steps": 0, "reward_inputs": 0, "salvage_sources": 0, "salvage_byproducts": 0, "extra_nodes": 0,
-          "achievement_nodes": 0, "vendor_after_activity": 0, "activity_yields": 0, "recipe_sheets": 0}
+          "achievement_nodes": 0, "vendor_after_activity": 0, "activity_yields": 0, "recipe_sheets": 0,
+          "source_fixes": 0, "vendor_rows": 0, "reward_sources": 0}
 
     sv = CONFIG["salvage"]
     for c in sv["sources"]:
@@ -115,6 +121,44 @@ def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[st
             srcs.append(s)
         _node(nodes, e["item_id"], e["name"], e["guidance"], srcs or [{"kind": "other", "inputs": []}])
         st["extra_nodes"] += 1
+
+    # DATA_HANDOVER 24: walked nodes the wiki's data gets wrong or incomplete
+    for nid, c in CONFIG["source_fixes"]["nodes"].items():
+        n = nodes.get(nid)
+        if n is None:
+            continue
+        keep = [x for x in n["sources"] if str(x.get("recipe_id")) not in c["drop_recipe_ids"]]
+        if len(keep) != len(n["sources"]):
+            n["sources"] = keep or [{"kind": "other", "inputs": []}]
+            st["source_fixes"] += 1
+    for nid, c in CONFIG["vendor_rows"]["nodes"].items():
+        n = nodes.get(nid)
+        if n is None:
+            continue
+        for row in c["rows"]:
+            src = {"kind": "vendor", "inputs": [dict(g) for g in row["inputs"]], "output_count": 1,
+                   "vendors": [json.loads(json.dumps(CONFIG["vendor_templates"][v])) for v in row["vendors"]]}
+            if any(g["node_id"] not in nodes for g in src["inputs"]):
+                warn.append(f"audit sources: {c['name']}: a cost of the {row['vendors'][0]} row is not in this pack; row left out")
+                continue
+            if not any(x["kind"] == "vendor" and x["inputs"] == src["inputs"] for x in n["sources"]):
+                n["sources"] = [x for x in n["sources"] if x["kind"] != "other"] + [src]
+                st["vendor_rows"] += 1
+    for nid, c in CONFIG["reward_sources"]["nodes"].items():
+        n = nodes.get(nid)
+        if n is None:
+            continue
+        mine = [x for x in n["sources"] if x["kind"] == "reward" and x.get("achievement_id") == c["achievement_id"]]
+        rest = [x for x in n["sources"] if x not in mine and x["kind"] != "other"]
+        if not mine:
+            mine = [{"kind": "reward", "inputs": [], "achievement_id": c["achievement_id"],
+                     "achievement_name": c["achievement_name"], "wiki_page": c.get("wiki_page", c["achievement_name"])}]
+        new = mine + ([] if c.get("replace") else rest)
+        if new != n["sources"]:
+            n["sources"] = new
+            if c.get("guidance"):
+                n["guidance"]["text"] = c["guidance"]
+            st["reward_sources"] += 1
 
     # after extra_nodes: hand-written achievement nodes get their steps too (DATA_HANDOVER 24)
     steps = {int(k): v for k, v in CONFIG["reward_steps"]["achievements"].items()}
