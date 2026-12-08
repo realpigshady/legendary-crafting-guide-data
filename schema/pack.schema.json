@@ -788,7 +788,7 @@
               "id": {"type": "integer", "description": "API item id"},
               "name": {"type": "string"},
               "notes": {"type": "number", "exclusiveMinimum": 0, "description": "Research Notes one item gives on average (rule by rarity, level and item type, config/research_note_gear.json)"},
-              "price": {"type": "integer", "minimum": 1, "description": "copper per item it ranked on: top buy order + 1, else the lowest listing"}
+              "price": {"type": "integer", "minimum": 1, "description": "copper per item it ranked on: the lowest listing when ranked"}
             }
           }
         }

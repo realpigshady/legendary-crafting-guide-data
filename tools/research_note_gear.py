@@ -12,8 +12,8 @@ proven on the PEU averages already on file (tests/fixtures/research_note_gear/pe
 value is at or under the PEU average and within 10% of it. The addon tells the player the plan's total notes and
 the wallet shows what they really hold, so an approximate value is enough (owner).
 
-Price: what the addon pays for the item (top buy order + 1 copper, else the lowest listing). Items with fewer
-than min_sell_quantity listings are left out.
+Price: the lowest listing (what the item costs to buy now). Not the top buy order: buy orders on cheap gear sit at
+the vendor floor and rarely fill. Items with fewer than min_sell_quantity listings are left out.
 
 Snapshot: snapshot/research-note-gear.json keeps the cheapest keep_prices candidates (attributes and prices)
 and the fetch time; an offline build ranks from it, so the pack's list is the same live and offline.
@@ -73,13 +73,9 @@ def notes_for(rarity: str, level: int, kind: str, cfg: dict) -> float | None:
     return None
 
 
-def order_price(buy: int, sell: int) -> int | None:
-    """What the addon pays: outbid the top buy order by 1 copper, else the lowest listing; None = no price."""
-    if buy and buy > 0:
-        return buy + 1
-    if sell and sell > 0:
-        return sell
-    return None
+def listing_price(sell: int) -> int | None:
+    """The price ranked on: the lowest listing (buy now); None = nothing listed."""
+    return sell if sell and sell > 0 else None
 
 
 def ranked(rows: list[list], cfg: dict) -> list[dict]:
@@ -88,7 +84,7 @@ def ranked(rows: list[list], cfg: dict) -> list[dict]:
     out = []
     for rid, name, rarity, level, kind, buy, sell, qty in rows:
         notes = notes_for(rarity, level, kind, cfg)
-        price = order_price(buy, sell)
+        price = listing_price(sell)
         if not notes or price is None or qty < cfg["min_sell_quantity"]:
             continue
         out.append({"id": rid, "name": name, "notes": notes, "price": price, "_cost": price / notes})

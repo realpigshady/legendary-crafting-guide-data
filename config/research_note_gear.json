@@ -5,7 +5,8 @@
   "keep_prices_about": "snapshot/research-note-gear.json keeps the cheapest keep_prices candidates per note (attributes and prices) so an offline rebuild ranks the same top list; the full candidate list is fetched again each run.",
   "min_sell_quantity": 10,
   "min_sell_quantity_about": "An item with fewer listings than this is left out: a plan needs many copies (500 notes is 100+ items at 5 notes), and a one-off listing would rank first and supply nothing.",
-  "price_rule": "top buy order + 1 copper, else the lowest listing (what the addon pays: tools/fast_overlay.py exchanges, MergeOverlay price function)",
+  "price_rule": "lowest listing (buy now) when ranked; the addon prices the items live by its own rule",
+  "price_rule_about": "Ranked on the lowest listing, not the top buy order: buy orders on cheap gear sit at the vendor floor and rarely fill (first run 2026-12-08: Charr Trident top order 3 copper, lowest listing 782 copper), so ranking on them picked items no one sells at that price.",
   "kinds": {
     "about": "Item types researched for notes: the wiki's Research Kit page lists crafted armor and weapons (trinkets and back items are not on it). API item type -> details.type values; toys and bundles are not gear.",
     "Armor": ["Boots", "Coat", "Gloves", "Helm", "HelmAquatic", "Leggings", "Shoulders"],

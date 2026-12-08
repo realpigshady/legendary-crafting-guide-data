@@ -45,39 +45,38 @@ def test_kinds_are_armor_and_weapons_only():
     assert k("Trinket", "Amulet") is None and k("Back", None) is None and k("about", None) is None
 
 
-def test_order_price_is_what_the_addon_pays():
-    assert rng.order_price(100, 150) == 101   # outbid the top buy order by 1 copper
-    assert rng.order_price(0, 150) == 150     # no buy order: the lowest listing
-    assert rng.order_price(0, 0) is None
+def test_ranked_on_the_lowest_listing():
+    assert rng.listing_price(150) == 150   # buy now; the top buy order is not used (vendor-floor bids rarely fill)
+    assert rng.listing_price(0) is None
 
 
 # ---- ranking -------------------------------------------------------------------------------------------
 
 ROWS = [
-    # id, name, rarity, level, kind, buy, sell, listed
-    [1, "Cheap Fine Coat", "Fine", 40, "Armor", 24, 40, 500],       # 25 / 5 = 5.0 a note
-    [2, "Exotic Mantle", "Exotic", 80, "Armor", 299, 400, 50],      # 300 / 75 = 4.0
-    [3, "Exotic Sword", "Exotic", 80, "Weapon", 299, 400, 50],      # 300 / 45 = 6.7
+    # id, name, rarity, level, kind, top buy order, lowest listing, listed
+    [1, "Fine Coat", "Fine", 40, "Armor", 24, 40, 500],             # 40 / 5 = 8.0 a note
+    [2, "Exotic Mantle", "Exotic", 80, "Armor", 299, 400, 50],      # 400 / 75 = 5.3
+    [3, "Exotic Sword", "Exotic", 80, "Weapon", 299, 400, 50],      # 400 / 45 = 8.9
     [4, "Thin Listing", "Exotic", 80, "Armor", 1, 2, 3],            # 2 / 75: too few listed
-    [5, "No Buy Order", "Fine", 30, "Armor", 0, 12, 40],            # 12 / 3 = 4.0, ties 2 on cost, id 5 > 2
-    [6, "No Price", "Fine", 40, "Armor", 0, 0, 0],
+    [5, "No Buy Order", "Fine", 30, "Armor", 0, 12, 40],            # 12 / 3 = 4.0
+    [6, "Nothing Listed", "Fine", 40, "Armor", 30, 0, 0],           # a buy order alone is not a price
     [7, "Exotic Level 70", "Exotic", 70, "Armor", 1, 2, 999],       # no notes value
+    [8, "Floor Bid", "Fine", 40, "Armor", 3, 40, 100],              # 8.0, ties 1: the 3-copper bid is ignored
 ]
 
 
 def test_ranked_cheapest_per_note_first_ties_by_id():
     r = rng.ranked(ROWS, CFG)
-    assert [x["id"] for x in r] == [2, 5, 1, 3]
-    assert r[0]["price"] == 300 and r[0]["notes"] == 75
-    assert r[1]["price"] == 12   # sell price when no buy order
+    assert [x["id"] for x in r] == [5, 2, 1, 8, 3]
+    assert r[1]["price"] == 400 and r[1]["notes"] == 75
 
 
 def test_section_top_n_and_fields():
     cfg = dict(CFG, top=2)
     sec = rng.section({"fetched_at": "2026-12-08T05:43:00+00:00", "rows": ROWS}, cfg)
     assert sec["ranked_at"] == "2026-12-08T05:43:00+00:00" and sec["price_rule"] == CFG["price_rule"]
-    assert sec["items"] == [{"id": 2, "name": "Exotic Mantle", "notes": 75, "price": 300},
-                            {"id": 5, "name": "No Buy Order", "notes": 3, "price": 12}]
+    assert sec["items"] == [{"id": 5, "name": "No Buy Order", "notes": 3, "price": 12},
+                            {"id": 2, "name": "Exotic Mantle", "notes": 75, "price": 400}]
 
 
 def test_schema_describes_the_section():
@@ -130,12 +129,12 @@ def test_fetch_keeps_tradeable_researchable_gear_with_prices():
     assert snap["counts"] == {"recipes": 7, "gear_outputs": 5, "candidates": 3, "priced": 2, "eligible": 2, "kept": 2}
     assert snap["rows"] == [[101, "Exotic Coat", "Exotic", 80, "Armor", 300, 450, 30],
                             [106, "Fine Boots", "Fine", 30, "Armor", 0, 15, 12]]
-    assert [r["id"] for r in rng.section(snap, CFG)["items"]] == [101, 106]   # 4.0 then 5.0 a note
+    assert [r["id"] for r in rng.section(snap, CFG)["items"]] == [106, 101]   # 5.0 then 6.0 a note
 
 
 def test_fetch_keeps_only_the_cheapest_keep_prices():
     snap = rng.fetch(fake_get, dict(CFG, keep_prices=1), "t", log=lambda *_: None)
-    assert [r[0] for r in snap["rows"]] == [101] and snap["counts"]["eligible"] == 2
+    assert [r[0] for r in snap["rows"]] == [106] and snap["counts"]["eligible"] == 2
 
 
 def test_snapshot_text_round_trips_and_ranks_the_same(tmp_path):
