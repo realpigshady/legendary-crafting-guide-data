@@ -1,0 +1,999 @@
+{
+ "key": "ask:[[Has vendor::Karmic Converter]]|?Sells item|?Has item cost|limit=100",
+ "request": {
+  "ask": "[[Has vendor::Karmic Converter]]|?Sells item|?Has item cost|limit=100"
+ },
+ "fetched": "2026-12-08T00:35:33Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Karmic Converter#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Obsidian",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Obsidian",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tiny Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tiny_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Small Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Small_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Light Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Large Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Large_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Dragonite Ore",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Dragonite_Ore",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Empyreal Fragments#item3",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Empyreal_Fragments#item3",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Bloodstone Dust",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Bloodstone_Dust",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Bag (fine)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Bag_(fine)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Bag of Obsidian",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Bag_of_Obsidian",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Bag (masterwork)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Bag_(masterwork)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Bag (rare)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Bag_(rare)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Scrap",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Scrap",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Educational Supplies",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Educational_Supplies",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Box of WvW Supplies",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_WvW_Supplies",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Jewels",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Jewels",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Large Bag of Obsidian",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Large_Bag_of_Obsidian",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Rune Bag (masterwork)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rune_Bag_(masterwork)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Rune Bag (rare)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rune_Bag_(rare)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sigil Bag (masterwork)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sigil_Bag_(masterwork)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sigil Bag (rare)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sigil_Bag_(rare)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Masterwork Gear",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Masterwork_Gear",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karmic Converter#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Rare Gear",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Rare_Gear",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "4998"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Karmic Converter#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karmic_Converter#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "13e62854bb3abe2710813ec61d5d96c8",
+    "count": 25,
+    "offset": 0,
+    "source": "",
+    "time": "0.090416"
+   }
+  }
+ }
+}
