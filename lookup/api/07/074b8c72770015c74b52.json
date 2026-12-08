@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:12486",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "12486"
+ },
+ "fetched": "2026-12-08T13:53:59Z",
+ "source": "api",
+ "reply": {
+  "id": 12486,
+  "type": "Pistol",
+  "output_item_id": 85642,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Huntsman"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 12924,
+    "count": 1
+   },
+   {
+    "item_id": 12959,
+    "count": 1
+   },
+   {
+    "item_id": 83926,
+    "count": 1
+   },
+   {
+    "item_id": 85828,
+    "count": 50
+   }
+  ],
+  "chat_link": "[&CcYwAAA=]",
+  "guild_ingredients": []
+ }
+}
