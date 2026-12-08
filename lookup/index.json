@@ -415,6 +415,14 @@
   "file": "ask/fd/fd4f0d3f60fc48fef5bb.json",
   "fetched": "2026-12-01T01:58:37Z"
  },
+ "ask:[[Has vendor::Fractal Reliquary]]|?Sells item|?Has item cost|limit=100": {
+  "file": "ask/61/612983b929ac7d08d9cd.json",
+  "fetched": "2026-12-08T00:35:35Z"
+ },
+ "ask:[[Has vendor::Karmic Converter]]|?Sells item|?Has item cost|limit=100": {
+  "file": "ask/71/71b5e2fa2583eb6b7ed6.json",
+  "fetched": "2026-12-08T00:35:33Z"
+ },
  "ask:[[Has vendor::Miyani]]|?Sells item|?Has item cost|limit=20": {
   "file": "ask/b0/b04606074ced54daeb37.json",
   "fetched": "2026-12-01T01:57:30Z"
@@ -498,6 +506,10 @@
  "ask:[[Sells item::Cracked Fractal Encryption]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60": {
   "file": "ask/64/649cb0ddd1c73b22f3ec.json",
   "fetched": "2026-12-07T10:48:13Z"
+ },
+ "ask:[[Sells item::Cracked Fractal Encryption||Janthir Hoard||Precious Lowland Shore Gear Box]]|?Sells item|?Has vendor|?Has item cost|?Located in|limit=60": {
+  "file": "ask/06/062272b6818f4a89bca3.json",
+  "fetched": "2026-12-08T00:35:37Z"
  },
  "ask:[[Sells item::Crafter's Supply Bag]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60": {
   "file": "ask/2c/2c6d7f8e6b3a76815c88.json",
@@ -659,6 +671,10 @@
   "file": "ask/a4/a4fa36c245937c7383cd.json",
   "fetched": "2026-12-07T10:49:27Z"
  },
+ "ask:[[Sells item::Rare Sigil Bag||Fine Trophy Bag||Masterwork Trophy Bag||Rare Trophy Bag||Sigil Bag (Rare)||Trophy Bag (Fine)]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=100": {
+  "file": "ask/7b/7b16a6a312525e902c37.json",
+  "fetched": "2026-12-08T00:35:31Z"
+ },
  "ask:[[Sells item::Sack of Difluorite Crystals||Blessed Coffer of the Sun]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has vendor.Has context|?Has item cost|?Has item quantity|?Located in|?Has requirement|?Is historical|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=500|offset=0": {
   "file": "ask/c2/c22b92b2aa79c111ecce.json",
   "fetched": "2026-12-01T01:58:39Z"
@@ -715,9 +731,17 @@
   "file": "ask/1a/1a6d8a59efcf43292fa3.json",
   "fetched": "2026-12-07T10:49:53Z"
  },
+ "page:Agent Crandle": {
+  "file": "page/05/05ff5b99650dc6e88434.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
  "page:Alliance Field Quartermaster": {
   "file": "page/6d/6d9c971f3863ea8931e5.json",
   "fetched": "2026-12-04T02:01:22Z"
+ },
+ "page:Ash Legion Provisioner": {
+  "file": "page/20/20e74df0da891230beb3.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Astral Fluctuating Mass": {
   "file": "page/dd/dd9bd722742d68370167.json",
@@ -726,6 +750,14 @@
  "page:BUY-2046": {
   "file": "page/5e/5e16e67efd307326480d.json",
   "fetched": "2026-12-07T10:47:35Z"
+ },
+ "page:BUY-2046 PFR": {
+  "file": "page/8b/8b1b8a3d69f2c3f80675.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:BUY-4373": {
+  "file": "page/63/63f7d83fa2449409c23f.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Bag of Aurillium": {
   "file": "page/b8/b8a76c4569cbd2ee86be.json",
@@ -742,6 +774,10 @@
  "page:Bag of Ley-Line Crystals": {
   "file": "page/13/13a2d567fa13877edf28.json",
   "fetched": "2026-12-04T20:52:57Z"
+ },
+ "page:Basic Magnetite Exchange Operative": {
+  "file": "page/b1/b1069fb0b621dfcd155f.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Bounty of Dragon's End": {
   "file": "page/23/23dd77360a798962a91d.json",
@@ -770,6 +806,10 @@
  "page:Challenge Mode": {
   "file": "page/d3/d3a3a6e1f867d69c3f48.json",
   "fetched": "2026-12-04T02:01:22Z"
+ },
+ "page:Charity Corps Seraph (Wintersday Crafting)": {
+  "file": "page/93/9372ef6130a4d68cbfcd.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Chest of Legendary Shards": {
   "file": "page/4a/4aadc86191a8cf5a21c5.json",
@@ -907,6 +947,14 @@
   "file": "page/ff/fff4244c540b7862fe82.json",
   "fetched": "2026-12-04T20:52:57Z"
  },
+ "page:Festival Rewards Vendor (Festival Rewards)": {
+  "file": "page/e8/e83a3e6ec88d22ef6087.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Festival Rewards Vendor (Weekly)": {
+  "file": "page/79/79a448cccb26f32581c4.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
  "page:Festive Bag of Materials": {
   "file": "page/9d/9d9b69ad0d59a8f44add.json",
   "fetched": "2026-12-04T20:52:57Z"
@@ -915,9 +963,37 @@
   "file": "page/8a/8a44273c203d59ed08e5.json",
   "fetched": "2026-12-04T20:53:38Z"
  },
+ "page:Fractal Relic": {
+  "file": "page/2c/2c4c00a1558cf2284c0e.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Fractal Reliquary": {
+  "file": "page/af/af673000b197bc1735b2.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
  "page:Gharr Leadclaw": {
   "file": "page/74/74a22edd4842fcc77982.json",
   "fetched": "2026-12-07T10:47:35Z"
+ },
+ "page:Gharr Leadclaw/Arborstone Exchanges": {
+  "file": "page/e5/e5904dcd2c0de52cb953.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Gharr Leadclaw/Daily Exchanges": {
+  "file": "page/8e/8e88ca37724a8035056f.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Gharr Leadclaw/Eye of the North Exchanges": {
+  "file": "page/2d/2dab5887ec6d04836a59.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Gharr Leadclaw/Lowland Shore Exchanges": {
+  "file": "page/cf/cfe9fdf6e42fdd185d03.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Gharr Leadclaw/Weekly, Map Currency & Essence": {
+  "file": "page/35/3516c117c72c5b228c31.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Gift of Battle": {
   "file": "page/e2/e253970c65d5b3138ea4.json",
@@ -999,6 +1075,10 @@
   "file": "page/01/01065032bb35589f0627.json",
   "fetched": "2026-12-04T01:58:40Z"
  },
+ "page:Karmic Converter": {
+  "file": "page/d0/d067b0345bc5a9cccd00.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
  "page:Kela, Seneschal of Waves": {
   "file": "page/70/70d43450d31b8caaa507.json",
   "fetched": "2026-12-04T02:07:50Z"
@@ -1059,6 +1139,10 @@
   "file": "page/29/29e8e2dc71a76291cf7e.json",
   "fetched": "2026-12-04T01:58:40Z"
  },
+ "page:Manfred Njallson": {
+  "file": "page/bc/bcddff14a082576a4993.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
  "page:Marvelous Convergence Extraction": {
   "file": "page/cf/cf0a9d4409668b674417.json",
   "fetched": "2026-12-04T00:37:08Z"
@@ -1074,6 +1158,10 @@
  "page:Medium Karmic Crafting Bag": {
   "file": "page/d3/d38a2528ce510442e973.json",
   "fetched": "2026-12-04T18:40:34Z"
+ },
+ "page:Mehmet": {
+  "file": "page/ed/ed50bd58f695730960ba.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Mercenary (Skirmish Merchant)": {
   "file": "page/1e/1ed21074a37931783a7e.json",
@@ -1091,6 +1179,14 @@
   "file": "page/c4/c490080b3c7eb5fe1aec.json",
   "fetched": "2026-12-01T01:57:26Z"
  },
+ "page:Myung-Hee": {
+  "file": "page/47/47161dca94717709b8d9.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Natto": {
+  "file": "page/7f/7fdce414a46f8c505d2a.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
  "page:Nexus of Eternity": {
   "file": "page/ba/baa0ab04457057b4e445.json",
   "fetched": "2026-12-04T01:58:40Z"
@@ -1103,6 +1199,14 @@
   "file": "page/ba/baa2dc024a5fbc77e691.json",
   "fetched": "2026-12-04T20:52:57Z"
  },
+ "page:Portable Magnetite Shard Exchange": {
+  "file": "page/e3/e39532a21ccef4fa4fed.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Portable Wizard's Tower Exchange": {
+  "file": "page/19/19dc78d760989c817b59.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
  "page:Precious Lowland Shore Gear Box": {
   "file": "page/fd/fd3f8485ce0bf6f5b8ef.json",
   "fetched": "2026-12-04T20:52:57Z"
@@ -1114,6 +1218,10 @@
  "page:Rare Sigil Bag": {
   "file": "page/19/199566736b0bea861552.json",
   "fetched": "2026-12-04T20:53:38Z"
+ },
+ "page:Rend Scorchmaul": {
+  "file": "page/16/16aaaf17457489bb8d1e.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Rift Essence Coffer": {
   "file": "page/19/19fde3f8c7a91dc78de2.json",
@@ -1130,6 +1238,14 @@
  "page:Scavenger Rakatin": {
   "file": "page/62/6215986ef70e1bb1ece2.json",
   "fetched": "2026-12-07T10:47:35Z"
+ },
+ "page:Scholar Glenna": {
+  "file": "page/22/2293d3fe84545d306237.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Scholar Surra": {
+  "file": "page/e2/e215a4323be4452e8925.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Season 4 Currency Box": {
   "file": "page/1c/1c9cea7f1316b82c0204.json",
@@ -1159,6 +1275,10 @@
   "file": "page/35/35fd64a31e12693acbf8.json",
   "fetched": "2026-12-07T10:47:35Z"
  },
+ "page:Skritt Trader (Lion's Arch)": {
+  "file": "page/43/436c8fc1bf0a8cb3bf36.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
  "page:Small Crafting Bag": {
   "file": "page/cb/cb38effd3d28ef0ab6b2.json",
   "fetched": "2026-12-04T20:52:57Z"
@@ -1166,6 +1286,10 @@
  "page:Small Karmic Crafting Bag": {
   "file": "page/94/943d0fc2703f37504e26.json",
   "fetched": "2026-12-04T20:52:57Z"
+ },
+ "page:Synergetics Intern": {
+  "file": "page/5c/5c6ee9bcb6a4026de0ab.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Tactician Erlandson": {
   "file": "page/54/546f58b41237b1d2f923.json",
@@ -1206,6 +1330,10 @@
  "page:Tiny Karmic Crafting Bag": {
   "file": "page/e2/e26974fda32159e3ef74.json",
   "fetched": "2026-12-04T20:52:57Z"
+ },
+ "page:Trader Hyacinth": {
+  "file": "page/86/86d9f449f84a02bd660c.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Trophy Bag": {
   "file": "page/98/987ab216ab99cf6c122b.json",
@@ -1314,6 +1442,14 @@
  "page:Vloxx's Magnificent Coffer": {
   "file": "page/66/66019a3355be6efdeafa.json",
   "fetched": "2026-12-04T01:58:40Z"
+ },
+ "page:Warden Eve": {
+  "file": "page/3e/3e94931da8288be7f601.json",
+  "fetched": "2026-12-08T00:35:29Z"
+ },
+ "page:Wizard's Gobbler": {
+  "file": "page/23/23ad839f424a20236341.json",
+  "fetched": "2026-12-08T00:35:29Z"
  },
  "page:Wood Shipment": {
   "file": "page/d6/d6f183860facd0b10f87.json",
