@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/recipes:10393",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "10393"
+ },
+ "fetched": "2026-12-08T11:02:33Z",
+ "source": "api",
+ "reply": {
+  "id": 10393,
+  "type": "LegendaryComponent",
+  "output_item_id": 75847,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Leatherworker",
+   "Armorsmith",
+   "Tailor",
+   "Artificer",
+   "Weaponsmith",
+   "Huntsman"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 46746,
+    "count": 1
+   },
+   {
+    "item_id": 38023,
+    "count": 5
+   },
+   {
+    "item_id": 19721,
+    "count": 10
+   },
+   {
+    "item_id": 75066,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CZkoAAA=]",
+  "guild_ingredients": []
+ }
+}

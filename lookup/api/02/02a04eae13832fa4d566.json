@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/items:79418",
+ "request": {
+  "api": "/v2/items",
+  "id": "79418"
+ },
+ "fetched": "2026-12-08T11:02:32Z",
+ "source": "api",
+ "reply": {
+  "name": "Mystic Runestone",
+  "description": "Used in the Mystic Forge to create legendary weapons.",
+  "type": "Trophy",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 660,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 79418,
+  "chat_link": "[&AgE6NgEA]",
+  "icon": "https://render.guildwars2.com/file/04296A0273A1DB6866E5180B73F5A3E59E2A0C95/1493223.png"
+ }
+}

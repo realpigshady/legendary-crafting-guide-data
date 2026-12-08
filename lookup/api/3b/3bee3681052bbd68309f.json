@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/items:75847",
+ "request": {
+  "api": "/v2/items",
+  "id": "75847"
+ },
+ "fetched": "2026-12-08T11:02:32Z",
+ "source": "api",
+ "reply": {
+  "name": "Bound Wings",
+  "description": "Used in crafting ascended backpacks. Made from ectoplasm, coagulated mists essence, a vision crystal, and Spirit of the Finite Result.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 10,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75847,
+  "chat_link": "[&AgFHKAEA]",
+  "icon": "https://render.guildwars2.com/file/254BC8EFC296C8BF71C64716A4220CB95102B4A0/223929.png"
+ }
+}

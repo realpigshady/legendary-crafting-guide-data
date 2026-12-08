@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/items:75744",
+ "request": {
+  "api": "/v2/items",
+  "id": "75744"
+ },
+ "fetched": "2026-12-08T11:02:32Z",
+ "source": "api",
+ "reply": {
+  "name": "Gift of Fangs",
+  "description": "Purchase this recipe from Miyani.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 66,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75744,
+  "chat_link": "[&AgHgJwEA]",
+  "icon": "https://render.guildwars2.com/file/A1275A0309ADB2AA6024974C353170E0D2364DCB/1302182.png"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/items:70801",
+ "request": {
+  "api": "/v2/items",
+  "id": "70801"
+ },
+ "fetched": "2026-12-08T11:02:32Z",
+ "source": "api",
+ "reply": {
+  "name": "Gift of Claws",
+  "description": "Purchase this recipe from Miyani.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 66,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 70801,
+  "chat_link": "[&AgGRFAEA]",
+  "icon": "https://render.guildwars2.com/file/E0EE103FD3B8D1A83926BEFDDA7D5AFBE3946ED1/1302178.png"
+ }
+}

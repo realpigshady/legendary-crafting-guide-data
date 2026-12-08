@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/items:91112",
+ "request": {
+  "api": "/v2/items",
+  "id": "91112"
+ },
+ "fetched": "2026-12-08T11:02:32Z",
+ "source": "api",
+ "reply": {
+  "name": "Gift of Ephemeral Magic",
+  "description": "A gift used to create legendary jewelry.",
+  "type": "Trophy",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 640,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 91112,
+  "chat_link": "[&AgHoYwEA]",
+  "icon": "https://render.guildwars2.com/file/6790D64E546992B70F9E6B064C394E509A07A63D/2150029.png"
+ }
+}
