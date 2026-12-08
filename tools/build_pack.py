@@ -45,6 +45,7 @@ import forge_outcomes as fo  # noqa: E402
 import activity_links as alinks  # noqa: E402
 import activity_matches as amatch  # noqa: E402
 import activity_categories as acats  # noqa: E402
+import raid_wings  # noqa: E402
 import audit_sources  # noqa: E402
 
 FORMAT_VERSION = 1
@@ -566,6 +567,11 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     for a in final.values():
         for k in [k for k in a if k.startswith("_")]:
             del a[k]
+    # raid wings as whole activities, daily raid bounties as a daily row (config/raid_wings.json, owner
+    # 2026-12-04); after the festival tags, which look the bounty row up by its old name
+    stats["raid_wings"], rwarn = raid_wings.apply(final, nodes)
+    warnings += rwarn
+    print(f"raid wings: {stats['raid_wings']}")
     # shared reward caps (config/shared_caps.json) and a short description per activity (F10/F11)
     ncap, cwarn = alinks.apply_caps(final)
     warnings += cwarn
