@@ -153,6 +153,8 @@ def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[st
         if not mine:
             mine = [{"kind": "reward", "inputs": [], "achievement_id": c["achievement_id"],
                      "achievement_name": c["achievement_name"], "wiki_page": c.get("wiki_page", c["achievement_name"])}]
+            if c.get("steps"):   # step count only: minutes stay the planner's flagged default estimate
+                mine[0]["steps"] = c["steps"]
         new = mine + ([] if c.get("replace") else rest)
         if new != n["sources"]:
             n["sources"] = new

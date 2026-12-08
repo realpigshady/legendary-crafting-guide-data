@@ -298,7 +298,7 @@
     }
   },
   "reward_sources": {
-    "_note": "DATA_HANDOVER 24 (owner 2026-12-07, Vision group 1: the six Dragonfall achievement boxes first): each light Mist Shard armor piece is the pick from its Dragonfall achievement's box (wiki Mist Shard armor revid 3088502; API /v2/achievements rewards: Chasing Waterfalls 4686 Mist Shard Helm Box 90678, Putting Out Fires 4740 Shoulders Box 90332, Championship Bout 4708 Coat Box 90534, My Beautiful Infrastructure 4687 Glove Box 90195, Life in the Underworld 4723 Leggings Box 90311, Cutting Weeds 4715 Boot Box 90884). The walk's craft sources (25 Mistborn Motes + two Gossamer parts) are replaced: their recipes come from the same achievements, so the first piece of each slot is always the box's (crafts are for other weights only). The Handwoven, Pocketed and Reinforced Olmakhan Bandoliers likewise: each is Efi's reward for a Lasting Bonds collection (reward_inputs), and their recipes come from those collections (research Vision 03-sandswept-isles steps; wiki revids 3135683, 3135857, 3061193), so the walk's craft sources go and only the reward stays (the Simple one keeps its crafts: The Charge teaches them).",
+    "_note": "DATA_HANDOVER 24 (owner 2026-12-07, Vision group 1: the six Dragonfall achievement boxes first): each light Mist Shard armor piece is the pick from its Dragonfall achievement's box (wiki Mist Shard armor revid 3088502; API /v2/achievements rewards: Chasing Waterfalls 4686 Mist Shard Helm Box 90678, Putting Out Fires 4740 Shoulders Box 90332, Championship Bout 4708 Coat Box 90534, My Beautiful Infrastructure 4687 Glove Box 90195, Life in the Underworld 4723 Leggings Box 90311, Cutting Weeds 4715 Boot Box 90884). The walk's craft sources (25 Mistborn Motes + two Gossamer parts) are replaced: their recipes come from the same achievements, so the first piece of each slot is always the box's (crafts are for other weights only). The Handwoven, Pocketed and Reinforced Olmakhan Bandoliers likewise: each is Efi's reward for a Lasting Bonds collection (reward_inputs), and their recipes come from those collections (research Vision 03-sandswept-isles steps; wiki revids 3135683, 3135857, 3061193), so the walk's craft sources go and only the reward stays (the Simple one keeps its crafts: The Charge teaches them). Simple Olmakhan Bandolier: the Box of Inquest Spoils (87011, reward of The Charge, story achievement 4091; wiki revid 3005374, The Charge revid 3052490) holds the first one, and receiving it is what opens Lasting Bonds (wiki revid 3135683). Its crafts stay (each needs an Olmakhan Charm, whose Fury-Scorched Stones come only from Gathering Storms events with no run time in the pack). One step, minutes left to the planner's default estimate (no owner time yet).",
     "nodes": {
       "item:90708": {
         "name": "Diviner's Mist Shard Coronet",
@@ -371,6 +371,14 @@
         "wiki_page": "Lasting Bonds: What Comes Next",
         "replace": true,
         "guidance": "Efi's reward for Lasting Bonds: What Comes Next, for the Pocketed Olmakhan Bandolier."
+      },
+      "item:87038": {
+        "name": "Simple Olmakhan Bandolier",
+        "achievement_id": 4091,
+        "achievement_name": "The Charge",
+        "wiki_page": "The Charge",
+        "steps": 1,
+        "guidance": "The first one comes in the Box of Inquest Spoils for The Charge, the last story step of A Bug in the System; receiving it opens Lasting Bonds: Where We Come From. More can be crafted (recipes from the same box)."
       }
     }
   },
