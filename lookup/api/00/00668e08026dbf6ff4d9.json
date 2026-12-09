@@ -1,0 +1,74 @@
+{
+ "key": "api:/v2/items:37055",
+ "request": {
+  "api": "/v2/items",
+  "id": "37055"
+ },
+ "fetched": "2026-12-09T11:19:03Z",
+ "source": "api",
+ "reply": {
+  "name": "Prototype Fractal Capacitor",
+  "description": "",
+  "type": "Back",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 330,
+  "default_skin": 2377,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "NotUpgradeable",
+   "Unique",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 37055,
+  "chat_link": "[&AgG/kAAA]",
+  "icon": "https://render.guildwars2.com/file/DC1D512B917D1C01B34BC5279ED12571730F7635/511805.png",
+  "details": {
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 89.628,
+   "infix_upgrade": {
+    "id": 586,
+    "buff": {
+     "skill_id": 15749,
+     "description": "+32 Power\n+18 Toughness\n+18 Vitality"
+    },
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 63
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 40
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 40
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  },
+  "upgrades_into": [
+   {
+    "upgrade": "Infusion",
+    "item_id": 49372
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "key": "api:/v2/items:49382",
+ "request": {
+  "api": "/v2/items",
+  "id": "49382"
+ },
+ "fetched": "2026-12-09T11:19:03Z",
+ "source": "api",
+ "reply": {
+  "name": "Fractal Capacitor (Infused)",
+  "description": "",
+  "type": "Back",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 330,
+  "default_skin": 2379,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "NotUpgradeable",
+   "Unique",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 49382,
+  "chat_link": "[&AgHmwAAA]",
+  "icon": "https://render.guildwars2.com/file/97F9726E527DD5D24F434AD679F15C3CDAF238EA/511808.png",
+  "details": {
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    },
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 89.628,
+   "infix_upgrade": {
+    "id": 601,
+    "buff": {
+     "skill_id": 15757,
+     "description": "+32 Power\n+18 Toughness\n+18 Vitality\n+5 Agony Resistance"
+    },
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 63
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 40
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 40
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}
