@@ -1,4 +1,4 @@
-# Night 2026-12-09  (status: open)
+# Night 2026-12-09  (status: Promoted 2026-12-09: D4 promoted to data `main` (fast-forward to `36c1d22`) with decisions R0.1, D4.1, D4.2 (Nexus of Eternity challenge-mode Gold chest assumed large, kept by the owner 09:52 until there is data), D4.3; not published to `latest` until the Planner's `AddVault` merge (owner 2026-12-08 23:18))
 Runs: data https://claude.ai/code/session_01T6dtVoAYrSPxRJHeKQacfn 01:29-03:15 London (queue done: D4 was the only open data item; no hand-over)
 
 Start of the night: the 2026-12-08 report says "Promoted", so data `night` (was d9dac3e) was reset to data `main` (6c8dabd) and the lock put back on top. Data `main` holds only the 2026-12-07 report, so the 2026-12-08 section was carried over from the old `night` (20e87d6) below this one (decision R0.1). The open data items tonight: D4. D5 was done by the day Data chat (status "done 2026-12-09 00:3x"), so this run does not take it.
