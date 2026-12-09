@@ -263,8 +263,12 @@
         "other": "1 Unstable Rift Motivation (tier 1)"
       },
       "cm": {
-        "gold": {},
-        "why": "one CM boss (Vloxx); its Gold chest (110173) has no contents on the wiki: not counted",
+        "gold": {
+          "large": 1.0
+        },
+        "gold_assumed": true,
+        "why": "assumed (night D4, 2026-12-09): one CM boss (Vloxx). The wiki's Gold page (revid 3205271) has the Nexus of Eternity variant (item 110173) as a stub with no contents, noted 'Both daily and first time completion'; on the other two maps the variant given for a first-time completion is the large one (6 drops of 12-25 / 5-10 / 2-5), so the large contents are assumed. To change: set 'gold' to {\"small\": 1.0} or {} (not counted)",
+        "gold_text": "assumed to be the large chest (6 drops of 12-25 Fine, 5-10 Masterwork, 2-5 Rare): the wiki lists no contents for the Nexus of Eternity Gold chest (item 110173) and notes it serves both the daily and the first-time completion, which on the other two maps is the large chest",
         "id": "evt:public-con:nexus_of_eternity:cm",
         "est_minutes": 20,
         "minutes_why": "the Gold objective is under 20:00 (wiki)",
@@ -305,7 +309,7 @@
     ]
   },
   "cm_chests": {
-    "_note": "Convergence Challenge Mode chests (wiki revids Gold 3205271, Silver 3205780, Bronze 3205779; Rift essence revid 3208850): tiers are cumulative (a Gold clear also gives Silver and Bronze; the event pages' hidden combined bonus chests are 5 + 3 + 2 = 10 gear boxes), once a day per boss. Gold has three sizes by boss: small (Demon Knight, Dreadwing, Decima: 2 drops of 12-25 / 5-10 / 2-5), medium (Hell Sister, Sorrow, Ura: 4 drops), large (Umbriel, Greer: 6 drops); the Nexus of Eternity Gold (item 110173) is a wiki stub with no contents, so it is not counted.",
+    "_note": "Convergence Challenge Mode chests (wiki revids Gold 3205271, Silver 3205780, Bronze 3205779; Rift essence revid 3208850): tiers are cumulative (a Gold clear also gives Silver and Bronze; the event pages' hidden combined bonus chests are 5 + 3 + 2 = 10 gear boxes), once a day per boss. Gold has three sizes by boss: small (Demon Knight, Dreadwing, Decima: 2 drops of 12-25 / 5-10 / 2-5), medium (Hell Sister, Sorrow, Ura: 4 drops), large (Umbriel, Greer: 6 drops); the Nexus of Eternity Gold (item 110173) is a wiki stub with no contents: its row assumes the large size (see its 'why').",
     "gold_page": "Convergence Challenge Mode: Gold",
     "silver_page": "Convergence Challenge Mode: Silver",
     "bronze_page": "Convergence Challenge Mode: Bronze",

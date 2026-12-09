@@ -107,9 +107,11 @@ def test_weekly_cm_tier_rewards_by_name():
     assert (cw["containers"], cw["gear"]) == (2, 10)
 
 
-def test_cm_gold_weights_sum_to_one():
+def test_cm_gold_weights_sum_to_one_and_nexus_is_assumed():
     for c in cv.CONFIG["convergences"].values():
         g = c["cm"]["gold"]
         assert not g or abs(sum(g.values()) - 1) < 1e-9
         assert set(g) <= set(cv.CONFIG["cm_chests"]["gold_sizes"])
         assert c["cm"].get("weekly", {}).get("container") in cv.CONFIG["cm_weekly_containers"]
+    nexus = cv.CONFIG["convergences"]["evt:public-con:nexus_of_eternity"]["cm"]
+    assert nexus["gold_assumed"] and nexus["why"].startswith("assumed") and nexus["gold_text"].startswith("assumed")
