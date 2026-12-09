@@ -1,5 +1,5 @@
 # Night 2026-12-09  (status: open)
-Runs: data https://claude.ai/code/session_01T6dtVoAYrSPxRJHeKQacfn 01:29-03:20 London (queue done: D4 was the only open data item; no hand-over)
+Runs: data https://claude.ai/code/session_01T6dtVoAYrSPxRJHeKQacfn 01:29-03:15 London (queue done: D4 was the only open data item; no hand-over)
 
 Start of the night: the 2026-12-08 report says "Promoted", so data `night` (was d9dac3e) was reset to data `main` (6c8dabd) and the lock put back on top. Data `main` holds only the 2026-12-07 report, so the 2026-12-08 section was carried over from the old `night` (20e87d6) below this one (decision R0.1). The open data items tonight: D4. D5 was done by the day Data chat (status "done 2026-12-09 00:3x"), so this run does not take it.
 
