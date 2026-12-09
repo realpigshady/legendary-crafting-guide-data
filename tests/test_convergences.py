@@ -82,3 +82,36 @@ def test_failure_tier_listed_first_is_skipped():
     assert cv.first_listing(page, "Masterwork Rift Essence") == 15
     assert cv.first_listing(page, "Fine Rift Essence", mastery=False) == 18.5
     assert cv.first_listing(page, "Spirit Shard") == 1
+
+
+def test_weekly_cm_tier_rewards_by_name():
+    # Convergences: Outer Nayos (revid 3212703): the weekly CM row sits next to the normal weekly row
+    text = """{{Achievement table row
+| name = (Weekly) Convergences: Outer Nayos
+| tier rewards = 1;Unstable Rift Motivation;1
+2;Convergence Extraction;1
+| id = 7706
+}}
+{{Achievement table row
+| name = (Weekly) Challenge Mode Convergences: Outer Nayos
+| tier rewards = 1;Piece of Rare Unidentified Gear;2
+2;Piece of Rare Unidentified Gear;3
+3;Magnificent Convergence Extraction;1
+4;Piece of Rare Unidentified Gear;5
+5;Magnificent Convergence Extraction;1
+| id = 8464
+}}"""
+    got = cv.tier_items(text, "(Weekly) Challenge Mode Convergences: Outer Nayos")
+    assert got == {"pieceofrareunidentifiedgear": 10, "magnificentconvergenceextraction": 2}
+    cw = cv.CONFIG["convergences"]["evt:public-con:outer_nayos"]["cm"]["weekly"]
+    assert (cw["containers"], cw["gear"]) == (2, 10)
+
+
+def test_cm_gold_weights_sum_to_one_and_nexus_is_assumed():
+    for c in cv.CONFIG["convergences"].values():
+        g = c["cm"]["gold"]
+        assert not g or abs(sum(g.values()) - 1) < 1e-9
+        assert set(g) <= set(cv.CONFIG["cm_chests"]["gold_sizes"])
+        assert c["cm"].get("weekly", {}).get("container") in cv.CONFIG["cm_weekly_containers"]
+    nexus = cv.CONFIG["convergences"]["evt:public-con:nexus_of_eternity"]["cm"]
+    assert nexus["gold_assumed"] and nexus["why"].startswith("assumed") and nexus["gold_text"].startswith("assumed")
