@@ -16,7 +16,9 @@ rebuild gives the same pack; a page never stored falls back to the config amount
   challenge    one CM run a day, "<id>:cm": the run's daily and meta rewards plus the Gold, Silver
   mode         and Bronze chests (tiers are cumulative, once a day per boss). The boss is random per
                instance, so Gold is the average over the boss sizes the map rotates (config weights);
-               Nexus of Eternity's Gold chest has no contents on the wiki and is not counted. A CM
+               Nexus of Eternity's Gold chest has no contents on the wiki, so its row assumes the large
+               size (config "gold_assumed", night D4 2026-12-09). The guidance names the map's weekly
+               challenge-mode achievement and its rewards, checked against its tier rewards. A CM
                needs a private instance (the opener spends an Unstable Rift Motivation; joining is
                free): no start times, 20 minutes (the Gold objective). In the event's variant group,
                so a plan runs one Convergence of a map a day (normal or CM). A map whose CM row has
@@ -40,7 +42,9 @@ rebuild gives the same pack; a page never stored falls back to the config amount
 
 Not added (no pack node among the guaranteed contents): the weekly challenge-mode containers
 (Magnificent / Marvelous Convergence Extraction: 2 gold, Thimbles of Liquid Karma, gear and chance
-drops; Marvelous always holds one armor token of 20, by its drop-rate page), the gear boxes, the
+drops; Marvelous always holds one armor token of 20, by its drop-rate page; checked night D4 2026-12-09,
+config cm_weekly_containers: the only pack node among them, Supreme Rune of Holding, is a rare chance
+drop and no input of anything in the pack), the gear boxes, the
 coffers of later runs (each needs a Motivation), the one-time achievements.
 """
 from __future__ import annotations
@@ -149,6 +153,9 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
     titles = [ex["page"], cof["page"], ch["gold_page"], ch["silver_page"], ch["bronze_page"]]
     for c in CONFIG["convergences"].values():
         titles += [c["page"], c["choice"]["page"], c["weekly"]["page"]]
+        if c["cm"].get("weekly"):
+            titles.append(c["cm"]["weekly"]["page"])
+    titles = list(dict.fromkeys(titles))
     pages.load(titles)
     stats["pages_missing"] = len(pages.missing)
     for t in sorted(pages.missing):
@@ -185,6 +192,25 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
 
     def text_of(pairs: list[tuple[str, float]]) -> str:
         return ", ".join(f"{n:g} {i}" for i, n in pairs)
+
+    def cm_weekly_text(cw: dict | None) -> str:
+        """The weekly challenge-mode achievement in words (its containers are not counted: config cm_weekly_containers),
+        checked against the achievement's tier rewards on its wiki page."""
+        if not cw:
+            return ""
+        wt = pages.text(cw["page"])
+        if wt is not None:
+            tiers = tier_items(wt, cw["name"])
+            for item, want in ((cw["container"], cw["containers"]), ("Piece of Rare Unidentified Gear", cw["gear"])):
+                got = tiers.get(cs._norm(item))
+                if got != want:
+                    warn.append(f"convergences: '{cw['page']}' gives {got} {item} for {cw['achievement_id']} (config said {want}): config used")
+        n = cw["unique_bosses"]
+        return (f". Weekly: {cw['name']} (achievement {cw['achievement_id']}, "
+                + ("a challenge-mode clear" if n == 1 else f"{n} different challenge-mode bosses") + f" in a week) gives {cw['containers']} {cw['container']} and {cw['gear']} "
+                "Pieces of Rare Unidentified Gear; each container holds 2 gold, 2 Thimbles of Liquid Karma and two random drops, "
+                "mostly gear" + (", plus one armor token" if cw["container"].startswith("Marvelous") else "")
+                + ": not counted in this plan (no legendary material; gold and karma are not counted on Convergence rows)")
 
     def total(*groups: list[tuple[str, float]], weight: float = 1.0) -> list[tuple[str, float]]:
         out: dict[str, float] = {}
@@ -247,8 +273,9 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], store) -> tuple[dict, 
                                     f"joining a squad's CM is free), {cm['est_minutes']} min ({cm['minutes_why']}). "
                                     f"First CM run of the day: {text_of(cm_pairs)}: the run's rewards, then the Gold, "
                                     f"Silver and Bronze chests (cumulative, once a day per boss); Gold "
-                                    + (f"averaged over the bosses ({cm['why']})" if cm["gold"] else f"not counted ({cm['why']})")
-                                    + " (wiki)"),
+                                    + (cm["gold_text"] if cm.get("gold_assumed") and cm["gold"]
+                                       else f"averaged over the bosses ({cm['why']})" if cm["gold"] else f"not counted ({cm['why']})")
+                                    + " (wiki)" + cm_weekly_text(cm.get("weekly"))),
                            "wiki_url": g.get("wiki_url") or cs._url(c["page"])}
         if g.get("waypoint_chat_code"):
             act["guidance"]["waypoint_chat_code"] = g["waypoint_chat_code"]
