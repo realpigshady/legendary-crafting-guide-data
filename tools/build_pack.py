@@ -46,6 +46,7 @@ import activity_links as alinks  # noqa: E402
 import activity_matches as amatch  # noqa: E402
 import activity_categories as acats  # noqa: E402
 import audit_sources  # noqa: E402
+import daily_crafts  # noqa: E402
 import laurel_sources  # noqa: E402
 import research_note_gear as rng  # noqa: E402
 
@@ -562,6 +563,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     stats["laurel_sources"], lwarn = laurel_sources.apply(final, nodes, store)
     warnings += lwarn
     print(f"laurel sources: {stats['laurel_sources']}")
+    # once-a-day crafts (config/daily_crafts.json, API /v2/dailycrafting): one limit per item, shared by its recipes
+    stats["daily_crafts"], dwarn = daily_crafts.apply(nodes)
+    warnings += dwarn
+    print(f"daily crafts: {stats['daily_crafts']}")
     def places(names: list[str]) -> dict[str, list[dict]]:
         try:
             return smw.get("place", names)
