@@ -320,6 +320,10 @@
                           "type": "string"
                         }
                       },
+                      "heart_activity": {
+                        "type": "string",
+                        "description": "this vendor sells the offer only on a day the player has done this renown heart (an activity id, once a day); a source with another vendor entry without it is open without the heart; the addon ignores it until Planner's R31"
+                      },
                       "map_id": {
                         "type": "integer",
                         "description": "API map of the first location that resolved"
