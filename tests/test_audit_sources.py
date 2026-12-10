@@ -102,12 +102,12 @@ def test_janthir_map_masteries_take_the_castora_time():
 
 def test_every_recipe_sheet_has_a_priced_node_and_teaches_one_recipe():
     """DATA_HANDOVER 36 / queue D9: the addon buys one sheet per recipe, so a sheet that teaches several pack recipes
-    is linked once at most. The Dragonsblood book is a choice of one recipe, the focus core stands for Auric Ingot."""
+    is linked once at most. "choice" marks a book that teaches one recipe the player picks: one book per recipe."""
     items = {e["item_id"]: e for e in au.CONFIG["extra_nodes"]["nodes"] if "item_id" in e}
     sheets = au.CONFIG["recipe_sheets"]["sheets"]
     recipes = [s["recipe_id"] for s in sheets]
     assert len(recipes) == len(set(recipes))
-    once = [s["item_id"] for s in sheets if s["item"] != "Dragonsblood Weapon Recipe Book"]
+    once = [s["item_id"] for s in sheets if not s.get("choice")]
     assert len(once) == len(set(once))
     for s in sheets:
         e = items.get(s["item_id"])
@@ -123,7 +123,7 @@ def test_recipe_sheets_match_the_official_api():
     import lookup
     seen = 0
     for s in au.CONFIG["recipe_sheets"]["sheets"]:
-        if s["item"] in ("Dragonsblood Weapon Recipe Book", "Recipe: Exalted Focus Core"):
+        if s.get("choice") or s["item"] == "Recipe: Exalted Focus Core":
             continue   # a choice of recipes; a link that rests on the wiki (config note)
         entry = lookup.read_entry(f"api:/v2/items:{s['item_id']}")
         if entry is None:
@@ -131,4 +131,4 @@ def test_recipe_sheets_match_the_official_api():
         d = entry["reply"]["details"]
         assert s["recipe_id"] in [d["recipe_id"], *d.get("extra_recipe_ids", [])], s["item"]
         seen += 1
-    assert seen >= 18
+    assert seen >= 47
