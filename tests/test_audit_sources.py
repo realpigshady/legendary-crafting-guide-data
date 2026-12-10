@@ -131,4 +131,4 @@ def test_recipe_sheets_match_the_official_api():
         d = entry["reply"]["details"]
         assert s["recipe_id"] in [d["recipe_id"], *d.get("extra_recipe_ids", [])], s["item"]
         seen += 1
-    assert seen >= 30
+    assert seen >= 32

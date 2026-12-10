@@ -2642,6 +2642,38 @@
             "vendor": "Lyhr (sheets)"
           }
         ]
+      },
+      {
+        "id": "item:93802",
+        "name": "Recipe: Amalgamated Draconic Lodestone (mordrem)",
+        "item_id": 93802,
+        "guidance": "Reward of the achievement Master of the Storms (all 16 Charged Stormcaller weapon skins). The Mystic Forge makes the same lodestone from the same materials without a recipe.",
+        "sources": [
+          {
+            "kind": "reward",
+            "inputs": [],
+            "achievement_id": 5351,
+            "achievement_name": "Master of the Storms",
+            "wiki_page": "Master of the Storms",
+            "steps": 16
+          }
+        ]
+      },
+      {
+        "id": "item:93738",
+        "name": "Recipe: Amalgamated Draconic Lodestone (putrid)",
+        "item_id": 93738,
+        "guidance": "Reward of the achievement Master of the Storms (all 16 Charged Stormcaller weapon skins). The Mystic Forge makes the same lodestone from the same materials without a recipe.",
+        "sources": [
+          {
+            "kind": "reward",
+            "inputs": [],
+            "achievement_id": 5351,
+            "achievement_name": "Master of the Storms",
+            "wiki_page": "Master of the Storms",
+            "steps": 16
+          }
+        ]
       }
     ]
   },
@@ -3479,6 +3511,18 @@
         "item_id": 100221,
         "recipe_id": 14035,
         "teaches": "Purified Rift Essence"
+      },
+      {
+        "item": "Recipe: Amalgamated Draconic Lodestone (mordrem)",
+        "item_id": 93802,
+        "recipe_id": 13385,
+        "teaches": "Amalgamated Draconic Lodestone"
+      },
+      {
+        "item": "Recipe: Amalgamated Draconic Lodestone (putrid)",
+        "item_id": 93738,
+        "recipe_id": 13389,
+        "teaches": "Amalgamated Draconic Lodestone"
       }
     ]
   }
