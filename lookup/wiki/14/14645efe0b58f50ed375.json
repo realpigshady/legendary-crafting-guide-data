@@ -1,0 +1,20 @@
+{
+ "key": "wiki:{\"action\": \"query\", \"cmlimit\": \"500\", \"cmnamespace\": \"0\", \"cmtitle\": \"Category:Renown Hearts\", \"list\": \"categorymembers\"}",
+ "request": {
+  "wiki": {
+   "action": "query",
+   "cmlimit": "500",
+   "cmnamespace": "0",
+   "cmtitle": "Category:Renown Hearts",
+   "list": "categorymembers"
+  }
+ },
+ "fetched": "2026-12-10T13:15:58Z",
+ "source": "wiki",
+ "reply": {
+  "batchcomplete": true,
+  "query": {
+   "categorymembers": []
+  }
+ }
+}
