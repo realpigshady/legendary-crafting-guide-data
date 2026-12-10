@@ -1,0 +1,10 @@
+{
+  "_note": "Homestead refining stations (DATA_HANDOVER 33, owner 2026-12-10 01:33: each station has one shared limit for its material trades). Wiki station pages (lookup cache, fetched 2026-12-10): without upgrades 200 trades per account per week across the station's Material Market, whatever a trade yields; each material also has its own weekly limit (250 ores and logs, 100 crops). Trades that need a Trade Efficiency upgrade are left out and capacity upgrades are not modelled (owner). The Black Market (25 for coin, rising price) is outside the shared limit.",
+  "weekly_trades": 200,
+  "upgrade": "Trade Efficiency",
+  "stations": [
+    {"item_id": 102205, "item": "Refined Homestead Metal", "npc": "Homestead Refinement—Metal Forge"},
+    {"item_id": 102306, "item": "Refined Homestead Fiber", "npc": "Homestead Refinement—Farm"},
+    {"item_id": 103049, "item": "Refined Homestead Wood", "npc": "Homestead Refinement—Lumber Mill"}
+  ]
+}
