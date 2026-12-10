@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:72988",
+ "request": {
+  "api": "/v2/items",
+  "id": "72988"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Blooms",
+  "description": "Contains the Essence of Blooms and recipes for first-tier Leaf of Kudzu.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72988,
+  "chat_link": "[&AgEcHQEA]",
+  "icon": "https://render.guildwars2.com/file/A329E75708267D209C4E37F7100449B12721926E/1204752.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

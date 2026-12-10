@@ -1,0 +1,49 @@
+{
+ "key": "api:/v2/items:80301",
+ "request": {
+  "api": "/v2/items",
+  "id": "80301"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Frigate",
+  "description": "Unlocks the recipe to craft Frigate.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 128,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 80301,
+  "chat_link": "[&AgGtOQEA]",
+  "icon": "https://render.guildwars2.com/file/B2185DEB0847396E0902B24A03A8CA36589F46A1/849300.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11916,
+   "extra_recipe_ids": [
+    11851,
+    11847,
+    11854,
+    11849,
+    11852,
+    11867,
+    11850,
+    10442,
+    11987
+   ]
+  }
+ }
+}

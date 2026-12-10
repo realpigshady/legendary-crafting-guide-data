@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:45587",
+ "request": {
+  "api": "/v2/items",
+  "id": "45587"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Stonecleaver's Valkyrie Inscription",
+  "description": "A recipe to make an ascended inscription for crafting weapons with Valkyrie (+Power, +Ferocity, and +Vitality) stats.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 45,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 45587,
+  "chat_link": "[&AgETsgAA]",
+  "icon": "https://render.guildwars2.com/file/EE1D049599C275DE570FF9FF55051639DFFF7339/849337.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 7329
+  }
+ }
+}

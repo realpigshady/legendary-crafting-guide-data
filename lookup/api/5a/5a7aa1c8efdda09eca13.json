@@ -1,0 +1,189 @@
+{
+ "key": "api:/v2/achievements:2383",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2383"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2383,
+  "name": "Kudzu III: Leaf of Kudzu",
+  "description": "Within sight of a great volcano lies a hidden garden that you must make your own. Tame and raise the plants within this hidden garden to master their secrets, channeling that power into your efforts to create the legendary precursor Leaf of Kudzu.",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 75595,
+    "text": "Plant carrot seeds in your hidden garden in Mount Maelstrom. Carrot seeds can be found while harvesting carrots."
+   },
+   {
+    "type": "Item",
+    "id": 74257,
+    "text": "Plant chili-pepper seeds in your hidden garden in Mount Maelstrom. Chili-pepper seeds can be found while harvesting chili peppers."
+   },
+   {
+    "type": "Item",
+    "id": 73489,
+    "text": "Plant spinach seeds in your hidden garden in Mount Maelstrom. Spinach seeds can be found while harvesting spinach."
+   },
+   {
+    "type": "Item",
+    "id": 72928,
+    "text": "Plant strawberry seeds in your hidden garden in Mount Maelstrom. Strawberry seeds can be found while harvesting strawberries."
+   },
+   {
+    "type": "Item",
+    "id": 73490,
+    "text": "Plant cabbage seeds in your hidden garden in Mount Maelstrom. Cabbage seeds can be found while harvesting cabbage."
+   },
+   {
+    "type": "Item",
+    "id": 70904,
+    "text": "Plant zucchini seeds in your hidden garden in Mount Maelstrom. Zucchini seeds can be found while harvesting zucchini."
+   },
+   {
+    "type": "Item",
+    "id": 70894,
+    "text": "Plant pumpkin seeds in your hidden garden in Mount Maelstrom. Pumpkin seeds can be found while harvesting pumpkins."
+   },
+   {
+    "type": "Item",
+    "id": 75502,
+    "text": "Plant butternut-squash seeds in your hidden garden in Mount Maelstrom. Butternut-squash seeds can be found while harvesting butternut squash."
+   },
+   {
+    "type": "Item",
+    "id": 75472,
+    "text": "Plant raspberry seeds in your hidden garden in Mount Maelstrom. Raspberry seeds can be found while harvesting raspberries."
+   },
+   {
+    "type": "Item",
+    "id": 73696,
+    "text": "Plant blackberry seeds in your hidden garden in Mount Maelstrom. Blackberry seeds can be found while harvesting blackberries."
+   },
+   {
+    "type": "Item",
+    "id": 72630,
+    "text": "Plant ghost-pepper seeds in your hidden garden in Mount Maelstrom. Ghost-pepper seeds can be found while harvesting ghost peppers."
+   },
+   {
+    "type": "Item",
+    "id": 76999,
+    "text": "Plant omnomberry seeds in your hidden garden in Mount Maelstrom. Omnomberry seeds can be found while harvesting omnomberries."
+   },
+   {
+    "type": "Item",
+    "id": 71707,
+    "text": "Find an unbreakable garden trowel from an enemy guarding a garden."
+   },
+   {
+    "type": "Item",
+    "id": 72652,
+    "text": "Gather guano from bats and use it to fertilize your hidden garden in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 72148,
+    "text": "Gather a partially digested fish carcass from a shark, and use it to fertilize your hidden garden in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 76347,
+    "text": "Find a cow pie in Queensdale or Diessa Plateau and use it to fertilize your hidden garden in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 75883,
+    "text": "Find compost in an heirloom seed pouch and use it to fertilize your hidden garden in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 76496,
+    "text": "Gather bone meal from Tequatl the Sunless, and use it to fertilize your hidden garden in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 70621,
+    "text": "Gather bone meal from a Champion Risen Megalodon in Orr, and use it to fertilize your hidden garden in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 71552,
+    "text": "Gather bone meal from the Risen High Wizard at the Gates of Arah in Cursed Shore, and use it to fertilize your hidden garden in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 71290,
+    "text": "Gather bone meal from the Risen King in the Royal Tombs of Cursed Shore, and use it to fertilize your hidden garden in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 70654,
+    "text": "Gather bone meal from a Risen Giant, and use it to fertilize your hidden garden in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 73545,
+    "text": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the Uplands Oasis in Dry Top. Then use it to water your hidden garden."
+   },
+   {
+    "type": "Item",
+    "id": 74413,
+    "text": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the secret grotto in the Garden of Dawn in the Grove. Then use it to water your hidden garden."
+   },
+   {
+    "type": "Item",
+    "id": 71306,
+    "text": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the Cluster of Waves in Dierdre's Steps in Mount Maelstrom. Then use it to water your hidden garden."
+   },
+   {
+    "type": "Item",
+    "id": 76472,
+    "text": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the Hope Falls in Malchor's Leap. Then use it to water your hidden garden."
+   },
+   {
+    "type": "Item",
+    "id": 73632,
+    "text": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the mineral pools in Southsun Cove. Then use it to water your hidden garden."
+   },
+   {
+    "type": "Item",
+    "id": 71100,
+    "text": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track."
+   },
+   {
+    "type": "Item",
+    "id": 70814,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 29,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 75046,
+    "count": 1
+   }
+  ]
+ }
+}

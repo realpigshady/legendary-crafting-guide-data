@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:97126",
+ "request": {
+  "api": "/v2/items",
+  "id": "97126"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Persuasion",
+  "description": "Unlocks all recipes needed to craft the legendary precursor rifle Dragon's Persuasion.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 97126,
+  "chat_link": "[&AgFmewEA]",
+  "icon": "https://render.guildwars2.com/file/7178B149E19C65A5FEF44FFB71EBFA0968946B99/849335.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13556,
+   "extra_recipe_ids": [
+    13742,
+    13777,
+    13800
+   ]
+  }
+ }
+}

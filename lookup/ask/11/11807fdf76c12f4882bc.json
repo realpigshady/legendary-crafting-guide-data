@@ -1,0 +1,146 @@
+{
+ "key": "ask:[[Contains item::Recipe: Ascended Inscription||Recipe: Sigil of Air||Recipe: Sigil of Fire||Recipe: Sigil of Ice||Recipe: Plate of Spicy Herbed Chicken||Recipe: Spicy Marinated Mushroom]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500",
+ "request": {
+  "ask": "[[Contains item::Recipe: Ascended Inscription||Recipe: Sigil of Air||Recipe: Sigil of Fire||Recipe: Sigil of Ice||Recipe: Plate of Spicy Herbed Chicken||Recipe: Spicy Marinated Mushroom]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T14:38:01Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Contained in",
+     "key": "Contained_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item chance",
+     "key": "Has_contained_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item quantity",
+     "key": "Has_contained_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 4,
+     "format": "",
+     "chain": "Contained in.Is historical"
+    }
+   ],
+   "results": {
+    "Ultimate Citizen's Rescue Bag#contains29": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Recipe: Plate of Spicy Herbed Chicken",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Plate_of_Spicy_Herbed_Chicken",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Ultimate Citizen's Rescue Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ultimate_Citizen%27s_Rescue_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Chance"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Ultimate Citizen's Rescue Bag#contains29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ultimate_Citizen%27s_Rescue_Bag#contains29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ultimate Citizen's Rescue Bag#contains30": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Recipe: Spicy Marinated Mushroom",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Spicy_Marinated_Mushroom",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Ultimate Citizen's Rescue Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ultimate_Citizen%27s_Rescue_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Chance"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Ultimate Citizen's Rescue Bag#contains30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ultimate_Citizen%27s_Rescue_Bag#contains30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "5a9bf145ceb4e4f3beab2b02e138d959",
+    "count": 2,
+    "offset": 0,
+    "source": "",
+    "time": "0.043320"
+   }
+  }
+ }
+}

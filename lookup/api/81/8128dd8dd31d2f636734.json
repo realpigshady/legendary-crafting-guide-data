@@ -1,0 +1,49 @@
+{
+ "key": "api:/v2/items:82001",
+ "request": {
+  "api": "/v2/items",
+  "id": "82001"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Save the Queen",
+  "description": "Unlocks the recipe to craft Save the Queen.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 82001,
+  "chat_link": "[&AgFRQAEA]",
+  "icon": "https://render.guildwars2.com/file/6D0D731F0DB34D90B72CD1FC79340CC00C91C1D2/849314.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 12060,
+   "extra_recipe_ids": [
+    11851,
+    11847,
+    11854,
+    11849,
+    11852,
+    11867,
+    11850,
+    10442,
+    11987
+   ]
+  }
+ }
+}

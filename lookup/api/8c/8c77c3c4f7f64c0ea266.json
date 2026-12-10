@@ -1,0 +1,114 @@
+{
+ "key": "api:/v2/achievements:2478",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2478"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2478,
+  "name": "Frostfang I: The Experimental Axe",
+  "description": "The power of Jormag and the other Elder Dragons seeped into the lands of Tyria during the long epochs while they slept. Upwellings of this power may be found throughout the land, for those who know where to look and how to capture it. Let finding this power be the first part of your journey to craft the legendary precursor Tooth of Frostfang.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 74075,
+    "text": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 71517,
+    "text": "Use a Destroyer Jar after defeating the Megadestroyer in Mount Maelstrom to fill it with essence."
+   },
+   {
+    "type": "Item",
+    "id": 72555,
+    "text": "Distill your captured Essence of Primordus in the caves below the Dominion Killing Zone in Kessex Hills."
+   },
+   {
+    "type": "Item",
+    "id": 71118,
+    "text": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 74176,
+    "text": "Use a Corrupted Jar after defeating the Claw of Jormag in Frostgorge Sound to fill it with essence."
+   },
+   {
+    "type": "Item",
+    "id": 75960,
+    "text": "Distill your captured Essence of Jormag near the frost portal in the Drakkar Spurs region of Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 76201,
+    "text": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 71194,
+    "text": "Use an Evergreen Jar after defeating the Vinewrath in Silverwastes to fill it with essence."
+   },
+   {
+    "type": "Item",
+    "id": 70782,
+    "text": "Distill your captured Essence of Mordremoth at the Corpse Grove in Verdant Brink."
+   },
+   {
+    "type": "Item",
+    "id": 73216,
+    "text": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 76429,
+    "text": "Use a Crystal Jar after defeating the Shatterer in Blazeridge Steppes to fill it with essence."
+   },
+   {
+    "type": "Item",
+    "id": 74781,
+    "text": "Distill your captured Essence of Kralkatorrik in the branded waterfall above Lake Desolann in the Iron Marches.\n"
+   },
+   {
+    "type": "Item",
+    "id": 77163,
+    "text": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 76734,
+    "text": "Use a Vile Jar after defeating Tequatl the Sunless in Sparkfly Fen to fill it with essence."
+   },
+   {
+    "type": "Item",
+    "id": 72994,
+    "text": "Distill your captured Essence of Zhaitan at the Gates of Arah in Cursed Shore."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 15,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 73865,
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:76732",
+ "request": {
+  "api": "/v2/items",
+  "id": "76732"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Tooth of Frostfang (First Tier)",
+  "description": "Unlocks all recipes needed to craft Tooth of Frostfang (First Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76732,
+  "chat_link": "[&AgG8KwEA]",
+  "icon": "https://render.guildwars2.com/file/D1CC662DD44379089A64450B395C4B54BE2EE756/849298.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10542,
+   "extra_recipe_ids": [
+    11627,
+    11722
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:72777",
+ "request": {
+  "api": "/v2/items",
+  "id": "72777"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Chaos Gun (Second Tier)",
+  "description": "Unlocks all recipes needed to craft Chaos Gun (Second Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72777,
+  "chat_link": "[&AgFJHAEA]",
+  "icon": "https://render.guildwars2.com/file/0FE244BAD2EF262F95F17948AA23076A2AB407EF/849299.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11397,
+   "extra_recipe_ids": [
+    10296,
+    11559
+   ]
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:76239",
+ "request": {
+  "api": "/v2/items",
+  "id": "76239"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Advanced Torch Crafting",
+  "description": "Contains the book \"Expertise in Torch Crafting\" and recipes for second-tier Rodgort's Flame.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76239,
+  "chat_link": "[&AgHPKQEA]",
+  "icon": "https://render.guildwars2.com/file/F8A54E3C5E09B22B6408CA2F11BADCF4F2CA0F4C/1204783.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

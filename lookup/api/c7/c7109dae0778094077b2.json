@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:70448",
+ "request": {
+  "api": "/v2/items",
+  "id": "70448"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Concoctions",
+  "description": "Contains the Essence of Concoctions and a Recipe: Research.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 70448,
+  "chat_link": "[&AgEwEwEA]",
+  "icon": "https://render.guildwars2.com/file/543B60B11203D72F022C2A7E98A81790320D6F3F/1204758.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

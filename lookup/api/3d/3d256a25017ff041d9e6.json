@@ -1,0 +1,129 @@
+{
+ "key": "api:/v2/achievements:2564",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2564"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2564,
+  "name": "Incinerator I: The Experimental Dagger",
+  "description": "From the heart of the furnace, the elements dance and caper at your command! Many rare and unusual elements are needed for your journey, and you must capture and comprehend them all in order to take your first steps in creating the legendary precursor Spark.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 75498,
+    "text": "Use the Repurposed Rock Grinder at Dostoev Sky Peak in Dredgehaunt Cliffs to grind beryl orbs into dust."
+   },
+   {
+    "type": "Item",
+    "id": 70537,
+    "text": "Mined from iron deposits."
+   },
+   {
+    "type": "Item",
+    "id": 75593,
+    "text": "Purchase the recipe for this from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 73961,
+    "text": "Purchase the recipe for this from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 70956,
+    "text": "Mined from iron deposits."
+   },
+   {
+    "type": "Item",
+    "id": 76209,
+    "text": "Mined from copper deposits."
+   },
+   {
+    "type": "Item",
+    "id": 70879,
+    "text": "Purchase the recipe for this from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 70914,
+    "text": "Purchase the recipe for this from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 71527,
+    "text": "Purchase the recipe for this from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 77151,
+    "text": "Purchase the recipe for this from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 76818,
+    "text": "Gather a sample of the materials the Dredge used to construct their buildings from the De Molish Post armory in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 72879,
+    "text": "Gather a sample of the original building materials being used to build Sector Zuhl in Timberline Falls from the chest deep within the cave."
+   },
+   {
+    "type": "Item",
+    "id": 75994,
+    "text": "Gather a sample of the materials the Dwarves used to construct their vats in King Jalis' Refuge in Snowden Drifts."
+   },
+   {
+    "type": "Item",
+    "id": 75036,
+    "text": "Gather a sample of the materials used in the construction of the Thaumanova Reactor from the Thaumanova Reactor Fractal chest."
+   },
+   {
+    "type": "Item",
+    "id": 75526,
+    "text": "Gather a sample of the metal from the Pig Iron Mine jumping puzzle chest."
+   },
+   {
+    "type": "Item",
+    "id": 72911,
+    "text": "Gather a sample of the materials used by the ancient Orrians from the alter in the Vizier's Tower in Straits of Devastation."
+   },
+   {
+    "type": "Item",
+    "id": 75223,
+    "text": "Gather a sample of the materials the Molten Alliance used in constructing their base from the Molten Boss Fractal chest."
+   },
+   {
+    "type": "Item",
+    "id": 73388,
+    "text": "Gather a sample of the materials being used by the Aetherblades from the Frizz's Laboratory chest in the Aetherblade Fractal."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 18,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 76613,
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:70683",
+ "request": {
+  "api": "/v2/items",
+  "id": "70683"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Unbound",
+  "description": "Contains all recipes required to craft the ascended backpack Unbound:\n• Unbound\n• Third Order Mist Frame\n• Unbound Wings",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 0,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 70683,
+  "chat_link": "[&AgEbFAEA]",
+  "icon": "https://render.guildwars2.com/file/3F14127FC641215E51E157BD4C32790351D8E0DD/849271.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10853,
+   "extra_recipe_ids": [
+    10672,
+    10733
+   ]
+  }
+ }
+}

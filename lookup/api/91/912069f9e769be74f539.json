@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:96977",
+ "request": {
+  "api": "/v2/items",
+  "id": "96977"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Tail",
+  "description": "Unlocks all recipes needed to craft the legendary precursor mace Dragon's Tail.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 96977,
+  "chat_link": "[&AgHRegEA]",
+  "icon": "https://render.guildwars2.com/file/BB7898A431A3B9190EEEF3B408226B9E20CED208/849316.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13888,
+   "extra_recipe_ids": [
+    13765,
+    13645,
+    13800
+   ]
+  }
+ }
+}

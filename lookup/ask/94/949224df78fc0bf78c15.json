@@ -1,0 +1,5828 @@
+{
+ "key": "ask:[[Sells item::Recipe: Ascended Inscription||Recipe: Sigil of Air||Recipe: Sigil of Fire||Recipe: Sigil of Ice||Recipe: Plate of Spicy Herbed Chicken||Recipe: Spicy Marinated Mushroom]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has vendor.Has context|?Has item cost|?Has item quantity|?Located in|?Has requirement|?Is historical|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=500",
+ "request": {
+  "ask": "[[Sells item::Recipe: Ascended Inscription||Recipe: Sigil of Air||Recipe: Sigil of Fire||Recipe: Sigil of Ice||Recipe: Plate of Spicy Herbed Chicken||Recipe: Spicy Marinated Mushroom]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has vendor.Has context|?Has item cost|?Has item quantity|?Located in|?Has requirement|?Is historical|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=500"
+ },
+ "fetched": "2026-12-10T14:38:05Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has context",
+     "key": "Has_context",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 4,
+     "format": "",
+     "chain": "Has vendor.Has context"
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item quantity",
+     "key": "Has_item_quantity",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Aggo#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Aggo",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Aggo",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Statics Union",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Statics_Union",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Aggo#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Aggo#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Alisa#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Alisa",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Alisa",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Stronghold of Ebonhawke",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stronghold_of_Ebonhawke",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Alisa#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Alisa#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Annil Hidestrike#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Annil Hidestrike",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Annil_Hidestrike",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Noble's Folly",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble%27s_Folly",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Annil Hidestrike#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Annil_Hidestrike#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Apprentice (artificing)#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Apprentice (artificing)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Apprentice_(artificing)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "District Promenade",
+        "fullurl": "https://wiki.guildwars2.com/wiki/District_Promenade",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Apprentice (artificing)#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Apprentice_(artificing)#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Apprentice (huntsman)#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Apprentice (huntsman)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Apprentice_(huntsman)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "District Promenade",
+        "fullurl": "https://wiki.guildwars2.com/wiki/District_Promenade",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Apprentice (huntsman)#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Apprentice_(huntsman)#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Apprentice (weaponsmithing)#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Apprentice (weaponsmithing)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Apprentice_(weaponsmithing)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "District Promenade",
+        "fullurl": "https://wiki.guildwars2.com/wiki/District_Promenade",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Apprentice (weaponsmithing)#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Apprentice_(weaponsmithing)#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Arriske#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Arriske",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arriske",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Icesteppes",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Icesteppes",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Arriske#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Arriske#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Artificer (Aerodrome)#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Artificer (Aerodrome)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Artificer_(Aerodrome)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lion's Arch Aerodrome",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lion%27s_Arch_Aerodrome",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Artificer (Aerodrome)#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Artificer_(Aerodrome)#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Artificer Gisela#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Artificer Gisela",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Artificer_Gisela",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Artificer Gisela#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Artificer_Gisela#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Atalia Steelshaper#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Atalia Steelshaper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Atalia_Steelshaper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Noble's Folly",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble%27s_Folly",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Atalia Steelshaper#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Atalia_Steelshaper#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ater#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ater",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ater",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Ashford Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ashford_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ater#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ater#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ballistics Genius Virkk#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ballistics Genius Virkk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ballistics_Genius_Virkk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ballistics Genius Virkk#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ballistics_Genius_Virkk#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Bert#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Bert",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bert",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Bert#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Bert#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Briain#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Briain",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Briain",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Maker's Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maker%27s_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Briain#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Briain#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Caala#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Caala",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Caala",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Statics Union",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Statics_Union",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Caala#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Caala#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Carsonn#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Carsonn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Carsonn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Carsonn#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Carsonn#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Cathilla#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Cathilla",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cathilla",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Township of Claypool",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Township_of_Claypool",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Cathilla#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Cathilla#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ceridwen#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ceridwen",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ceridwen",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Havoc's Heir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Havoc%27s_Heir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ceridwen#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ceridwen#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Crusader Armtree#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Crusader Armtree",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crusader_Armtree",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Astrozintli Forelands",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astrozintli_Forelands",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Crusader Armtree#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Crusader_Armtree#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Crusader Cheronne#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Crusader Cheronne",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crusader_Cheronne",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Astrozintli Forelands",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astrozintli_Forelands",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Crusader Cheronne#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Crusader_Cheronne#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Crut#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Crut",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crut",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Desider Atum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Desider_Atum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Crut#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Crut#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Danala#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Danala",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Danala",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Township of Claypool",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Township_of_Claypool",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Danala#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Danala#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Dinaden#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Dinaden",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dinaden",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mabon Market",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mabon_Market",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Dinaden#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Dinaden#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Draiocht#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Draiocht",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Draiocht",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Maker's Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maker%27s_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Draiocht#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Draiocht#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ella#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ella",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ella",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Statics Union",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Statics_Union",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ella#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ella#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Eren#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Eren",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Eren",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Eren#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Eren#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Eridwen#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Eridwen",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Eridwen",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Noble's Folly",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble%27s_Folly",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Eridwen#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Eridwen#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Explosives Visionary Pirakk#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Explosives Visionary Pirakk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Explosives_Visionary_Pirakk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Explosives Visionary Pirakk#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Explosives_Visionary_Pirakk#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Forgemaster Jak#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Forgemaster Jak",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Forgemaster_Jak",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Forgemaster Jak#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Forgemaster_Jak#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Forgemaster Volrundson#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Forgemaster Volrundson",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Forgemaster_Volrundson",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Armistice Bastion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Armistice_Bastion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Forgemaster Volrundson#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Forgemaster_Volrundson#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Frayja#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Frayja",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Frayja",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Frayja#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Frayja#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gambil#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gambil",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gambil",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "District Promenade",
+        "fullurl": "https://wiki.guildwars2.com/wiki/District_Promenade",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Royal Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Royal_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Gambil#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gambil#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gareth the Skelk Tamer#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gareth the Skelk Tamer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gareth_the_Skelk_Tamer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lava Lounge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lava_Lounge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Gareth the Skelk Tamer#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gareth_the_Skelk_Tamer#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gelfa#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gelfa",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gelfa",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Statics Union",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Statics_Union",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Gelfa#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gelfa#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gottlieb the Gunslinger#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gottlieb the Gunslinger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gottlieb_the_Gunslinger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lava Lounge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lava_Lounge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Gottlieb the Gunslinger#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gottlieb_the_Gunslinger#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gudrid#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gudrid",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gudrid",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trade Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trade_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Gudrid#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gudrid#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Gyra#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Gyra",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gyra",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Desider Atum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Desider_Atum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Gyra#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Gyra#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Hakki#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Hakki",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hakki",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Hakki#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Hakki#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Hejj#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Hejj",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hejj",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Statics Union",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Statics_Union",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Hejj#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Hejj#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Houndkeeper Owens#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Houndkeeper Owens",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Houndkeeper_Owens",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Armistice Bastion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Armistice_Bastion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Houndkeeper Owens#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Houndkeeper_Owens#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Hunter Palladia Gravegaze#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Hunter Palladia Gravegaze",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hunter_Palladia_Gravegaze",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Hunter Palladia Gravegaze#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Hunter_Palladia_Gravegaze#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Huntsman (Aerodrome)#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Huntsman (Aerodrome)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Huntsman_(Aerodrome)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lion's Arch Aerodrome",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lion%27s_Arch_Aerodrome",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Huntsman (Aerodrome)#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Huntsman_(Aerodrome)#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Imer#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Imer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Imer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mabon Market",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mabon_Market",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Imer#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Imer#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Jraogh#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Jraogh",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Jraogh",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Jraogh#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Jraogh#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Karsti#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Karsti",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Karsti",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Icesteppes",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Icesteppes",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Karsti#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Karsti#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Kira#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Kira",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Kira",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Kira#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Kira#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Klunn#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Klunn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Klunn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Klunn#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Klunn#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Linna Hideslicer#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Linna Hideslicer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Linna_Hideslicer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Havoc's Heir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Havoc%27s_Heir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Linna Hideslicer#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Linna_Hideslicer#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mathael#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mathael",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mathael",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "District Promenade",
+        "fullurl": "https://wiki.guildwars2.com/wiki/District_Promenade",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Royal Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Royal_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mathael#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mathael#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Medicha#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Medicha",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medicha",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Township of Claypool",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Township_of_Claypool",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Medicha#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Medicha#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Millo#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Millo",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Millo",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Desider Atum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Desider_Atum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Millo#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Millo#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Oline#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Oline",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Oline",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Oline#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Oline#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Oolema#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Oolema",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Oolema",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Statics Union",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Statics_Union",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Oolema#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Oolema#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Palm-Reader Arla#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Palm-Reader Arla",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Palm-Reader_Arla",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lava Lounge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lava_Lounge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Palm-Reader Arla#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Palm-Reader_Arla#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Pavilion Disciple (Master Artificer)#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Pavilion Disciple (Master Artificer)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pavilion_Disciple_(Master_Artificer)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Pavilion Disciple (Master Artificer)#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Pavilion_Disciple_(Master_Artificer)#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Pavilion Disciple (Master Huntsman)#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Pavilion Disciple (Master Huntsman)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pavilion_Disciple_(Master_Huntsman)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Pavilion Disciple (Master Huntsman)#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Pavilion_Disciple_(Master_Huntsman)#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Pavilion Disciple (Master Weaponsmith)#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Pavilion Disciple (Master Weaponsmith)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pavilion_Disciple_(Master_Weaponsmith)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Pavilion Disciple (Master Weaponsmith)#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Pavilion_Disciple_(Master_Weaponsmith)#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Raketa#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Raketa",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Raketa",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "The Icesteppes",
+        "fullurl": "https://wiki.guildwars2.com/wiki/The_Icesteppes",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Raketa#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Raketa#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rallen#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rallen",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rallen",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rallen#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rallen#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rauf#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rauf",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rauf",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rauf#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rauf#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rayge#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rayge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rayge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rayge#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rayge#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ruuga Blackear#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ruuga Blackear",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ruuga_Blackear",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Canton Factorium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Canton_Factorium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ruuga Blackear#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ruuga_Blackear#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Salim#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Salim",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Salim",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "District Promenade",
+        "fullurl": "https://wiki.guildwars2.com/wiki/District_Promenade",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Royal Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Royal_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Salim#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Salim#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Seilg#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Seilg",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Seilg",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Maker's Terrace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Maker%27s_Terrace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Seilg#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Seilg#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Siege-Golemancer Varxx#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Siege-Golemancer Varxx",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Siege-Golemancer_Varxx",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Armistice Bastion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Armistice_Bastion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Siege-Golemancer Varxx#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Siege-Golemancer_Varxx#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Sigurlina Jonsdottir#vendor58": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Sigurlina Jonsdottir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sigurlina_Jonsdottir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Guild Commendation"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Gilded Hollow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gilded_Hollow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Lost Precipice",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Precipice",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Windswept Haven",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Windswept_Haven",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Isle of Reflection",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Isle_of_Reflection",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Sigurlina Jonsdottir#vendor58",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Sigurlina_Jonsdottir#vendor58",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Siobhan#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Siobhan",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Siobhan",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Stronghold of Ebonhawke",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stronghold_of_Ebonhawke",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Siobhan#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Siobhan#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Siovhan#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Siovhan",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Siovhan",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hall of Monuments (area)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Monuments_(area)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Siovhan#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Siovhan#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Skuda Ironshaper#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Skuda Ironshaper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skuda_Ironshaper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Havoc's Heir",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Havoc%27s_Heir",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Skuda Ironshaper#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Skuda_Ironshaper#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Skya#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Skya",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Skya",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trade Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trade_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Skya#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Skya#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Stav Darkchaser#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Stav Darkchaser",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stav_Darkchaser",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Hall of Monuments (area)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Hall_of_Monuments_(area)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Stav Darkchaser#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Stav_Darkchaser#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Taask Steamcaller#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Taask Steamcaller",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Taask_Steamcaller",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Canton Factorium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Canton_Factorium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Taask Steamcaller#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Taask_Steamcaller#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tactician Wylld#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Tactician Wylld",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tactician_Wylld",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Astrozintli Forelands",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astrozintli_Forelands",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Tactician Wylld#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tactician_Wylld#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Theoretician Straff#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Theoretician Straff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Theoretician_Straff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Theoretician Straff#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Theoretician_Straff#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Ulyn#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Ulyn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ulyn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trade Commons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trade_Commons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Ulyn#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Ulyn#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Vash#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Vash",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vash",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Ashford Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ashford_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Vash#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Vash#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Vauldis Grawlbutcher#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Vauldis Grawlbutcher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vauldis_Grawlbutcher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Canton Factorium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Canton_Factorium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Vauldis Grawlbutcher#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Vauldis_Grawlbutcher#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Vena#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Vena",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vena",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Ashford Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ashford_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Vena#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Vena#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Weaponsmith (Aerodrome)#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Weaponsmith (Aerodrome)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Weaponsmith_(Aerodrome)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Lion's Arch Aerodrome",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lion%27s_Arch_Aerodrome",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Weaponsmith (Aerodrome)#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Weaponsmith_(Aerodrome)#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Weaponsmith Chie Edgetalon#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Weaponsmith Chie Edgetalon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Weaponsmith_Chie_Edgetalon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Weaponsmith Chie Edgetalon#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Weaponsmith_Chie_Edgetalon#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wurli#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wurli",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wurli",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Mabon Market",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mabon_Market",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Wurli#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wurli#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yulia#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Yulia",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Yulia",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "21000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Stronghold of Ebonhawke",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stronghold_of_Ebonhawke",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Yulia#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yulia#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "627d9197dfd12cc412b6b18793587783",
+    "count": 82,
+    "offset": 0,
+    "source": "",
+    "time": "1.306736"
+   }
+  }
+ }
+}

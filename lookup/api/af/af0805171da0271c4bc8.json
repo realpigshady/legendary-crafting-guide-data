@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:72100",
+ "request": {
+  "api": "/v2/items",
+  "id": "72100"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Advanced Nightsword Crafting",
+  "description": "Contains the book \"Expertise in Nightsword Crafting\" and recipes for second-tier Dusk.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72100,
+  "chat_link": "[&AgGkGQEA]",
+  "icon": "https://render.guildwars2.com/file/FDFAB1E7C62D02C9682D4308772A08099D48C2A4/1204744.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

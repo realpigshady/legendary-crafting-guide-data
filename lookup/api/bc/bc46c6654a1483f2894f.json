@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:75923",
+ "request": {
+  "api": "/v2/items",
+  "id": "75923"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Storm",
+  "description": "Unlocks all recipes needed to craft Storm.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75923,
+  "chat_link": "[&AgGTKAEA]",
+  "icon": "https://render.guildwars2.com/file/4B0EB245A6ABB5A52C3A533E2D571920E8D9E509/849325.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11401,
+   "extra_recipe_ids": [
+    10067,
+    11448
+   ]
+  }
+ }
+}

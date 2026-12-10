@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:71493",
+ "request": {
+  "api": "/v2/items",
+  "id": "71493"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Energizer (First Tier)",
+  "description": "Unlocks all recipes needed to craft The Energizer (First Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 128,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71493,
+  "chat_link": "[&AgFFFwEA]",
+  "icon": "https://render.guildwars2.com/file/802E0895B53955AC0E23CAB89C01D42C6E3525AF/849289.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11160,
+   "extra_recipe_ids": [
+    10615,
+    10428
+   ]
+  }
+ }
+}

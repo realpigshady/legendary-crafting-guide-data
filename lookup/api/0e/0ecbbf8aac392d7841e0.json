@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:73597",
+ "request": {
+  "api": "/v2/items",
+  "id": "73597"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Chickens and Eggs",
+  "description": "Contains the Essence of Chickens and Eggs, and recipes for first-tier The Bard.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73597,
+  "chat_link": "[&AgF9HwEA]",
+  "icon": "https://render.guildwars2.com/file/0180710BB705E5CBA502AF5BC50456310E072D0E/1204740.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

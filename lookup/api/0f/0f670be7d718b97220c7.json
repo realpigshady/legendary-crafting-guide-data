@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:71544",
+ "request": {
+  "api": "/v2/items",
+  "id": "71544"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Rodgort's Flame",
+  "description": "Unlocks all recipes needed to craft Rodgort's Flame.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71544,
+  "chat_link": "[&AgF4FwEA]",
+  "icon": "https://render.guildwars2.com/file/2AA251A1001C64AFAEFFBC2443B4D8BFE0373B52/849302.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11076,
+   "extra_recipe_ids": [
+    11522,
+    11177,
+    10332
+   ]
+  }
+ }
+}

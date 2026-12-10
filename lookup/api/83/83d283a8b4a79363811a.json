@@ -1,0 +1,114 @@
+{
+ "key": "api:/v2/achievements:2253",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2253"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2253,
+  "name": "Sunrise I: The Experimental Daysword",
+  "description": "Tyria is a land filled with peoples worth protecting. Defend the innocent, rescue the threatened, and consider your role as a hero in order to take your first steps in creating the legendary precursor Dawn.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 73334,
+    "text": "Help the charr reclaim their homeland in the Urban Battleground Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75968,
+    "text": "Loot from the chest after defeating Tequatl the Sunless."
+   },
+   {
+    "type": "Item",
+    "id": 76043,
+    "text": "Save the captives from sacrifice and defeat the grawl shaman in the Volcanic Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 73330,
+    "text": "Free captives from their imprisonment by bandits or centaurs in Harathi Hinterlands."
+   },
+   {
+    "type": "Item",
+    "id": 77260,
+    "text": "Defend (or free) the quaggans of Soggorsort from krait slavers in Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 72890,
+    "text": "Free the quaggan hatchlings imprisoned by the krait in Viathan Lake at the heart of Kessex Hills."
+   },
+   {
+    "type": "Item",
+    "id": 73682,
+    "text": "Defend (or free) the skritt from enslavement from the Nightmare Court at Zinder Slope in Brisban Wildlands."
+   },
+   {
+    "type": "Item",
+    "id": 72814,
+    "text": "Rescue the captive Zephyrites from the Inquest in Dry Top."
+   },
+   {
+    "type": "Item",
+    "id": 70457,
+    "text": "Defend (or free) the villagers of Halkor Meadows from harpy captivity in Fields of Ruin."
+   },
+   {
+    "type": "Item",
+    "id": 72942,
+    "text": "Help the hylek defend the Zintl Holy Grounds in Sparkfly Fen."
+   },
+   {
+    "type": "Item",
+    "id": 75069,
+    "text": "Help defend the Steeleye Span when it is being attacked by branded creatures."
+   },
+   {
+    "type": "Item",
+    "id": 76300,
+    "text": "Defend Lornar's Pass from an insurgence of steam creatures."
+   },
+   {
+    "type": "Item",
+    "id": 72128,
+    "text": "Defeat the Shadow Behemoth as he attempts to cross over from the Underworld."
+   },
+   {
+    "type": "Item",
+    "id": 76045,
+    "text": "Help aid the dredge rebellion in Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 72434,
+    "text": "Help defend the settlements on Southsun Cove by defeating the Karka Queen."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 15,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 76570,
+    "count": 1
+   }
+  ]
+ }
+}

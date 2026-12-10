@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:82750",
+ "request": {
+  "api": "/v2/items",
+  "id": "82750"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Red Lentil Saobosa",
+  "description": "Recipe Unlock: Double-click to unlock the Chef recipe for Red Lentil Saobosa.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 82750,
+  "chat_link": "[&AgE+QwEA]",
+  "icon": "https://render.guildwars2.com/file/0975BD2F1BA6D007E9D6FC7E233E1A0CF724157E/1201550.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 12111
+  }
+ }
+}

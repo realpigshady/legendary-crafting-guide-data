@@ -50,7 +50,7 @@ def test_audit_sources():
     # the map vendor sells only after map completion (DATA_HANDOVER 10); the activity source is untouched
     v, a = nodes["item:106467"]["sources"]
     assert v["after_activity"] == "wiki:shipwreck_strand" and "after_activity" not in a
-    assert st["salvage_sources"] == 2 and st["extra_nodes"] == 89   # 13 + 62 boxes the overlay opens (Data 2026-12-04) + 10 + Vial of Awakened Blood + 3 sheets (DATA_HANDOVER 36)
+    assert st["salvage_sources"] == 2 and st["extra_nodes"] == sum("item_id" in e for e in au.CONFIG["extra_nodes"]["nodes"])
     # Matrix Cube Key: the Fire Elemental yields it, the node names that activity (DATA_HANDOVER 21)
     assert final["evt:core-wb:fire_elemental"]["yields"] == [{"node_id": "item:19389", "count": 1}]
     assert nodes["item:19389"]["sources"] == [{"kind": "activity", "inputs": [], "activity_id": "evt:core-wb:fire_elemental", "extra_minutes": 30}]
@@ -98,3 +98,37 @@ def test_janthir_map_masteries_take_the_castora_time():
     for i in (103578, 103038, 102814, 102494):
         s = nodes[f"item:{i}"]["sources"][0]
         assert (s["steps"], s["step_minutes"]) == (6, 50)
+
+
+def test_every_recipe_sheet_has_a_priced_node_and_teaches_one_recipe():
+    """DATA_HANDOVER 36 / queue D9: the addon buys one sheet per recipe, so a sheet that teaches several pack recipes
+    is linked once at most. "choice" marks a book that teaches one recipe the player picks: one book per recipe."""
+    items = {e["item_id"]: e for e in au.CONFIG["extra_nodes"]["nodes"] if "item_id" in e}
+    sheets = au.CONFIG["recipe_sheets"]["sheets"]
+    recipes = [s["recipe_id"] for s in sheets]
+    assert len(recipes) == len(set(recipes))
+    once = [s["item_id"] for s in sheets if not s.get("choice")]
+    assert len(once) == len(set(once))
+    for s in sheets:
+        e = items.get(s["item_id"])
+        if e is None:
+            continue   # walked by the builder (DATA_HANDOVER 24)
+        assert e["name"] == s["item"] and e["sources"], s["item"]
+        for src in e["sources"]:
+            assert src["kind"] != "vendor" or src["inputs"], s["item"]
+
+
+def test_recipe_sheets_match_the_official_api():
+    """Every sheet's taught recipe is in the cached API item (lookup/), never guessed."""
+    import lookup
+    seen = 0
+    for s in au.CONFIG["recipe_sheets"]["sheets"]:
+        if s.get("choice") or s["item"] == "Recipe: Exalted Focus Core":
+            continue   # a choice of recipes; a link that rests on the wiki (config note)
+        entry = lookup.read_entry(f"api:/v2/items:{s['item_id']}")
+        if entry is None:
+            continue
+        d = entry["reply"]["details"]
+        assert s["recipe_id"] in [d["recipe_id"], *d.get("extra_recipe_ids", [])], s["item"]
+        seen += 1
+    assert seen >= 32

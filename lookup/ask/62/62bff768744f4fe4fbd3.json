@@ -1,0 +1,434 @@
+{
+ "key": "ask:[[Contains item::Box of Recipes: Dusk||Box of Recipes: Dusk (First Tier)||Box of Recipes: Dusk (Second Tier)||Box of Recipes: Howl||Box of Recipes: Howl (First Tier)||Box of Recipes: Howl (Second Tier)||Box of Recipes: Leaf of Kudzu||Box of Recipes: Leaf of Kudzu (First Tier)||Box of Recipes: Leaf of Kudzu (Second Tier)||Box of Recipes: Prototype]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500",
+ "request": {
+  "ask": "[[Contains item::Box of Recipes: Dusk||Box of Recipes: Dusk (First Tier)||Box of Recipes: Dusk (Second Tier)||Box of Recipes: Howl||Box of Recipes: Howl (First Tier)||Box of Recipes: Howl (Second Tier)||Box of Recipes: Leaf of Kudzu||Box of Recipes: Leaf of Kudzu (First Tier)||Box of Recipes: Leaf of Kudzu (Second Tier)||Box of Recipes: Prototype]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T13:54:13Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Contained in",
+     "key": "Contained_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item chance",
+     "key": "Has_contained_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item quantity",
+     "key": "Has_contained_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 4,
+     "format": "",
+     "chain": "Contained in.Is historical"
+    }
+   ],
+   "results": {
+    "Chest of Anomaly#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Prototype",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Prototype",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Anomaly",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Anomaly",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Anomaly#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Anomaly#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Blooms#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Leaf of Kudzu (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Leaf_of_Kudzu_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Blooms",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Blooms",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Blooms#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Blooms#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Gloom#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Dusk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Dusk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Gloom",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Gloom",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Gloom#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Gloom#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Prey#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Howl (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Howl_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Prey",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Prey",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Prey#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Prey#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Spirit#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Howl",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Howl",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Spirit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Spirit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Spirit#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Spirit#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of the End#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Dusk (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Dusk_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of the End",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_End",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of the End#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_End#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of the Garden#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Leaf of Kudzu",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Leaf_of_Kudzu",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of the Garden",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Garden",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of the Garden#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Garden#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Longbow Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Leaf of Kudzu (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Leaf_of_Kudzu_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Longbow Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Longbow_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Longbow Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Longbow_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Nightsword Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Dusk (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Dusk_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Nightsword Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Nightsword_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Nightsword Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Nightsword_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Warhorn Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Howl (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Howl_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Warhorn Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Warhorn_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Warhorn Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Warhorn_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "5b237ef59580a225e7ee027e01e262c7",
+    "count": 10,
+    "offset": 0,
+    "source": "",
+    "time": "0.110607"
+   }
+  }
+ }
+}

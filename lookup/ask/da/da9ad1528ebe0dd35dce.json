@@ -1,0 +1,434 @@
+{
+ "key": "ask:[[Contains item::Box of Recipes: Carcharias||Box of Recipes: Carcharias (First Tier)||Box of Recipes: Carcharias (Second Tier)||Box of Recipes: Chaos Gun||Box of Recipes: Chaos Gun (First Tier)||Box of Recipes: Chaos Gun (Second Tier)||Box of Recipes: Dawn||Box of Recipes: Dawn (First Tier)||Box of Recipes: Dawn (Second Tier)||Box of Recipes: Development]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500",
+ "request": {
+  "ask": "[[Contains item::Box of Recipes: Carcharias||Box of Recipes: Carcharias (First Tier)||Box of Recipes: Carcharias (Second Tier)||Box of Recipes: Chaos Gun||Box of Recipes: Chaos Gun (First Tier)||Box of Recipes: Chaos Gun (Second Tier)||Box of Recipes: Dawn||Box of Recipes: Dawn (First Tier)||Box of Recipes: Dawn (Second Tier)||Box of Recipes: Development]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T13:54:09Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Contained in",
+     "key": "Contained_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item chance",
+     "key": "Has_contained_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item quantity",
+     "key": "Has_contained_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 4,
+     "format": "",
+     "chain": "Contained in.Is historical"
+    }
+   ],
+   "results": {
+    "Chest of Audacity#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Chaos Gun (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Chaos_Gun_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Audacity",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Audacity",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Audacity#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Audacity#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Diving#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Carcharias",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Carcharias",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Diving",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Diving",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Diving#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Diving#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Hope#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Dawn (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Dawn_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Hope",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Hope",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Hope#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Hope#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Illumination#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Dawn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Dawn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Illumination",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Illumination",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Illumination#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Illumination#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Mischief#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Chaos Gun",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Chaos_Gun",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Mischief",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Mischief",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Mischief#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Mischief#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Sharks#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Carcharias (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Carcharias_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Sharks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Sharks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Sharks#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Sharks#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Daysword Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Dawn (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Dawn_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Daysword Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Daysword_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Daysword Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Daysword_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Pistol Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Chaos Gun (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Chaos_Gun_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Pistol Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Pistol_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Pistol Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Pistol_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Spear Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Carcharias (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Carcharias_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Spear Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Spear_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Spear Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Spear_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Mechanical Pistol Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Development",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Development",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Mechanical Pistol Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Mechanical_Pistol_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Mechanical Pistol Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Mechanical_Pistol_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "f095e9d4de05e092ae599bb75c420440",
+    "count": 10,
+    "offset": 0,
+    "source": "",
+    "time": "0.091246"
+   }
+  }
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "key": "ask:[[Contains item::Box of Recipes: Storm||Box of Recipes: Storm (First Tier)||Box of Recipes: Storm (Second Tier)||Box of Recipes: The Ambush||Box of Recipes: The Apparatus||Box of Recipes: The Bard||Box of Recipes: The Bard (First Tier)||Box of Recipes: The Bard (Second Tier)||Box of Recipes: The Chosen||Box of Recipes: The Chosen (First Tier)]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500",
+ "request": {
+  "ask": "[[Contains item::Box of Recipes: Storm||Box of Recipes: Storm (First Tier)||Box of Recipes: Storm (Second Tier)||Box of Recipes: The Ambush||Box of Recipes: The Apparatus||Box of Recipes: The Bard||Box of Recipes: The Bard (First Tier)||Box of Recipes: The Bard (Second Tier)||Box of Recipes: The Chosen||Box of Recipes: The Chosen (First Tier)]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T13:54:21Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Contained in",
+     "key": "Contained_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item chance",
+     "key": "Has_contained_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item quantity",
+     "key": "Has_contained_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 4,
+     "format": "",
+     "chain": "Contained in.Is historical"
+    }
+   ],
+   "results": {
+    "Chest of Chickens and Eggs#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: The Bard (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_The_Bard_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Chickens and Eggs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Chickens_and_Eggs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Chickens and Eggs#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Chickens_and_Eggs#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Control#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Storm",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Storm",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Control",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Control",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Control#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Control#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Heroes#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: The Chosen",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_The_Chosen",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Heroes",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Heroes",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Heroes#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Heroes#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Meteorology#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Storm (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Storm_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Meteorology",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Meteorology",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Meteorology#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Meteorology#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Performance#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: The Bard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_The_Bard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Performance",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Performance",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Performance#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Performance#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Villains#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: The Chosen (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_The_Chosen_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Villains",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Villains",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Villains#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Villains#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Focus Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: The Bard (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_The_Bard_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Focus Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Focus_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Focus Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Focus_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Scepter Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Storm (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Storm_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Scepter Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Scepter_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Scepter Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Scepter_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Celestial Axe Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: The Apparatus",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_The_Apparatus",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Celestial Axe Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Celestial_Axe_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Celestial Axe Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Celestial_Axe_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Short Bow Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: The Ambush",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_The_Ambush",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Short Bow Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Short_Bow_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Short Bow Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Short_Bow_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "8b01f2b8148f6c941c54e92e01432334",
+    "count": 10,
+    "offset": 0,
+    "source": "",
+    "time": "0.093476"
+   }
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:74866",
+ "request": {
+  "api": "/v2/items",
+  "id": "74866"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Rage",
+  "description": "Unlocks all recipes needed to craft Rage.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 74866,
+  "chat_link": "[&AgFyJAEA]",
+  "icon": "https://render.guildwars2.com/file/4DC06DB73F095613CB6CB2D5E007C3AF1634990F/849284.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11316,
+   "extra_recipe_ids": [
+    10469,
+    11203
+   ]
+  }
+ }
+}

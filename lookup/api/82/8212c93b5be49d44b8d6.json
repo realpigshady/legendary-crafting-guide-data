@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:72593",
+ "request": {
+  "api": "/v2/items",
+  "id": "72593"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Dreams",
+  "description": "Contains the Essence of Dreams and recipes for completing The Lover.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72593,
+  "chat_link": "[&AgGRGwEA]",
+  "icon": "https://render.guildwars2.com/file/4A2CA10AA054740B66287A36EFA1C61B3ED46E33/1204772.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

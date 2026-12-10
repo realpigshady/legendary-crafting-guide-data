@@ -1,0 +1,144 @@
+{
+ "key": "api:/v2/achievements:2355",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2355"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2355,
+  "name": "Bolt I: The Experimental Sword",
+  "description": "Tyria's finest sword wielders are pure artists, deftly weaving traditional attacks with inspirational lightning maneuvers to create a deadly dance of steel. Consider the art and artisanship of Tyria as you take the first steps in your crafting of the legendary precursor Zap.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 76585,
+    "text": "Find Eir's notes on sculpting inside her home at Stonewright's Steading in Hoelbrak."
+   },
+   {
+    "type": "Item",
+    "id": 71160,
+    "text": "Find Malchor's ancient notes on sculpting the gods at the Cathedral of Zephyrs."
+   },
+   {
+    "type": "Item",
+    "id": 71328,
+    "text": "Speak to Tirzie in the Orlaf Escarpments in Queensdale about painting."
+   },
+   {
+    "type": "Item",
+    "id": 76494,
+    "text": "Speak to Proteus Formshaper in the Canton Factorium in the Black Citadel."
+   },
+   {
+    "type": "Item",
+    "id": 74450,
+    "text": "Speak to Synergetics Expert Pixx in Rata Sum about melding metal and energy."
+   },
+   {
+    "type": "Item",
+    "id": 71639,
+    "text": "Speak to Kandien in the Grove about sylvari artwork."
+   },
+   {
+    "type": "Item",
+    "id": 76965,
+    "text": "Find a refugee in Zintl Holy Grounds in Sparkfly Fen who can tell you about hylek artwork."
+   },
+   {
+    "type": "Item",
+    "id": 75714,
+    "text": "Find a quaggan who can tell you about quaggan sculpture at Orsippus in Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 72525,
+    "text": "Talk to Yhrinnage in the Burnt Hollow in Fireheart Rise about plant sculpting."
+   },
+   {
+    "type": "Item",
+    "id": 75519,
+    "text": "Talk to Dierdre in the Hidden Garden jumping puzzle upon its completion."
+   },
+   {
+    "type": "Item",
+    "id": 74277,
+    "text": "Artistic expression purchased from Explorer Loana in Cursed Shore after protecting her from the Risen King."
+   },
+   {
+    "type": "Item",
+    "id": 71696,
+    "text": "Looted from the chest after defeating the Legendary Archdiviner in the Cliffside Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75722,
+    "text": "A figurine carried by krait in the Aquatic Ruins Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 23417,
+    "text": "Artistic expression purchased from Mokooki in Dredgehaunt Cliffs after helping the grawl stave off Svanir attacks."
+   },
+   {
+    "type": "Item",
+    "id": 23320,
+    "text": "Artistic expression purchased from Shengra in Snowden Drifts after impressing the Mennerheim steadholders."
+   },
+   {
+    "type": "Item",
+    "id": 23330,
+    "text": "Artistic expression purchased from Skaald Fearin in Wayfarer Foothills after disrupting the grawl worship."
+   },
+   {
+    "type": "Item",
+    "id": 23454,
+    "text": "Artistic expression purchased from Sizza in Timberline Falls after scattering the unusually aggressive grawl."
+   },
+   {
+    "type": "Item",
+    "id": 23591,
+    "text": "Artistic expression purchased from Corva Sharpclaw in Fireheart Rise after stopping the Flame Legion from summoning embers."
+   },
+   {
+    "type": "Item",
+    "id": 23608,
+    "text": "Artistic expression purchased from the Wupwup Chief in Fireheart Rise after helping the Wupwup tribe survive so close to Flame lands."
+   },
+   {
+    "type": "Item",
+    "id": 23706,
+    "text": "Artistic expression purchased from Scholar Nabbi in Straits of Devastation after helping to clear out the risen from the graveyard outside of Zaishen Antheneum."
+   },
+   {
+    "type": "Item",
+    "id": 71147,
+    "text": "A relic carried by Ascalonians in the Urban Battleground Fractal."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 21,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 73912,
+    "count": 1
+   }
+  ]
+ }
+}

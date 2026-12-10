@@ -452,7 +452,7 @@
     "chest_guidance": "Ascended chest from fractal reward chests, raids, strikes and loot boxes: open it and take any piece of ascended gear to salvage."
   },
   "extra_nodes": {
-    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack. DATA_HANDOVER 6: Fractal Encryption (75919, tradeable per the API, dropped by fractal reward chests; the [fast] overlay opens it with BUY-4373's keys). DATA_HANDOVER 8: +1 to +10 Agony Infusion (49424-49433, API). +1 drops from fractal reward chests and Cracked Fractal Encryptions ([fast] loot); each higher tier is the Artificer recipe 2 x the tier below + 1 Thermocatalytic Reagent (recipes 7851-7859, rating 100, API); INFUZ-5959 sells the odd tiers for lower-tier infusions and coin (wiki INFUZ-5959, probe 2026-11-30). Left out: Infusion Deconstruction (one tier into two of the tier below) would make a cycle with the recipes and is never a way up. Crafting bags (ChatGPT Q39, Data 2026-12-04): the five bags the planner opens for gold ([fast] conversion names, matched by exact name so the Today / Shopping row shows the box icon; no tree uses them and no source plans them). Ids and contents from the wiki item pages (lookup cache, probe runs 47400222020 / 47400369860): Light Crafting Bag 39121 (revid 2668515), Medium Crafting Bag 39122 (revid 2675889), Heavy Crafting Bag 39124 (revid 2717710), Medium Karmic Crafting Bag 67245 (revid 2986734; also 76674 from Ley-Energy, Sigurlina, Gharr Leadclaw), Heavy Karmic Crafting Bag 67248 (revid 2394456; also 74407 from Sigurlina); names and icons confirmed by /v2/items (the Karmic variants share the plain bags' icons). The wiki's vendor list (SMW Sells item) has Gharr Leadclaw and the Portable Wizard's Tower Exchange selling the Karmic bags and the Fractal Reliquary the plain ones, the other way round from the [fast] names; contents are the same tier either way, so the icon is right; the box-open record (DRF) keys on the id named here. Every other box the overlay opens (Data 2026-12-04, owner: add the whole family, not one bag at a time): 57 more nodes, one per [fast] conversion name that was not a pack node, id from the wiki item page (revid in the node's guidance) and name + type checked against /v2/items; the rarity variants (Sigil Bag (Rare), Trophy Bag (Fine/Masterwork/Rare)) keep the [fast] name, the API calls them Sigil Bag / Trophy Bag. Left out: Vigil Emissary Chest (a chest in the world, no item id), the ten Tyrian Exchange Voucher: <choice> rows (one item, 86804, picked as a choice; currency outputs, never a gold-only row), offer labels such as \"10 Geode\" and the Research Notes gear (priced live, not boxes). The addon's --conversions-report lists any new box without a pack node. DATA_HANDOVER 21 (2026-12-08): Matrix Cube Key (19389; the wiki lists 16 ids, one per charge state, the API's 19389 is the uncharged key, Trophy, SoulbindOnAcquire, Unique). Wiki Matrix Cube Key (revid 3183112): the key spawns on the ground in the Thaumanova Reactor (Metrica Province), free to pick up; it is charged with Ice, Water and Earth at three hidden chargers in the reactor and with Fire from the C.L.E.A.N. 5000's remains after the Fire Elemental world boss (Thaumanova Reactor Fallout meta), then used at the console to open the hole (wiki Charged Archdiviner's Mallet, revid 3175967). Its source is the Fire Elemental event (evt:core-wb:fire_elemental, timed, once a day), which yields one key; the chargers' jumping puzzles add time the event's 15 minutes do not hold (proposed to the owner with DATA_HANDOVER 24's minutes). DATA_HANDOVER 26 (2026-12-08): the nine recipe sheets Vision's researched crafts need (Recipe: Gift of Blood / Venom / Totems / Dust / Claws / Scales / Bones / Fangs and Recipe: Gift of Energy): ids and the recipe each teaches from the official API (/v2/items details.recipe_id), price from the wiki's vendor rows (Miyani, Mystic Forge Attendant and Mystic Forge Keeper, 100,000 coin each, no requirement, no purchase cap; SMW ask in the lookup cache, 2026-12-08). The sheet is linked to the craft it teaches by recipe_sheets below, not as an input: Planner's R25 makes it a one-off cost while the account lacks the recipe. DATA_HANDOVER 24: achievement nodes (achievement_id, id ach:<id>) for the achievements a Vision collection part needs that give no item the plan uses: Brandstone Research (4000, Astral weapon recipes), \"A Star to Guide Us\" Mastery (4359, Updated Record of Joko's Deeds), The Convergence of Sorrow I: Elegy (4376, Elegy trophy) and the five map masteries that unlock the Heavy Corsair / Olmakhan skins (3988, 4093, 4195, 4544, 4689); ids and names from the API (/v2/achievements, lookup cache 2026-12-08) and wiki SMW (Has game id). Their minutes are in reward_steps. DATA_HANDOVER 24 (item 21 follow-up, owner 2026-12-08): charging the Matrix Cube Key takes about 30 minutes on top of the Fire Elemental run (owner-approved estimate, provisional): extra_minutes on its activity source; the addon ignores the field until Planner reads it. Vial of Awakened Blood (88023, Lacquered Banner Pole's hand-in): reward of Rude Awakening (4235; API rewards, wiki SMW Gives item), re-bought from Lady Camilla for 1 gold after it (revid 3221576). DATA_HANDOVER 36, first batch (owner 2026-12-10 01:48, rule R25): Recipe: Gift of Metal 9615 and Recipe: Gift of Wood 9617 (API details.recipe_id 6074 / 5114; wiki vendor rows: 100,000 coin at Miyani, the Mystic Forge Attendant and the Mystic Forge Keeper), and the sheet that teaches Auric Ingot (recipe 10229): the wiki's Auric Ingot page says buying and consuming any Exalted weapon core recipe unlocks it; the cheapest are the focus, shield, torch and warhorn cores (250 Lump of Aurillium + 3,200 coin each, Exalted Mastery Vendor, requirement Exalted Acceptance), so the focus one (72056, API) stands for them. No vendor sells a Gift of Wood (wiki vendor rows 2026-12-10: none), unlike Gift of Metal (Ward Crafter Lucirae).",
+    "_note": "DATA_HANDOVER 7: nodes no legendary tree walks to but the research layer hands in (Ad Infinitum's four Fractal Field Research Papers each cost one Fractal Journal). Wiki Fractal Journal: 28 Fractal Research Pages combine into one journal by double-clicking the stack (a craft with no discipline, like Charged Quartz Crystal). The pages' sources are the [fast] fractal rows (1 per daily recommended fractal, 1 per Challenge Mode fractal, 2 per weekly Fractal Fighter's Cache): the overlay links them once the node is in the pack. DATA_HANDOVER 6: Fractal Encryption (75919, tradeable per the API, dropped by fractal reward chests; the [fast] overlay opens it with BUY-4373's keys). DATA_HANDOVER 8: +1 to +10 Agony Infusion (49424-49433, API). +1 drops from fractal reward chests and Cracked Fractal Encryptions ([fast] loot); each higher tier is the Artificer recipe 2 x the tier below + 1 Thermocatalytic Reagent (recipes 7851-7859, rating 100, API); INFUZ-5959 sells the odd tiers for lower-tier infusions and coin (wiki INFUZ-5959, probe 2026-11-30). Left out: Infusion Deconstruction (one tier into two of the tier below) would make a cycle with the recipes and is never a way up. Crafting bags (ChatGPT Q39, Data 2026-12-04): the five bags the planner opens for gold ([fast] conversion names, matched by exact name so the Today / Shopping row shows the box icon; no tree uses them and no source plans them). Ids and contents from the wiki item pages (lookup cache, probe runs 47400222020 / 47400369860): Light Crafting Bag 39121 (revid 2668515), Medium Crafting Bag 39122 (revid 2675889), Heavy Crafting Bag 39124 (revid 2717710), Medium Karmic Crafting Bag 67245 (revid 2986734; also 76674 from Ley-Energy, Sigurlina, Gharr Leadclaw), Heavy Karmic Crafting Bag 67248 (revid 2394456; also 74407 from Sigurlina); names and icons confirmed by /v2/items (the Karmic variants share the plain bags' icons). The wiki's vendor list (SMW Sells item) has Gharr Leadclaw and the Portable Wizard's Tower Exchange selling the Karmic bags and the Fractal Reliquary the plain ones, the other way round from the [fast] names; contents are the same tier either way, so the icon is right; the box-open record (DRF) keys on the id named here. Every other box the overlay opens (Data 2026-12-04, owner: add the whole family, not one bag at a time): 57 more nodes, one per [fast] conversion name that was not a pack node, id from the wiki item page (revid in the node's guidance) and name + type checked against /v2/items; the rarity variants (Sigil Bag (Rare), Trophy Bag (Fine/Masterwork/Rare)) keep the [fast] name, the API calls them Sigil Bag / Trophy Bag. Left out: Vigil Emissary Chest (a chest in the world, no item id), the ten Tyrian Exchange Voucher: <choice> rows (one item, 86804, picked as a choice; currency outputs, never a gold-only row), offer labels such as \"10 Geode\" and the Research Notes gear (priced live, not boxes). The addon's --conversions-report lists any new box without a pack node. DATA_HANDOVER 21 (2026-12-08): Matrix Cube Key (19389; the wiki lists 16 ids, one per charge state, the API's 19389 is the uncharged key, Trophy, SoulbindOnAcquire, Unique). Wiki Matrix Cube Key (revid 3183112): the key spawns on the ground in the Thaumanova Reactor (Metrica Province), free to pick up; it is charged with Ice, Water and Earth at three hidden chargers in the reactor and with Fire from the C.L.E.A.N. 5000's remains after the Fire Elemental world boss (Thaumanova Reactor Fallout meta), then used at the console to open the hole (wiki Charged Archdiviner's Mallet, revid 3175967). Its source is the Fire Elemental event (evt:core-wb:fire_elemental, timed, once a day), which yields one key; the chargers' jumping puzzles add time the event's 15 minutes do not hold (proposed to the owner with DATA_HANDOVER 24's minutes). DATA_HANDOVER 26 (2026-12-08): the nine recipe sheets Vision's researched crafts need (Recipe: Gift of Blood / Venom / Totems / Dust / Claws / Scales / Bones / Fangs and Recipe: Gift of Energy): ids and the recipe each teaches from the official API (/v2/items details.recipe_id), price from the wiki's vendor rows (Miyani, Mystic Forge Attendant and Mystic Forge Keeper, 100,000 coin each, no requirement, no purchase cap; SMW ask in the lookup cache, 2026-12-08). The sheet is linked to the craft it teaches by recipe_sheets below, not as an input: Planner's R25 makes it a one-off cost while the account lacks the recipe. DATA_HANDOVER 24: achievement nodes (achievement_id, id ach:<id>) for the achievements a Vision collection part needs that give no item the plan uses: Brandstone Research (4000, Astral weapon recipes), \"A Star to Guide Us\" Mastery (4359, Updated Record of Joko's Deeds), The Convergence of Sorrow I: Elegy (4376, Elegy trophy) and the five map masteries that unlock the Heavy Corsair / Olmakhan skins (3988, 4093, 4195, 4544, 4689); ids and names from the API (/v2/achievements, lookup cache 2026-12-08) and wiki SMW (Has game id). Their minutes are in reward_steps. DATA_HANDOVER 24 (item 21 follow-up, owner 2026-12-08): charging the Matrix Cube Key takes about 30 minutes on top of the Fire Elemental run (owner-approved estimate, provisional): extra_minutes on its activity source; the addon ignores the field until Planner reads it. Vial of Awakened Blood (88023, Lacquered Banner Pole's hand-in): reward of Rude Awakening (4235; API rewards, wiki SMW Gives item), re-bought from Lady Camilla for 1 gold after it (revid 3221576). DATA_HANDOVER 36, first batch (owner 2026-12-10 01:48, rule R25): Recipe: Gift of Metal 9615 and Recipe: Gift of Wood 9617 (API details.recipe_id 6074 / 5114; wiki vendor rows: 100,000 coin at Miyani, the Mystic Forge Attendant and the Mystic Forge Keeper), and the sheet that teaches Auric Ingot (recipe 10229): the wiki's Auric Ingot page says buying and consuming any Exalted weapon core recipe unlocks it; the cheapest are the focus, shield, torch and warhorn cores (250 Lump of Aurillium + 3,200 coin each, Exalted Mastery Vendor, requirement Exalted Acceptance), so the focus one (72056, API) stands for them. No vendor sells a Gift of Wood (wiki vendor rows 2026-12-10: none), unlike Gift of Metal (Ward Crafter Lucirae). Queue D9, 2026-12-10: the 18 Refined Envoy armor sheets (ids from each sheet's wiki page, one taught recipe each from API details.recipe_id; wiki vendor rows: 50,000 coin at 26 or 27 master craftsmen of the weight's discipline, of whom the pack names the one in Lion's Arch; the sheet pages: sold after Envoy Armor II: Refined Armor). Queue D9, 2026-12-10, the other single sheets the addon can plan (ids from each sheet's wiki page, taught recipe from the API, prices and sellers from the wiki vendor rows in the lookup cache): two orichalcum imbued inscriptions, Purified Rift Essence (Lyhr's 50 silver), Confetti Pouch (it teaches Colored Paper) and eight foods at their cheapest reachable seller; the Dry Top foods at the dearest of their Favor tiers, which every tier that sells them reaches. The two Amalgamated Draconic Lodestone recipes come from Master of the Storms (5351: 16 skins; wiki revids 2326726, 2326729), so the Mystic Forge, which needs no recipe, makes the lodestone. The sheets that wait for Planner: config/recipe_sheets_waiting.json.",
     "nodes": [
       {
         "id": "item:73834",
@@ -2010,6 +2010,670 @@
             "vendor": "Lady Camilla (after Rude Awakening)"
           }
         ]
+      },
+      {
+        "id": "item:80287",
+        "name": "Recipe: Refined Envoy Boots",
+        "item_id": 80287,
+        "guidance": "Buy from Hamil (Lion's Arch) or any other master leatherworker for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Boots recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Hamil (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80533",
+        "name": "Recipe: Refined Envoy Breastplate",
+        "item_id": 80533,
+        "guidance": "Buy from Muireall (Lion's Arch) or any other master armorsmith for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Breastplate recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Muireall (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80596",
+        "name": "Recipe: Refined Envoy Cowl",
+        "item_id": 80596,
+        "guidance": "Buy from Giita (Lion's Arch) or any other master tailor for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Cowl recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Giita (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80344",
+        "name": "Recipe: Refined Envoy Gauntlets",
+        "item_id": 80344,
+        "guidance": "Buy from Muireall (Lion's Arch) or any other master armorsmith for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Gauntlets recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Muireall (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80153",
+        "name": "Recipe: Refined Envoy Gloves",
+        "item_id": 80153,
+        "guidance": "Buy from Giita (Lion's Arch) or any other master tailor for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Gloves recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Giita (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80446",
+        "name": "Recipe: Refined Envoy Greaves",
+        "item_id": 80446,
+        "guidance": "Buy from Muireall (Lion's Arch) or any other master armorsmith for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Greaves recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Muireall (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80187",
+        "name": "Recipe: Refined Envoy Helmet",
+        "item_id": 80187,
+        "guidance": "Buy from Muireall (Lion's Arch) or any other master armorsmith for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Helmet recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Muireall (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80124",
+        "name": "Recipe: Refined Envoy Jerkin",
+        "item_id": 80124,
+        "guidance": "Buy from Hamil (Lion's Arch) or any other master leatherworker for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Jerkin recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Hamil (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80255",
+        "name": "Recipe: Refined Envoy Leggings",
+        "item_id": 80255,
+        "guidance": "Buy from Hamil (Lion's Arch) or any other master leatherworker for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Leggings recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Hamil (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80597",
+        "name": "Recipe: Refined Envoy Mantle",
+        "item_id": 80597,
+        "guidance": "Buy from Giita (Lion's Arch) or any other master tailor for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Mantle recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Giita (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80676",
+        "name": "Recipe: Refined Envoy Mask",
+        "item_id": 80676,
+        "guidance": "Buy from Hamil (Lion's Arch) or any other master leatherworker for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Mask recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Hamil (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80183",
+        "name": "Recipe: Refined Envoy Pants",
+        "item_id": 80183,
+        "guidance": "Buy from Giita (Lion's Arch) or any other master tailor for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Pants recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Giita (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80667",
+        "name": "Recipe: Refined Envoy Pauldrons",
+        "item_id": 80667,
+        "guidance": "Buy from Muireall (Lion's Arch) or any other master armorsmith for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Pauldrons recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Muireall (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80551",
+        "name": "Recipe: Refined Envoy Shoes",
+        "item_id": 80551,
+        "guidance": "Buy from Giita (Lion's Arch) or any other master tailor for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Shoes recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Giita (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80556",
+        "name": "Recipe: Refined Envoy Shoulderpads",
+        "item_id": 80556,
+        "guidance": "Buy from Hamil (Lion's Arch) or any other master leatherworker for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Shoulderpads recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Hamil (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80291",
+        "name": "Recipe: Refined Envoy Tassets",
+        "item_id": 80291,
+        "guidance": "Buy from Muireall (Lion's Arch) or any other master armorsmith for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Tassets recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Muireall (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80636",
+        "name": "Recipe: Refined Envoy Vambraces",
+        "item_id": 80636,
+        "guidance": "Buy from Hamil (Lion's Arch) or any other master leatherworker for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Vambraces recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Hamil (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:80431",
+        "name": "Recipe: Refined Envoy Vestments",
+        "item_id": 80431,
+        "guidance": "Buy from Giita (Lion's Arch) or any other master tailor for 5 gold once Envoy Armor II: Refined Armor is done, and double-click it to learn the Refined Envoy Vestments recipe (account bound, once per account). That collection also gives one full set of one weight.",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 50000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Giita (Refined Envoy)"
+          }
+        ]
+      },
+      {
+        "id": "item:9882",
+        "name": "Recipe: Assassin's Orichalcum Imbued Inscription",
+        "item_id": 9882,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 896 karma and double-click it to learn the Assassin's Orichalcum Imbued Inscription recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 896
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9884",
+        "name": "Recipe: Valkyrie Orichalcum Imbued Inscription",
+        "item_id": 9884,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 896 karma and double-click it to learn the Valkyrie Orichalcum Imbued Inscription recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 896
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:73781",
+        "name": "Recipe: Bag of Cassava Flour",
+        "item_id": 73781,
+        "guidance": "Buy from an Itzel Mastery Vendor or Xochitl (mastery Itzel Language) for 50 Airship Parts and 96 copper, or from the Nuhoch vendors for 50 Ley Line Crystals, and double-click it to learn the Bag of Cassava Flour recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:19",
+                "count": 50
+              },
+              {
+                "node_id": "currency:1",
+                "count": 96
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Itzel Mastery Vendor (Itzel Language)",
+              "Xochitl (Itzel Language)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71234",
+        "name": "Recipe: Bowl of Tapioca Pudding",
+        "item_id": 71234,
+        "guidance": "Buy from an Itzel Mastery Vendor or Xochitl (mastery Itzel Language) for 200 Airship Parts and 20 silver and double-click it to learn the Bowl of Tapioca Pudding recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:19",
+                "count": 200
+              },
+              {
+                "node_id": "currency:1",
+                "count": 2000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Itzel Mastery Vendor (Itzel Language)",
+              "Xochitl (Itzel Language)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:70576",
+        "name": "Recipe: Bowl of Passion Fruit Tapioca Pudding",
+        "item_id": 70576,
+        "guidance": "Buy from a Nuhoch Mastery Vendor or Tenoch (mastery Nuhoch Language) for 250 Ley Line Crystals and 20 silver and double-click it to learn the Bowl of Passion Fruit Tapioca Pudding recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:20",
+                "count": 250
+              },
+              {
+                "node_id": "currency:1",
+                "count": 2000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Nuhoch Mastery Vendor (Nuhoch Language)",
+              "Tenoch (Nuhoch Language)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:66441",
+        "name": "Recipe: Black Pepper Cactus Salad",
+        "item_id": 66441,
+        "guidance": "Buy from a Zephyrite merchant in Dry Top (Dusk, Gleam, Moonglow) for at most 210 Geodes and 56 copper (cheaper with a higher Favor of the Zephyrites) and double-click it to learn the Bowl of Black Pepper Cactus Salad recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:25",
+                "count": 210
+              },
+              {
+                "node_id": "currency:1",
+                "count": 56
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Dusk (NPC) (sheets)",
+              "Gleam (sheets)",
+              "Moonglow (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:66440",
+        "name": "Recipe: Prickly Pear Sorbet",
+        "item_id": 66440,
+        "guidance": "Buy from a Zephyrite merchant in Dry Top (Dusk, Gleam, Moonglow) for at most 165 Geodes and 56 copper (cheaper with a higher Favor of the Zephyrites) and double-click it to learn the Bowl of Prickly Pear Sorbet recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:25",
+                "count": 165
+              },
+              {
+                "node_id": "currency:1",
+                "count": 56
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Dusk (NPC) (sheets)",
+              "Gleam (sheets)",
+              "Moonglow (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:87125",
+        "name": "Recipe: Bowl of Poultry Satay",
+        "item_id": 87125,
+        "guidance": "Buy from Malor (The Ruined Paths, Sandswept Isles; renown heart) for 17,500 karma and double-click it to learn the Bowl of Poultry Satay recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 17500
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Malor (sheets)"
+          }
+        ]
+      },
+      {
+        "id": "item:82750",
+        "name": "Recipe: Red Lentil Saobosa",
+        "item_id": 82750,
+        "guidance": "Buy from one of nine renown heart merchants on the Path of Fire maps for 1,400 karma and 10 Trade Contracts and double-click it to learn the Red-Lentil Saobosa recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 1400
+              },
+              {
+                "node_id": "currency:34",
+                "count": 10
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Director Abioye Bayu (sheets)",
+              "Fallen Awakened Soldier (sheets)",
+              "Follower Xunn (sheets)",
+              "Follower Dawnwynn (sheets)",
+              "Keeper Pamir (sheets)",
+              "Mayor Kabir (sheets)",
+              "Stablemaster Unja (sheets)",
+              "Supreme Training Specialist Tozan (sheets)",
+              "Tariq Ayim (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:96715",
+        "name": "Recipe: Meaty Asparagus Skewer",
+        "item_id": 96715,
+        "guidance": "Buy from Winn Schwartzmeier (Arborstone) or an Elite Servitor (New Kaineng City) for 50 silver and double-click it to learn the Meaty Asparagus Skewer recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 5000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Winn Schwartzmeier (sheets)",
+              "Elite Servitor (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:70769",
+        "name": "Recipe: Confetti Pouch",
+        "item_id": 70769,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 5,005 karma during the collection Quip III: Chaos Gun and double-click it to learn the Colored Paper recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 5005
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (Quip III)"
+          }
+        ]
+      },
+      {
+        "id": "item:100221",
+        "name": "Recipe: Purified Rift Essence",
+        "item_id": 100221,
+        "guidance": "Buy from Lyhr (the Wizard's Tower) for 50 silver and double-click it to learn the Purified Rift Essence recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 5000
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Lyhr (sheets)"
+          }
+        ]
+      },
+      {
+        "id": "item:93802",
+        "name": "Recipe: Amalgamated Draconic Lodestone (mordrem)",
+        "item_id": 93802,
+        "guidance": "Reward of the achievement Master of the Storms (all 16 Charged Stormcaller weapon skins). The Mystic Forge makes the same lodestone from the same materials without a recipe.",
+        "sources": [
+          {
+            "kind": "reward",
+            "inputs": [],
+            "achievement_id": 5351,
+            "achievement_name": "Master of the Storms",
+            "wiki_page": "Master of the Storms",
+            "steps": 16
+          }
+        ]
+      },
+      {
+        "id": "item:93738",
+        "name": "Recipe: Amalgamated Draconic Lodestone (putrid)",
+        "item_id": 93738,
+        "guidance": "Reward of the achievement Master of the Storms (all 16 Charged Stormcaller weapon skins). The Mystic Forge makes the same lodestone from the same materials without a recipe.",
+        "sources": [
+          {
+            "kind": "reward",
+            "inputs": [],
+            "achievement_id": 5351,
+            "achievement_name": "Master of the Storms",
+            "wiki_page": "Master of the Storms",
+            "steps": 16
+          }
+        ]
       }
     ]
   },
@@ -2039,7 +2703,7 @@
     }
   },
   "vendor_templates": {
-    "_note": "Vendor entries for hand-written sources (copied from the walk's own INFUZ-5959 entry for Agonized Essence). Miyani / Mystic Forge Attendant / Mystic Forge Keeper (sheets): the walk's own entries for these NPCs (Mystic Runestone's vendors) without its Scholar of Secrets requirement, which the wiki puts on the Mystic Runestone rows only; the recipe sheet rows have none (DATA_HANDOVER 26). DATA_HANDOVER 24: Lady Camilla (wiki revid 3221576: Allied Encampment, Domain of Kourna; the walk's own entries for Nalar there give the map and waypoint), Kynon (the walk's own entry) and Forge Master Hilina (wiki revid 2485738: The Forge, same waypoint as Kynon) for the rows the wiki's vendor data lacks; requirement names as the wiki's vendor tables give them. DATA_HANDOVER 36: Exalted Mastery Vendor, the walk's own entry (Obsidian Shard's row).",
+    "_note": "Vendor entries for hand-written sources (copied from the walk's own INFUZ-5959 entry for Agonized Essence). Miyani / Mystic Forge Attendant / Mystic Forge Keeper (sheets): the walk's own entries for these NPCs (Mystic Runestone's vendors) without its Scholar of Secrets requirement, which the wiki puts on the Mystic Runestone rows only; the recipe sheet rows have none (DATA_HANDOVER 26). DATA_HANDOVER 24: Lady Camilla (wiki revid 3221576: Allied Encampment, Domain of Kourna; the walk's own entries for Nalar there give the map and waypoint), Kynon (the walk's own entry) and Forge Master Hilina (wiki revid 2485738: The Forge, same waypoint as Kynon) for the rows the wiki's vendor data lacks; requirement names as the wiki's vendor tables give them. DATA_HANDOVER 36: Exalted Mastery Vendor, the walk's own entry (Obsidian Shard's row). Queue D9: the Lion's Arch master craftsmen, the walk's own entries.",
     "INFUZ-5959": {
       "npc": "INFUZ-5959",
       "locations": [
@@ -2162,10 +2826,337 @@
       "map": "Verdant Brink",
       "waypoint_name": "Faren's Flyer Waypoint",
       "waypoint_chat_code": "[&BO8HAAA=]"
+    },
+    "Hamil (Refined Envoy)": {
+      "npc": "Hamil",
+      "locations": [
+        "Trader's Forum",
+        "Trader's Forum (Memory of Old Lion's Arch)"
+      ],
+      "requires": [
+        "Envoy Armor II: Refined Armor"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Muireall (Refined Envoy)": {
+      "npc": "Muireall",
+      "locations": [
+        "Trader's Forum",
+        "Trader's Forum (Memory of Old Lion's Arch)"
+      ],
+      "requires": [
+        "Envoy Armor II: Refined Armor"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Giita (Refined Envoy)": {
+      "npc": "Giita",
+      "locations": [
+        "Trader's Forum",
+        "Trader's Forum (Memory of Old Lion's Arch)"
+      ],
+      "requires": [
+        "Envoy Armor II: Refined Armor"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Frayja (sheets)": {
+      "npc": "Frayja",
+      "locations": [
+        "Trader's Forum",
+        "Trader's Forum (Memory of Old Lion's Arch)"
+      ],
+      "requires": [],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Jraogh (sheets)": {
+      "npc": "Jraogh",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Klunn (sheets)": {
+      "npc": "Klunn",
+      "locations": [
+        "Trader's Forum",
+        "Trader's Forum (Memory of Old Lion's Arch)"
+      ],
+      "requires": [],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Itzel Mastery Vendor (Itzel Language)": {
+      "npc": "Itzel Mastery Vendor",
+      "locations": [
+        "Jaka Itzel",
+        "Tarir, the Forgotten City",
+        "Maguuma's Breach"
+      ],
+      "requires": [
+        "Itzel Language"
+      ],
+      "map_id": 1052,
+      "map": "Verdant Brink",
+      "waypoint_name": "Jaka Itzel Waypoint",
+      "waypoint_chat_code": "[&BOAHAAA=]"
+    },
+    "Xochitl (Itzel Language)": {
+      "npc": "Xochitl",
+      "locations": [
+        "Teku Nuhoch"
+      ],
+      "requires": [
+        "Itzel Language"
+      ],
+      "map_id": 1045,
+      "map": "Tangled Depths",
+      "waypoint_name": "Teku Nuhoch Waypoint",
+      "waypoint_chat_code": "[&BAwIAAA=]"
+    },
+    "Nuhoch Mastery Vendor (Nuhoch Language)": {
+      "npc": "Nuhoch Mastery Vendor",
+      "locations": [
+        "Jaka Itzel",
+        "Tangled Descent",
+        "Teku Nuhoch",
+        "Tarir, the Forgotten City"
+      ],
+      "requires": [
+        "Nuhoch Language"
+      ],
+      "map_id": 1052,
+      "map": "Verdant Brink",
+      "waypoint_name": "Jaka Itzel Waypoint",
+      "waypoint_chat_code": "[&BOAHAAA=]"
+    },
+    "Tenoch (Nuhoch Language)": {
+      "npc": "Tenoch",
+      "locations": [
+        "Teku Nuhoch"
+      ],
+      "requires": [
+        "Nuhoch Language"
+      ],
+      "map_id": 1045,
+      "map": "Tangled Depths",
+      "waypoint_name": "Teku Nuhoch Waypoint",
+      "waypoint_chat_code": "[&BAwIAAA=]"
+    },
+    "Dusk (NPC) (sheets)": {
+      "npc": "Dusk (NPC)",
+      "locations": [
+        "Prospect Valley"
+      ],
+      "requires": [],
+      "map_id": 988,
+      "map": "Dry Top",
+      "waypoint_name": "Prosperity Waypoint",
+      "waypoint_chat_code": "[&BHoHAAA=]"
+    },
+    "Gleam (sheets)": {
+      "npc": "Gleam",
+      "locations": [
+        "Treadrock Uplands"
+      ],
+      "requires": [],
+      "map_id": 988,
+      "map": "Dry Top",
+      "waypoint_name": "Restoration Refuge Waypoint",
+      "waypoint_chat_code": "[&BIgHAAA=]"
+    },
+    "Moonglow (sheets)": {
+      "npc": "Moonglow",
+      "locations": [
+        "Challenger Cliffs"
+      ],
+      "requires": [],
+      "map_id": 988,
+      "map": "Dry Top",
+      "waypoint_name": "Repair Station Waypoint",
+      "waypoint_chat_code": "[&BJcHAAA=]"
+    },
+    "Malor (sheets)": {
+      "npc": "Malor",
+      "locations": [
+        "The Ruined Paths"
+      ],
+      "requires": [],
+      "map_id": 1271,
+      "map": "Sandswept Isles",
+      "waypoint_name": "Atholma Waypoint",
+      "waypoint_chat_code": "[&BEMLAAA=]"
+    },
+    "Director Abioye Bayu (sheets)": {
+      "npc": "Director Abioye Bayu",
+      "locations": [
+        "Garden of Seborhin"
+      ],
+      "requires": [],
+      "map_id": 1248,
+      "map": "Domain of Vabbi",
+      "waypoint_name": "Seborhin Waypoint",
+      "waypoint_chat_code": "[&BNAKAAA=]"
+    },
+    "Fallen Awakened Soldier (sheets)": {
+      "npc": "Fallen Awakened Soldier",
+      "locations": [
+        "The Foundry"
+      ],
+      "requires": [],
+      "map_id": 1248,
+      "map": "Domain of Vabbi",
+      "waypoint_name": "Necropolis Waypoint",
+      "waypoint_chat_code": "[&BEoKAAA=]"
+    },
+    "Follower Xunn (sheets)": {
+      "npc": "Follower Xunn",
+      "locations": [
+        "Skyward Reach"
+      ],
+      "requires": [],
+      "map_id": 1228,
+      "map": "Elon Riverlands",
+      "waypoint_name": "Augury's Shadow Waypoint",
+      "waypoint_chat_code": "[&BFMKAAA=]"
+    },
+    "Follower Dawnwynn (sheets)": {
+      "npc": "Follower Dawnwynn",
+      "locations": [
+        "Augury Rock"
+      ],
+      "requires": [],
+      "map_id": 1228,
+      "map": "Elon Riverlands",
+      "waypoint_name": "Augury's Shadow Waypoint",
+      "waypoint_chat_code": "[&BFMKAAA=]"
+    },
+    "Keeper Pamir (sheets)": {
+      "npc": "Keeper Pamir",
+      "locations": [
+        "The Ruination"
+      ],
+      "requires": [],
+      "map_id": 1226,
+      "map": "The Desolation",
+      "waypoint_name": "The Darklands Waypoint",
+      "waypoint_chat_code": "[&BKMKAAA=]"
+    },
+    "Mayor Kabir (sheets)": {
+      "npc": "Mayor Kabir",
+      "locations": [
+        "Destiny's Gorge"
+      ],
+      "requires": [],
+      "map_id": 1210,
+      "map": "Crystal Oasis",
+      "waypoint_name": "Destiny's Gorge Waypoint",
+      "waypoint_chat_code": "[&BJMKAAA=]"
+    },
+    "Stablemaster Unja (sheets)": {
+      "npc": "Stablemaster Unja",
+      "locations": [
+        "Stampede Uplands"
+      ],
+      "requires": [],
+      "map_id": 1211,
+      "map": "Desert Highlands",
+      "waypoint_name": "Highjump Ranch Waypoint",
+      "waypoint_chat_code": "[&BJ0KAAA=]"
+    },
+    "Supreme Training Specialist Tozan (sheets)": {
+      "npc": "Supreme Training Specialist Tozan",
+      "locations": [
+        "The Necropolis"
+      ],
+      "requires": [],
+      "map_id": 1248,
+      "map": "Domain of Vabbi",
+      "waypoint_name": "Necropolis Waypoint",
+      "waypoint_chat_code": "[&BEoKAAA=]"
+    },
+    "Tariq Ayim (sheets)": {
+      "npc": "Tariq Ayim",
+      "locations": [
+        "The Bonestrand"
+      ],
+      "requires": [],
+      "map_id": 1226,
+      "map": "The Desolation",
+      "waypoint_name": "Bonestrand Waypoint",
+      "waypoint_chat_code": "[&BNwKAAA=]"
+    },
+    "Winn Schwartzmeier (sheets)": {
+      "npc": "Winn Schwartzmeier",
+      "locations": [
+        "Arborstone"
+      ],
+      "requires": [],
+      "map_id": 1428,
+      "map": "Arborstone",
+      "waypoint_name": "Arborstone Waypoint",
+      "waypoint_chat_code": "[&BGMNAAA=]"
+    },
+    "Elite Servitor (sheets)": {
+      "npc": "Elite Servitor",
+      "locations": [
+        "Cobble Ward",
+        "Ministry Ward",
+        "Soojung Heights",
+        "Bori Ward",
+        "North Lab"
+      ],
+      "requires": [],
+      "map_id": 1438,
+      "map": "New Kaineng City",
+      "waypoint_name": "Ministry Ward Waypoint",
+      "waypoint_chat_code": "[&BBkNAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (Quip III)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Quip III: Chaos Gun"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Lyhr (sheets)": {
+      "npc": "Lyhr",
+      "locations": [
+        "Outer Ring"
+      ],
+      "requires": [],
+      "map_id": 1509,
+      "map": "The Wizard's Tower",
+      "waypoint_name": "Tower Courtyard Waypoint",
+      "waypoint_chat_code": "[&BB8OAAA=]"
     }
   },
   "recipe_sheets": {
-    "_note": "DATA_HANDOVER 26 (owner 2026-12-07 23:13, Vision group 4 option a; rule R25): each sheet's node id goes on the craft source of the recipe it teaches as recipe_sheet (API /v2/items details.recipe_id = the source's recipe_id). Not an input: Planner's R25 adds the sheet as a one-off cost of the first craft while the account has not learned the recipe; the addon ignores the field until then. DATA_HANDOVER 24: the sheets of Vision's collection crafts: Recipe: Kralkatite Ingot and the six Astral weapon recipes (Yasna, 10 Kralkatite Ore each after Brandstone Research), Recipe: Banner Pennon and Recipe: Banner of the Commander (Lady Camilla), Recipe: Diviner's Orichalcum-Imbued Inscription (Kynon), and the Dragonsblood Weapon Recipe Book, one book per weapon recipe (a choice of one of 16; wiki revid 2560117). DATA_HANDOVER 36, first batch: Gift of Metal, Gift of Wood and Auric Ingot (10229 is not the Exalted core sheet's own details.recipe_id, 11023: the wiki says any Exalted core recipe unlocks the ingot too).",
+    "_note": "DATA_HANDOVER 26 (owner 2026-12-07 23:13, Vision group 4 option a; rule R25): each sheet's node id goes on the craft source of the recipe it teaches as recipe_sheet (API /v2/items details.recipe_id = the source's recipe_id). Not an input: Planner's R25 adds the sheet as a one-off cost of the first craft while the account has not learned the recipe; the addon ignores the field until then. DATA_HANDOVER 24: the sheets of Vision's collection crafts: Recipe: Kralkatite Ingot and the six Astral weapon recipes (Yasna, 10 Kralkatite Ore each after Brandstone Research), Recipe: Banner Pennon and Recipe: Banner of the Commander (Lady Camilla), Recipe: Diviner's Orichalcum-Imbued Inscription (Kynon), and the Dragonsblood Weapon Recipe Book, one book per weapon recipe (a choice of one of 16; wiki revid 2560117). DATA_HANDOVER 36, first batch: Gift of Metal, Gift of Wood and Auric Ingot (10229 is not the Exalted core sheet's own details.recipe_id, 11023: the wiki says any Exalted core recipe unlocks the ingot too). Queue D9: only sheets that teach one recipe of the pack and whose craft holds no part the plan leaves to the player; the others wait for Planner (config/recipe_sheets_waiting.json says why). choice: a book that teaches one recipe the player picks, so one book per recipe.",
     "sheets": [
       {
         "item": "Recipe: Gift of Blood",
@@ -2303,37 +3294,235 @@
         "item": "Dragonsblood Weapon Recipe Book",
         "item_id": 89541,
         "recipe_id": 13027,
-        "teaches": "Dragonsblood Focus"
+        "teaches": "Dragonsblood Focus",
+        "choice": true
       },
       {
         "item": "Dragonsblood Weapon Recipe Book",
         "item_id": 89541,
         "recipe_id": 13123,
-        "teaches": "Dragonsblood Torch"
+        "teaches": "Dragonsblood Torch",
+        "choice": true
       },
       {
         "item": "Dragonsblood Weapon Recipe Book",
         "item_id": 89541,
         "recipe_id": 13068,
-        "teaches": "Dragonsblood Rifle"
+        "teaches": "Dragonsblood Rifle",
+        "choice": true
       },
       {
         "item": "Dragonsblood Weapon Recipe Book",
         "item_id": 89541,
         "recipe_id": 13109,
-        "teaches": "Dragonsblood Warhorn"
+        "teaches": "Dragonsblood Warhorn",
+        "choice": true
       },
       {
         "item": "Dragonsblood Weapon Recipe Book",
         "item_id": 89541,
         "recipe_id": 13095,
-        "teaches": "Dragonsblood Shield"
+        "teaches": "Dragonsblood Shield",
+        "choice": true
       },
       {
         "item": "Dragonsblood Weapon Recipe Book",
         "item_id": 89541,
         "recipe_id": 13093,
-        "teaches": "Dragonsblood Axe"
+        "teaches": "Dragonsblood Axe",
+        "choice": true
+      },
+      {
+        "item": "Recipe: Refined Envoy Boots",
+        "item_id": 80287,
+        "recipe_id": 11993,
+        "teaches": "Refined Envoy Boots"
+      },
+      {
+        "item": "Recipe: Refined Envoy Breastplate",
+        "item_id": 80533,
+        "recipe_id": 12011,
+        "teaches": "Refined Envoy Breastplate"
+      },
+      {
+        "item": "Recipe: Refined Envoy Cowl",
+        "item_id": 80596,
+        "recipe_id": 11904,
+        "teaches": "Refined Envoy Cowl"
+      },
+      {
+        "item": "Recipe: Refined Envoy Gauntlets",
+        "item_id": 80344,
+        "recipe_id": 11914,
+        "teaches": "Refined Envoy Gauntlets"
+      },
+      {
+        "item": "Recipe: Refined Envoy Gloves",
+        "item_id": 80153,
+        "recipe_id": 11939,
+        "teaches": "Refined Envoy Gloves"
+      },
+      {
+        "item": "Recipe: Refined Envoy Greaves",
+        "item_id": 80446,
+        "recipe_id": 11946,
+        "teaches": "Refined Envoy Greaves"
+      },
+      {
+        "item": "Recipe: Refined Envoy Helmet",
+        "item_id": 80187,
+        "recipe_id": 11996,
+        "teaches": "Refined Envoy Helmet"
+      },
+      {
+        "item": "Recipe: Refined Envoy Jerkin",
+        "item_id": 80124,
+        "recipe_id": 11924,
+        "teaches": "Refined Envoy Jerkin"
+      },
+      {
+        "item": "Recipe: Refined Envoy Leggings",
+        "item_id": 80255,
+        "recipe_id": 11964,
+        "teaches": "Refined Envoy Leggings"
+      },
+      {
+        "item": "Recipe: Refined Envoy Mantle",
+        "item_id": 80597,
+        "recipe_id": 11953,
+        "teaches": "Refined Envoy Mantle"
+      },
+      {
+        "item": "Recipe: Refined Envoy Mask",
+        "item_id": 80676,
+        "recipe_id": 11998,
+        "teaches": "Refined Envoy Mask"
+      },
+      {
+        "item": "Recipe: Refined Envoy Pants",
+        "item_id": 80183,
+        "recipe_id": 11982,
+        "teaches": "Refined Envoy Pants"
+      },
+      {
+        "item": "Recipe: Refined Envoy Pauldrons",
+        "item_id": 80667,
+        "recipe_id": 11952,
+        "teaches": "Refined Envoy Pauldrons"
+      },
+      {
+        "item": "Recipe: Refined Envoy Shoes",
+        "item_id": 80551,
+        "recipe_id": 11980,
+        "teaches": "Refined Envoy Shoes"
+      },
+      {
+        "item": "Recipe: Refined Envoy Shoulderpads",
+        "item_id": 80556,
+        "recipe_id": 12012,
+        "teaches": "Refined Envoy Shoulderpads"
+      },
+      {
+        "item": "Recipe: Refined Envoy Tassets",
+        "item_id": 80291,
+        "recipe_id": 11963,
+        "teaches": "Refined Envoy Tassets"
+      },
+      {
+        "item": "Recipe: Refined Envoy Vambraces",
+        "item_id": 80636,
+        "recipe_id": 11910,
+        "teaches": "Refined Envoy Vambraces"
+      },
+      {
+        "item": "Recipe: Refined Envoy Vestments",
+        "item_id": 80431,
+        "recipe_id": 11907,
+        "teaches": "Refined Envoy Vestments"
+      },
+      {
+        "item": "Recipe: Assassin's Orichalcum Imbued Inscription",
+        "item_id": 9882,
+        "recipe_id": 191,
+        "teaches": "Assassin's Orichalcum Imbued Inscription"
+      },
+      {
+        "item": "Recipe: Valkyrie Orichalcum Imbued Inscription",
+        "item_id": 9884,
+        "recipe_id": 195,
+        "teaches": "Valkyrie Orichalcum Imbued Inscription"
+      },
+      {
+        "item": "Recipe: Bag of Cassava Flour",
+        "item_id": 73781,
+        "recipe_id": 10741,
+        "teaches": "Bag of Cassava Flour"
+      },
+      {
+        "item": "Recipe: Bowl of Tapioca Pudding",
+        "item_id": 71234,
+        "recipe_id": 11073,
+        "teaches": "Bowl of Tapioca Pudding"
+      },
+      {
+        "item": "Recipe: Bowl of Passion Fruit Tapioca Pudding",
+        "item_id": 70576,
+        "recipe_id": 11583,
+        "teaches": "Bowl of Passion Fruit Tapioca Pudding"
+      },
+      {
+        "item": "Recipe: Black Pepper Cactus Salad",
+        "item_id": 66441,
+        "recipe_id": 9708,
+        "teaches": "Bowl of Black Pepper Cactus Salad"
+      },
+      {
+        "item": "Recipe: Prickly Pear Sorbet",
+        "item_id": 66440,
+        "recipe_id": 9720,
+        "teaches": "Bowl of Prickly Pear Sorbet"
+      },
+      {
+        "item": "Recipe: Bowl of Poultry Satay",
+        "item_id": 87125,
+        "recipe_id": 12658,
+        "teaches": "Bowl of Poultry Satay"
+      },
+      {
+        "item": "Recipe: Red Lentil Saobosa",
+        "item_id": 82750,
+        "recipe_id": 12111,
+        "teaches": "Red-Lentil Saobosa"
+      },
+      {
+        "item": "Recipe: Meaty Asparagus Skewer",
+        "item_id": 96715,
+        "recipe_id": 13675,
+        "teaches": "Meaty Asparagus Skewer"
+      },
+      {
+        "item": "Recipe: Confetti Pouch",
+        "item_id": 70769,
+        "recipe_id": 10389,
+        "teaches": "Colored Paper"
+      },
+      {
+        "item": "Recipe: Purified Rift Essence",
+        "item_id": 100221,
+        "recipe_id": 14035,
+        "teaches": "Purified Rift Essence"
+      },
+      {
+        "item": "Recipe: Amalgamated Draconic Lodestone (mordrem)",
+        "item_id": 93802,
+        "recipe_id": 13385,
+        "teaches": "Amalgamated Draconic Lodestone"
+      },
+      {
+        "item": "Recipe: Amalgamated Draconic Lodestone (putrid)",
+        "item_id": 93738,
+        "recipe_id": 13389,
+        "teaches": "Amalgamated Draconic Lodestone"
       }
     ]
   }

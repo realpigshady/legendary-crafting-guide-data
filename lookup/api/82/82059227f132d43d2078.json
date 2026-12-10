@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:70676",
+ "request": {
+  "api": "/v2/items",
+  "id": "70676"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Finite Result",
+  "description": "Contains all recipes required to craft the ascended backpack Finite Result:\n•Finite Result\n•Pristine Mist Essence\n•First Order Mist Frame\n•Finite Wings",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 0,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 70676,
+  "chat_link": "[&AgEUFAEA]",
+  "icon": "https://render.guildwars2.com/file/3F14127FC641215E51E157BD4C32790351D8E0DD/849271.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10117,
+   "extra_recipe_ids": [
+    10584,
+    10866,
+    10947
+   ]
+  }
+ }
+}
