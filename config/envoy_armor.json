@@ -2,12 +2,12 @@
  "_note": "Perfected Envoy's first set (owner 2026-12-10 18:25: yes, add it). The collection Envoy Armor II: Refined Armor (API 3012, 14 items) gives the Chest of Refined Envoy Armor (API reward 78938): a choice of one weight, all six Refined Envoy pieces of it (wiki Chest of Refined Envoy Armor revid 2642955; contents rows 'Guaranteed'). It opens after Envoy Armor I: Experimental Armor (API 2646, 18 items; wiki Envoy Armor II revid 3215903). Crafting a piece needs an Envoy Insignia, 'only available after successful completion' of Envoy Armor II (wiki Envoy Insignia revid 2322717), and a recipe sheet sold after it: both carry unlock (the addon opens them with the achievement).",
  "second": {
   "achievement_id": 3012, "name": "Envoy Armor II: Refined Armor", "steps": 14, "step_minutes": 15,
-  "_step_minutes": "PROPOSED, not confirmed by the owner: 3.5 hours for the 14 hearts",
+  "_step_minutes": "owner 2026-12-10 19:47 ("about right from experience"): 3.5 hours for the 14 hearts",
   "chest": {"item_id": 78938, "name": "Chest of Refined Envoy Armor"}
  },
  "first": {
   "achievement_id": 2646, "name": "Envoy Armor I: Experimental Armor", "steps": 18, "step_minutes": 10,
-  "_step_minutes": "PROPOSED, not confirmed by the owner: 3 hours on top of the raid bosses the plan kills for Legendary Insights anyway",
+  "_step_minutes": "owner 2026-12-10 19:47 ("about right from experience"): 3 hours on top of the raid bosses the plan kills for Legendary Insights anyway",
   "_costs": "research Perfected Envoy 01-envoy-armor-i: Itzel Spirit Poison 100 Airship Part + 1 gold (Itzel Mastery Vendor), Polished Aurillium 1 Provisioner Token (Scavenger Rakatin)",
   "costs": [{"node_id": "currency:19", "count": 100}, {"node_id": "currency:1", "count": 10000}, {"node_id": "currency:29", "count": 1}]
  },
