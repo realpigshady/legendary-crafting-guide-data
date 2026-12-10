@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:14080",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "14080"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 14080,
+  "type": "Gloves",
+  "output_item_id": 101609,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1500,
+  "disciplines": [
+   "Armorsmith"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 100050,
+    "count": 1
+   },
+   {
+    "item_id": 100852,
+    "count": 1
+   },
+   {
+    "item_id": 100288,
+    "count": 1
+   },
+   {
+    "item_id": 100933,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CQA3AAA=]",
+  "guild_ingredients": []
+ }
+}

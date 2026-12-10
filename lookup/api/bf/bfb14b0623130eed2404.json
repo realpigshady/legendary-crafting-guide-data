@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/recipes:7318",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "7318"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 7318,
+  "type": "RefinementEctoplasm",
+  "output_item_id": 46740,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Leatherworker",
+   "Armorsmith",
+   "Tailor"
+  ],
+  "min_rating": 450,
+  "flags": [
+   "AutoLearned"
+  ],
+  "ingredients": [
+   {
+    "item_id": 19747,
+    "count": 100
+   },
+   {
+    "item_id": 19721,
+    "count": 1
+   },
+   {
+    "item_id": 19790,
+    "count": 25
+   }
+  ],
+  "chat_link": "[&CZYcAAA=]",
+  "guild_ingredients": []
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/recipes:11525",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "11525"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 11525,
+  "type": "LegendaryComponent",
+  "output_item_id": 73748,
+  "output_item_count": 1,
+  "time_to_craft_ms": 2500,
+  "disciplines": [
+   "Artificer"
+  ],
+  "min_rating": 450,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 46736,
+    "count": 25
+   },
+   {
+    "item_id": 71581,
+    "count": 100
+   },
+   {
+    "item_id": 70820,
+    "count": 100
+   }
+  ],
+  "chat_link": "[&CQUtAAA=]",
+  "guild_ingredients": []
+ }
+}

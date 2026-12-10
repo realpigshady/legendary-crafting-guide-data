@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:844",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "844"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 844,
+  "type": "Component",
+  "output_item_id": 19629,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Tailor"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 24310,
+    "count": 100
+   },
+   {
+    "item_id": 19737,
+    "count": 250
+   },
+   {
+    "item_id": 19664,
+    "count": 1
+   },
+   {
+    "item_id": 24277,
+    "count": 250
+   }
+  ],
+  "chat_link": "[&CUwDAAA=]",
+  "guild_ingredients": []
+ }
+}

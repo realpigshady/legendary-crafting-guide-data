@@ -1,0 +1,802 @@
+{
+ "key": "ask:[[Sells item::~Homestead Upgrade:*]]|?Sells item|?Has vendor|?Has item cost.Has item value|?Has item cost.Has item currency|limit=100",
+ "request": {
+  "ask": "[[Sells item::~Homestead Upgrade:*]]|?Sells item|?Has vendor|?Has item cost.Has item value|?Has item cost.Has item currency|limit=100"
+ },
+ "fetched": "2026-12-10T01:03:16Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item value",
+     "key": "Has_item_value",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 4,
+     "format": "",
+     "chain": "Has item cost.Has item value"
+    },
+    {
+     "label": "Has item currency",
+     "key": "Has_item_currency",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 4,
+     "format": "",
+     "chain": "Has item cost.Has item currency"
+    }
+   ],
+   "results": {
+    "Homestead Refinement—Farm#vendor178": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Fiber Trade Efficiency#item1",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Efficiency#item1",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Farm",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "200",
+       "30"
+      ],
+      "Has item currency": [
+       "Ursus Oblige",
+       "Honey Flower"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Farm#vendor178",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm#vendor178",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Farm#vendor179": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Fiber Trade Efficiency#item2",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Efficiency#item2",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Farm",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "80000",
+       "30"
+      ],
+      "Has item currency": [
+       "Coin",
+       "Charged Titan Ore"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Farm#vendor179",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm#vendor179",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Farm#vendor180": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item1",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item1",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Farm",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "30000",
+       "100"
+      ],
+      "Has item currency": [
+       "Coin",
+       "Ursus Oblige"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Farm#vendor180",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm#vendor180",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Farm#vendor181": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item2",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item2",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Farm",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "200",
+       "45"
+      ],
+      "Has item currency": [
+       "Ursus Oblige",
+       "Lowland Pine Log"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Farm#vendor181",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm#vendor181",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Farm#vendor182": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item3",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item3",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Farm",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "70000",
+       "75"
+      ],
+      "Has item currency": [
+       "Coin",
+       "Refined Homestead Wood"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Farm#vendor182",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm#vendor182",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Farm#vendor183": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item4",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item4",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Farm",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "100",
+       "70"
+      ],
+      "Has item currency": [
+       "Rotted Titan Amber",
+       "Hardened Leather Section"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Farm#vendor183",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm#vendor183",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Farm#vendor184": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item5",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item5",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Farm",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "100",
+       "250"
+      ],
+      "Has item currency": [
+       "Refined Homestead Metal",
+       "Gossamer Scrap"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Farm#vendor184",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Farm#vendor184",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Lumber Mill#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Wood Trade Efficiency#item1",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Efficiency#item1",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Lumber Mill",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "200",
+       "30"
+      ],
+      "Has item currency": [
+       "Ursus Oblige",
+       "Honey Flower"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Lumber Mill#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Lumber Mill#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Wood Trade Efficiency#item2",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Efficiency#item2",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Lumber Mill",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "80000",
+       "30"
+      ],
+      "Has item currency": [
+       "Coin",
+       "Charged Titan Ore"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Lumber Mill#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Lumber Mill#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Wood Trade Capacity#item1",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item1",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Lumber Mill",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "30000",
+       "100"
+      ],
+      "Has item currency": [
+       "Coin",
+       "Ursus Oblige"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Lumber Mill#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Lumber Mill#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Wood Trade Capacity#item2",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item2",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Lumber Mill",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "200",
+       "45"
+      ],
+      "Has item currency": [
+       "Ursus Oblige",
+       "Lowland Pine Log"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Lumber Mill#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Lumber Mill#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Wood Trade Capacity#item3",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item3",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Lumber Mill",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "70000",
+       "75"
+      ],
+      "Has item currency": [
+       "Coin",
+       "Refined Homestead Metal"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Lumber Mill#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Lumber Mill#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Wood Trade Capacity#item4",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item4",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Lumber Mill",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "70",
+       "100"
+      ],
+      "Has item currency": [
+       "Hardened Leather Section",
+       "Rotted Titan Amber"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Lumber Mill#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Lumber Mill#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Wood Trade Capacity#item5",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item5",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Lumber Mill",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "100",
+       "250"
+      ],
+      "Has item currency": [
+       "Refined Homestead Fiber",
+       "Gossamer Scrap"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Lumber Mill#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Lumber_Mill#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Metal Forge#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Ore Trade Efficiency#item1",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Ore_Trade_Efficiency#item1",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Metal Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "200",
+       "30"
+      ],
+      "Has item currency": [
+       "Ursus Oblige",
+       "Honey Flower"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Metal Forge#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Metal Forge#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Ore Trade Efficiency#item2",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Ore_Trade_Efficiency#item2",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Metal Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "80000",
+       "30"
+      ],
+      "Has item currency": [
+       "Coin",
+       "Charged Titan Ore"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Metal Forge#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Metal Forge#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Ore Trade Capacity#item1",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Ore_Trade_Capacity#item1",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Metal Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "30000",
+       "100"
+      ],
+      "Has item currency": [
+       "Coin",
+       "Ursus Oblige"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Metal Forge#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Metal Forge#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Ore Trade Capacity#item3",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Ore_Trade_Capacity#item3",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Metal Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "200",
+       "45"
+      ],
+      "Has item currency": [
+       "Ursus Oblige",
+       "Lowland Pine Log"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Metal Forge#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Metal Forge#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Ore Trade Capacity#item2",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Ore_Trade_Capacity#item2",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Metal Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "70000",
+       "75"
+      ],
+      "Has item currency": [
+       "Coin",
+       "Refined Homestead Fiber"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Metal Forge#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Metal Forge#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Ore Trade Capacity#item5",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Ore_Trade_Capacity#item5",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Metal Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "70",
+       "100"
+      ],
+      "Has item currency": [
+       "Hardened Leather Section",
+       "Rotted Titan Amber"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Metal Forge#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Refinement—Metal Forge#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Homestead Upgrade: Ore Trade Capacity#item4",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Ore_Trade_Capacity#item4",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Homestead Refinement—Metal Forge",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "100",
+       "250"
+      ],
+      "Has item currency": [
+       "Refined Homestead Wood",
+       "Gossamer Scrap"
+      ]
+     },
+     "fulltext": "Homestead Refinement—Metal Forge#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Refinement%E2%80%94Metal_Forge#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "1bb66e69744bf0d77f81e4c5bdb63485",
+    "count": 21,
+    "offset": 0,
+    "source": "",
+    "time": "0.566721"
+   }
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:103775",
+ "request": {
+  "api": "/v2/items",
+  "id": "103775"
+ },
+ "fetched": "2026-12-10T01:03:02Z",
+ "source": "api",
+ "reply": {
+  "name": "Recollection of the Bearkin's Hunts",
+  "description": "Double-click to unlock or reset the Klobjarne Geirr: Janthir Spear Kills achievement.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 320,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 103775,
+  "chat_link": "[&AgFflQEA]",
+  "icon": "https://render.guildwars2.com/file/0CDF6D3FC535D1E134E2E90D25A6214EEAB25CD0/3441841.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

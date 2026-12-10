@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:9720",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "9720"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 9720,
+  "type": "Dessert",
+  "output_item_id": 66539,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Chef"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 66522,
+    "count": 5
+   },
+   {
+    "item_id": 38216,
+    "count": 1
+   },
+   {
+    "item_id": 24318,
+    "count": 1
+   },
+   {
+    "item_id": 12339,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CfglAAA=]",
+  "guild_ingredients": []
+ }
+}

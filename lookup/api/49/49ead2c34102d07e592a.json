@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:3033",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "3033"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 3033,
+  "type": "IngredientCooking",
+  "output_item_id": 12528,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Chef"
+  ],
+  "min_rating": 275,
+  "flags": [
+   "AutoLearned"
+  ],
+  "ingredients": [
+   {
+    "item_id": 12158,
+    "count": 1
+   },
+   {
+    "item_id": 12517,
+    "count": 1
+   },
+   {
+    "item_id": 12163,
+    "count": 1
+   },
+   {
+    "item_id": 12142,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CdkLAAA=]",
+  "guild_ingredients": []
+ }
+}

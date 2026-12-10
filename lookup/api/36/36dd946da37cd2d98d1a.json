@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/recipes:7228",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "7228"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 7228,
+  "type": "Seasoning",
+  "output_item_id": 41572,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Chef"
+  ],
+  "min_rating": 400,
+  "flags": [],
+  "ingredients": [
+   {
+    "item_id": 12180,
+    "count": 1
+   },
+   {
+    "item_id": 12504,
+    "count": 1
+   },
+   {
+    "item_id": 12547,
+    "count": 5
+   },
+   {
+    "item_id": 12163,
+    "count": 5
+   }
+  ],
+  "chat_link": "[&CTwcAAA=]",
+  "guild_ingredients": []
+ }
+}

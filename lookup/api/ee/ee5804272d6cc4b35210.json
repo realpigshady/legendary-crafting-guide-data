@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/recipes:10956",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "10956"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 10956,
+  "type": "Component",
+  "output_item_id": 72579,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Scribe"
+  ],
+  "min_rating": 0,
+  "flags": [
+   "AutoLearned"
+  ],
+  "ingredients": [
+   {
+    "item_id": 76708,
+    "count": 1
+   },
+   {
+    "item_id": 12156,
+    "count": 1
+   },
+   {
+    "item_id": 19720,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CcwqAAA=]",
+  "guild_ingredients": []
+ }
+}

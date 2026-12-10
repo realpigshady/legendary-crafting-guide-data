@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/recipes:5320",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "5320"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 5320,
+  "type": "UpgradeComponent",
+  "output_item_id": 24865,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Huntsman"
+  ],
+  "min_rating": 400,
+  "flags": [],
+  "ingredients": [
+   {
+    "item_id": 89271,
+    "count": 5
+   },
+   {
+    "item_id": 24335,
+    "count": 1
+   },
+   {
+    "item_id": 19721,
+    "count": 10
+   },
+   {
+    "item_id": 89098,
+    "count": 3
+   }
+  ],
+  "chat_link": "[&CcgUAAA=]",
+  "guild_ingredients": []
+ }
+}

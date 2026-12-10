@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/recipes:7795",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "7795"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 7795,
+  "type": "Component",
+  "output_item_id": 45856,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Weaponsmith"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "AutoLearned"
+  ],
+  "ingredients": [
+   {
+    "item_id": 46738,
+    "count": 3
+   },
+   {
+    "item_id": 24277,
+    "count": 5
+   },
+   {
+    "item_id": 46747,
+    "count": 50
+   }
+  ],
+  "chat_link": "[&CXMeAAA=]",
+  "guild_ingredients": []
+ }
+}

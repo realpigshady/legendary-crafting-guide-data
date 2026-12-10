@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:11963",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "11963"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 11963,
+  "type": "Leggings",
+  "output_item_id": 80427,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Armorsmith"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 49523,
+    "count": 1
+   },
+   {
+    "item_id": 80516,
+    "count": 1
+   },
+   {
+    "item_id": 45875,
+    "count": 1
+   },
+   {
+    "item_id": 45881,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CbsuAAA=]",
+  "guild_ingredients": []
+ }
+}

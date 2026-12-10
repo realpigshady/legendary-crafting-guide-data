@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:1713",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "1713"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 1713,
+  "type": "Component",
+  "output_item_id": 19640,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Leatherworker"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 19685,
+    "count": 250
+   },
+   {
+    "item_id": 19737,
+    "count": 250
+   },
+   {
+    "item_id": 19667,
+    "count": 1
+   },
+   {
+    "item_id": 24357,
+    "count": 250
+   }
+  ],
+  "chat_link": "[&CbEGAAA=]",
+  "guild_ingredients": []
+ }
+}

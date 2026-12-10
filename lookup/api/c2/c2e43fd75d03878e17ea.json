@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:13802",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "13802"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 13802,
+  "type": "Hammer",
+  "output_item_id": 95920,
+  "output_item_count": 1,
+  "time_to_craft_ms": 2000,
+  "disciplines": [
+   "Weaponsmith"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 96709,
+    "count": 1
+   },
+   {
+    "item_id": 97273,
+    "count": 1
+   },
+   {
+    "item_id": 95913,
+    "count": 1
+   },
+   {
+    "item_id": 96088,
+    "count": 100
+   }
+  ],
+  "chat_link": "[&Ceo1AAA=]",
+  "guild_ingredients": []
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/recipes:13254",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "13254"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 13254,
+  "type": "RefinementObsidian",
+  "output_item_id": 46730,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Chef"
+  ],
+  "min_rating": 425,
+  "flags": [
+   "AutoLearned"
+  ],
+  "ingredients": [
+   {
+    "item_id": 46731,
+    "count": 100
+   },
+   {
+    "item_id": 19925,
+    "count": 2
+   },
+   {
+    "item_id": 46747,
+    "count": 10
+   }
+  ],
+  "chat_link": "[&CcYzAAA=]",
+  "guild_ingredients": []
+ }
+}
