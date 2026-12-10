@@ -1,0 +1,49 @@
+{
+ "key": "api:/v2/items:87992",
+ "request": {
+  "api": "/v2/items",
+  "id": "87992"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Call of the Void",
+  "description": "Unlocks the recipe to craft Call of the Void.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 87992,
+  "chat_link": "[&AgG4VwEA]",
+  "icon": "https://render.guildwars2.com/file/98B83AED2BFA9B24D46797DC95E0A0112D6C3D64/849338.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 12717,
+   "extra_recipe_ids": [
+    11851,
+    11847,
+    11854,
+    11849,
+    11852,
+    11867,
+    11850,
+    10442,
+    11987
+   ]
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:66441",
+ "request": {
+  "api": "/v2/items",
+  "id": "66441"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Black Pepper Cactus Salad",
+  "description": "Double-click to learn a recipe",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Fine",
+  "vendor_value": 7,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 66441,
+  "chat_link": "[&AgGJAwEA]",
+  "icon": "https://render.guildwars2.com/file/B609EB03A009033D5655159232E2B9436EB8B630/849269.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 9708
+  }
+ }
+}

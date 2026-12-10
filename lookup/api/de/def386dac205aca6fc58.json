@@ -1,0 +1,50 @@
+{
+ "key": "api:/v2/items:90328",
+ "request": {
+  "api": "/v2/items",
+  "id": "90328"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Malumres",
+  "description": "Unlocks all recipes needed to craft Malumres.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 128,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90328,
+  "chat_link": "[&AgHYYAEA]",
+  "icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13207,
+   "extra_recipe_ids": [
+    13160,
+    11851,
+    11847,
+    11854,
+    11849,
+    11852,
+    11867,
+    11850,
+    10442,
+    11987
+   ]
+  }
+ }
+}

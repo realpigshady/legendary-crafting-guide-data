@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:76762",
+ "request": {
+  "api": "/v2/items",
+  "id": "76762"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Ravenswood Staff",
+  "description": "Unlocks all recipes needed to craft The Ravenswood Staff.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76762,
+  "chat_link": "[&AgHaKwEA]",
+  "icon": "https://render.guildwars2.com/file/B00E062899E80C806A7BB83DDCCDE213E19151B9/849329.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11550,
+   "extra_recipe_ids": [
+    10296,
+    11559
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/items:79996",
+ "request": {
+  "api": "/v2/items",
+  "id": "79996"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Legendary Inscription",
+  "description": "Unlocks the Legendary Inscription crafting recipe.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 79996,
+  "chat_link": "[&AgF8OAEA]",
+  "icon": "https://render.guildwars2.com/file/D201924467E3C9DF60B5F79631689F90DCE89478/849288.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10442,
+   "extra_recipe_ids": [
+    10963,
+    11987
+   ]
+  }
+ }
+}

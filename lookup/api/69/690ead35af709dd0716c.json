@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:76584",
+ "request": {
+  "api": "/v2/items",
+  "id": "76584"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Colossus (Second Tier)",
+  "description": "Unlocks all recipes needed to craft The Colossus (Second Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76584,
+  "chat_link": "[&AgEoKwEA]",
+  "icon": "https://render.guildwars2.com/file/0E6ECF2B7D5B300979A70325120A646195C213F0/849290.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10607,
+   "extra_recipe_ids": [
+    10296,
+    11559
+   ]
+  }
+ }
+}

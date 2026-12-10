@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:101483",
+ "request": {
+  "api": "/v2/items",
+  "id": "101483"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Legendary Obsidian Armor",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Masterwork",
+  "vendor_value": 64,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 101483,
+  "chat_link": "[&AgFrjAEA]",
+  "icon": "https://render.guildwars2.com/file/E19734B71C949924A1353106E513DE62729A5313/849374.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 14083,
+   "extra_recipe_ids": [
+    14073,
+    14080,
+    14079,
+    14074,
+    14084,
+    14076,
+    14077,
+    14081,
+    14078,
+    14075,
+    14082,
+    14034,
+    13972,
+    13983,
+    13946,
+    14005,
+    13948
+   ]
+  }
+ }
+}

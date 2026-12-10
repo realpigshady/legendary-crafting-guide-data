@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:75044",
+ "request": {
+  "api": "/v2/items",
+  "id": "75044"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Bard",
+  "description": "Unlocks all recipes needed to craft The Bard.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75044,
+  "chat_link": "[&AgEkJQEA]",
+  "icon": "https://render.guildwars2.com/file/0C12706107D16B1A782A19C9E3A052003438B95C/849339.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11415,
+   "extra_recipe_ids": [
+    10471,
+    10549
+   ]
+  }
+ }
+}

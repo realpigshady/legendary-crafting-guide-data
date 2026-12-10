@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:75724",
+ "request": {
+  "api": "/v2/items",
+  "id": "75724"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Prototype",
+  "description": "Unlocks all recipes needed to craft Prototype.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75724,
+  "chat_link": "[&AgHMJwEA]",
+  "icon": "https://render.guildwars2.com/file/01C770B1294490176DB874720555FCAD9E9A5514/849334.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10913,
+   "extra_recipe_ids": [
+    11070,
+    10131
+   ]
+  }
+ }
+}

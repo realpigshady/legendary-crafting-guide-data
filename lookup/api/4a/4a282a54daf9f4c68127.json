@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:96342",
+ "request": {
+  "api": "/v2/items",
+  "id": "96342"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Scale",
+  "description": "Unlocks all recipes needed to craft the legendary precursor shield Dragon's Scale.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 96342,
+  "chat_link": "[&AgFWeAEA]",
+  "icon": "https://render.guildwars2.com/file/583E335F780D3FD5AA2E149DBC9F28CEF6224F09/849315.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13868,
+   "extra_recipe_ids": [
+    13668,
+    13691,
+    13800
+   ]
+  }
+ }
+}

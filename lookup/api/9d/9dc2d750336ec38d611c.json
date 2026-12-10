@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:75119",
+ "request": {
+  "api": "/v2/items",
+  "id": "75119"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Bard (First Tier)",
+  "description": "Unlocks all recipes needed to craft The Bard (First Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75119,
+  "chat_link": "[&AgFvJQEA]",
+  "icon": "https://render.guildwars2.com/file/0C12706107D16B1A782A19C9E3A052003438B95C/849339.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11574,
+   "extra_recipe_ids": [
+    10616,
+    10818
+   ]
+  }
+ }
+}

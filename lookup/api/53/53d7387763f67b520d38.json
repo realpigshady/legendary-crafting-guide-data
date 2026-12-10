@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:73817",
+ "request": {
+  "api": "/v2/items",
+  "id": "73817"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Colossus (First Tier)",
+  "description": "Unlocks all recipes needed to craft The Colossus (First Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73817,
+  "chat_link": "[&AgFZIAEA]",
+  "icon": "https://render.guildwars2.com/file/0E6ECF2B7D5B300979A70325120A646195C213F0/849290.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10220,
+   "extra_recipe_ids": [
+    11272,
+    11184
+   ]
+  }
+ }
+}

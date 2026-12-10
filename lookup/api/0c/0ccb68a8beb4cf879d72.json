@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:41579",
+ "request": {
+  "api": "/v2/items",
+  "id": "41579"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Plate of Spicy Herbed Chicken",
+  "description": "Double-click to learn a recipe",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Fine",
+  "vendor_value": 11,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage",
+   "NoSell"
+  ],
+  "restrictions": [],
+  "id": 41579,
+  "chat_link": "[&AgFrogAA]",
+  "icon": "https://render.guildwars2.com/file/B609EB03A009033D5655159232E2B9436EB8B630/849269.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 7227
+  }
+ }
+}
