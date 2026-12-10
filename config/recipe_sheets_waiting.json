@@ -1,7 +1,7 @@
 {
  "_note": "Queue D9 (DATA_HANDOVER 36, rule R25), 2026-12-10: recipe sheets that are researched but not linked yet, because the addon would plan them wrongly. Not read by the builder. Ids and taught recipes: official API (details.recipe_id and extra_recipe_ids, achievement rewards); prices, sellers and what a chest holds: wiki vendor and contents rows (lookup cache, 2026-12-10). To link a sheet, move it to config/audit_sources.json (extra_nodes and recipe_sheets). Only recipes the pack crafts are listed under teaches.",
  "part_left_to_player": {
-  "_why": "The craft needs a part nothing in the data makes (no_source_for, every strategy) or a part Cheapest leaves to the player because only the Trading Post sells it (left_in_cheapest). Behind a sheet the crafted item itself may be left to the player, so the plan drops the whole craft with its other materials instead of that one part (addon src/plan/v2/Engine.cpp, unlimitedCand: !UnlockOf(s)). Branch data-36-forge-gifts links the 18 Mystic Forge ones, data commit 001966d the 19 of Cheapest, for Planner's test.",
+  "_why": "The craft needs a part nothing in the data makes (no_source_for, every strategy) or a part Cheapest leaves to the player because only the Trading Post sells it (left_in_cheapest). Behind a sheet the crafted item itself may be left to the player, so the plan drops the whole craft with its other materials instead of that one part (addon src/plan/v2/Engine.cpp, unlimitedCand: !UnlockOf(s)). Branch data-36-waiting links these 38 and the two of trading_post_only, for Planner's test.",
   "sheets": [
    {
     "item": "Recipe: Eel Statue",
