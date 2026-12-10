@@ -1,0 +1,95 @@
+{
+  "_note": "DATA_HANDOVER 34 (owner 2026-12-10 01:40, Klobjarne Geirr group 6 option a; rules R23, R32): Klobjarne Geirr's three memory achievements. API /v2/achievements 8449 / 8442 / 8505 (2026-12-10): 250 / 100 / 6, flags Repeatable and RequiresUnlock. Wiki Legendary Spear: Klobjarne Geirr: each is unlocked (and reset) by its Recollection, 25 Amalgamated Gemstone at Unending Tribute. unlock = the Recollection, written as unlock_inputs on the reward source: needed before the first run that counts, unless the account shows the achievement unlocked or under way (Planner P5 reads it; reset_inputs, from the research layer, stays the second copy's). progress = a node the counting runs give and the achievement takes, so runs the plan does anyway count and no time is added. tracked = no run and no time: the achievement fills up while the listed maps are played (R32).",
+  "step_minutes": 0.01,
+  "_step_minutes": "the runs carry the time; the addon reads 0 as unknown (its 15-minute default), so the reward itself gets a hundredth of a minute a step",
+  "vendor": {
+    "npc": "Unending Tribute",
+    "locations": ["Tideland Outlet"],
+    "requires": [],
+    "map_id": 1550,
+    "map": "Lowland Shore",
+    "waypoint_name": "Autumn's Vale Waypoint",
+    "waypoint_chat_code": "[&BC4PAAA=]"
+  },
+  "_vendor": "the research layer's own entry (waypoint included). Unending Tribute appears after the story step Balrior Peak (wiki Unending Tribute), the prerequisite note the research already has.",
+  "unlock_price": {"node_id": "item:68063", "count": 25},
+  "achievements": [
+    {
+      "achievement_id": 8449,
+      "name": "Klobjarne Geirr: Janthir Spear Kills",
+      "unlock": {"item_id": 103775, "name": "Recollection of the Bearkin's Hunts"},
+      "tracked": {
+        "total": 250,
+        "map_ids": [1550, 1554, 1575, 1574],
+        "text": "Use a spear while you play the Janthir Wilds maps: 250 kills with a spear count (Lowland Shore, Janthir Syntri, Mistburned Barrens, Bava Nisos). Buy the Recollection first: no kill counts before it."
+      }
+    },
+    {
+      "achievement_id": 8442,
+      "name": "Klobjarne Geirr: Raid or Convergence Victories",
+      "unlock": {"item_id": 104037, "name": "Recollection of the Bearkin's Victories"},
+      "progress": {
+        "name": "Raid or Convergence Victories progress",
+        "total": 100,
+        "text": "Progress of Klobjarne Geirr: Raid or Convergence Victories: 15 from each Convergence: Mount Balrior, 35 from each Mount Balrior raid boss. Buy Recollection of the Bearkin's Victories first: no run counts before it.",
+        "_runs": "Wiki achievement notes: 15 a Convergence, 35 a raid boss. The wiki names no mode: challenge mode is assumed to count (owner not asked, DATA_HANDOVER 34). The whole raid (loc:mount_balrior, the wing row once N5 lands) is three bosses.",
+        "runs": {
+          "evt:public-con:mount_balrior": 15,
+          "evt:public-con:mount_balrior:cm": 15,
+          "loc:mount_balrior": 105,
+          "raid:greer_the_blightbringer": 35,
+          "raid:decima_the_stormsinger": 35,
+          "raid:ura": 35
+        }
+      }
+    },
+    {
+      "achievement_id": 8505,
+      "name": "Klobjarne Geirr: World Boss or Meta-Event Completions",
+      "unlock": {"item_id": 103855, "name": "Recollection of the Bearkin's Adversaries"},
+      "progress": {
+        "name": "World Boss or Meta-Event Completions progress",
+        "total": 6,
+        "text": "Progress of Klobjarne Geirr: World Boss or Meta-Event Completions: 1 from each world boss and each big meta event that ends in a boss. Buy Recollection of the Bearkin's Adversaries first: no run counts before it.",
+        "_runs": "Wiki achievement notes: many lesser metas, above all those with no boss at the end, do not count. Counted here: the 13 events of the wiki page World boss, 'List of world bosses', and the metas whose final boss that page names under 'List of non-world bosses' (Octovine, Mouth of Mordremoth, Chak Gerent, Death-Branded Shatterer, Sulypix, Wrathbringer, Drakkar, Dragonstorm, Of Mists and Monsters, Hammerhart Rumble!); one phase record a meta. Left out: every meta that page does not name, and the Silverwastes and Drizzlewood Coast metas (no wiki record in the pack to carry the progress).",
+        "runs": {
+          "evt:core-wb:admiral_taidha_covington": 1,
+          "evt:core-wb:claw_of_jormag": 1,
+          "evt:core-wb:fire_elemental": 1,
+          "evt:core-wb:golem_mark_ii": 1,
+          "evt:core-wb:great_jungle_wurm": 1,
+          "evt:core-wb:megadestroyer": 1,
+          "evt:core-wb:modniir_ulgoth": 1,
+          "evt:core-wb:shadow_behemoth": 1,
+          "evt:core-wb:svanir_shaman_chief": 1,
+          "evt:core-wb:the_shatterer": 1,
+          "evt:core-hwb:karka_queen": 1,
+          "evt:core-hwb:tequatl_the_sunless": 1,
+          "evt:core-hwb:triple_trouble": 1,
+          "evt:hot-ab:battle_in_tarir_octovine": 1,
+          "evt:hot-ds:start_advancing_on_the_blighting_towers": 1,
+          "evt:hot-td:king_of_the_jungle_chak_gerent": 1,
+          "evt:lws4-jb:death_branded_shatterer": 1,
+          "evt:lws4-tp:the_oil_floes": 1,
+          "evt:lws4-tp:thunderhead_keep": 1,
+          "evt:lws5-bm:drakkar_and_spirits_of_the_wild": 1,
+          "evt:public-eotn:dragonstorm": 1,
+          "evt:jw-js:of_mists_and_monsters": 1,
+          "evt:voe-ss:hammerhart_rumble": 1,
+          "evt:voe-ss:hammerhart_rumble:hc-chromatic_sap": 1,
+          "evt:voe-ss:hammerhart_rumble:hc-raw_enchanting_stone": 1
+        }
+      }
+    }
+  ],
+  "raid_bosses": {
+    "_note": "Pack records of the three Mount Balrior bosses, only to carry their progress: config/activity_matches.json names the overlay's raid record each one is, and the addon moves the progress onto it (run time, loot and weekly limit stay the overlay's). Their wiki link is the raid's page.",
+    "expansion": "jw",
+    "map_ids": [1564],
+    "activities": [
+      {"id": "raid:greer_the_blightbringer", "name": "Greer, the Blightbringer", "wiki_page": "Mount Balrior"},
+      {"id": "raid:decima_the_stormsinger", "name": "Decima, the Stormsinger", "wiki_page": "Mount Balrior"},
+      {"id": "raid:ura", "name": "Ura, the Steamshrieker", "wiki_page": "Mount Balrior"}
+    ]
+  }
+}

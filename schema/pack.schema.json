@@ -237,6 +237,25 @@
                   "minimum": 1,
                   "description": "reward: at most this many steps a day (Brandstone Research: one task a day); the addon ignores it until Planner reads it"
                 },
+                "unlock_inputs": {
+                  "type": "array",
+                  "description": "reward: what opens the achievement ([{node_id, count}]: Klobjarne Geirr's Recollections), needed once before the first run that counts unless the account shows the achievement unlocked or under way; not part of inputs; the addon ignores it until Planner reads it",
+                  "items": {
+                    "type": "object",
+                    "required": ["node_id", "count"],
+                    "properties": {"node_id": {"type": "string"}, "count": {"type": "integer", "minimum": 1}}
+                  }
+                },
+                "tracked": {
+                  "type": "object",
+                  "description": "reward: the achievement fills up while the planned maps are played (R32): no run and no time, a note with its progress ({total, map_ids, text}: Klobjarne Geirr: Janthir Spear Kills); the addon ignores it until Planner reads it",
+                  "required": ["total", "map_ids", "text"],
+                  "properties": {
+                    "total": {"type": "integer", "minimum": 1},
+                    "map_ids": {"type": "array", "items": {"type": "integer"}},
+                    "text": {"type": "string"}
+                  }
+                },
                 "recipe_sheet": {
                   "type": "string",
                   "description": "craft: node id of the recipe sheet that teaches this recipe (Planner R25: a one-off cost while the account lacks the recipe); not an input"
