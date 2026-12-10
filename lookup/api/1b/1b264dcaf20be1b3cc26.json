@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:104433",
+ "request": {
+  "api": "/v2/items",
+  "id": "104433"
+ },
+ "fetched": "2026-12-10T13:19:09Z",
+ "source": "api",
+ "reply": {
+  "name": "Discounted Shard of Mistburned Barrens",
+  "description": "Used in the crafting of Janthir Wilds legendary items.\n\nPurchased from the Mistburned Barrens renown heart vendor or from the Trading Post.\n\n<c=#Warning>Purchase limit is shared with the non-discounted Shards of Mistburned Barrens from this vendor.</c>",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 640,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 104433,
+  "chat_link": "[&AgHxlwEA]",
+  "icon": "https://render.guildwars2.com/file/EF3CD8AD0528426901E9E6547D475E01E841DB95/3592774.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}
