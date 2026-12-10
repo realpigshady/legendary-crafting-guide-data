@@ -85,3 +85,16 @@ def test_audit_sources():
     assert len(nodes["item:71994"]["sources"]) == 2 and len(nodes["item:75066"]["sources"][0]["byproducts"]) == 1
     assert final["evt:core-wb:fire_elemental"]["yields"] == [{"node_id": "item:19389", "count": 1}]
     assert nodes["item:87217"]["sources"][0]["inputs"] == [{"node_id": "item:87038", "count": 1}]
+
+
+def test_janthir_map_masteries_take_the_castora_time():
+    """DATA_HANDOVER 35 (owner 2026-12-10): 6 x 50 minutes on every reward of the two Janthir map masteries."""
+    final, nodes = _pack()
+    for i, ach in ((103578, 8275), (103038, 8275), (102814, 8273), (102494, 8273)):
+        nodes[f"item:{i}"] = {"id": f"item:{i}", "type": "drop", "name": str(i), "item_id": i,
+                              "sources": [{"kind": "reward", "inputs": [], "achievement_id": ach}],
+                              "guidance": {"wiki_url": "", "text": "", "waypoint_chat_code": None}}
+    au.apply(final, nodes)
+    for i in (103578, 103038, 102814, 102494):
+        s = nodes[f"item:{i}"]["sources"][0]
+        assert (s["steps"], s["step_minutes"]) == (6, 50)
