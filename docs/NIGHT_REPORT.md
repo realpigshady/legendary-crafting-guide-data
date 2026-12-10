@@ -8,6 +8,20 @@ Start of the night: the 2026-12-09 report says "Promoted" and data `night` (489c
 
 ## Items
 
+### D6 The five once-a-day crafts carry their daily limit in the pack: done
+- Branch `night-2026-12-10-D6` (data repo): commit b574816 (decision D6.1); merged into `night` as ab6cfe6. The API answer was fetched by one lookup job (run 48454806979, commit 01b97f0).
+- What changed: every craft recipe of Charged Quartz Crystal, Glob of Elder Spirit Residue, Lump of Mithrillium (two recipes), Spool of Silk Weaving Thread and Spool of Thick Elonian Cord has `max_crafts_per_day: 1`. The official API's list (`/v2/dailycrafting`, fetched 2026-12-10) has exactly these five; a test compares our list (`config/daily_crafts.json`) with the cached answer. The API gives names, not item ids, so the ids are matched by name.
+- Gate: data tests 171 passed (3 new). Offline build: only the new field on those six recipes differs, warnings unchanged. Addon regression on addon `main` 5a189b1 with `--pack data:b574816`: run 48454981719, exit 0, no difference from the baselines (all_v2 0 failed, sets_v2 0 failed).
+- Plan moves: none. No baselines accepted.
+- Decision log:
+  - D6.1 What is the field called?
+    - Options: a) `daily_cap: 1`, as the queue item names it; b) a new field, `max_crafts_per_day: 1`, on each recipe, shared by all recipes of the item.
+    - Pick: b. The queue item assumes the addon ignores the field for now, but it already reads `daily_cap` on a craft recipe as that recipe's own limit (`Engine.cpp` lines 837 and 922). Lump of Mithrillium has two recipes (one for Jeweler, one for the other disciplines), so `daily_cap` on both would let a plan craft two a day. Read from the code, not tried. The new name follows `max_runs_per_day` on activities. Confidence high.
+    - Impact: none on plans until Planner reads it.
+    - Undo: commit b574816.
+- For Planner: when the addon reads `max_crafts_per_day`, the limit must stay one per item across its recipes; then the list `kTimeGatedCrafts` can go.
+- Night pack: published as `night-pack`, run 48458465566 (success, "Offline rebuild matches" green, `Publish` to `latest` skipped). Served `pack.json` 2,535,733 B, sha256 ef7d1d0b7398..., matches its checksum file; its nodes and activities equal the gated build (the Research Note gear list has today's prices). `latest` has the same release and file ids and sizes as before.
+
 ## For the owner
 - Nothing yet.
 
