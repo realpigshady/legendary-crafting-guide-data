@@ -75,6 +75,7 @@ ID_ENDPOINTS = {
 PRICE_PATHS = {"/v2/commerce/prices", "/v2/commerce/listings"}  # change by the minute: fresh for 1 hour only
 PRICE_MAX_AGE_DAYS = 1 / 24
 PAGES_PER_REQUEST = 6  # 50 full pages in one request got HTTP 403 on 2026-12-10, six worked
+WIKI_GIVE_UP = 2  # requests in a row that failed all 10 tries: the wiki refuses this runner, the job stops asking it
 
 
 # ---------------------------------------------------------------- requests and keys
@@ -242,9 +243,20 @@ def http_get(url: str, lane: str, gap: float) -> bytes:
     raise last
 
 
+_wiki_refused = 0
+
+
 def wiki_call(params: dict, gap: float) -> dict:
+    global _wiki_refused
+    if _wiki_refused >= WIKI_GIVE_UP:
+        raise RuntimeError(f"not asked: the wiki refused {_wiki_refused} requests in a row")
     url = f"{WIKI}?{urllib.parse.urlencode({'format': 'json', 'formatversion': '2', **params})}"
-    body = http_get(url, "wiki", gap).decode("utf-8", errors="replace")
+    try:
+        body = http_get(url, "wiki", gap).decode("utf-8", errors="replace")
+    except Exception:
+        _wiki_refused += 1
+        raise
+    _wiki_refused = 0
     data = json.loads(body)
     if isinstance(data, dict) and "error" in data:
         raise RuntimeError(f"wiki error: {data['error']}")
