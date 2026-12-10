@@ -1,0 +1,114 @@
+{
+ "key": "api:/v2/achievements:2313",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2313"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2313,
+  "name": "The Minstrel I: The Experimental Focus",
+  "description": "Which came first, the critic or the egg? It is hard to tell, but the former seems to be well armed with the latter. Comprehend the nature of these critical missiles in order to take your first steps in creating the legendary precursor The Bard.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 71508,
+    "text": "Get hit by a Risen Chicken's egg."
+   },
+   {
+    "type": "Item",
+    "id": 74216,
+    "text": "Save the chickens trapped in the dust-mite twister in Dry Top."
+   },
+   {
+    "type": "Item",
+    "id": 71678,
+    "text": "Get turned into a chicken by the Skritt Burgler."
+   },
+   {
+    "type": "Item",
+    "id": 77191,
+    "text": "Complete the Out of Cluck achievement: While inside the Urban Battleground Fractal, kill all of the chickens in the city."
+   },
+   {
+    "type": "Item",
+    "id": 73559,
+    "text": "Put a chicken back in its cage in Degun Shun in Blazeridge Steppes."
+   },
+   {
+    "type": "Item",
+    "id": 73047,
+    "text": "Throw a karka egg at the Karka Queen in Southsun Cove."
+   },
+   {
+    "type": "Item",
+    "id": 76200,
+    "text": "Return a raven egg to a nest in Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 22935,
+    "text": "Watch the moa dance! Purchased from Moa Trainer Kappa in Beetletun, Queensdale after escorting her and her pygmy moas."
+   },
+   {
+    "type": "Item",
+    "id": 8614,
+    "text": "Purchase this common egg dish from Ainne in the Grove, Bryndora in Hoelbrak, Caeva in the Black Citadel, or Elnor in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 12352,
+    "text": "Purchase the recipe for this egg dish from Pochtecatl, near the Jelako Cliffrise of Bloodtide Coast, after defending him while he gathers griffon eggs."
+   },
+   {
+    "type": "Item",
+    "id": 8587,
+    "text": "Purchase the recipe for this egg dish from Drottot Lashtail near the Devourer's Mouth in Plains of Ashford."
+   },
+   {
+    "type": "Item",
+    "id": 12192,
+    "text": "Purchase the recipe for this egg dish from Assistant Chef Victor on the Scaver Plateau in Queensdale after collecting skale eggs for him."
+   },
+   {
+    "type": "Item",
+    "id": 75053,
+    "text": "Purchase the recipe for this egg dish from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 76944,
+    "text": "Purchase the recipe for this egg dish from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 76388,
+    "text": "Purchase the recipe for this egg dish from Grandmaster Craftsman Hobbs."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 15,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 73597,
+    "count": 1
+   }
+  ]
+ }
+}

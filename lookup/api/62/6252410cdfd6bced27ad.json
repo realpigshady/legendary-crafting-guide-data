@@ -1,0 +1,109 @@
+{
+ "key": "api:/v2/achievements:2479",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2479"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2479,
+  "name": "The Flameseeker Prophecies I: The Experimental Shield",
+  "description": "Tyria is a land of heroes and villains locked in eternal struggle. Attain the \"Anthology of Villains,\" and record the tales of the defeat of the most dastardly of their lot. Meditate upon the nature of villainy as you take the first steps in creating the legendary precursor known as The Chosen.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 74973,
+    "text": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 76441,
+    "text": "Bring an Anthology of Villains to the defeat of the leaders of the Molten Alliance in the Molten Boss Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75031,
+    "text": "Bring an Anthology of Villains to the defeat of Mai Trin in her boss fractal."
+   },
+   {
+    "type": "Item",
+    "id": 73082,
+    "text": "Bring an Anthology of Villains to examine the Broken Mursaat Statue at the top of the Vizier's Tower in the Straits of Devastation."
+   },
+   {
+    "type": "Item",
+    "id": 72207,
+    "text": "Bring an Anthology of Villains to the defeat of Taidha Covington on Laughing Gull Island in Bloodtide Coast."
+   },
+   {
+    "type": "Item",
+    "id": 72775,
+    "text": "Bring an Anthology of Villains to the defeat of Drakin Cinderspire in the Scorchlands of Iron Marches."
+   },
+   {
+    "type": "Item",
+    "id": 71958,
+    "text": "Bring an Anthology of Villains to examine the remains of Scarlet's ultimate machine in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 73725,
+    "text": "Bring an Anthology of Villains to the defeat of Draithor the Drill in the Blackroot Cut of Kessex Hills."
+   },
+   {
+    "type": "Item",
+    "id": 75682,
+    "text": "Bring an Anthology of Villains to the defeat of the Krait Blood Witch in Viathan Lake, Kessex Hills."
+   },
+   {
+    "type": "Item",
+    "id": 73437,
+    "text": "Bring an Anthology of Villains to the defeat of the spirit of the Demagogue in Aurora's Remains in Brisban Wildlands."
+   },
+   {
+    "type": "Item",
+    "id": 72565,
+    "text": "Bring an Anthology of Villains to the defeat of the Terror-Seven Krewe Leader and her pet Fluffy in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 73611,
+    "text": "Bring an Anthology of Villains to the defeat of the Infinity Coil Commander in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 76538,
+    "text": "Bring an Anthology of Villains to the defeat of the Svanir Shaman Chief at the Heart of Corruption in Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 74204,
+    "text": "Bring an Anthology of Villains to the defeat of Champion Frainn in the Great Oouo of Timberline Falls."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 14,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 75457,
+    "count": 1
+   }
+  ]
+ }
+}

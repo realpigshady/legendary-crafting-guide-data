@@ -1,0 +1,69 @@
+{
+ "key": "api:/v2/achievements:2637",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2637"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2637,
+  "name": "Frenzy I: The Experimental Harpoon Gun",
+  "description": "Fishing in Tyria is no pleasant day spent safely on the shore, waiting for a fish to take the bait. It is fought on the fish's home turf, a battle of fisherman against fish. And the fish fight back. Consider this as you take your first steps in crafting the legendary precursor Rage.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 76895,
+    "text": "Pulled from the Ancient Barracuda in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 72321,
+    "text": "Pulled from a Veteran Armored Fish in Malchor's Leap."
+   },
+   {
+    "type": "Item",
+    "id": 75657,
+    "text": "Pulled from a Veteran Electric Fish in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 70776,
+    "text": "Harvested from a Veteran Giant Arctic Jellyfish in Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 77158,
+    "text": "Harvested from the Veteran Spiketail fish of Diessa Plateau and Harathi Hinterlands."
+   },
+   {
+    "type": "Item",
+    "id": 75059,
+    "text": "Harvested from the Jellyfish Beast in the Underwater Ruins Fractal."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 6,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 74591,
+    "count": 1
+   }
+  ]
+ }
+}

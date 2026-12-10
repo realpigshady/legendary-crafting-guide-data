@@ -1,0 +1,104 @@
+{
+ "key": "api:/v2/achievements:2193",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2193"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2193,
+  "name": "Kudzu I: The Experimental Longbow",
+  "description": "Through flood, fire, and famine, the power of the plants survive. The story of its resilience and quiet power can be found in every root and stem, in every petal and leaf. Meditate on the power of such things as you begin your journey to create the legendary precursor, Leaf of Kudzu.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 72714,
+    "text": "Offered for purchase by the Heart of the Terebinth after successfully recovering the Revered Terebinth from the Nightmare Court."
+   },
+   {
+    "type": "Item",
+    "id": 76469,
+    "text": "Found in the Urban Battleground Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 77091,
+    "text": "Harvested occasionally from artichokes."
+   },
+   {
+    "type": "Item",
+    "id": 74504,
+    "text": "A perfect specimen picked from black crocus in Orr."
+   },
+   {
+    "type": "Item",
+    "id": 76306,
+    "text": "A perfect specimen picked from flowering cacti in the Maguuma Wastes."
+   },
+   {
+    "type": "Item",
+    "id": 70521,
+    "text": "A perfect specimen picked from the passiflora bushes of Southsun Cove."
+   },
+   {
+    "type": "Item",
+    "id": 74942,
+    "text": "Occasionally found growing as an offshoot from the Vinewrath in the Silverwastes."
+   },
+   {
+    "type": "Item",
+    "id": 75759,
+    "text": "A perfect specimen picked from the lotus plants of Orr."
+   },
+   {
+    "type": "Item",
+    "id": 76639,
+    "text": "This particular variety is only grown by the Mossman of the Swampland Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75771,
+    "text": "A very rare flower only found in Kessex Hills, within the Collapsed Observatory treasure room."
+   },
+   {
+    "type": "Item",
+    "id": 70783,
+    "text": "A very rare flower only found in Blazeridge Steppes, deep within Craze's Folly."
+   },
+   {
+    "type": "Item",
+    "id": 71911,
+    "text": "Found growing in the Tears of Itlaocol treasure room in Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 23611,
+    "text": "Purchased from the Nrocroc Chief after helping the Nrocroc tribe survive so close to Flame lands."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 13,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 72988,
+    "count": 1
+   }
+  ]
+ }
+}
