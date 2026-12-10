@@ -83,7 +83,7 @@ def apply(final: dict[str, dict], nodes: dict[str, dict], config: dict = CONFIG)
             n["sources"] = [src, *n["sources"]]
             st["pieces"] += 1
     unlock = {"achievement_id": second["achievement_id"], "achievement_name": second["name"], "wiki_page": second["name"],
-              "items": [], "items_per": "once"}
+              "items": [{"node_id": aid, "count": 1}, {"node_id": hid, "count": 1}], "items_per": "once"}
     sheets = {s["recipe_sheet"] for pieces in sets.values() for n in pieces for s in n["sources"] if s.get("recipe_sheet")}
     for nid in [config["insignia"], *sorted(sheets)]:
         for s in nodes[nid]["sources"]:

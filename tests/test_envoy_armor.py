@@ -39,7 +39,8 @@ def test_crafting_opens_with_the_second_collection():
     ea.apply(final, nodes)
     for i in ("item:80516", "item:900", "item:905"):
         u = nodes[i]["sources"][0]["unlock"]
-        assert u["achievement_id"] == 3012 and u["items"] == [] and u["items_per"] == "once"
+        assert u["achievement_id"] == 3012 and u["items_per"] == "once"
+        assert u["items"] == nodes["item:78938"]["sources"][0]["inputs"]   # the same collection as the chest, the same needs
 
 
 def test_a_pack_without_envoy_armor_is_left_alone():
