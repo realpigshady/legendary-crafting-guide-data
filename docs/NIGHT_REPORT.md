@@ -1,5 +1,5 @@
 # Night 2026-12-10  (status: open)
-Runs: data https://claude.ai/code/session_01T6dtVnsn3PaANN1K9RXxY5 02:12 London-
+Runs: data https://claude.ai/code/session_01T6dtVnsn3PaANN1K9RXxY5 02:12-03:36 London (D6 and D7 done, D8 stopped; no open data item left; no hand-over)
 
 Start of the night: the 2026-12-09 report says "Promoted" and data `night` (489c1ad) was an ancestor of data `main`, so `night` was moved forward to data `main` (948ae49) without a forced push. Open data items tonight: D6, D7, D8.
 
@@ -22,8 +22,45 @@ Start of the night: the 2026-12-09 report says "Promoted" and data `night` (489c
 - For Planner: when the addon reads `max_crafts_per_day`, the limit must stay one per item across its recipes; then the list `kTimeGatedCrafts` can go.
 - Night pack: published as `night-pack`, run 48458465566 (success, "Offline rebuild matches" green, `Publish` to `latest` skipped). Served `pack.json` 2,535,733 B, sha256 ef7d1d0b7398..., matches its checksum file; its nodes and activities equal the gated build (the Research Note gear list has today's prices). `latest` has the same release and file ids and sizes as before.
 
+### D7 Janthir map mastery times: done
+- Branch `night-2026-12-10-D7` (data repo): commit ad3e5bf (decision D7.1); merged into `night` as 1513916.
+- What changed: Lowland Shore Mastery (8275) and Janthir Syntri Mastery (8273) are planned as 6 steps of 50 minutes, 5 hours each, like the Castora masteries.
+- Gate: data tests 172 passed (1 new). Offline build: only the steps and minutes on the rewards of these two achievements differ. Addon regression on addon `main` 5a189b1 with `--pack data:de54504`: run 48460204954, exit 0, 0 failed; the only line that differs from the baselines is Klobjarne Geirr Cheapest. Source audit of Klobjarne Geirr (run 48463547093; it ends red because the legendary still has open flags): the `UNTIMED` lines of both masteries are gone; the three of the memory achievements (8449, 8442, 8505) stay, they are DATA_HANDOVER 34.
+- Plan moves: Klobjarne Geirr Cheapest, 73 days as before, 264 -> 265 h, 364 -> 363 g. Balanced and Fastest do not use the masteries and stay the same.
+  - The queue expected about +5 hours. The masteries do add 5 hours (each was 2.5 h, from the checker's stand-in of 10 steps of 15 minutes). But the planner also settled on a different mix of farm runs that is 3.6 hours shorter (249.7 -> 246.1 h): 4 fewer runs of Into the Spider's Lair, no Rift Tier 1, 2 and 3 farm hours, no Aetherblade Assault, one Dragon's End farmtrain fewer, one Bava Nisos farmtrain more. Net 263.9 -> 265.3 h. Why the planner did not find the shorter mix before was not looked into.
+  - No baseline accepted: the data lane does not edit the addon repo. At the promote, accept that one line in `all_v2`.
+- Decision log:
+  - D7.1 Put the time on the two named rewards only, or on every reward of the two masteries?
+    - Options: a) only Standing Stones Timepiece and Bearkin War Helm Choice Box; b) all eight pack items the two masteries give (also Curious Lowland Honeycomb, Honey Flower, Lowland Pine Log, Curious Mursaat Currency, Rotted Titan Amber, Charged Titan Ore).
+    - Pick: b, because the time belongs to the achievement, the existing list works that way and the Castora masteries already do it. Confidence high.
+    - Impact: the one plan line above.
+    - Undo: commit ad3e5bf.
+- For Planner: in that audit two accepted lines ask for a re-check (Philosopher's Stone, Seasoned Wood Plank) and four are no longer needed (Platinum Ore, Iron Ingot, Pile of Radiant Dust, Large Claw), all from the changed Cheapest route. The accepted file was not changed.
+- Night pack: published as `night-pack`, run 48463846402 (success, "Offline rebuild matches" green, `Publish` to `latest` skipped). Served `pack.json` 2,535,952 B, sha256 82c77052c0af..., matches its checksum file; its nodes and activities equal the gated build. Release 471699055 is still a pre-release with 12 files. `latest` has the same release and file ids and sizes as before the night. This pack holds D6 and D7, not D8.
+
+### D8 Homestead refining stations share one weekly limit each: stopped
+- Reason: a trade in the addon can hold only one weekly limit, which is the item's own stop condition. As soon as a trade has a shared limit (`cap_group`), the addon uses its `weekly_cap` as the shared limit and no longer gives the trade a limit of its own (`src/plan/v2/Engine.cpp` lines 924 and 983-986). So 200 trades a week per station and 100 a week per crop cannot both hold. This is Planner work. Not merged, not in the night pack.
+- What was tried: the data side is built on branch `night-2026-12-10-D8` (commit d48b506, with `night` merged in as 5818303): the 72 material trades without an upgrade share 200 a week per station, the 143 trades that need a Trade Efficiency upgrade are out, the Black Market and the achievement rewards are untouched, and the wiki's limit per material is kept in a new field `own_weekly_cap` that the addon does not read yet. Data tests 173 passed; only the three Refined Homestead items differ.
+- Measured with the source audit of Klobjarne Geirr only (run 48465420187, `--pack data:5818303`; no full regression, because nothing is merged):
+
+| Strategy | `night` with D7 | With the D8 branch |
+|---|---|---|
+| Cheapest | 73 days, 265.3 h, 236 g Trading Post | 97 days, 280.1 h, 237 g |
+| Balanced | 27 days, 53.5 h, 1,039 g | 27 days, 54.0 h, 1,071 g |
+| Fastest | 27 days, 51.3 h, 1,048 g | 27 days, 54.0 h, 1,071 g |
+
+- The shared limit works (the plans move). The lost limit shows in Balanced and Fastest: both make all 1,000 Refined Homestead Fiber from Raspberries in 27 days, 200 trades in each of 5 weeks, where the game allows 100 a week per crop. For ores and logs the lost limit does not matter: 250 a week per material can never be reached under 200 a week per station.
+- These numbers are not the owner's what-if (60 to 64 days): that one was on top of other fixes that are not in yet (DATA_HANDOVER 31 and others).
+- Decision log:
+  - D8.1 Merge the shared limit without the limit per crop, or stop?
+    - Options: a) merge, crops wrong by up to double; b) stop and keep the branch.
+    - Pick: b, the queue item says so. Confidence high.
+    - Impact: none, nothing merged.
+    - Undo: nothing to undo; the branch can be dropped.
+- Next: Planner reads `own_weekly_cap` as the trade's own weekly limit next to the shared one; then the branch can be gated in full and merged.
+
 ## For the owner
-- Nothing yet.
+- Nothing to decide and no guardrail in the way. D8 needs the small Planner change above before it can land.
 
 # Night 2026-12-09  (status: Promoted 2026-12-09: D4 promoted to data `main` (fast-forward to `36c1d22`) with decisions R0.1, D4.1, D4.2 (Nexus of Eternity challenge-mode Gold chest assumed large, kept by the owner 09:52 until there is data), D4.3; not published to `latest` until the Planner's `AddVault` merge (owner 2026-12-08 23:18))
 Runs: data https://claude.ai/code/session_01T6dtVoAYrSPxRJHeKQacfn 01:29-03:15 London (queue done: D4 was the only open data item; no hand-over)
