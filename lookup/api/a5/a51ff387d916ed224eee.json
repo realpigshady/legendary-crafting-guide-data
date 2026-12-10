@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/items:19621",
+ "request": {
+  "api": "/v2/items",
+  "id": "19621"
+ },
+ "fetched": "2026-12-10T12:39:05Z",
+ "source": "api",
+ "reply": {
+  "name": "Gift of Metal",
+  "description": "A gift of metal used to create generation one and two legendary weapons and the legendary back item Ad Infinitum.\n\nPurchase the recipe for this item from any Mystic Forge vendor and reach a weaponsmith rating of 400 to craft.",
+  "type": "Trophy",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 640,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 19621,
+  "chat_link": "[&AgGlTAAA]",
+  "icon": "https://render.guildwars2.com/file/FADDF94DAD6721344F300405E725AC2624330339/455802.png"
+ }
+}

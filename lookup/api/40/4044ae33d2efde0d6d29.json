@@ -1,0 +1,31 @@
+{
+ "key": "api:/v2/items:73537",
+ "request": {
+  "api": "/v2/items",
+  "id": "73537"
+ },
+ "fetched": "2026-12-10T12:39:05Z",
+ "source": "api",
+ "reply": {
+  "name": "Auric Ingot",
+  "description": "Used to craft Exalted weapon cores for use in Auric weapons.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73537,
+  "chat_link": "[&AgFBHwEA]",
+  "icon": "https://render.guildwars2.com/file/19D0522B1EEF07A6FD94285167F14CD1AC6FCE6B/1202988.png"
+ }
+}

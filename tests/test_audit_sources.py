@@ -50,7 +50,7 @@ def test_audit_sources():
     # the map vendor sells only after map completion (DATA_HANDOVER 10); the activity source is untouched
     v, a = nodes["item:106467"]["sources"]
     assert v["after_activity"] == "wiki:shipwreck_strand" and "after_activity" not in a
-    assert st["salvage_sources"] == 2 and st["extra_nodes"] == 86   # 13 + 62 boxes the overlay opens (Data 2026-12-04) + 10 + Vial of Awakened Blood
+    assert st["salvage_sources"] == 2 and st["extra_nodes"] == 89   # 13 + 62 boxes the overlay opens (Data 2026-12-04) + 10 + Vial of Awakened Blood + 3 sheets (DATA_HANDOVER 36)
     # Matrix Cube Key: the Fire Elemental yields it, the node names that activity (DATA_HANDOVER 21)
     assert final["evt:core-wb:fire_elemental"]["yields"] == [{"node_id": "item:19389", "count": 1}]
     assert nodes["item:19389"]["sources"] == [{"kind": "activity", "inputs": [], "activity_id": "evt:core-wb:fire_elemental", "extra_minutes": 30}]
