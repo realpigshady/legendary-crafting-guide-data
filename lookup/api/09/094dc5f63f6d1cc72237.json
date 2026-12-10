@@ -1,0 +1,118 @@
+{
+ "key": "api:/v2/achievements:3012",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "3012"
+ },
+ "fetched": "2026-12-10T18:27:53Z",
+ "source": "api",
+ "reply": {
+  "id": 3012,
+  "icon": "https://render.guildwars2.com/file/B0564CD9E97C6D630EA6C6A593DC6CDCC903F42D/1302678.png",
+  "name": "Envoy Armor II: Refined Armor",
+  "description": "To improve your Envoy Armor, it will take an incredible amount of aspected magical energy collected from across Tyria and the Mists.",
+  "requirement": "",
+  "locked_text": "Complete the Envoy Armor I collection, and then speak with a crafter in Lion's Arch who matches your chosen discipline: Muireall (Armorsmith), Giita (Tailor), or Hamil (Leatherworker).",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 78797,
+    "text": "Created by a master craftsman with 100 Crystalline Ingots."
+   },
+   {
+    "type": "Item",
+    "id": 78882,
+    "text": "Created by infusing the Crystalline Heart with octovine essence in Auric Basin."
+   },
+   {
+    "type": "Item",
+    "id": 78891,
+    "text": "Created by infusing the Crystalline Heart inside the Volcanic fractal."
+   },
+   {
+    "type": "Item",
+    "id": 78851,
+    "text": "Created by infusing the Crystalline Heart in the Snowblind fractal."
+   },
+   {
+    "type": "Item",
+    "id": 78998,
+    "text": "Created by infusing the Crystalline Heart after being buffeted by a wyvern in Verdant Brink."
+   },
+   {
+    "type": "Item",
+    "id": 78825,
+    "text": "Created by infusing the Crystalline Heart in the Aquatic Ruins fractal."
+   },
+   {
+    "type": "Item",
+    "id": 78962,
+    "text": "Created by infusing the Crystalline Heart in the ley lines underneath Dragon's Stand."
+   },
+   {
+    "type": "Item",
+    "id": 78937,
+    "text": "Created by infusing the Crystalline Heart high in the Great Tree in Tangled Depths."
+   },
+   {
+    "type": "Item",
+    "id": 78947,
+    "text": "Created by infusing the Crystalline Heart inside the Bastion of the Penitent."
+   },
+   {
+    "type": "Item",
+    "id": 78982,
+    "text": "Activate the Crystalline Heart and survive the Cairn the Indomitable encounter without being hit by Spatial Manipulation."
+   },
+   {
+    "type": "Item",
+    "id": 78899,
+    "text": "Activate the Crystalline Heart and survive the Recreation Sector in the Bastion of the Penitent after being protected by its defenses."
+   },
+   {
+    "type": "Item",
+    "id": 78933,
+    "text": "Activate the Crystalline Heart and use it to absorb energy from Rigom in the Bastion of the Penitent."
+   },
+   {
+    "type": "Item",
+    "id": 78898,
+    "text": "Activate the Crystalline Heart and survive the Deimos encounter in the Bastion of the Penitent."
+   },
+   {
+    "type": "Item",
+    "id": 78836,
+    "text": "Show penitence at the Tree of Solitude."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 7,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 78938,
+    "count": 1
+   }
+  ]
+ }
+}

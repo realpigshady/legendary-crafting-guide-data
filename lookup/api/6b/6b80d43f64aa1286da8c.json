@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/items:80516",
+ "request": {
+  "api": "/v2/items",
+  "id": "80516"
+ },
+ "fetched": "2026-12-10T18:27:52Z",
+ "source": "api",
+ "reply": {
+  "name": "Envoy Insignia",
+  "description": "Used in the crafting of Envoy armor pieces.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 80,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 80516,
+  "chat_link": "[&AgGEOgEA]",
+  "icon": "https://render.guildwars2.com/file/C904D7ABDA5B972F6F34FA5B6A9A5BBBC1E61D53/1201849.png"
+ }
+}

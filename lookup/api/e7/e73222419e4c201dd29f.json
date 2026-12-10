@@ -1,0 +1,138 @@
+{
+ "key": "api:/v2/achievements:2646",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2646"
+ },
+ "fetched": "2026-12-10T18:27:53Z",
+ "source": "api",
+ "reply": {
+  "id": 2646,
+  "icon": "https://render.guildwars2.com/file/B0564CD9E97C6D630EA6C6A593DC6CDCC903F42D/1302678.png",
+  "name": "Envoy Armor I: Experimental Armor",
+  "description": "The envoys shepherd the souls of the dead to their place in the Underworld. By studying spiritual energy, you may learn their secrets and start your journey toward building a truly legendary set of armor.",
+  "requirement": "",
+  "locked_text": "Defeat a raid boss. (Only available to owners of Guild Wars 2: Heart of Thorns.)",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 77467,
+    "text": "Acquire a Living Crystal from the Earth Elemental in the Tangled Depths and use it to capture energy left over in the pillars after defeating the Vale Guardian in Spirit Vale."
+   },
+   {
+    "type": "Item",
+    "id": 77348,
+    "text": "Acquire a Soul Mirror from Burnisher Kengo in Auric Basin and use it to capture spectral energy from the lit ghost sconce at the exit of the Spirit Woods in Spirit Vale."
+   },
+   {
+    "type": "Item",
+    "id": 77290,
+    "text": "Use an Energy Crystal from the Vale Guardian in Spirit Vale to capture Auric energy from the Inner Chamber of Tarir, the Forgotten City."
+   },
+   {
+    "type": "Item",
+    "id": 77343,
+    "text": "Infuse Spirit Threads from Gorseval the Multifarious in Spirit Vale with ley-line energy released when defeating a chak gerent near the Ley-Line Confluence in the Tangled Depths. Combine 5 Energized Spirit Threads to create a Spirit Weave."
+   },
+   {
+    "type": "Item",
+    "id": 77398,
+    "text": "Collect Ectoplasmic Residue from the Spirit Woods and use it to create Coagulated Ectoplasm."
+   },
+   {
+    "type": "Item",
+    "id": 77452,
+    "text": "Collect a Flame Core from the chest after defeating Sabetha the Saboteur."
+   },
+   {
+    "type": "Item",
+    "id": 77433,
+    "text": "Collect Powdered Aurillium from high above central Tarir and combine it with Bloodstone Powder from Salvation Pass in the Forsaken Thicket."
+   },
+   {
+    "type": "Item",
+    "id": 77431,
+    "text": "Create a Mushroom Medley by combining a Noxious Mushroom Cap, Mushroom Emperor Gills, an Orrian Truffle, and a Sawgill Mushroom."
+   },
+   {
+    "type": "Item",
+    "id": 77460,
+    "text": "Collect a Giant Beehive from the trees high above Salvation Pass."
+   },
+   {
+    "type": "Item",
+    "id": 77416,
+    "text": "Collect a vial of water from the fountains in the Temple of Salvation."
+   },
+   {
+    "type": "Item",
+    "id": 77402,
+    "text": "Create a Spirit Quest Tonic by combining Arcane Dust, Mushroom Medley, a Giant Beehive, and a Vial of Forsaken Thicket Waters."
+   },
+   {
+    "type": "Item",
+    "id": 77445,
+    "text": "Collect a Bloodstone Fragment from the chest after defeating Matthias Gabrel."
+   },
+   {
+    "type": "Item",
+    "id": 77305,
+    "text": "Collect a Bloodstone Battery from the Stronghold of the Faithful and charge it with energy using the machinery at Rata Novus."
+   },
+   {
+    "type": "Item",
+    "id": 77421,
+    "text": "Collect a Stone Soul after defeating the Keep Construct and use chak goop to free the soul inside."
+   },
+   {
+    "type": "Item",
+    "id": 77336,
+    "text": "Trade with Scavenger Rakatin in Auric Basin to acquire a piece of Polished Aurillium and use it to capture the tormented energies of the Twisted Castle."
+   },
+   {
+    "type": "Item",
+    "id": 77384,
+    "text": "Purchase Itzel Spirit Poison from Jaka Itzel, and use it while defeating the Keep Construct."
+   },
+   {
+    "type": "Item",
+    "id": 77439,
+    "text": "Found inside the Twisted Castle."
+   },
+   {
+    "type": "Item",
+    "id": 77369,
+    "text": "Collect a White Mantle Ritual Goblet from the chest after defeating Xera."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 6,
+    "points": 1
+   },
+   {
+    "count": 12,
+    "points": 3
+   },
+   {
+    "count": 18,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 77392,
+    "count": 1
+   }
+  ]
+ }
+}
