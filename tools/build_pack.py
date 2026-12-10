@@ -49,6 +49,7 @@ import audit_sources  # noqa: E402
 import achievement_progress  # noqa: E402
 import envoy_armor  # noqa: E402
 import daily_crafts  # noqa: E402
+import homestead_refining  # noqa: E402
 import laurel_sources  # noqa: E402
 import renown_hearts  # noqa: E402
 import research_note_gear as rng  # noqa: E402
@@ -578,6 +579,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     stats["daily_crafts"], dwarn = daily_crafts.apply(nodes)
     warnings += dwarn
     print(f"daily crafts: {stats['daily_crafts']}")
+    # homestead refining stations: one shared weekly limit each (config/homestead_refining.json, DATA_HANDOVER 33)
+    stats["homestead_refining"], hwarn = homestead_refining.apply(nodes)
+    warnings += hwarn
+    print(f"homestead refining: {stats['homestead_refining']}")
     def places(names: list[str]) -> dict[str, list[dict]]:
         try:
             return smw.get("place", names)
