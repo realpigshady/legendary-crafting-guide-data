@@ -1,4 +1,4 @@
-# Night 2026-12-10  (status: open)
+# Night 2026-12-10  (status: Promoted 2026-12-10: D6 and D7 promoted to data `main` (fast-forward to `ba7779d`) with decisions D6.1 and D7.1 (owner 10:14); published as `pack-20261210-1025` (run 48523156249); addon baseline accepted for Klobjarne Geirr Cheapest (regression 48523229168, accept 48524022003), and the published pack plans the same (regression 48525023687 with `--pack latest`, no difference); D8 stopped, branch `night-2026-12-10-D8` kept until Planner reads `own_weekly_cap`)
 Runs: data https://claude.ai/code/session_01T6dtVnsn3PaANN1K9RXxY5 02:12-03:36 London (D6 and D7 done, D8 stopped; no open data item left; no hand-over)
 
 Start of the night: the 2026-12-09 report says "Promoted" and data `night` (489c1ad) was an ancestor of data `main`, so `night` was moved forward to data `main` (948ae49) without a forced push. Open data items tonight: D6, D7, D8.
