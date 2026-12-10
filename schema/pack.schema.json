@@ -185,6 +185,13 @@
                     "null"
                   ]
                 },
+                "max_crafts_per_day": {
+                  "description": "craft sources only: crafts of this item a day per account, shared by all its craft sources",
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
                 "activity_id": {
                   "type": [
                     "string",

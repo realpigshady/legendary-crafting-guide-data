@@ -59,6 +59,9 @@ tools/research_note_gear.py + config/research_note_gear.json
                        from the official API (lowest listing, notes by a rarity/level/type
                        rule), the 20 cheapest in the pack as research_note_gear; the inputs
                        of the cheapest 200 kept in snapshot/research-note-gear.json
+tools/daily_crafts.py + config/daily_crafts.json
+                       items crafted once a day per account (API /v2/dailycrafting):
+                       max_crafts_per_day on their craft sources, shared by an item's recipes
 tests/                 parser tests (offline)
 ```
 
