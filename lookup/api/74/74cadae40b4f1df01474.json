@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:71585",
+ "request": {
+  "api": "/v2/items",
+  "id": "71585"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Energy",
+  "description": "Contains the Essence of Energy and recipes for completing Zap.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71585,
+  "chat_link": "[&AgGhFwEA]",
+  "icon": "https://render.guildwars2.com/file/399D7541590FC92E1D02A59AE6EF1BB1A2F80E06/1204781.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:72028",
+ "request": {
+  "api": "/v2/items",
+  "id": "72028"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Legendary Mace Crafting",
+  "description": "Contains the book \"Expertise in Mace Crafting\" and recipes for second-tier The Energizer.",
+  "type": "Container",
+  "level": 80,
+  "rarity": "Rare",
+  "vendor_value": 198,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72028,
+  "chat_link": "[&AgFcGQEA]",
+  "icon": "https://render.guildwars2.com/file/FB77E4D90EF9A04543F75CC86D5194802B7E6354/1204756.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

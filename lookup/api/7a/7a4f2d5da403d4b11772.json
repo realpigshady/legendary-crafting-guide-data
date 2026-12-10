@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:72111",
+ "request": {
+  "api": "/v2/items",
+  "id": "72111"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Advanced Daysword Crafting",
+  "description": "Contains the book \"Expertise in Daysword Crafting\" and recipes for second-tier Dawn.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72111,
+  "chat_link": "[&AgGvGQEA]",
+  "icon": "https://render.guildwars2.com/file/FDFAB1E7C62D02C9682D4308772A08099D48C2A4/1204744.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

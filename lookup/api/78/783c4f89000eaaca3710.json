@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:73865",
+ "request": {
+  "api": "/v2/items",
+  "id": "73865"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Dragons",
+  "description": "Contains the Essence of Dragons and recipes for first-tier Tooth of Frostfang.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73865,
+  "chat_link": "[&AgGJIAEA]",
+  "icon": "https://render.guildwars2.com/file/1FED355C02AA6438A8BA7010C894212EEAD702B2/1204734.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

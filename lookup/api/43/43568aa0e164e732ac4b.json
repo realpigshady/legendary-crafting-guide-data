@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:70770",
+ "request": {
+  "api": "/v2/items",
+  "id": "70770"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Diving",
+  "description": "Contains the Essence of Diving and recipes for completing Carcharias.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 70770,
+  "chat_link": "[&AgFyFAEA]",
+  "icon": "https://render.guildwars2.com/file/0FBD162CE52F2EE56FE3A8EA36F5F1222B0A12FC/1204775.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

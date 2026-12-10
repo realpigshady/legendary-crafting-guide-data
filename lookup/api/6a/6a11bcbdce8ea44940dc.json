@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:77116",
+ "request": {
+  "api": "/v2/items",
+  "id": "77116"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of the Celebration",
+  "description": "Contains an Essence of the Celebration and recipes for completing The Energizer.",
+  "type": "Container",
+  "level": 80,
+  "rarity": "Rare",
+  "vendor_value": 198,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 77116,
+  "chat_link": "[&AgE8LQEA]",
+  "icon": "https://render.guildwars2.com/file/A6E8DB1AFBAA40033F484003EE9BDE46E400D224/1204757.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}
