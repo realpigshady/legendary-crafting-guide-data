@@ -1,0 +1,30 @@
+{
+ "_note": "Perfected Envoy's first set (owner 2026-12-10 18:25: yes, add it). The collection Envoy Armor II: Refined Armor (API 3012, 14 items) gives the Chest of Refined Envoy Armor (API reward 78938): a choice of one weight, all six Refined Envoy pieces of it (wiki Chest of Refined Envoy Armor revid 2642955; contents rows 'Guaranteed'). It opens after Envoy Armor I: Experimental Armor (API 2646, 18 items; wiki Envoy Armor II revid 3215903). Crafting a piece needs an Envoy Insignia, 'only available after successful completion' of Envoy Armor II (wiki Envoy Insignia revid 2322717), and a recipe sheet sold after it: both carry unlock (the addon opens them with the achievement).",
+ "second": {
+  "achievement_id": 3012, "name": "Envoy Armor II: Refined Armor", "steps": 14, "step_minutes": 15,
+  "_step_minutes": "PROPOSED, not confirmed by the owner: 3.5 hours for the 14 hearts",
+  "chest": {"item_id": 78938, "name": "Chest of Refined Envoy Armor"}
+ },
+ "first": {
+  "achievement_id": 2646, "name": "Envoy Armor I: Experimental Armor", "steps": 18, "step_minutes": 10,
+  "_step_minutes": "PROPOSED, not confirmed by the owner: 3 hours on top of the raid bosses the plan kills for Legendary Insights anyway",
+  "_costs": "research Perfected Envoy 01-envoy-armor-i: Itzel Spirit Poison 100 Airship Part + 1 gold (Itzel Mastery Vendor), Polished Aurillium 1 Provisioner Token (Scavenger Rakatin)",
+  "costs": [{"node_id": "currency:19", "count": 100}, {"node_id": "currency:1", "count": 10000}, {"node_id": "currency:29", "count": 1}]
+ },
+ "heart": {
+  "item_id": 78797, "name": "Crystalline Heart", "inputs": [{"node_id": "item:46683", "count": 100}],
+  "_source": "wiki Crystalline Heart revid 2952335: 100 Crystalline Ingots to Giita, Hamil or Muireall in Lion's Arch; one heart serves the whole collection",
+  "npcs": ["Giita", "Hamil", "Muireall"]
+ },
+ "thread": {
+  "item_id": 77372, "name": "Spirit Thread", "count": 5,
+  "_source": "wiki Spirit Thread revid 3216797: from Gorseval once a week while Envoy Armor I is open; five, each infused at a Chak Gerent (several in one event), make the Spirit Weave (revid 3216796)",
+  "activity": {"id": "raid:gorseval", "name": "Gorseval", "wiki_page": "Gorseval the Multifarious", "expansion": "hot", "map_ids": [1062]}
+ },
+ "insignia": "item:80516",
+ "weights": {
+  "Light": ["Refined Envoy Cowl", "Refined Envoy Mantle", "Refined Envoy Vestments", "Refined Envoy Gloves", "Refined Envoy Pants", "Refined Envoy Shoes"],
+  "Medium": ["Refined Envoy Mask", "Refined Envoy Shoulderpads", "Refined Envoy Jerkin", "Refined Envoy Vambraces", "Refined Envoy Leggings", "Refined Envoy Boots"],
+  "Heavy": ["Refined Envoy Helmet", "Refined Envoy Pauldrons", "Refined Envoy Breastplate", "Refined Envoy Gauntlets", "Refined Envoy Tassets", "Refined Envoy Greaves"]
+ }
+}

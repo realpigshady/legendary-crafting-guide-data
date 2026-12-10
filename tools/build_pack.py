@@ -47,6 +47,7 @@ import activity_matches as amatch  # noqa: E402
 import activity_categories as acats  # noqa: E402
 import audit_sources  # noqa: E402
 import achievement_progress  # noqa: E402
+import envoy_armor  # noqa: E402
 import daily_crafts  # noqa: E402
 import laurel_sources  # noqa: E402
 import renown_hearts  # noqa: E402
@@ -565,6 +566,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     stats["achievement_progress"], pwarn = achievement_progress.apply(final, nodes)
     warnings += pwarn
     print(f"achievement progress: {stats['achievement_progress']}")
+    # Perfected Envoy's first set: the two Envoy collections and the chest they give (owner 2026-12-10)
+    stats["envoy_armor"], ewarn = envoy_armor.apply(final, nodes)
+    warnings += ewarn
+    print(f"envoy armor: {stats['envoy_armor']}")
     # Laurels (DATA_HANDOVER 30): the vault's weekly chest and the Bag of Laurels it sells (config/laurel_sources.json)
     stats["laurel_sources"], lwarn = laurel_sources.apply(final, nodes, store)
     warnings += lwarn
