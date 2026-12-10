@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:8442",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8442"
+ },
+ "fetched": "2026-12-10T13:00:21Z",
+ "source": "api",
+ "reply": {
+  "id": 8442,
+  "name": "Klobjarne Geirr: Raid or Convergence Victories",
+  "description": "This achievement can be reset by purchasing Recollection of Bearkin's Victories to acquire additional copies of the reward.",
+  "requirement": "Complete Janthir Wilds Convergences or Raids. Raids will grant more progress.",
+  "locked_text": "Purchase the item Recollection of Bearkin's Victories from a vendor in Maul Boneyards in Lowland Shore.",
+  "type": "Default",
+  "flags": [
+   "Repeatable",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 100,
+    "points": 5
+   }
+  ],
+  "point_cap": 5,
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 103833,
+    "count": 1
+   }
+  ]
+ }
+}
