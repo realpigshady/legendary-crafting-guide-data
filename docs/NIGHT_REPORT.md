@@ -1,3 +1,16 @@
+# Night 2026-12-10  (status: open)
+Runs: data https://claude.ai/code/session_01T6dtVnsn3PaANN1K9RXxY5 02:12 London-
+
+Start of the night: the 2026-12-09 report says "Promoted" and data `night` (489c1ad) was an ancestor of data `main`, so `night` was moved forward to data `main` (948ae49) without a forced push. Open data items tonight: D6, D7, D8.
+
+## Rule changes
+- None.
+
+## Items
+
+## For the owner
+- Nothing yet.
+
 # Night 2026-12-09  (status: Promoted 2026-12-09: D4 promoted to data `main` (fast-forward to `36c1d22`) with decisions R0.1, D4.1, D4.2 (Nexus of Eternity challenge-mode Gold chest assumed large, kept by the owner 09:52 until there is data), D4.3; not published to `latest` until the Planner's `AddVault` merge (owner 2026-12-08 23:18))
 Runs: data https://claude.ai/code/session_01T6dtVoAYrSPxRJHeKQacfn 01:29-03:15 London (queue done: D4 was the only open data item; no hand-over)
 
