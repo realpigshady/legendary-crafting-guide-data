@@ -2014,7 +2014,7 @@
     ]
   },
   "vendor_after_activity": {
-    "_note": "DATA_HANDOVER 10: the map vendors (50 g + 300,000 karma) sell these only after the first copy, which the activity gives (story chapter Path of Divinity; map completion). Each vendor source gets after_activity = that activity: the planner may only buy once the activity is done (Planner reads it; the addon ignores the field until then). Survivor's Enchanted Compass and Seer Wreath of Service need nothing here: their vendors' requirement names the mastery that rewards them, so plan::VendorAfterReward already treats them as re-buys.",
+    "_note": "DATA_HANDOVER 10: the map vendors (50 g + 300,000 karma) sell these only after the first copy, which the activity gives (story chapter Path of Divinity; map completion). Each vendor source gets after_activity = that activity: the planner may only buy once the activity is done (Planner reads it; the addon ignores the field until then). Survivor's Enchanted Compass and Seer Wreath of Service need nothing here: their vendors' requirement names the mastery that rewards them, so plan::VendorAfterReward already treats them as re-buys. DATA_HANDOVER 31 (2): Gift of Lowland Shore and Gift of Janthir Syntri (wiki requirement: character already completed the map). Gift of Mistburned Barrens is not here: its row asks for the heart, not for map completion.",
     "items": {
       "Gift of the Tides": {
         "item_id": 106275,
@@ -2027,6 +2027,14 @@
       "Gift of Starlit Weald Exploration": {
         "item_id": 106672,
         "activity": "wiki:starlit_weald"
+      },
+      "Gift of Lowland Shore": {
+        "item_id": 102929,
+        "activity": "wiki:lowland_shore"
+      },
+      "Gift of Janthir Syntri": {
+        "item_id": 102958,
+        "activity": "wiki:janthir_syntri"
       }
     }
   },

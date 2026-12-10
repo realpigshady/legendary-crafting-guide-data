@@ -49,6 +49,7 @@ import audit_sources  # noqa: E402
 import achievement_progress  # noqa: E402
 import daily_crafts  # noqa: E402
 import laurel_sources  # noqa: E402
+import renown_hearts  # noqa: E402
 import research_note_gear as rng  # noqa: E402
 
 FORMAT_VERSION = 1
@@ -582,6 +583,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     print(f"vendor waypoints: {vw['with_waypoint']}/{vw['vendors']} vendors ({vw['maps_indexed']} maps indexed)")
     if not maps:
         warnings.append("vendor waypoints: no map index (API down and nothing stored)")
+    # daily renown hearts as runs and the offers they open (DATA_HANDOVER 31, 32; publish only with Planner's R31)
+    stats["renown_hearts"], hwarn = renown_hearts.apply(final, nodes)
+    warnings += hwarn
+    print(f"renown hearts: {stats['renown_hearts']}")
     # festivals: windows from each festival page, tags on activities and vendor sources.
     # Catalog entries keep their _page/_cats/_map until here (stripped below).
     festivals, fwarn = fest.windows(store)
