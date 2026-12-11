@@ -20,6 +20,10 @@
     "^Glory to the ",
     "^Death to the "
   ],
+  "repeatable_kept_once": {
+    "_note": "DATA_HANDOVER 40 (2026-12-11): every reward source whose achievement the official API flags Repeatable (/v2/achievements flags) gets repeatable: true in the builder (mark_repeatable_rewards). Achievements listed here keep the once-only reading although the API flags them Repeatable, each with its reason; the build warns when one is no longer flagged.",
+    "4079": "New Year's Benevolence (Fine Essence of Luck): repeatable only during Lunar New Year (wiki: New Year's Customs, a festival category). A reward source carries no festival window, so a repeat would be planned out of season; kept once until reward sources can carry one."
+  },
   "trading_post_only": {
     "_note": "Items planned as Trading Post buys only (owner 2026-11-17): Shard of Glory is bought or earned in PvP; PvP is not planned yet, so its League Slayer season rewards, PvP Rush and the League Vendor are left out. Drop an item here once its other sources are planned.",
     "items": [

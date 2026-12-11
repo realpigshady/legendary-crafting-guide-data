@@ -162,7 +162,7 @@ class Http:
             return 0
         removed = 0
         for p in self.dir.rglob("*.json"):
-            if p == self._index_path or p.name in ("item-flags.json", "activity-catalog.json", "map-index.json", rng.SNAPSHOT_NAME) or p.relative_to(self.dir).parts[0] in ("wiki-pages", "wiki-sources"):
+            if p == self._index_path or p.name in ("item-flags.json", "achievement-flags.json", "activity-catalog.json", "map-index.json", rng.SNAPSHOT_NAME) or p.relative_to(self.dir).parts[0] in ("wiki-pages", "wiki-sources"):
                 continue   # wiki-pages/ belongs to the PageStore (revision-checked, not URL-keyed)
             key = self._key(p)
             if key not in self._used:
@@ -333,6 +333,50 @@ def untradeable_ids(http: Http, ids: list[int]) -> set[int]:
     return out
 
 
+def repeatable_achievement_ids(http: Http, ids: list[int]) -> set[int]:
+    """Achievements the official API flags ``Repeatable`` (``/v2/achievements`` ``flags``; DATA_HANDOVER 40).
+
+    Kept per id in snapshot/achievement-flags.json, like item-flags.json: the ids asked depend on the
+    reward sources this run found, so a URL-keyed snapshot alone misses them when the API is down."""
+    path = http.dir / "achievement-flags.json"
+    known: dict[str, bool] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    before = dict(known)
+    want = sorted(set(ids))
+    for i in range(0, len(want), 200):
+        part = want[i:i + 200]
+        try:
+            achs = http.get_json(f"{GW2_API}/v2/achievements?ids={','.join(map(str, part))}", max_age_h=24 * 7)
+        except SourceDown:
+            achs = []
+        for a in achs if isinstance(achs, list) else []:
+            known[str(a["id"])] = "Repeatable" in (a.get("flags") or [])
+    if known != before:
+        path.write_text(json.dumps(dict(sorted(known.items(), key=lambda kv: int(kv[0]))), indent=0) + "\n", encoding="utf-8")
+    return {i for i in want if known.get(str(i))}
+
+
+def mark_repeatable_rewards(http: Http, nodes: dict) -> tuple[dict, list[str]]:
+    """``repeatable: true`` on every achievement reward source whose achievement the API flags Repeatable
+    (DATA_HANDOVER 40: Fractalline Spark's Incursive Investigation: Infinite Recursion, 8814), except those
+    config/extra_sources.json ``repeatable_kept_once`` keeps once, each with its reason."""
+    keep = {int(k): v for k, v in wp._EXTRA_CFG.get("repeatable_kept_once", {}).items() if not k.startswith("_")}
+    srcs = [s for n in nodes.values() for s in n["sources"] if s.get("kind") == "reward" and s.get("achievement_id")]
+    flagged = repeatable_achievement_ids(http, [s["achievement_id"] for s in srcs])
+    marked, kept, warn = set(), set(), []
+    for s in srcs:
+        aid = s["achievement_id"]
+        if aid not in flagged or s.get("repeatable"):
+            continue
+        if aid in keep:
+            kept.add(aid)
+            continue
+        s["repeatable"] = True
+        marked.add(aid)
+    warn += [f"repeatable kept once: {a} is no longer flagged Repeatable by the API; drop it from repeatable_kept_once"
+             for a in sorted(set(keep) - flagged)]
+    return {"api_repeatable": len(flagged), "marked": sorted(marked), "kept_once": sorted(kept)}, warn
+
+
 def currency_ids(http: Http) -> dict[str, int]:
     try:
         cur = http.get_json(f"{GW2_API}/v2/currencies?ids=all", max_age_h=24 * 7)
@@ -428,6 +472,8 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
                     "item_id": item["id"],
                     "root_node_id": f"item:{item['id']}" if f"item:{item['id']}" in tree.nodes else root_of.get(title, f"item:{item['id']}"),
                     "weapon_type": item.get("details", {}).get("type"),
+                    # one piece per account (owner 2026-12-11 11:33, DATA_HANDOVER 41): the API item flag
+                    **({"unique": True} if "Unique" in (item.get("flags") or []) else {}),
                     **(armor_set_fields(title, item) if fam_id == "armor" else {}),
                 })
 
@@ -583,6 +629,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     stats["homestead_refining"], hwarn = homestead_refining.apply(nodes)
     warnings += hwarn
     print(f"homestead refining: {stats['homestead_refining']}")
+    # achievements the official API flags Repeatable (DATA_HANDOVER 40): their reward sources can be earned again
+    stats["repeatable_rewards"], rwarn = mark_repeatable_rewards(http, nodes)
+    warnings += rwarn
+    print(f"repeatable rewards: {stats['repeatable_rewards']}")
     def places(names: list[str]) -> dict[str, list[dict]]:
         try:
             return smw.get("place", names)
