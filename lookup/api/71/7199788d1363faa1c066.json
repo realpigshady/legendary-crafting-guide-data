@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:105311",
+ "request": {
+  "api": "/v2/items",
+  "id": "105311"
+ },
+ "fetched": "2026-12-11T14:39:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Eikasia, Mists-Grasper Choice",
+  "description": "Double-click to open.\nChoose a piece of legendary armor to be placed in your Legendary Armory.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 105311,
+  "chat_link": "[&AgFfmwEA]",
+  "icon": "https://render.guildwars2.com/file/809ECF06F7FEE271DF0E064FB46070293236F508/3691044.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}
