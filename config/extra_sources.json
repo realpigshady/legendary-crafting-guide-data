@@ -22,6 +22,7 @@
   ],
   "repeatable_kept_once": {
     "_note": "DATA_HANDOVER 40 (2026-12-11): every reward source whose achievement the official API flags Repeatable (/v2/achievements flags) gets repeatable: true in the builder (mark_repeatable_rewards). Achievements listed here keep the once-only reading although the API flags them Repeatable, each with its reason; the build warns when one is no longer flagged.",
+    "8814": "Incursive Investigation: Infinite Recursion (Fractalline Spark, Eikasia's other weights): repeatable in the API and on the wiki, but the research layer makes each Spark take an Eikasia, Mists-Grasper Choice (the meta's reward) as an input, so a second copy fails the second-copy check ('Fractalline Spark not planned again'). Held until Eikasia's Choice route lands (data branch data-eikasia-choice, with which the check is 0 failed); then drop this line.",
     "4079": "New Year's Benevolence (Fine Essence of Luck): repeatable only during Lunar New Year (wiki: New Year's Customs, a festival category). A reward source carries no festival window, so a repeat would be planned out of season; kept once until reward sources can carry one."
   },
   "trading_post_only": {
