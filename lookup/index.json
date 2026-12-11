@@ -9087,6 +9087,10 @@
   "file": "ask/8b/8b86ae4a3dd860bfd469.json",
   "fetched": "2026-12-08T14:54:11Z"
  },
+ "ask:[[Contains item in reward track::Eikasia, Mists-Grasper Choice;?;?;?]]|?Contains item in reward track|limit=500|offset=0": {
+  "file": "ask/d9/d94331e157fc845af8e4.json",
+  "fetched": "2026-12-11T14:38:49Z"
+ },
  "ask:[[Contains item in reward track::Laurel;?;?;?]]|?Contains item in reward track": {
   "file": "ask/29/2908b8a50576813ac725.json",
   "fetched": "2026-12-08T23:12:14Z"
@@ -9130,6 +9134,10 @@
  "ask:[[Contains item::Diviner's Mist Shard Coronet||Diviner's Mist Shard Gambeson]]|?Contains item|?Has canonical name|limit=50": {
   "file": "ask/81/813db4d35e253b6a68f4.json",
   "fetched": "2026-12-08T13:52:41Z"
+ },
+ "ask:[[Contains item::Eikasia, Mists-Grasper Choice]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500|offset=0": {
+  "file": "ask/2a/2a30f3a19d6c66fbc83a.json",
+  "fetched": "2026-12-11T14:38:47Z"
  },
  "ask:[[Contains item::Glob of Ectoplasm||Honey Flower||Jar of Vegetable Oil||Jar of Vinegar||Jug of Water||Lowland Pine Log]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500|offset=0": {
   "file": "ask/2b/2b4423bda3cf2e8298d5.json",
@@ -9210,6 +9218,10 @@
  "ask:[[Gives item::Chest of the End||Chest of the Garden||Chest of the Hunt (mace)||Chest of the Hunt (short bow)||Chest of the Krait||Chest of the Ooze||Chest of the Tiger||Chest of the Wild Spirit||Tricks and Tips for Advanced Axe Crafting||Tricks and Tips for Advanced Dagger Crafting]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical|limit=500": {
   "file": "ask/84/84b821302f58fa2a077a.json",
   "fetched": "2026-12-10T14:37:43Z"
+ },
+ "ask:[[Gives item::Eikasia, Mists-Grasper Choice]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical|limit=500|offset=0": {
+  "file": "ask/27/27c48aa89d6727d7a7ac.json",
+  "fetched": "2026-12-11T14:38:43Z"
  },
  "ask:[[Gives item::Laurel]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical": {
   "file": "ask/fe/fe1d7af792d8a2b386dc.json",
@@ -9395,6 +9407,10 @@
   "file": "ask/5a/5a6fad451a00aa6c2046.json",
   "fetched": "2026-12-08T13:48:29Z"
  },
+ "ask:[[Rewards item::Eikasia, Mists-Grasper Choice]]|?Rewards item|?Rewarded by|?Rewarded by.Has context|?Rewarded by.Has location type|?Has rewarded item chance|?Has rewarded item quantity|limit=500|offset=0": {
+  "file": "ask/6e/6e0d9ffc70fbb243cc7c.json",
+  "fetched": "2026-12-11T14:38:44Z"
+ },
  "ask:[[Rewards item::Laurel]]|?Rewards item|?Rewarded by|?Rewarded by.Has context|?Rewarded by.Has location type|?Has rewarded item chance|?Has rewarded item quantity": {
   "file": "ask/6b/6bd3ff6bd78860bd45e8.json",
   "fetched": "2026-12-08T23:12:08Z"
@@ -9402,6 +9418,10 @@
  "ask:[[Rewards item::Recipe: Ascended Inscription||Recipe: Sigil of Air||Recipe: Sigil of Fire||Recipe: Sigil of Ice||Recipe: Plate of Spicy Herbed Chicken||Recipe: Spicy Marinated Mushroom]]|?Rewards item|?Rewarded by|?Rewarded by.Has context|?Rewarded by.Has location type|?Has rewarded item chance|?Has rewarded item quantity|limit=500": {
   "file": "ask/25/25b87c5e44b38437ebd2.json",
   "fetched": "2026-12-10T14:38:05Z"
+ },
+ "ask:[[Salvages into::Eikasia, Mists-Grasper Choice]]|?Salvages into|?Has canonical name|limit=500|offset=0": {
+  "file": "ask/92/92092f4d8beceddfa9bd.json",
+  "fetched": "2026-12-11T14:38:46Z"
  },
  "ask:[[Salvages into::Laurel]]|?Salvages into|?Has canonical name": {
   "file": "ask/cb/cb94f6087552fdb40415.json",
@@ -9546,6 +9566,10 @@
  "ask:[[Sells item::Crafter's Supply Bag]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60": {
   "file": "ask/2c/2c6d7f8e6b3a76815c88.json",
   "fetched": "2026-12-07T10:48:15Z"
+ },
+ "ask:[[Sells item::Eikasia, Mists-Grasper Choice]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has vendor.Has context|?Has item cost|?Has item quantity|?Located in|?Has requirement|?Is historical|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=500|offset=0": {
+  "file": "ask/68/68b8226e7d051e5d185d.json",
+  "fetched": "2026-12-11T14:38:41Z"
  },
  "ask:[[Sells item::Extra-Large Calcified Gasp]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|limit=60": {
   "file": "ask/bf/bf5ae767806dcd6ad06c.json",

@@ -1,0 +1,48 @@
+{
+ "key": "ask:[[Salvages into::Eikasia, Mists-Grasper Choice]]|?Salvages into|?Has canonical name|limit=500|offset=0",
+ "request": {
+  "ask": "[[Salvages into::Eikasia, Mists-Grasper Choice]]|?Salvages into|?Has canonical name|limit=500|offset=0"
+ },
+ "fetched": "2026-12-11T14:38:46Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Salvages into",
+     "key": "Salvages_into",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has canonical name",
+     "key": "Has_canonical_name",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": [],
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "3db9bf7589a608d23c094b2454635a7b",
+    "count": 0,
+    "offset": 0,
+    "source": "",
+    "time": "0.001642"
+   }
+  }
+ }
+}
