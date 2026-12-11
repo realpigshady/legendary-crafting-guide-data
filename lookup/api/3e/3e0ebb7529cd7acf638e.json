@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5882",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5882"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5882,
+  "name": "Return to Voice in the Deep",
+  "description": "",
+  "requirement": "Complete the story mission Voice in the Deep in Living World Icebrood Saga Episode 2.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 92272,
+    "count": 10
+   }
+  ]
+ }
+}

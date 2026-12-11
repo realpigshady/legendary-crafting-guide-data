@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/achievements:8348",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8348"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8348,
+  "name": "Event Collection: Southwest Janthir Syntri",
+  "description": "",
+  "requirement": "Participate in successful events around Moldering Greenwood, Festering Basin, and Slithering Outskirts.\n\n(Some events can count toward multiple achievements.)",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Use your gathering tools to help Gleaning Copse clear rotting plants and enemies."
+   },
+   {
+    "type": "Text",
+    "text": "Clear the infestation of Greer grubs."
+   },
+   {
+    "type": "Text",
+    "text": "Collect affected flora samples for Curious Remedy's research. (Event 1 of 2)"
+   },
+   {
+    "type": "Text",
+    "text": "Protect the plant while Curious Remedy's therapeutic cleanses the rot. (Event 2 of 2)"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 4,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 102494,
+    "count": 3
+   },
+   {
+    "type": "Mastery",
+    "region": "Wild",
+    "id": 804
+   }
+  ]
+ }
+}

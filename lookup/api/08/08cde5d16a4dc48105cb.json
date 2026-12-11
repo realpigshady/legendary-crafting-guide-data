@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5889",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5889"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5889,
+  "name": "Crop Harvester: Domain of Kourna",
+  "description": "",
+  "requirement": "Harvest plants  times in the Domain of Kourna.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 15,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68138,
+    "count": 3
+   }
+  ]
+ }
+}

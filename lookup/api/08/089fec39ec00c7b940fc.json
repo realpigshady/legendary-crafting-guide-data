@@ -1,0 +1,122 @@
+{
+ "key": "api:/v2/achievements:5570",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5570"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5570,
+  "name": "Crimson Dragon Slayer Weapon Collector",
+  "description": "",
+  "requirement": "Unlock  Crimson Dragon Slayer weapon skins in your wardrobe.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 9824
+   },
+   {
+    "type": "Skin",
+    "id": 9803
+   },
+   {
+    "type": "Skin",
+    "id": 9829
+   },
+   {
+    "type": "Skin",
+    "id": 9821
+   },
+   {
+    "type": "Skin",
+    "id": 9807
+   },
+   {
+    "type": "Skin",
+    "id": 9816
+   },
+   {
+    "type": "Skin",
+    "id": 9804
+   },
+   {
+    "type": "Skin",
+    "id": 9828
+   },
+   {
+    "type": "Skin",
+    "id": 9809
+   },
+   {
+    "type": "Skin",
+    "id": 9810
+   },
+   {
+    "type": "Skin",
+    "id": 9795
+   },
+   {
+    "type": "Skin",
+    "id": 9815
+   },
+   {
+    "type": "Skin",
+    "id": 9793
+   },
+   {
+    "type": "Skin",
+    "id": 9830
+   },
+   {
+    "type": "Skin",
+    "id": 9825
+   },
+   {
+    "type": "Skin",
+    "id": 9806
+   }
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 1
+   },
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 6,
+    "points": 2
+   },
+   {
+    "count": 8,
+    "points": 2
+   },
+   {
+    "count": 10,
+    "points": 3
+   },
+   {
+    "count": 12,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 3
+   },
+   {
+    "count": 16,
+    "points": 5
+   }
+  ]
+ }
+}

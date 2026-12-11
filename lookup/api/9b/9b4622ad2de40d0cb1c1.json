@@ -1,0 +1,63 @@
+{
+ "key": "api:/v2/achievements:2319",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2319"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2319,
+  "name": "Pact Reformer",
+  "description": "",
+  "requirement": "Unlock the Warmaster's Pack, Lightbringer's Pack, and Magister's Pack skins in your wardrobe.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 6304
+   },
+   {
+    "type": "Skin",
+    "id": 6296
+   },
+   {
+    "type": "Skin",
+    "id": 6398
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 2,
+    "points": 1
+   },
+   {
+    "count": 3,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 37070,
+    "count": 1
+   },
+   {
+    "type": "Title",
+    "id": 229
+   }
+  ]
+ }
+}

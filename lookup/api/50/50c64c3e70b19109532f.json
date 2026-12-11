@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:5884",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5884"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5884,
+  "name": "Return to the Sandswept Isles",
+  "description": "",
+  "requirement": "Complete  Return to A Bug in the System achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 10
+   },
+   {
+    "count": 6,
+    "points": 0
+   },
+   {
+    "count": 10,
+    "points": 0
+   },
+   {
+    "count": 14,
+    "points": 15
+   }
+  ]
+ }
+}

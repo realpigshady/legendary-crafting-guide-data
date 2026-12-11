@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:2587",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2587"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2587,
+  "name": "Conservation of Resources",
+  "description": "Story Instance: \"Torn from the Sky\"",
+  "requirement": "Keep the turret operational during the night attack.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 5
+   }
+  ],
+  "prerequisites": [
+   2264
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 73034,
+    "count": 10
+   }
+  ]
+ }
+}

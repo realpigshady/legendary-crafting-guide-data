@@ -1,0 +1,116 @@
+{
+ "key": "api:/v2/achievements:6506",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6506"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6506,
+  "name": "Dragon's End Fisher",
+  "description": "<c=@flavor>The charm of fishing is in pursuing something elusive, though attainable. It is a simple yet profound practice of hope.</c>",
+  "requirement": "Collect  different fish from the waterways around Dragon's End.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 97240,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 97814,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97853,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Quarry Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97183,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Quarry Fish<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96443,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Quarry Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96181,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Quarry Fish<br>Favored Bait: Nightcrawlers<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 96817,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Quarry Fish<br>Favored Bait: Shrimplings<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96913,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 95729,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 95670,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Cavern Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96076,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Cavern Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97794,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Cavern Fish<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 95699,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Cavern Fish<br>Favored Bait: Nightcrawlers<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 95632,
+    "text": "Found in the waters of Dragon's End.<br>Fishing Hole: Cavern Fish<br>Favored Bait: Shrimplings<br>Time of Day: Any"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 2
+   },
+   {
+    "count": 7,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 4
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96347,
+    "count": 4
+   }
+  ]
+ }
+}

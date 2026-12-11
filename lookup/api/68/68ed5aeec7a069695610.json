@@ -1,0 +1,44 @@
+{
+ "key": "api:/v2/achievements:2878",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2878"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2878,
+  "icon": "https://render.guildwars2.com/file/B3DA5159BA6318466403EA14A47F0760633C48C5/630734.png",
+  "name": "Dean of Students",
+  "description": "",
+  "requirement": "Defeat King Toad and Storm Wizard in Super Adventure Box.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Daily"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "King Toad"
+   },
+   {
+    "type": "Text",
+    "text": "Storm Wizard"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 39752,
+    "count": 16
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/achievements:3351",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "3351"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 3351,
+  "name": "Not All Who Wander Are Lost",
+  "description": "Some just need a light to find the way.",
+  "requirement": "Solve the long-dead mysteries of the swamp in Melandru's Refuge.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Hidden",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 80332,
+    "count": 5
+   }
+  ]
+ }
+}

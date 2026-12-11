@@ -1,0 +1,109 @@
+{
+ "key": "api:/v2/achievements:5020",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5020"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5020,
+  "name": "The Hunger",
+  "description": "",
+  "requirement": "Collect all the food Bright Shore desires.",
+  "locked_text": "Find Bright Shore in the forest.",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "MoveToTop",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 92247,
+    "text": "Seek the norn who knows how to obtain foreign goods."
+   },
+   {
+    "type": "Item",
+    "id": 92407,
+    "text": "Give this to Bright Shore in the forest."
+   },
+   {
+    "type": "Item",
+    "id": 92220,
+    "text": "Search the pass where the plains are open."
+   },
+   {
+    "type": "Item",
+    "id": 92268,
+    "text": "Give this to Bright Shore in the forest."
+   },
+   {
+    "type": "Item",
+    "id": 92350,
+    "text": "Often found grazing on bushes."
+   },
+   {
+    "type": "Item",
+    "id": 92294,
+    "text": "Give this to Bright Shore in the forest."
+   },
+   {
+    "type": "Item",
+    "id": 92234,
+    "text": "They roam where the spirit is honored."
+   },
+   {
+    "type": "Item",
+    "id": 92263,
+    "text": "Give this to Bright Shore in the forest."
+   },
+   {
+    "type": "Item",
+    "id": 92295,
+    "text": "Explore the forest."
+   },
+   {
+    "type": "Item",
+    "id": 92228,
+    "text": "Give this to Bright Shore in the forest."
+   },
+   {
+    "type": "Item",
+    "id": 92246,
+    "text": "It hunts. It waits."
+   },
+   {
+    "type": "Item",
+    "id": 92310,
+    "text": "Give this to Bright Shore in the forest."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 1
+   },
+   {
+    "count": 6,
+    "points": 4
+   },
+   {
+    "count": 12,
+    "points": 5
+   }
+  ],
+  "prerequisites": [
+   5060
+  ],
+  "rewards": [
+   {
+    "type": "Mastery",
+    "region": "Tundra",
+    "id": 473
+   }
+  ]
+ }
+}

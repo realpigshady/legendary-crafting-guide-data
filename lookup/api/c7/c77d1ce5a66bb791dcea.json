@@ -1,0 +1,72 @@
+{
+ "key": "api:/v2/achievements:8256",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8256"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8256,
+  "name": "Event Collection: Northeast Janthir Syntri",
+  "description": "",
+  "requirement": "Participate in successful events around Stricken Plains, Landfall, and Tumultuous Sea.\n\n(Some events can count toward multiple achievements.)",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Defend and repair lightning rods with scrap from enemies. (Event 1 of 2)"
+   },
+   {
+    "type": "Text",
+    "text": "Collect jars and fill them with lightning then deposit them in drop-off locations. (Event 2 of 2)"
+   },
+   {
+    "type": "Text",
+    "text": "Kill the giant crab terrorizing the shore."
+   },
+   {
+    "type": "Text",
+    "text": "Clear out the elementals."
+   },
+   {
+    "type": "Text",
+    "text": "Clean up and turn in debris collected from the shore and enemies. (Event 1 of 2)"
+   },
+   {
+    "type": "Text",
+    "text": "Kill the leviathan. (Event 2 of 2)"
+   },
+   {
+    "type": "Text",
+    "text": "Paint titan footprints and bring them to Running Colors."
+   },
+   {
+    "type": "Text",
+    "text": "Rescue Fervent Tempest."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 8,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 102494,
+    "count": 5
+   },
+   {
+    "type": "Mastery",
+    "region": "Wild",
+    "id": 770
+   }
+  ]
+ }
+}

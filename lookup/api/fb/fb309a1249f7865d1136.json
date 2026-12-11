@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5865",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5865"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5865,
+  "name": "Ore Miner: Domain of Istan",
+  "description": "",
+  "requirement": "Mine ore  times in the Domain of Istan.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 30,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68137,
+    "count": 3
+   }
+  ]
+ }
+}

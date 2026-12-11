@@ -1,0 +1,116 @@
+{
+ "key": "api:/v2/achievements:6489",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6489"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6489,
+  "name": "Ring of Fire Fisher",
+  "description": "<c=@flavor>The charm of fishing is in pursuing something elusive, though attainable. It is a simple yet profound practice of hope.</c>",
+  "requirement": "Collect  different fish from the waterways around the Ring of Fire.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 96547,
+    "text": "Found in the waters of Draconis Mons.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96720,
+    "text": "Found in the waters of Draconis Mons.<br>Fishing Hole: Volcanic Fish, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96589,
+    "text": "Found in the waters of Draconis Mons.<br>Fishing Hole: Volcanic Fish<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 96283,
+    "text": "Found in the waters of Draconis Mons.<br>Fishing Hole: Volcanic Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97471,
+    "text": "Found in the waters of Draconis Mons.<br>Fishing Hole: Volcanic Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96530,
+    "text": "Found in the waters of Draconis Mons.<br>Fishing Hole: Volcanic Fish<br>Favored Bait: Lava Beetles<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 96595,
+    "text": "Found in the waters of Draconis Mons.<br>Fishing Hole: Volcanic Fish<br>Favored Bait: Lava Beetles<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96491,
+    "text": "Found in the waters of Ember Bay.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96597,
+    "text": "Found in the waters of Ember Bay.<br>Fishing Hole: Coastal Fish, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96889,
+    "text": "Found in the waters of Ember Bay.<br>Fishing Hole: Coastal Fish<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96555,
+    "text": "Found in the waters of Ember Bay.<br>Fishing Hole: Coastal Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97100,
+    "text": "Found in the waters of Ember Bay.<br>Fishing Hole: Coastal Fish<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 97498,
+    "text": "Found in the waters of Ember Bay.<br>Fishing Hole: Coastal Fish<br>Favored Bait: Lava Beetles<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96361,
+    "text": "Found in the waters of Ember Bay.<br>Fishing Hole: Coastal Fish<br>Favored Bait: Lava Beetles<br>Time of Day: Any"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 2
+   },
+   {
+    "count": 7,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 4
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96347,
+    "count": 4
+   }
+  ]
+ }
+}

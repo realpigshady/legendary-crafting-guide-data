@@ -1,0 +1,31 @@
+{
+ "key": "api:/v2/achievements:6057",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6057"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6057,
+  "name": "(Weekly) Wintersday Festivities",
+  "description": "Weekly achievement. Progress resets on Monday morning.",
+  "requirement": "Participate in the Bell Choir, Toypocalypse, Infinirarium, Winter Wonderland, and the Secret Lair of the Snowmen. Progress awarded varies based on the activity.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "Weekly"
+  ],
+  "tiers": [
+   {
+    "count": 100,
+    "points": 0
+   },
+   {
+    "count": 200,
+    "points": 0
+   }
+  ]
+ }
+}

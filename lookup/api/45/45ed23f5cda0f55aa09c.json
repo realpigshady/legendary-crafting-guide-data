@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:7942",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "7942"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 7942,
+  "name": "(Annual) Zone Runner",
+  "description": "The last measure of a classic is in the replay value.",
+  "requirement": "Complete any Zone in Super Adventure Box.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 16,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 41886,
+    "count": 3
+   }
+  ]
+ }
+}

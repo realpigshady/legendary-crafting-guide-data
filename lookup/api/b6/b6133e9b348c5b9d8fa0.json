@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:5995",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5995"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5995,
+  "name": "Return to Dragonfall",
+  "description": "",
+  "requirement": "Complete  Return to War Eternal achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 10
+   },
+   {
+    "count": 4,
+    "points": 0
+   },
+   {
+    "count": 6,
+    "points": 0
+   },
+   {
+    "count": 8,
+    "points": 15
+   }
+  ]
+ }
+}

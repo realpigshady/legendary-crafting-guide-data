@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5942",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5942"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5942,
+  "name": "(Bonus) Strike Back: Raven Sanctum",
+  "description": "",
+  "requirement": "Defeat a legendary creature in the Raven Sanctum.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68352,
+    "count": 1
+   }
+  ]
+ }
+}

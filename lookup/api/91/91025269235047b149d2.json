@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5925",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5925"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5925,
+  "name": "(Bonus) Strike Back: Cold War",
+  "description": "",
+  "requirement": "Complete the Cold War raid encounter.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68352,
+    "count": 1
+   }
+  ]
+ }
+}

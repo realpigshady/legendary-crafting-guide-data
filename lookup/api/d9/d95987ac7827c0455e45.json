@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:5748",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5748"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5748,
+  "name": "Return to Siren's Landing",
+  "description": "",
+  "requirement": "Complete  Return to One Path Ends achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 10
+   },
+   {
+    "count": 5,
+    "points": 0
+   },
+   {
+    "count": 7,
+    "points": 0
+   },
+   {
+    "count": 9,
+    "points": 15
+   }
+  ]
+ }
+}

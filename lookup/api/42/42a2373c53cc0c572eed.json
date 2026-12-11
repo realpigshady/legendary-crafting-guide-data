@@ -1,0 +1,117 @@
+{
+ "key": "api:/v2/achievements:5252",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5252"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5252,
+  "name": "Tengu Weapon Collector",
+  "description": "",
+  "requirement": "Unlock all 16 tengu weapon skins in your wardrobe.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 9377
+   },
+   {
+    "type": "Skin",
+    "id": 9399
+   },
+   {
+    "type": "Skin",
+    "id": 9411
+   },
+   {
+    "type": "Skin",
+    "id": 9409
+   },
+   {
+    "type": "Skin",
+    "id": 9394
+   },
+   {
+    "type": "Skin",
+    "id": 9392
+   },
+   {
+    "type": "Skin",
+    "id": 9366
+   },
+   {
+    "type": "Skin",
+    "id": 9425
+   },
+   {
+    "type": "Skin",
+    "id": 9422
+   },
+   {
+    "type": "Skin",
+    "id": 9415
+   },
+   {
+    "type": "Skin",
+    "id": 9380
+   },
+   {
+    "type": "Skin",
+    "id": 9449
+   },
+   {
+    "type": "Skin",
+    "id": 9417
+   },
+   {
+    "type": "Skin",
+    "id": 9395
+   },
+   {
+    "type": "Skin",
+    "id": 9402
+   },
+   {
+    "type": "Skin",
+    "id": 9375
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   },
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 8,
+    "points": 2
+   },
+   {
+    "count": 12,
+    "points": 3
+   },
+   {
+    "count": 16,
+    "points": 4
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Mastery",
+    "region": "Tundra",
+    "id": 495
+   }
+  ]
+ }
+}

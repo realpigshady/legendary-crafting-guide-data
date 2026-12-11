@@ -1,0 +1,112 @@
+{
+ "key": "api:/v2/achievements:2295",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2295"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2295,
+  "name": "Legendary Backpack: Ad Infinitum",
+  "description": "Unlock all 13 fractal tier 4 components to work towards building the legendary fractal backpack.",
+  "requirement": "Collect all  fractal tier 4 components.",
+  "locked_text": "Complete Ad Infinitum III, then talk to Kelvei in the Fractals of the Mists.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 73681,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 72794,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 71082,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 75268,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 70910,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 71444,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 74065,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 71533,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 76030,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 77141,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 72757,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 71597,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 75962,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 5,
+    "points": 2
+   },
+   {
+    "count": 13,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 74377,
+    "count": 1
+   }
+  ]
+ }
+}

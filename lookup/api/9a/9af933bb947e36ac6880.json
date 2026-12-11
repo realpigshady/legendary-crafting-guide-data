@@ -1,0 +1,359 @@
+{
+ "key": "api:/v2/achievements:2550",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2550"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2550,
+  "name": "Nevermore IV: The Raven Spirit",
+  "description": "Take upon yourself the responsibility of raising a raven from egg to chick to adult, while you work toward taming the wild raven spirit you have already caught. With the blessings of the Great Spirit, Raven, these two are destined to join together, earning you the Gift of the Raven Spirit, the penultimate step to attaining the legendary staff, Nevermore.",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 71912,
+    "text": "Offered for purchase from Shaman Sigrytha after honoring the Spirit of Raven in Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 24220,
+    "text": "Raven eggs have been known to fall out of their nests around the Heart of the Raven in Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 76189,
+    "text": "Take your Raven Egg to the Ravenbeak Shrine in Lornar's Pass to gain the blessings of Raven."
+   },
+   {
+    "type": "Item",
+    "id": 70819,
+    "text": "Take your Raven Egg to the Raven's Wing Shrine in Dredgehaunt Cliffs to consecrate it for melding with the wild raven spirit."
+   },
+   {
+    "type": "Item",
+    "id": 72479,
+    "text": "Stand in the Shadow Behemoth's Chaos Rift in Queensdale with your Raven Egg to prepare it for the chaos of the Mists."
+   },
+   {
+    "type": "Item",
+    "id": 77194,
+    "text": "Bring your Raven Egg to the entrance of the Artesian Waters in Cursed Shore to bathe it in the water from the source."
+   },
+   {
+    "type": "Item",
+    "id": 74540,
+    "text": "Bathe your Raven Egg in the ley-infused waterfalls of the Tranquil Refuge of Deeproot Sink in the Tangled Depths."
+   },
+   {
+    "type": "Item",
+    "id": 74761,
+    "text": "Fly to the top of the forgotten pillar near the Broken Altar of Dragon's Stand to bathe your Raven Egg in the falling waters."
+   },
+   {
+    "type": "Item",
+    "id": 73646,
+    "text": "Bathe your Raven Egg in the mineral waters of Southsun Cove."
+   },
+   {
+    "type": "Item",
+    "id": 72926,
+    "text": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 76175,
+    "text": "Harvested from the Veteran Spider Queen hiding in the cave behind the houses of Darkwound Defile in Kessex Hills."
+   },
+   {
+    "type": "Item",
+    "id": 76219,
+    "text": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 71540,
+    "text": "After acquiring Raven's blessing, consecrating and treating your Raven Egg, building the incubation box, gathering the silk insulation, and fashioning the warming stone, take your Raven Egg into the caldera of Mount Maelstrom to give it the last blast of heat needed to hatch it."
+   },
+   {
+    "type": "Item",
+    "id": 76672,
+    "text": "Purchase a herring from Fisher Travis in Queensdale after helping him maintain the river, and then feed it to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 75318,
+    "text": "Feed a clam to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 74080,
+    "text": "Harvest the meat of a plains wurm and feed it to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 76467,
+    "text": "Harvest the meat of a luminescent grub and feed it to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 73883,
+    "text": "Feed a prickly pear to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 71729,
+    "text": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 77113,
+    "text": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 77092,
+    "text": "Show your raven your flying skills while completing the Highest Gear behind the Falls in Auric Basin."
+   },
+   {
+    "type": "Item",
+    "id": 72889,
+    "text": "Show your raven your flying skills by jumping off of the Precarious Perch in Verdant Brink and flying due west to the flaming airship wreckage."
+   },
+   {
+    "type": "Item",
+    "id": 73253,
+    "text": "Show your raven your flying skills by jumping off of the Arboreal Overlook in Tangled Depths and flying to the mushroom ledge across the way."
+   },
+   {
+    "type": "Item",
+    "id": 71535,
+    "text": "Show your raven your flying skills while fighting and beating Mordremoth in Dragon's Stand."
+   },
+   {
+    "type": "Item",
+    "id": 75815,
+    "text": "Feed a fish steak to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 75047,
+    "text": "Purchase salmon roe from Fisherman Will in Queensdale after helping the fishermen of Beetletun, and then feed it to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 75153,
+    "text": "Harvest a protein-rich mushroom cap from the mushrooms of the jungle and feed it to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 76784,
+    "text": "Feed a passion fruit to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 75692,
+    "text": "Harvest a termite larvae and feed it to your raven chick."
+   },
+   {
+    "type": "Item",
+    "id": 74054,
+    "text": "After feeding, housing, and teaching your raven to fly, speak to Moda the Quick in the Raven Lodge in Hoelbrak."
+   },
+   {
+    "type": "Item",
+    "id": 71566,
+    "text": "Take your raven to Dredgehaunt Cliffs and traverse the Tribulation Caverns to prime your raven for melding with a tamed spirit."
+   },
+   {
+    "type": "Item",
+    "id": 75938,
+    "text": "Take your Primed Raven and a Vision Crystal to the Raven Shaman's Power Source hidden within Darkhoof Heights in Snowden Drifts and use it to meld your Raven with the tamed spirit you have cultivated."
+   },
+   {
+    "type": "Item",
+    "id": 74675,
+    "text": "Slay the evil Raven Shaman, Vilnia Shadowsong, to gain access to the Raven Shaman's Power Source hidden within Darkhoof Heights in Snowden Drifts."
+   },
+   {
+    "type": "Item",
+    "id": 70476,
+    "text": "Upon completing the spirit's tests of power, friendship, and putting mists items to rest, visit the Heart of the Raven to ponder Raven as you prepare to meld this tamed spirit with a primed raven."
+   },
+   {
+    "type": "Item",
+    "id": 75421,
+    "text": "Collect a Red Iris Flower from the Urban Battleground Fractal and bring it to rest at the Viewing Hill plaque in Plains of Ashford."
+   },
+   {
+    "type": "Item",
+    "id": 71892,
+    "text": "Bring the Ancient Svanir Relic to rest at the foot of Jora's statue in Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 76210,
+    "text": "Found in the chest in the Snowblind Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 74912,
+    "text": "Bring the Ancient Grawl Relic to rest in the sacred waters of the God's Hand in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 72505,
+    "text": "Found in the chest in the Volcanic Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75576,
+    "text": "Take the Ancient Dwarven Texts from the mists to Ogden so that he may put them to rest."
+   },
+   {
+    "type": "Item",
+    "id": 76513,
+    "text": "Found in the Underground Facility Fractal chest."
+   },
+   {
+    "type": "Item",
+    "id": 76155,
+    "text": "Take the Ancient Cultists Texts to Sage Salim in Tarir, the Forgotten City of Auric Basin, so that he might put it to rest."
+   },
+   {
+    "type": "Item",
+    "id": 73394,
+    "text": "Found in the Cliffside Fractal chest."
+   },
+   {
+    "type": "Item",
+    "id": 74729,
+    "text": "Lay the phantom residue to rest at the foot of the Statue of Grenth in Lornar's Pass."
+   },
+   {
+    "type": "Item",
+    "id": 73182,
+    "text": "Found in the treasure chest after defeating the Shadow Behemoth in Queensdale."
+   },
+   {
+    "type": "Item",
+    "id": 74053,
+    "text": "Purchase from Blopp at Loch Jezt in Metrica Province after helping him stop the Inquest from using hylek poison to drive lake creatures crazy."
+   },
+   {
+    "type": "Item",
+    "id": 75434,
+    "text": "Use repellent to protect the sylvan hounds from spiders in the Verdence of Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 74624,
+    "text": "Purchase from Danador after helping to manage his kennel in the Verdence of Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 70903,
+    "text": "Shoo the rabbits of Shaemoor back into their pen."
+   },
+   {
+    "type": "Item",
+    "id": 71637,
+    "text": "Purchase from Cassie after helping her around Mepi's Moa Ranch in Queensdale."
+   },
+   {
+    "type": "Item",
+    "id": 72580,
+    "text": "Answer riddles posed by Raven's statues around the Heart of the Raven in Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 74958,
+    "text": "Protect the owl spirits from Jormag's minions at Owl's Abattoir in Snowden Drifts."
+   },
+   {
+    "type": "Item",
+    "id": 74381,
+    "text": "Defeat the Svanir hunters before they kill all the owls around Owl's Abattoir in Snowden Drifts."
+   },
+   {
+    "type": "Item",
+    "id": 76028,
+    "text": "Stop the grawl from stealing drake eggs in the Outcast's Cleft of Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 76860,
+    "text": "Defend the Bear Shrine from the Sons of Svanir at the Heart of the Bear in Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 74954,
+    "text": "Help Moa Trainer Kappa herd the pygmy moas into the pen in the Queen's Forest of Queensdale."
+   },
+   {
+    "type": "Item",
+    "id": 75328,
+    "text": "Show your power over spirits by killing Siegemaster Lormar in the ruins of Ascalon City in the Plains of Ashford."
+   },
+   {
+    "type": "Item",
+    "id": 72006,
+    "text": "Show your power over spirits by defeating the Ascalonian soldiers of Duke Barradin's army in the Battle in the Vault under the Old Duke's Estate in Plains of Ashford."
+   },
+   {
+    "type": "Item",
+    "id": 77240,
+    "text": "Show your power over spirits by drawing out and destroying the Demagogue's spirit at Aurora's Remains in Brisban Wildlands."
+   },
+   {
+    "type": "Item",
+    "id": 77242,
+    "text": "Show your power by embodying energy and achieving a rank of silver or better in The Ley-Line Run adventure of Tangled Depths."
+   },
+   {
+    "type": "Item",
+    "id": 73432,
+    "text": "Begin taming the captured wild spirit by visiting the shrine to Raven in the Raven Lodge of Hoelbrak to bow and pay your respects."
+   },
+   {
+    "type": "Item",
+    "id": 74515,
+    "text": "Purchased from Grandmaster Craftsman Hobbs after training the Scholar of Secrets ability in the Legendary Crafting Mastery Track."
+   },
+   {
+    "type": "Item",
+    "id": 74068,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 63,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 71173,
+    "count": 1
+   }
+  ]
+ }
+}

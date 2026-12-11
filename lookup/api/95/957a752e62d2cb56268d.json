@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5883",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5883"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5883,
+  "name": "Back to the Past",
+  "description": "",
+  "requirement": "Revisit and complete a vision of the past mission using the Scrying Pool in Eye of the North.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68118,
+    "count": 3
+   }
+  ]
+ }
+}

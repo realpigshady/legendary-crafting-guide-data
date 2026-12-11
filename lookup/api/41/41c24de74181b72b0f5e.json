@@ -1,0 +1,131 @@
+{
+ "key": "api:/v2/achievements:8869",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8869"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8869,
+  "name": "Acquiring Agaleus",
+  "description": "It's not just the \"captain's\" story that's fishy...",
+  "requirement": "Complete  steps to acquire the legendary precursor Agaleus.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Talk to the castaway \"captain\" in Pub Canach."
+   },
+   {
+    "type": "Text",
+    "text": "Bring a drink to the captain."
+   },
+   {
+    "type": "Text",
+    "text": "Listen to the rest of Captain Lakes's tale."
+   },
+   {
+    "type": "Text",
+    "text": "Find the diver."
+   },
+   {
+    "type": "Text",
+    "text": "Complete the Master Diver achievement, then return to Dive Master Astora."
+   },
+   {
+    "type": "Text",
+    "text": "Find the treasure in Sharkmaw Caverns."
+   },
+   {
+    "type": "Text",
+    "text": "Find the sunken treasure in the Siren's Reef fractal or Underwater Ruins fractal."
+   },
+   {
+    "type": "Text",
+    "text": "Look for treasure using your skimmer's Aetherlocation skill in Castora."
+   },
+   {
+    "type": "Text",
+    "text": "Defeat Taidha Covington to retrieve a piece of the mask from her reward chest."
+   },
+   {
+    "type": "Text",
+    "text": "Find the piece of the mask in the 'Booter's Path in Castora."
+   },
+   {
+    "type": "Text",
+    "text": "Find the piece of the mask in the base of Wiley's Buccaneers."
+   },
+   {
+    "type": "Text",
+    "text": "Discover where Wiley hid his piece of the mask."
+   },
+   {
+    "type": "Text",
+    "text": "Find the piece of the mask in Castora."
+   },
+   {
+    "type": "Text",
+    "text": "Find the mask piece on one of the freebooters in Castora."
+   },
+   {
+    "type": "Text",
+    "text": "Find the piece of the mask in Southsun Cove."
+   },
+   {
+    "type": "Text",
+    "text": "Find the piece of the mask in Lion's Arch."
+   },
+   {
+    "type": "Text",
+    "text": "Find the piece of the mask hidden in Orr."
+   },
+   {
+    "type": "Text",
+    "text": "Return to Captain Lakes to figure out how to put all the pieces together."
+   },
+   {
+    "type": "Text",
+    "text": "Speak to Cecil the Strong Arm."
+   },
+   {
+    "type": "Text",
+    "text": "Find the recluse from Weyandt's crew."
+   },
+   {
+    "type": "Text",
+    "text": "Find the Shark Spirit near the Honor of the Waves sanctuary."
+   },
+   {
+    "type": "Text",
+    "text": "Complete one of the explorable paths in Honor of the Waves to help the Shark Spirit."
+   },
+   {
+    "type": "Text",
+    "text": "Return to the Shark Spirit."
+   },
+   {
+    "type": "Text",
+    "text": "Return to the shaman."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 24,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 106676,
+    "count": 1
+   }
+  ]
+ }
+}

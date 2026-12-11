@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:5756",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5756"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5756,
+  "name": "Return to Lake Doric",
+  "description": "",
+  "requirement": "Complete  Return to The Head of the Snake achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 10
+   },
+   {
+    "count": 5,
+    "points": 0
+   },
+   {
+    "count": 7,
+    "points": 0
+   },
+   {
+    "count": 9,
+    "points": 15
+   }
+  ]
+ }
+}

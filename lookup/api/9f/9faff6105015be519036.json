@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:4835",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4835"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 4835,
+  "name": "Dragon Slapper",
+  "description": "",
+  "requirement": "Smack apart piñatas in Hoelbrak.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Daily"
+  ],
+  "tiers": [
+   {
+    "count": 15,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 43319,
+    "count": 100
+   }
+  ]
+ }
+}

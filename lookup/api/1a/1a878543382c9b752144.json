@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:4829",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4829"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 4829,
+  "name": "Burn Them All",
+  "description": "",
+  "requirement": "Participate in the old Dragon Bash tradition of immolating dragon effigies.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 43319,
+    "count": 30
+   }
+  ]
+ }
+}

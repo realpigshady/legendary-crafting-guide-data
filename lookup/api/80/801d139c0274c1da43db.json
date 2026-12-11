@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:5199",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5199"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5199,
+  "name": "Emblem of Tournament Victory",
+  "description": "",
+  "requirement": "Win  PvP tournament matches.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "Repeatable",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 20,
+    "points": 5
+   }
+  ],
+  "point_cap": 25,
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 93012,
+    "count": 1
+   }
+  ]
+ }
+}

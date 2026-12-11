@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:6005",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6005"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6005,
+  "name": "Return to the Domain of Kourna",
+  "description": "",
+  "requirement": "Complete  Return to Long Live the Lich achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 10
+   },
+   {
+    "count": 4,
+    "points": 0
+   },
+   {
+    "count": 7,
+    "points": 0
+   },
+   {
+    "count": 10,
+    "points": 15
+   }
+  ]
+ }
+}

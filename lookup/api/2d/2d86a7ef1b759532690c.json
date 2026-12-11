@@ -1,0 +1,122 @@
+{
+ "key": "api:/v2/achievements:5591",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5591"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5591,
+  "name": "Azure Dragon Slayer Weapon Collector",
+  "description": "",
+  "requirement": "Unlock  Azure Dragon Slayer weapon skins in your wardrobe.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 9812
+   },
+   {
+    "type": "Skin",
+    "id": 9811
+   },
+   {
+    "type": "Skin",
+    "id": 9819
+   },
+   {
+    "type": "Skin",
+    "id": 9826
+   },
+   {
+    "type": "Skin",
+    "id": 9827
+   },
+   {
+    "type": "Skin",
+    "id": 9805
+   },
+   {
+    "type": "Skin",
+    "id": 9814
+   },
+   {
+    "type": "Skin",
+    "id": 9813
+   },
+   {
+    "type": "Skin",
+    "id": 9822
+   },
+   {
+    "type": "Skin",
+    "id": 9798
+   },
+   {
+    "type": "Skin",
+    "id": 9797
+   },
+   {
+    "type": "Skin",
+    "id": 9808
+   },
+   {
+    "type": "Skin",
+    "id": 9818
+   },
+   {
+    "type": "Skin",
+    "id": 9802
+   },
+   {
+    "type": "Skin",
+    "id": 9801
+   },
+   {
+    "type": "Skin",
+    "id": 9799
+   }
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 1
+   },
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 6,
+    "points": 2
+   },
+   {
+    "count": 8,
+    "points": 2
+   },
+   {
+    "count": 10,
+    "points": 3
+   },
+   {
+    "count": 12,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 3
+   },
+   {
+    "count": 16,
+    "points": 5
+   }
+  ]
+ }
+}

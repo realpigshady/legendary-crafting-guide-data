@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:1386",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "1386"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 1386,
+  "name": "Group Effort I",
+  "description": "Mission: The Battle for Lion's Arch",
+  "requirement": "Participate in retaking a rally point during the Battle for Lion's Arch.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "Repeatable",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 2
+   }
+  ],
+  "point_cap": 2,
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 50073,
+    "count": 1
+   }
+  ]
+ }
+}

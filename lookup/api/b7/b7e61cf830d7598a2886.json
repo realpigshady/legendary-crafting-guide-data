@@ -1,0 +1,84 @@
+{
+ "key": "api:/v2/achievements:8761",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8761"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8761,
+  "name": "Unknown Nightmares: Experiments in the Shadows",
+  "description": "",
+  "requirement": "Help a scientist reach out into the Mists, and hope that the Mists don't reach back.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Talk to Jorvik Jorundsson in Bava Nisos to learn how you can help further their research."
+   },
+   {
+    "type": "Text",
+    "text": "Complete the \"Collect lightning to keep the asura turrets charged\" event in Mistburned Barrens or the \"Collect jars, fill them with lightning, and deposit them in the drop-off locations\" event in Janthir Syntri to charge the battery."
+   },
+   {
+    "type": "Text",
+    "text": "Return to Jorvik Jorundsson in Bava Nisos and give him the battery."
+   },
+   {
+    "type": "Text",
+    "text": "Travel to Godslost Swamp and find the suspicious portal to calibrate Jorvik Jorundsson's sensor."
+   },
+   {
+    "type": "Text",
+    "text": "Talk to Jorvik Jorundsson in Bava Nisos to give him his sensor back."
+   },
+   {
+    "type": "Text",
+    "text": "Complete the Chaos Crystal Cavern jumping puzzle in Iron Marches to find an appropriate crystal."
+   },
+   {
+    "type": "Text",
+    "text": "Talk to Jorvik Jorundsson in Bava Nisos to verify the crystal is appropriate for their purposes."
+   },
+   {
+    "type": "Text",
+    "text": "Use the scrying pool in the Hall of Monuments to attune the crystal to become a vessel."
+   },
+   {
+    "type": "Text",
+    "text": "Talk to Jorvik Jorundsson in Bava Nisos to give him the attuned crystal."
+   },
+   {
+    "type": "Text",
+    "text": "Talk to a shadowy being through their crystal mirror in Bava Nisos to acquire their blessing."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 10,
+    "points": 5
+   }
+  ],
+  "prerequisites": [
+   8731
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 104777,
+    "count": 1
+   },
+   {
+    "type": "Title",
+    "id": 581
+   }
+  ]
+ }
+}

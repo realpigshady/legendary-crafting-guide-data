@@ -1,0 +1,84 @@
+{
+ "key": "api:/v2/achievements:8625",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8625"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8625,
+  "name": "Mistburned Barrens Explorer",
+  "description": "You've explored the ruins of Mistburned Barrens.",
+  "requirement": "Explore all areas in Mistburned Barrens.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Valley of Agony"
+   },
+   {
+    "type": "Text",
+    "text": "Alliance Staging Ground"
+   },
+   {
+    "type": "Text",
+    "text": "Whispering Caverns"
+   },
+   {
+    "type": "Text",
+    "text": "Grand Athenaeum"
+   },
+   {
+    "type": "Text",
+    "text": "Nexus of Moonlight"
+   },
+   {
+    "type": "Text",
+    "text": "Hidden Sacrarium"
+   },
+   {
+    "type": "Text",
+    "text": "Seer's March"
+   },
+   {
+    "type": "Text",
+    "text": "The Laboratory"
+   },
+   {
+    "type": "Text",
+    "text": "The Golden Lake"
+   },
+   {
+    "type": "Text",
+    "text": "Presenting Grounds"
+   },
+   {
+    "type": "Text",
+    "text": "South Barrens"
+   },
+   {
+    "type": "Text",
+    "text": "Garden of the Unseen"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 8,
+    "points": 2
+   },
+   {
+    "count": 12,
+    "points": 2
+   }
+  ]
+ }
+}

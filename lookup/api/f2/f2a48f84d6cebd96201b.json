@@ -1,0 +1,60 @@
+{
+ "key": "api:/v2/achievements:8273",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8273"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8273,
+  "name": "Janthir Syntri Mastery",
+  "description": "Bearkin necessities are why they can forget their worries and strife.",
+  "requirement": "Complete  map achievements throughout Janthir Syntri.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "CategoryDisplay",
+   "MoveToTop",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 8,
+    "points": 1
+   },
+   {
+    "count": 12,
+    "points": 1
+   },
+   {
+    "count": 16,
+    "points": 1
+   },
+   {
+    "count": 20,
+    "points": 1
+   },
+   {
+    "count": 24,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 102814,
+    "count": 1
+   },
+   {
+    "type": "Mastery",
+    "region": "Wild",
+    "id": 766
+   }
+  ]
+ }
+}

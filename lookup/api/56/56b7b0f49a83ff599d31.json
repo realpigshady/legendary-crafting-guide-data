@@ -1,0 +1,159 @@
+{
+ "key": "api:/v2/achievements:5035",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5035"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5035,
+  "name": "Master of the Ancestral Forge",
+  "description": "",
+  "requirement": "Collect all Restored Boreal weapons.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "MoveToTop",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 92389,
+    "text": "Finish the story chapter Silence in the \"Whisper in the Dark\" episode of the Icebrood Saga."
+   },
+   {
+    "type": "Skin",
+    "id": 9039,
+    "text": "Unlock the Ancient Boreal Axe Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9011,
+    "text": "Unlock the Ancient Boreal Dagger Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9009,
+    "text": "Unlock the Ancient Boreal Focus Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9030,
+    "text": "Unlock the Ancient Boreal Greatsword skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9044,
+    "text": "Unlock the Ancient Boreal Hammer Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9008,
+    "text": "Unlock the Ancient Boreal Longbow Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9025,
+    "text": "Unlock the Ancient Boreal Mace Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9041,
+    "text": "Unlock the Ancient Boreal Pistol Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9035,
+    "text": "Unlock the Ancient Boreal Rifle Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9043,
+    "text": "Unlock the Ancient Boreal Scepter Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9019,
+    "text": "Unlock the Ancient Boreal Shield Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9022,
+    "text": "Unlock the Ancient Boreal Short Bow Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9046,
+    "text": "Unlock the Ancient Boreal Staff Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9045,
+    "text": "Unlock the Ancient Boreal Sword Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9040,
+    "text": "Unlock the Ancient Boreal Torch Skin to purchase."
+   },
+   {
+    "type": "Skin",
+    "id": 9015,
+    "text": "Unlock the Ancient Boreal Warhorn Skin to purchase."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 3,
+    "points": 3
+   },
+   {
+    "count": 5,
+    "points": 3
+   },
+   {
+    "count": 7,
+    "points": 3
+   },
+   {
+    "count": 9,
+    "points": 5
+   },
+   {
+    "count": 11,
+    "points": 5
+   },
+   {
+    "count": 13,
+    "points": 5
+   },
+   {
+    "count": 15,
+    "points": 10
+   },
+   {
+    "count": 17,
+    "points": 15
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Mastery",
+    "region": "Tundra",
+    "id": 477
+   },
+   {
+    "type": "Title",
+    "id": 349
+   }
+  ]
+ }
+}

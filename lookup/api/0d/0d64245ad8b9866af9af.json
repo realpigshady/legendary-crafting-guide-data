@@ -1,0 +1,89 @@
+{
+ "key": "api:/v2/achievements:2974",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2974"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2974,
+  "name": "Chuka and Champawat IV: A Nontraditional Family",
+  "description": "\"Family isn't defined by blood or a shared name. They're who we go to when everything's against us, and we know they'll be there for us for no reason other than we're us.\"",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 78425,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 78173,
+    "text": "Talk to Cymbel in Fields of Ruin."
+   },
+   {
+    "type": "Item",
+    "id": 78373,
+    "text": "Complete the Secluded Tour subcollection."
+   },
+   {
+    "type": "Item",
+    "id": 78267,
+    "text": "Talk to Cymbel in Fields of Ruin after obtaining the Tiger Den Map."
+   },
+   {
+    "type": "Item",
+    "id": 78246,
+    "text": "Complete the Baby Book subcollection."
+   },
+   {
+    "type": "Item",
+    "id": 78707,
+    "text": "Talk to Cymbel in Fields of Ruin after obtaining the Baby Book."
+   },
+   {
+    "type": "Item",
+    "id": 78665,
+    "text": "Complete the Tiger Training Guide subcollection."
+   },
+   {
+    "type": "Minipet",
+    "id": 396,
+    "text": "Complete the Spirit of the Tiger achievement and unlock this mini in your wardrobe."
+   },
+   {
+    "type": "Item",
+    "id": 78654,
+    "text": "Purchased from Grandmaster Craftsman Hobbs after training the Scholar of Secrets ability in the Legendary Crafting Mastery Track."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 9,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 78344,
+    "count": 1
+   }
+  ]
+ }
+}

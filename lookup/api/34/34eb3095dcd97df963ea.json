@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/achievements:5898",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5898"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5898,
+  "icon": "https://render.guildwars2.com/file/29C575F5601EC9D003B80BE497077E424FA2F704/2039753.png",
+  "name": "Inner Keep Rerunner",
+  "description": "",
+  "requirement": "Complete the Inner Keep run in Jahai Fortress.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68118,
+    "count": 3
+   }
+  ]
+ }
+}

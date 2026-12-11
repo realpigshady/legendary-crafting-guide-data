@@ -1,0 +1,339 @@
+{
+ "key": "api:/v2/achievements:2250",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2250"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2250,
+  "name": "HOPE IV: The Catalyst",
+  "description": "Let magical energy and alchemical potions combine as you bring the energies of asura and hylek together to create and charge a more perfect weapon, gaining the Gift of the Catalyst, the penultimate step in your journey to gain HOPE, the legendary pistol.",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 76498,
+    "text": "Take the Charged Dwarven Spell Trap, Energized Soul Battery Fragment, Case of Corrupted Phials, and Chaotic Magic to the Metal Forest on Pyrite Peninsula in Malchor's Leap to combine them into Transcendent Energy."
+   },
+   {
+    "type": "Item",
+    "id": 75338,
+    "text": "Speak with Ogden, in the Durmand Priory within Lornar's Pass, to obtain this."
+   },
+   {
+    "type": "Item",
+    "id": 75283,
+    "text": "Activate the Dwarven Spell Trap before defeating the Fleshreaver inside the cave at Onager Bivouac in Fireheart Rise to collect its ancient magic."
+   },
+   {
+    "type": "Item",
+    "id": 70803,
+    "text": "Activate the Dwarven Spell Trap before defeating the Legendary Karka Queen in Southsun Cove to collect her ancient magic."
+   },
+   {
+    "type": "Item",
+    "id": 74106,
+    "text": "Activate the Dwarven Spell Trap before defeating Fleshgrazer inside Forsaken Fortune in Dredgehaunt Cliffs to collect its ancient magic."
+   },
+   {
+    "type": "Item",
+    "id": 77237,
+    "text": "Speak with Countess Anise in the Throne Room of Divinity's Reach to obtain the Soul Battery Fragment."
+   },
+   {
+    "type": "Item",
+    "id": 75443,
+    "text": "Activate the Soul Battery Fragment before defeating the Legendary Risen High Wizard at the Narthex in Cursed Shore to capture its soul energy."
+   },
+   {
+    "type": "Item",
+    "id": 72976,
+    "text": "Activate the Soul Battery Fragment before defeating the Risen King, located inside the Reliquary Vault of Cursed Shore, to capture its soul energy."
+   },
+   {
+    "type": "Item",
+    "id": 71693,
+    "text": "Activate the Soul Battery Fragment before defeating the Champion Risen Knight, located near the Dwayna Statue in Malchor's Leap, to capture its soul energy."
+   },
+   {
+    "type": "Item",
+    "id": 74374,
+    "text": "Activate the Soul Battery Fragment before defeating Karas the Undying, west of Rayhan Bayt in Malchor's Leap, to capture its soul energy."
+   },
+   {
+    "type": "Item",
+    "id": 74294,
+    "text": "Speak with the Priestess of Dwayna, at the Plaza of Dwayna in Divinity's Reach, to purchase Pure Crystalline Phials."
+   },
+   {
+    "type": "Item",
+    "id": 72285,
+    "text": "Corrupt a Pure Crystalline Phial in your inventory by defeating a Veteran Branded Spark found east of Skara Braevus in Blazeridge Steppes."
+   },
+   {
+    "type": "Item",
+    "id": 74520,
+    "text": "Corrupt a Pure Crystalline Phial in your inventory by defeating a Champion Icebrood Quaggan, one of which is located inside the cave in the south of Leopard's Tail Valley of Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 76900,
+    "text": "Corrupt a Pure Crystalline Phial in your inventory by defeating the Champion Risen Wraith at the Cathedral of Eternal Radiance in Malchor's Leap."
+   },
+   {
+    "type": "Item",
+    "id": 74620,
+    "text": "Corrupt a Pure Crystalline Phial in your inventory by defeating Vinetooth Prime inside Vinetooth's Den in Auric Basin."
+   },
+   {
+    "type": "Item",
+    "id": 72286,
+    "text": "Corrupt a Pure Crystalline Phial in your inventory by defeating the Shadow Behemoth when it arises in Godslost Swamp of Queensdale."
+   },
+   {
+    "type": "Item",
+    "id": 74752,
+    "text": "Combine five different corrupted crystalline phials into the Case of Corrupted Crystalline Phials."
+   },
+   {
+    "type": "Item",
+    "id": 72047,
+    "text": "Gather and combine the three chaotic energies with a piece of Crystallized Magic to create the Chaotic Magic."
+   },
+   {
+    "type": "Item",
+    "id": 73630,
+    "text": "Found by looting the chest in Spekk's Laboratory in Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 75243,
+    "text": "With the Crystallized Magic in your inventory, gather the searing's chaotic energy by looting the chest at the end of the Urban Battlegrounds Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 71601,
+    "text": "With the Crystallized Magic in your inventory, gather chaotic ectoplasmic energy by looting the Ascalonian ghosts found at the Old Piken Ruins in Iron Marches."
+   },
+   {
+    "type": "Item",
+    "id": 71192,
+    "text": "With the Crystallized Magic in your inventory, gather chaotic ley-line energy by defeating earth elementals near Omadd's Machine within the Cavern of the Shining Lights in Dry Top."
+   },
+   {
+    "type": "Item",
+    "id": 73832,
+    "text": "Take the Concentrated Volatile Substance, Ichor Alkahest, Arachnid Venom Decanter, and Concentrated Maguuma Bacteria to the Alchemy Mixing Table near Atlalli, Master Alchemist in the Hunting Banks of Timberline Falls, to create the Alchemical Catalyst."
+   },
+   {
+    "type": "Item",
+    "id": 75649,
+    "text": "With an Empty Hylek Flask in your inventory, mix the four volatile ingredients to form the Concentrated Volatile Substance."
+   },
+   {
+    "type": "Item",
+    "id": 76760,
+    "text": "Recipe purchased from Atlalli, Mastery Alchemist at the Hunting Banks of Timberline Falls."
+   },
+   {
+    "type": "Item",
+    "id": 73523,
+    "text": "A volatile ingredient looted from the Veteran Matriarch after rescuing Wark from the infatuated harpy inside the western ruins of the Shattered Palisades in Blazeridge Steppes."
+   },
+   {
+    "type": "Item",
+    "id": 71970,
+    "text": "A volatile ingredient occasionally looted from toxic oozes."
+   },
+   {
+    "type": "Item",
+    "id": 76132,
+    "text": "A volatile ingredient looted from Vilnia Shadowsong near the Raven Shaman's Power Source hidden within Darkhoof Heights in Snowden Drifts."
+   },
+   {
+    "type": "Item",
+    "id": 72477,
+    "text": "A volatile ingredient looted from the Mordrem Wyvern at Matriarch's Perch in Verdant Brink."
+   },
+   {
+    "type": "Item",
+    "id": 76395,
+    "text": "With an Empty Hylek Flask in your inventory, mix all four ichors together to create the Ichor Alkahest."
+   },
+   {
+    "type": "Item",
+    "id": 72864,
+    "text": "Speak with Atlalli, the Mastery Alchemist at the Hunting Grounds in Timberline Falls, to learn his secret ichor extraction technique."
+   },
+   {
+    "type": "Item",
+    "id": 75450,
+    "text": "After learning the special technique, achieve a rank of silver or better in the Haywire Punch-o-Matic Battle adventure within the Rata Novus Lane of Tangled Depths to gather the chak's ichor."
+   },
+   {
+    "type": "Item",
+    "id": 71656,
+    "text": "After learning the special technique, defeat the Champion Wasp Queen near the Ebonhawke Delegation in Fields of Ruin to gather her ichor."
+   },
+   {
+    "type": "Item",
+    "id": 75124,
+    "text": "After learning the special technique, defeat the Champion Branded Devourer Queen inside the Infestation in Iron Marches or the Champion Giant Branded Devourer in Sniper's Woods in Fields of Ruin to gather the ichor."
+   },
+   {
+    "type": "Item",
+    "id": 72040,
+    "text": "After learning the special technique, defeat the Legendary Chak Gerent in Tangled Depths to gather its ichor."
+   },
+   {
+    "type": "Item",
+    "id": 71877,
+    "text": "With an Empty Hylek Flask in your inventory, mix the four spider venoms to create the Arachnid Venom Decanter."
+   },
+   {
+    "type": "Item",
+    "id": 71813,
+    "text": "Speak with Eda in Queensdale to learn her spider venom extraction technique."
+   },
+   {
+    "type": "Item",
+    "id": 71500,
+    "text": "After learning the special technique, defeat Gargantula inside the cave at Wynchona Woods in Harathi Hinterlands and loot her venom."
+   },
+   {
+    "type": "Item",
+    "id": 71353,
+    "text": "After learning the special technique, defeat the Toxic Spider Queen just north of the Togatl Grounds in Kessex Hills and loot her venom."
+   },
+   {
+    "type": "Item",
+    "id": 73063,
+    "text": "After learning the special technique, defeat the Canyon Spider Queen located inside the Sweltering Canyons of Fireheart Rise and loot her venom."
+   },
+   {
+    "type": "Item",
+    "id": 77202,
+    "text": "After learning the special technique, defeat the Enraged Spider Queen outside the mansion of Almuten Estates in Gendarran Fields and loot her venom."
+   },
+   {
+    "type": "Item",
+    "id": 73661,
+    "text": "Speak with Jett, along the southern road exiting Griffonfall in Auric Basin, to obtain the M-PEC."
+   },
+   {
+    "type": "Item",
+    "id": 71081,
+    "text": "With an Empty Hylek Flask in your inventory, mix the six jungle bacteria to create the Concentrated Maguuma Bacteria."
+   },
+   {
+    "type": "Item",
+    "id": 73825,
+    "text": "Activate the M-PEC before defeating a Champion Mushroom Emperor in Tangled Depths, Auric Basin, or Dragon's Stand to gather its spores."
+   },
+   {
+    "type": "Item",
+    "id": 73941,
+    "text": "Activate the M-PEC before defeating a Veteran Bloodsucker inside the caves of Auric Basin to gather its enzymes."
+   },
+   {
+    "type": "Item",
+    "id": 73341,
+    "text": "Activate the M-PEC before defeating the Veteran Follower of Zintl outside the Capitzel Grounds in Auric Basin to gather their beetle's juice."
+   },
+   {
+    "type": "Item",
+    "id": 75681,
+    "text": "Activate the M-PEC before defeating a Veteran Deep Cave Troll found inside the damp caverns in either Auric Basin or Tangled Depths to gather its saliva."
+   },
+   {
+    "type": "Item",
+    "id": 71417,
+    "text": "Activate the M-PEC before defeating a Champion Arrowhead at Arrowhead Vale in Auric Basin to gather its mucus."
+   },
+   {
+    "type": "Item",
+    "id": 75907,
+    "text": "Activate the M-PEC before defeating a Champion Stonehead near the Griffonfall Pylon in Auric Basin to gather its salivary stone."
+   },
+   {
+    "type": "Item",
+    "id": 76886,
+    "text": "To complete the Catalytic Converter, combine the jungle dragon cores with the Incomplete Catalytic Converter and a Vision Crystal by channeling the Ancient Power Core inside the secret lab beneath the Decayed Hive in Tangled Depths."
+   },
+   {
+    "type": "Item",
+    "id": 75165,
+    "text": "Speak with G.O.X. 2.0 at Zinn's Office, located inside the Rata Novus Command Center in Tangeled Depths, to gain the Incomplete Catalytic Converter."
+   },
+   {
+    "type": "Item",
+    "id": 76364,
+    "text": "After obtaining the incomplete catalytic converter, gather the Blademaster's jungle dragon core by defeating Mordremoth's commander near the Central Blighting Tower in Dragon's Stand."
+   },
+   {
+    "type": "Item",
+    "id": 76384,
+    "text": "After obtaining the incomplete catalytic converter, gather the Axemaster's jungle dragon core by defeating Mordremoth's commander near the Southern Blighting Tower in Dragon's Stand."
+   },
+   {
+    "type": "Item",
+    "id": 75078,
+    "text": "After obtaining the incomplete catalytic converter, gather the Stavemaster's jungle dragon core by defeating Mordremoth's commander near the Northern Blighting Tower in Dragon's Stand."
+   },
+   {
+    "type": "Item",
+    "id": 72586,
+    "text": "After obtaining the incomplete catalytic converter, gather Mordremoth's core by slaying the Elder Dragon in Dragon's Stand."
+   },
+   {
+    "type": "Item",
+    "id": 76280,
+    "text": "Gather four soul energies to power the Soul Battery Fragment."
+   },
+   {
+    "type": "Item",
+    "id": 75944,
+    "text": "Use the Dwarven Spell Trap after gathering the three ancient magics to completely charge it."
+   },
+   {
+    "type": "Item",
+    "id": 75742,
+    "text": "Purchased from Grandmaster Craftsman Hobbs after training the Scholar of Secrets ability in the Legendary Crafting Mastery Track."
+   },
+   {
+    "type": "Item",
+    "id": 76399,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 59,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 76442,
+    "count": 1
+   }
+  ]
+ }
+}

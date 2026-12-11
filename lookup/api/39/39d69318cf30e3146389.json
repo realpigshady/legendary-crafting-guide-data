@@ -1,0 +1,102 @@
+{
+ "key": "api:/v2/achievements:2557",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2557"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2557,
+  "name": "Ad Infinitum II: Upper Bound",
+  "description": "Unlock all 11 fractal tier 2 components to work towards building the legendary fractal backpack.",
+  "requirement": "Collect all  fractal tier 2 components.",
+  "locked_text": "Complete Ad Infinitum I, then talk to Kelvei in the Fractals of the Mists.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 75816,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 76417,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 72905,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 75477,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 77109,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 76623,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 76964,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 75164,
+    "text": ""
+   },
+   {
+    "type": "Skin",
+    "id": 2378,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 73755,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 75887,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 5,
+    "points": 2
+   },
+   {
+    "count": 11,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 73527,
+    "count": 1
+   }
+  ]
+ }
+}

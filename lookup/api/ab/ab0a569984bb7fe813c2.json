@@ -1,0 +1,60 @@
+{
+ "key": "api:/v2/achievements:8275",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8275"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8275,
+  "name": "Lowland Shore Mastery",
+  "description": "Bearkin necessities are the reason why they can rest at ease.",
+  "requirement": "Complete  map achievements throughout Lowland Shore.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "CategoryDisplay",
+   "MoveToTop",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 5,
+    "points": 1
+   },
+   {
+    "count": 10,
+    "points": 1
+   },
+   {
+    "count": 15,
+    "points": 1
+   },
+   {
+    "count": 20,
+    "points": 1
+   },
+   {
+    "count": 25,
+    "points": 1
+   },
+   {
+    "count": 30,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 103578,
+    "count": 1
+   },
+   {
+    "type": "Mastery",
+    "region": "Wild",
+    "id": 827
+   }
+  ]
+ }
+}

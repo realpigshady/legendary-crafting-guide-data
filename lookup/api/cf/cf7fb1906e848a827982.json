@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/achievements:7941",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "7941"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 7941,
+  "name": "(Annual) World 3 Testing",
+  "description": "For when you're up for something new, even if it's a little rough.",
+  "requirement": "Complete Zone 1 and Zone 2 in the World 3 Test.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Zone 01"
+   },
+   {
+    "type": "Text",
+    "text": "Zone 02"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 41886,
+    "count": 1
+   }
+  ]
+ }
+}

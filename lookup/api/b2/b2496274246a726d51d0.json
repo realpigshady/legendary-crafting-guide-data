@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5957",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5957"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5957,
+  "name": "(Bonus) Strike Back: Rally at the Eye",
+  "description": "",
+  "requirement": "Complete any Icebrood Saga raid encounter.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68352,
+    "count": 1
+   }
+  ]
+ }
+}

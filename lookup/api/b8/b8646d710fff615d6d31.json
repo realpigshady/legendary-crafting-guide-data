@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:6511",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6511"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6511,
+  "name": "Weekly Dragon's End Jade Treasure Recovery",
+  "description": "Bring recovered treasures to Myung-Hee, Keeper of the Jade Vault.",
+  "requirement": "Defeat the final opponent in the Battle for the Jade Sea.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Weekly"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 97724,
+    "count": 1
+   }
+  ]
+ }
+}

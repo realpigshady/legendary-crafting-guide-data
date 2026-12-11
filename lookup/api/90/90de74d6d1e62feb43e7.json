@@ -1,0 +1,40 @@
+{
+ "key": "api:/v2/achievements:8721",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8721"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8721,
+  "name": "Sweet Relief",
+  "description": "Isn't aging a pain?",
+  "requirement": "Complete all 3 \"Use medicine to reduce the titan's inflammation and open the pathway\" events.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Complete the Eastern Inflammation Reduction"
+   },
+   {
+    "type": "Text",
+    "text": "Complete the Northern Inflammation Reduction"
+   },
+   {
+    "type": "Text",
+    "text": "Complete the Southern Inflammation Reduction"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 1
+   }
+  ]
+ }
+}

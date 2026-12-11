@@ -1,0 +1,191 @@
+{
+ "key": "api:/v2/achievements:6274",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6274"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6274,
+  "name": "What Did the Shrine Guardians Say?",
+  "description": "\"We don't stop playing because we grow old; we grow old because we stop playing.\"",
+  "requirement": "Played with all shrine guardian infants in the Echovald Wilds at least once.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Hint: Found on a ledge near Arborstone"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Found on a balcony near House zu Heltzer"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere around the Saprophyte's Pond"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: High amid the tree platforms of Ferndale"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere high in Mori Village"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere outside of the Speakers Headquarters"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Near an entrance to Arborstone"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Watching the Jade Gate"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: On a pass on the way to Aspenwood"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere in Karstadt Village"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: In a lagoon near the Speakers Headquarters"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere south of the Altrumm Mines"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: In a lagoon near the Jade Brotherhood Headquarters"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere on a plateau near House zu Heltzer"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Within stained glass east of Skygazer Cathedral"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Near the Speakers Headquarters entrance"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Watching over the Temple of the Dredge"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Hiding somewhere north in the junkyard"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere south of Dreslav's Garden"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: On a ledge leading to Fort Aspenwood"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: On an overgrown root near Qinkaishi"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: On an overgrown root near Karstadt"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: At the outskirts of Teleri Village"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: On top of some ruins at Lake Lutgardis"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Lounging on a platform in Mori Village"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere in the Altrumm Mines"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: High atop the cemetery"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Near the bridge to the Ancient Archives"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Overlooking the Saprophyte's Pond"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere in a lagoon shrine"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: In a lagoon near an endling tree"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere in Skygazer Cathedral"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Along the perimeter of the Temple of the Dredge"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere leading to the Ancient Archives"
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Somewhere high up in Qinkai Village"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 7,
+    "points": 1
+   },
+   {
+    "count": 14,
+    "points": 1
+   },
+   {
+    "count": 21,
+    "points": 2
+   },
+   {
+    "count": 28,
+    "points": 3
+   },
+   {
+    "count": 35,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96722,
+    "count": 3
+   }
+  ]
+ }
+}

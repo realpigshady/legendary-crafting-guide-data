@@ -1,0 +1,155 @@
+{
+ "key": "api:/v2/achievements:6344",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6344"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6344,
+  "name": "Maguuma Fisher",
+  "description": "<c=@flavor>The charm of fishing is in pursuing something elusive, though attainable. It is a simple yet profound practice of hope.</c>",
+  "requirement": "Collect  different fish from the waterways of the Maguuma Jungle.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 96020,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 97568,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96325,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Freshwater Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96320,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Freshwater Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97057,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Freshwater Fish<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 96692,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Freshwater Fish<br>Favored Bait: Sparkfly Larvae<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 97078,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Freshwater Fish<br>Favored Bait: Sparkfly Larvae<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 96201,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 95751,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96191,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Freshwater Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97841,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Freshwater Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97644,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Freshwater Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97465,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Freshwater Fish<br>Favored Bait: Sparkfly Larvae<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 95908,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Saltwater Fish<br>Favored Bait: Sardines<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96983,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96653,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97546,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Saltwater Fish<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 96645,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Saltwater Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97122,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Saltwater Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97543,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Saltwater Fish<br>Favored Bait: Sardines<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96439,
+    "text": "Found in the waters of the Maguuma Jungle.<br>Fishing Hole: Saltwater Fish<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 2
+   },
+   {
+    "count": 7,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 4
+   },
+   {
+    "count": 21,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96347,
+    "count": 6
+   }
+  ]
+ }
+}

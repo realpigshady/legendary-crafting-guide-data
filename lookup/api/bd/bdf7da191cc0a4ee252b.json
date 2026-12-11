@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/achievements:8769",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8769"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8769,
+  "name": "Bava Nisos Mastery",
+  "description": "",
+  "requirement": "Complete  map achievements throughout Bava Nisos.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "CategoryDisplay",
+   "MoveToTop",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 5,
+    "points": 1
+   },
+   {
+    "count": 10,
+    "points": 8
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 104704,
+    "count": 1
+   },
+   {
+    "type": "Mastery",
+    "region": "Wild",
+    "id": 875
+   }
+  ]
+ }
+}

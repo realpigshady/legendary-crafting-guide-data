@@ -1,0 +1,55 @@
+{
+ "key": "api:/v2/achievements:4154",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4154"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 4154,
+  "name": "(Annual) World 1 Warm-Up",
+  "description": "For when you just want to see the story.",
+  "requirement": "Play Zone 1, Zone 2, and Zone 3 in World 1 in Exploration Mode.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Complete World 1, Zone 1 in Exploration Mode."
+   },
+   {
+    "type": "Text",
+    "text": "Complete World 1, Zone 2 in Exploration Mode."
+   },
+   {
+    "type": "Text",
+    "text": "Complete World 1, Zone 3 in Exploration Mode."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   },
+   {
+    "count": 2,
+    "points": 0
+   },
+   {
+    "count": 3,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 41886,
+    "count": 1
+   }
+  ]
+ }
+}
