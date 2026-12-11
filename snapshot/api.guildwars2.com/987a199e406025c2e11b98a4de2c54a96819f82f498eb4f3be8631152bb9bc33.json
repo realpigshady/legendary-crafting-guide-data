@@ -1980,6 +1980,34 @@
 "vendor_value": 0
 },
 {
+"chat_link": "[&AgFfmwEA]",
+"description": "Double-click to open.\nChoose a piece of legendary armor to be placed in your Legendary Armory.",
+"details": {
+"type": "Default"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"AccountBindOnUse",
+"DeleteWarning"
+],
+"game_types": [
+"PvpLobby",
+"Activity",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/809ECF06F7FEE271DF0E064FB46070293236F508/3691044.png",
+"id": 105311,
+"level": 0,
+"name": "Eikasia, Mists-Grasper Choice",
+"rarity": "Legendary",
+"restrictions": [],
+"type": "Container",
+"vendor_value": 0
+},
+{
 "chat_link": "[&AgEPnQEA]",
 "description": "Double-click to acquire the account-bound legendary aquabreather Selachimorpha in all weights.",
 "details": {
@@ -2009,5 +2037,5 @@
 "vendor_value": 0
 }
 ],
-"url": "https://api.guildwars2.com/v2/items?ids=19676,19721,78866,78936,78989,80120,80127,80177,80236,80264,80275,80366,80387,80427,80441,80460,80583,80607,80634,80648,80658,80673,80675,82350,82746,83259,84168,84174,84203,100050,100198,100288,100509,100512,100524,100706,100852,100933,100946,105196,105743"
+"url": "https://api.guildwars2.com/v2/items?ids=19676,19721,78866,78936,78989,80120,80127,80177,80236,80264,80275,80366,80387,80427,80441,80460,80583,80607,80634,80648,80658,80673,80675,82350,82746,83259,84168,84174,84203,100050,100198,100288,100509,100512,100524,100706,100852,100933,100946,105196,105311,105743"
 }
