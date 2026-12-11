@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/items:91536",
+ "request": {
+  "api": "/v2/items",
+  "id": "91536"
+ },
+ "fetched": "2026-12-11T11:34:29Z",
+ "source": "api",
+ "reply": {
+  "name": "Legendary Rune",
+  "type": "UpgradeComponent",
+  "level": 80,
+  "rarity": "Legendary",
+  "vendor_value": 65,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 91536,
+  "chat_link": "[&AgGQZQEA]",
+  "icon": "https://render.guildwars2.com/file/3CEECEBACCC4E7D25DBC79C7A4B5B2933AB01DE3/2179567.png",
+  "details": {
+   "type": "Rune",
+   "flags": [
+    "HeavyArmor",
+    "LightArmor",
+    "MediumArmor"
+   ],
+   "infusion_upgrade_flags": [],
+   "attribute_adjustment": 0,
+   "infix_upgrade": {
+    "id": 112,
+    "attributes": []
+   },
+   "suffix": ""
+  }
+ }
+}

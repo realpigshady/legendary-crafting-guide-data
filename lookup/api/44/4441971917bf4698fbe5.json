@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:91505",
+ "request": {
+  "api": "/v2/items",
+  "id": "91505"
+ },
+ "fetched": "2026-12-11T11:34:29Z",
+ "source": "api",
+ "reply": {
+  "name": "Legendary Sigil",
+  "type": "UpgradeComponent",
+  "level": 80,
+  "rarity": "Legendary",
+  "vendor_value": 640,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 91505,
+  "chat_link": "[&AgFxZQEA]",
+  "icon": "https://render.guildwars2.com/file/2DDB0E173860AD433DF6D8AF412FDAFB9BCC4FB9/2179569.png",
+  "details": {
+   "type": "Sigil",
+   "flags": [
+    "ShortBow",
+    "Dagger",
+    "Focus",
+    "Greatsword",
+    "Hammer",
+    "Harpoon",
+    "Mace",
+    "Pistol",
+    "Rifle",
+    "Scepter",
+    "Shield",
+    "Speargun",
+    "Axe",
+    "Staff",
+    "Sword",
+    "Torch",
+    "Trident",
+    "Warhorn",
+    "LongBow"
+   ],
+   "infusion_upgrade_flags": [],
+   "attribute_adjustment": 0,
+   "infix_upgrade": {
+    "id": 112,
+    "attributes": []
+   },
+   "suffix": ""
+  }
+ }
+}
