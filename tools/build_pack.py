@@ -664,9 +664,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     warnings += awarn
     print(f"audit sources: {stats['audit_sources']}")
     # recipe sheets that teach every linked recipe with one use (official API details; queue D9, DATA_HANDOVER 42)
-    stats["teaches_all"], twarn = mark_teaches_all(http, nodes)
+    marked, twarn = mark_teaches_all(http, nodes)
+    stats["teaches_all"] = {"sheets": marked}
     warnings += twarn
-    print(f"teaches all: {stats['teaches_all']}")
+    print(f"teaches all: {marked} sheets")
     # achievements that count progress (DATA_HANDOVER 34): the runs that count give it, the Recollection opens it
     stats["achievement_progress"], pwarn = achievement_progress.apply(final, nodes)
     warnings += pwarn
