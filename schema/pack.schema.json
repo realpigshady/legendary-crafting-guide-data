@@ -813,6 +813,50 @@
         }
       }
     },
+    "homestead_upgrades": {
+      "type": "array",
+      "description": "Homestead refining stations' Trade Capacity and Trade Efficiency upgrades (DATA_HANDOVER 43, night D10; tools/homestead_refining.py). Facts only: the addon does not read it yet (Planner R34 will read the upgrades the player ticks). efficiency_trades are the station's trades that need one or two efficiency upgrades; they stay out of the plannable sources.",
+      "items": {
+        "type": "object",
+        "required": ["station", "item_id", "weekly_trades", "weekly_trades_max", "upgrades", "efficiency_trades"],
+        "properties": {
+          "station": {"type": "string"},
+          "item_id": {"type": "integer", "description": "the refined item the station trades for"},
+          "item": {"type": "string"},
+          "weekly_trades": {"type": "integer", "description": "trades a week without upgrades, shared by the station's material trades"},
+          "weekly_trades_max": {"type": "integer", "description": "trades a week with every capacity upgrade"},
+          "wiki_revid": {"type": "integer", "description": "station page revision the facts come from"},
+          "upgrades": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "name", "kind", "rarity", "cost"],
+              "properties": {
+                "id": {"type": "integer"},
+                "name": {"type": "string"},
+                "kind": {"enum": ["capacity", "efficiency"]},
+                "rarity": {"type": "string"},
+                "adds_weekly_trades": {"type": "integer", "description": "capacity: trades a week it adds (100 masterwork or rare, 150 exotic)"},
+                "efficiency_step": {"type": "integer", "description": "efficiency: each one owned halves the station's prices (one step)"},
+                "cost": {"type": "array", "items": {"type": "object", "properties": {"node_id": {"type": "string"}, "name": {"type": "string"}, "count": {"type": "integer"}}}}
+              }
+            }
+          },
+          "efficiency_trades": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "efficiency_upgrades": {"type": ["integer", "null"], "description": "efficiency upgrades the trade needs (1 or 2)"},
+                "inputs": {"type": "array"},
+                "output_count": {"type": "number"},
+                "own_weekly_cap": {"type": "integer"}
+              }
+            }
+          }
+        }
+      }
+    },
     "research_note_gear": {
       "type": "object",
       "description": "Crafted gear cheapest per Research Note today (tools/research_note_gear.py, SPEC §6.7 'Research Note gear: daily top 20'), cheapest first. The addon buys an item on the Trading Post and researches it for its notes, pricing it live; price is what it cost when ranked.",

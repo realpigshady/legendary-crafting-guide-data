@@ -685,7 +685,8 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     warnings += dwarn
     print(f"daily crafts: {stats['daily_crafts']}")
     # homestead refining stations: one shared weekly limit each (config/homestead_refining.json, DATA_HANDOVER 33)
-    stats["homestead_refining"], hwarn = homestead_refining.apply(nodes)
+    hs_dropped: dict = {}
+    stats["homestead_refining"], hwarn = homestead_refining.apply(nodes, out=hs_dropped)
     warnings += hwarn
     print(f"homestead refining: {stats['homestead_refining']}")
     # achievements the official API flags Repeatable (DATA_HANDOVER 40): their reward sources can be earned again
@@ -768,6 +769,8 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
         "stale_sources": sorted(set(http.stale) | ({"wiki.guildwars2.com"} if store.stale or smw.down else set())
                                 | ({"api.guildwars2.com"} if rn_stale else set())),
     }
+    # Homestead station upgrades (DATA_HANDOVER 43): facts only, nothing plannable; the addon does not read it yet
+    pack["homestead_upgrades"] = homestead_refining.section(hs_dropped)
     if rn_gear:
         pack["research_note_gear"] = rn_gear   # top 20 by cost per note: item id, notes per item, price ranked on
     if smw.down:
