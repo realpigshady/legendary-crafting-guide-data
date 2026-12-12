@@ -864,6 +864,7 @@
       "properties": {
         "ranked_at": {"type": "string", "format": "date-time", "description": "when the API prices were read"},
         "price_rule": {"type": "string"},
+        "listings_rule": {"type": "string", "description": "how deep each item's listings go (config/research_note_gear.json listings); absent when the snapshot had no listing depth"},
         "items": {
           "type": "array",
           "items": {
@@ -873,7 +874,12 @@
               "id": {"type": "integer", "description": "API item id"},
               "name": {"type": "string"},
               "notes": {"type": "number", "exclusiveMinimum": 0, "description": "Research Notes one item gives on average (rule by rarity, level and item type, config/research_note_gear.json)"},
-              "price": {"type": "integer", "minimum": 1, "description": "copper per item it ranked on: the lowest listing when ranked"}
+              "price": {"type": "integer", "minimum": 1, "description": "copper per item it ranked on: the lowest listing when ranked"},
+              "listings": {
+                "type": "array",
+                "description": "Trading Post sell listings when ranked (/v2/commerce/listings, night queue D11): [unit price in copper, units listed at that price], cheapest first, up to listings_rule's ceiling; empty = nothing listed when read. Planner caps the item's buys by these units.",
+                "items": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": 1}}
+              }
             }
           }
         }

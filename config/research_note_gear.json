@@ -13,6 +13,12 @@
     "Weapon": ["Axe", "Dagger", "Mace", "Pistol", "Scepter", "Sword", "Focus", "Shield", "Torch", "Warhorn",
                "Greatsword", "Hammer", "LongBow", "Rifle", "ShortBow", "Staff", "Harpoon", "Speargun", "Trident"]
   },
+  "listings": {
+    "about": "Listing depth (night queue D11, 2026-12-12): for each listed item, its Trading Post sell listings from /v2/commerce/listings, read right after the prices, kept as [unit price, quantity] levels cheapest first, so Planner can cap each item's buys by the units really listed and spill to the next item (night N22: a plan bought 10,500 Strong Acolyte Gloves at 1s 84c). Depth by price, not by level count: every level up to price_ceiling times the price the item ranked on. The first live read (2026-12-12 10:45 UTC) found the markets thin: 1 to 42 units at the ranked price and about 2,500 items in all within 2 times, far under a large plan's need, so the depth goes to 3 times (the cheapest item at about 110 copper a note, twice the 20th item's ranked price) for Planner to see what a large plan really costs. The lowest level always stays; max_levels guards the pack's size.",
+    "price_ceiling": 3.0,
+    "max_levels": 200,
+    "rule": "sell listings [unit price, quantity] cheapest first, up to 3 times the price ranked on (always the lowest level), read when ranked; the addon prices the items live"
+  },
   "untradeable_flags": ["AccountBound", "SoulbindOnAcquire"],
   "notes_rule": {
     "about": "Notes per item by rarity, level and item type. The wiki (Research Note: 'depends on the level and rarity'; table Research Note/Salvage research) and the PEU averages on file (addon data/fast/research_note_gear.json, 2026-11-16) agree: crafted exotic armor 75 (wiki 13 rows 75-78.6, PEU 75 and 75), exotic weapons 45 (wiki 40-50, PEU 45); basic to rare gear about 1 below level 30, 3 at level 30-39 (PEU 3.2, wiki 3.14) and 5 from level 40 (PEU 5.0 and 5.5, wiki 5.0-10.5). Each value is at or under every PEU average and within 10% of it (tests/test_research_note_gear.py), so a plan never counts more notes than the item gives on average. Ascended gear is account bound (never on the Trading Post); exotic gear below level 80 and legendary gear get no value.",

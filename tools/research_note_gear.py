@@ -4,7 +4,8 @@
 Owner 2026-12-07 16:20 (addon SPEC §6.7 "Research Note gear: daily top 20"): a scheduled data-repo job ranks
 crafted gear by cost per Research Note once a day and puts the 20 cheapest in the pack (item id, notes per item,
 the price it ranked on), so the list is never more than a day old; the addon keeps pricing those items live.
-Candidates and prices come from the official API only (/v2/recipes, /v2/items, /v2/commerce/prices); PEU and
+Candidates and prices come from the official API only (/v2/recipes, /v2/items, /v2/commerce/prices,
+/v2/commerce/listings); PEU and
 [fast] are never read here.
 
 Notes per item come from a rule by rarity, level and item type (config/research_note_gear.json "notes_rule"),
@@ -15,8 +16,14 @@ the wallet shows what they really hold, so an approximate value is enough (owner
 Price: the lowest listing (what the item costs to buy now). Not the top buy order: buy orders on cheap gear sit at
 the vendor floor and rarely fill. Items with fewer than min_sell_quantity listings are left out.
 
-Snapshot: snapshot/research-note-gear.json keeps the cheapest keep_prices candidates (attributes and prices)
-and the fetch time; an offline build ranks from it, so the pack's list is the same live and offline.
+Listing depth (night queue D11, 2026-12-12): for each listed item, the Trading Post sell listings from
+/v2/commerce/listings as [unit price, quantity] levels, cheapest first, up to listings.price_ceiling times the
+price it ranked on (always the lowest level, at most listings.max_levels levels). Planner caps each item's buys
+by these units and spills to the next item (night N22: a plan bought 10,500 of one item at one price).
+
+Snapshot: snapshot/research-note-gear.json keeps the cheapest keep_prices candidates (attributes and prices),
+the listed items' listing depth and the fetch time; an offline build ranks from it, so the pack's list is the
+same live and offline.
 
 Usage (the API is reachable from GitHub Actions, not from a chat session):
   tools/research_note_gear.py refresh                      API -> snapshot/research-note-gear.json
@@ -92,14 +99,37 @@ def ranked(rows: list[list], cfg: dict) -> list[dict]:
     return out
 
 
+def depth(levels: list[list[int]], price: int, cfg: dict) -> list[list[int]]:
+    """Sell listing levels [unit price, quantity], cheapest first, up to price_ceiling x the ranked price; the
+    lowest level always stays (it may sit above the ceiling when the cheap listings were bought since the
+    prices were read); at most max_levels levels. Levels without a price or units are dropped."""
+    lc = cfg["listings"]
+    ceiling = price * lc["price_ceiling"]
+    out: list[list[int]] = []
+    for p, q in sorted((int(p), int(q)) for p, q in levels if p and p > 0 and q and q > 0):
+        if len(out) >= lc["max_levels"] or (out and p > ceiling):
+            break
+        out.append([p, q])
+    return out
+
+
 def section(snap: dict, cfg: dict) -> dict:
-    """The pack's research_note_gear: the top N from a snapshot (same live and offline)."""
+    """The pack's research_note_gear: the top N from a snapshot (same live and offline). A snapshot with listing
+    depth gives every item its listings (empty = none listed when read) and the section its listings_rule; an
+    older snapshot without it gives neither."""
     top = ranked(snap["rows"], cfg)[: cfg["top"]]
-    return {
-        "ranked_at": snap["fetched_at"],
-        "price_rule": cfg["price_rule"],
-        "items": [{k: r[k] for k in ("id", "name", "notes", "price")} for r in top],
-    }
+    lst = snap.get("listings")
+    items = []
+    for r in top:
+        it = {k: r[k] for k in ("id", "name", "notes", "price")}
+        if lst is not None:
+            it["listings"] = depth(lst.get(str(r["id"]), []), r["price"], cfg)
+        items.append(it)
+    sec = {"ranked_at": snap["fetched_at"], "price_rule": cfg["price_rule"]}
+    if lst is not None:
+        sec["listings_rule"] = cfg["listings"]["rule"]
+    sec["items"] = items
+    return sec
 
 
 # ---- the API -------------------------------------------------------------------------------------------
@@ -168,17 +198,30 @@ def fetch(get, cfg: dict, fetched_at: str, log=print) -> dict:
             b, s = p.get("buys") or {}, p.get("sells") or {}
             rows.append(c + [int(b.get("unit_price", 0)), int(s.get("unit_price", 0)), int(s.get("quantity", 0))])
     eligible = ranked(rows, cfg)
-    keep = {r["id"] for r in eligible[: cfg["keep_prices"]]}
+    keep = {r["id"] for r in eligible[: max(cfg["keep_prices"], cfg["top"])]}
+    # listing depth of the items the pack lists (the top N ranks the same from the kept rows offline)
+    price_of = {r["id"]: r["price"] for r in eligible[: cfg["top"]]}
+    listings: dict[str, list[list[int]]] = {str(i): [] for i in sorted(price_of)}
+    for chunk in _batches(sorted(price_of)):
+        for lv in get("/v2/commerce/listings?ids=" + ",".join(map(str, chunk))) or []:
+            if lv.get("id") in price_of:
+                levels = [[s.get("unit_price", 0), s.get("quantity", 0)] for s in lv.get("sells") or []]
+                listings[str(lv["id"])] = depth(levels, price_of[lv["id"]], cfg)
+    listed = sum(1 for v in listings.values() if v)
     log(f"research note gear: {len(cands)} tradeable candidates with a notes value, {priced} priced, "
-        f"{len(eligible)} with enough listings; snapshot keeps {len(keep)}")
+        f"{len(eligible)} with enough listings; snapshot keeps {len(keep)}; listing depth for {listed} of "
+        f"{len(listings)} listed items")
     return {
         "about": "Research Note gear inputs (tools/research_note_gear.py): the cheapest candidates per note with "
                  "their API attributes and prices. Row: [item id, name, rarity, level, kind, top buy order, "
-                 "lowest listing, listed quantity] (copper).",
+                 "lowest listing, listed quantity] (copper). listings: item id -> sell listing levels "
+                 "[unit price, quantity] from /v2/commerce/listings for the listed items, cheapest first, "
+                 "up to the config's listings.price_ceiling.",
         "fetched_at": fetched_at,
         "counts": {"recipes": len(recipe_ids), "gear_outputs": len(outputs), "candidates": len(cands),
-                   "priced": priced, "eligible": len(eligible), "kept": len(keep)},
+                   "priced": priced, "eligible": len(eligible), "kept": len(keep), "listed": listed},
         "rows": sorted((r for r in rows if r[0] in keep), key=lambda r: r[0]),
+        "listings": listings,
     }
 
 
@@ -189,7 +232,11 @@ def dumps(snap: dict) -> str:
     head = {k: snap[k] for k in ("about", "fetched_at", "counts")}
     rows = ",\n".join(json.dumps(r, ensure_ascii=False) for r in snap["rows"])
     body = json.dumps(head, ensure_ascii=False, indent=1)[:-2]
-    return body + ',\n "rows": [\n' + rows + "\n ]\n}\n"
+    text = body + ',\n "rows": [\n' + rows + "\n ]"
+    if "listings" in snap:   # one item a line; snapshots from before D11 have none
+        lst = sorted(snap["listings"].items(), key=lambda kv: int(kv[0]))
+        text += ',\n "listings": {\n' + ",\n".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in lst) + "\n }"
+    return text + "\n}\n"
 
 
 def load(snapshot_dir: Path) -> dict | None:
@@ -243,11 +290,22 @@ def patch(pack: dict, sec: dict) -> dict:
     return out
 
 
+def units_within(levels: list[list[int]], price: int, factor: float) -> int:
+    """Units listed at or under factor x price."""
+    return sum(q for p, q in levels if p <= price * factor)
+
+
 def show(sec: dict) -> None:
     print(f"ranked {sec['ranked_at']} ({sec['price_rule']})")
     for i, r in enumerate(sec["items"], 1):
-        print(f"{i:2d}. {r['id']:>6} {r['name'][:40]:40} {r['notes']:>4} notes  {r['price']:>7}c  "
-              f"{r['price'] / r['notes']:.1f}c a note")
+        line = (f"{i:2d}. {r['id']:>6} {r['name'][:40]:40} {r['notes']:>4} notes  {r['price']:>7}c  "
+                f"{r['price'] / r['notes']:.1f}c a note")
+        if "listings" in r:
+            lv = r["listings"]
+            line += (f"  listed: {units_within(lv, r['price'], 1.0)} at the ranked price, "
+                     f"{units_within(lv, r['price'], 1.5)} within 1.5x, {sum(q for _, q in lv)} kept "
+                     f"in {len(lv)} levels")
+        print(line)
 
 
 def main(argv=None) -> int:
