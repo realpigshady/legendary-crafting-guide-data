@@ -2684,6 +2684,852 @@
             "steps": 16
           }
         ]
+      },
+      {
+        "id": "item:9636",
+        "name": "Recipe: Eel Statue",
+        "item_id": 9636,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Eel Statue recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9632",
+        "name": "Recipe: Gift of Color",
+        "item_id": 9632,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Color recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9625",
+        "name": "Recipe: Gift of Darkness",
+        "item_id": 9625,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Darkness recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9628",
+        "name": "Recipe: Gift of Entertainment",
+        "item_id": 9628,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Entertainment recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9623",
+        "name": "Recipe: Gift of History",
+        "item_id": 9623,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of History recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9616",
+        "name": "Recipe: Gift of Ice",
+        "item_id": 9616,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Ice recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9626",
+        "name": "Recipe: Gift of Light",
+        "item_id": 9626,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Light recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9633",
+        "name": "Recipe: Gift of Lightning",
+        "item_id": 9633,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Lightning recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9624",
+        "name": "Recipe: Gift of Music",
+        "item_id": 9624,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Music recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9621",
+        "name": "Recipe: Gift of Nature",
+        "item_id": 9621,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Nature recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9629",
+        "name": "Recipe: Gift of Stealth",
+        "item_id": 9629,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Stealth recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9637",
+        "name": "Recipe: Gift of Water",
+        "item_id": 9637,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Water recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9630",
+        "name": "Recipe: Gift of Weather",
+        "item_id": 9630,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Gift of Weather recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9631",
+        "name": "Recipe: Liquid Flame",
+        "item_id": 9631,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Vial of Liquid Flame recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9635",
+        "name": "Recipe: Shark Statue",
+        "item_id": 9635,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Shark Statue recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9622",
+        "name": "Recipe: Unicorn Statue",
+        "item_id": 9622,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Unicorn Statue recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9627",
+        "name": "Recipe: Vial of Quicksilver",
+        "item_id": 9627,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Vial of Quicksilver recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:9634",
+        "name": "Recipe: Wolf Statue",
+        "item_id": 9634,
+        "guidance": "Buy from Miyani (Lion's Arch), a Mystic Forge Attendant or the Mystic Forge Keeper for 10 gold and double-click it to learn the Wolf Statue recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:1",
+                "count": 100000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Miyani (sheets)",
+              "Mystic Forge Attendant (sheets)",
+              "Mystic Forge Keeper (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89243",
+        "name": "Recipe: Sigil of Accuracy",
+        "item_id": 89243,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Enhancement and double-click it to learn the Superior Sigil of Accuracy recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89141",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89246",
+        "name": "Recipe: Sigil of Agony",
+        "item_id": 89246,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Enhancement and double-click it to learn the Superior Sigil of Agony recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89141",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89215",
+        "name": "Recipe: Sigil of Battle",
+        "item_id": 89215,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Control and double-click it to learn the Superior Sigil of Battle recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89098",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89176",
+        "name": "Recipe: Sigil of Blood",
+        "item_id": 89176,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Control and double-click it to learn the Superior Sigil of Blood recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89098",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89249",
+        "name": "Recipe: Sigil of Energy",
+        "item_id": 89249,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Control and double-click it to learn the Superior Sigil of Energy recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89098",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89100",
+        "name": "Recipe: Sigil of Force",
+        "item_id": 89100,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Enhancement and double-click it to learn the Superior Sigil of Force recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89141",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89259",
+        "name": "Recipe: Sigil of Nullification",
+        "item_id": 89259,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Control and double-click it to learn the Superior Sigil of Nullification recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89098",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89270",
+        "name": "Recipe: Sigil of Purity",
+        "item_id": 89270,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Enhancement and double-click it to learn the Superior Sigil of Purity recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89141",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89147",
+        "name": "Recipe: Sigil of Rage",
+        "item_id": 89147,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Enhancement and double-click it to learn the Superior Sigil of Rage recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89141",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89187",
+        "name": "Recipe: Sigil of Stamina",
+        "item_id": 89187,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Control and double-click it to learn the Superior Sigil of Stamina recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89098",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89250",
+        "name": "Recipe: Sigil of Venom",
+        "item_id": 89250,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 5 Symbol of Enhancement and double-click it to learn the Superior Sigil of Venom recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89141",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:100705",
+        "name": "Recipe: Relic of the Sunless",
+        "item_id": 100705,
+        "guidance": "Buy from a master armorsmith, leatherworker or tailor (Lion's Arch: Muireall, Hamil, Giita; any other sells it too) for 5 Charm of Skill and double-click it to learn the Relic of the Sunless recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:89216",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Giita (sheets)",
+              "Hamil (sheets)",
+              "Muireall (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:91479",
+        "name": "Recipe: Mystic Aspect",
+        "item_id": 91479,
+        "guidance": "Buy from a master armorsmith, leatherworker or tailor (Lion's Arch: Muireall, Hamil, Giita; any other sells it too) for 35,000 karma and 25 Piles of Lucent Crystal and double-click it to learn the Mystic Aspect recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 35000
+              },
+              {
+                "node_id": "item:89271",
+                "count": 25
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Giita (sheets)",
+              "Hamil (sheets)",
+              "Muireall (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:91571",
+        "name": "Recipe: Mystic Mote",
+        "item_id": 91571,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 35,000 karma and 25 Piles of Lucent Crystal and double-click it to learn the Mystic Mote recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 35000
+              },
+              {
+                "node_id": "item:89271",
+                "count": 25
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:41579",
+        "name": "Recipe: Plate of Spicy Herbed Chicken",
+        "item_id": 41579,
+        "guidance": "Buy on the Trading Post (it dropped in the Molten Facility and from Ultimate Citizen's Rescue Bags) and double-click it to learn the Plate of Spicy Herbed Chicken recipe.",
+        "sources": [
+          {
+            "kind": "trading_post",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "id": "item:41575",
+        "name": "Recipe: Spicy Marinated Mushroom",
+        "item_id": 41575,
+        "guidance": "Buy on the Trading Post (it dropped in the Molten Facility and from Ultimate Citizen's Rescue Bags) and double-click it to learn the Spicy Marinated Mushroom recipe.",
+        "sources": [
+          {
+            "kind": "trading_post",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "id": "item:45198",
+        "name": "Recipe: Ascended Inscription",
+        "item_id": 45198,
+        "guidance": "Buy from a master weaponsmith, huntsman or artificer (Lion's Arch: Klunn, Jraogh, Frayja; any other sells it too) for 21,000 karma, double-click it and choose the inscription recipe; one book teaches one recipe (account bound).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 21000
+              }
+            ],
+            "output_count": 1,
+            "vendor": [
+              "Frayja (sheets)",
+              "Jraogh (sheets)",
+              "Klunn (sheets)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:89112",
+        "name": "Recipe: Sigil of Air",
+        "item_id": 89112,
+        "guidance": "No vendor sells it: a chance drop from Inquest Resources (wiki), so the plan never counts on it. The sigil itself is on the Trading Post.",
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "id": "item:89185",
+        "name": "Recipe: Sigil of Fire",
+        "item_id": 89185,
+        "guidance": "No vendor sells it: a chance drop from Ancient Treasure (wiki), so the plan never counts on it. The sigil itself is on the Trading Post.",
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "id": "item:89191",
+        "name": "Recipe: Sigil of Ice",
+        "item_id": 89191,
+        "guidance": "No vendor sells it: a chance drop from a Frost Chest (wiki), so the plan never counts on it. The sigil itself is on the Trading Post.",
+        "sources": [
+          {
+            "kind": "other",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "id": "item:72783",
+        "name": "Recipe: Paintbrush",
+        "item_id": 72783,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 5,005 karma during the collection The Bifrost III: The Legend and double-click it to learn the Paint Brush recipe (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 5005
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (The Bifrost III)"
+          }
+        ]
       }
     ]
   },
@@ -3163,6 +4009,55 @@
       "map": "The Wizard's Tower",
       "waypoint_name": "Tower Courtyard Waypoint",
       "waypoint_chat_code": "[&BB8OAAA=]"
+    },
+    "Giita (sheets)": {
+      "npc": "Giita",
+      "locations": [
+        "Trader's Forum",
+        "Trader's Forum (Memory of Old Lion's Arch)"
+      ],
+      "requires": [],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Hamil (sheets)": {
+      "npc": "Hamil",
+      "locations": [
+        "Trader's Forum",
+        "Trader's Forum (Memory of Old Lion's Arch)"
+      ],
+      "requires": [],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Muireall (sheets)": {
+      "npc": "Muireall",
+      "locations": [
+        "Trader's Forum",
+        "Trader's Forum (Memory of Old Lion's Arch)"
+      ],
+      "requires": [],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (The Bifrost III)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "The Bifrost III: The Legend"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
     }
   },
   "recipe_sheets": {
@@ -3533,6 +4428,248 @@
         "item_id": 93738,
         "recipe_id": 13389,
         "teaches": "Amalgamated Draconic Lodestone"
+      },
+      {
+        "item": "Recipe: Eel Statue",
+        "item_id": 9636,
+        "recipe_id": 1715,
+        "teaches": "Eel Statue"
+      },
+      {
+        "item": "Recipe: Gift of Color",
+        "item_id": 9632,
+        "recipe_id": 3165,
+        "teaches": "Gift of Color"
+      },
+      {
+        "item": "Recipe: Gift of Darkness",
+        "item_id": 9625,
+        "recipe_id": 842,
+        "teaches": "Gift of Darkness"
+      },
+      {
+        "item": "Recipe: Gift of Entertainment",
+        "item_id": 9628,
+        "recipe_id": 2564,
+        "teaches": "Gift of Entertainment"
+      },
+      {
+        "item": "Recipe: Gift of History",
+        "item_id": 9623,
+        "recipe_id": 844,
+        "teaches": "Gift of History"
+      },
+      {
+        "item": "Recipe: Gift of Ice",
+        "item_id": 9616,
+        "recipe_id": 3723,
+        "teaches": "Gift of Ice"
+      },
+      {
+        "item": "Recipe: Gift of Light",
+        "item_id": 9626,
+        "recipe_id": 843,
+        "teaches": "Gift of Light"
+      },
+      {
+        "item": "Recipe: Gift of Lightning",
+        "item_id": 9633,
+        "recipe_id": 4317,
+        "teaches": "Gift of Lightning"
+      },
+      {
+        "item": "Recipe: Gift of Music",
+        "item_id": 9624,
+        "recipe_id": 3725,
+        "teaches": "Gift of Music"
+      },
+      {
+        "item": "Recipe: Gift of Nature",
+        "item_id": 9621,
+        "recipe_id": 1712,
+        "teaches": "Gift of Nature"
+      },
+      {
+        "item": "Recipe: Gift of Stealth",
+        "item_id": 9629,
+        "recipe_id": 2565,
+        "teaches": "Gift of Stealth"
+      },
+      {
+        "item": "Recipe: Gift of Water",
+        "item_id": 9637,
+        "recipe_id": 3166,
+        "teaches": "Gift of Water"
+      },
+      {
+        "item": "Recipe: Gift of Weather",
+        "item_id": 9630,
+        "recipe_id": 845,
+        "teaches": "Gift of Weather"
+      },
+      {
+        "item": "Recipe: Liquid Flame",
+        "item_id": 9631,
+        "recipe_id": 3164,
+        "teaches": "Vial of Liquid Flame"
+      },
+      {
+        "item": "Recipe: Shark Statue",
+        "item_id": 9635,
+        "recipe_id": 1714,
+        "teaches": "Shark Statue"
+      },
+      {
+        "item": "Recipe: Unicorn Statue",
+        "item_id": 9622,
+        "recipe_id": 3724,
+        "teaches": "Unicorn Statue"
+      },
+      {
+        "item": "Recipe: Vial of Quicksilver",
+        "item_id": 9627,
+        "recipe_id": 3726,
+        "teaches": "Vial of Quicksilver"
+      },
+      {
+        "item": "Recipe: Wolf Statue",
+        "item_id": 9634,
+        "recipe_id": 1713,
+        "teaches": "Wolf Statue"
+      },
+      {
+        "item": "Recipe: Sigil of Accuracy",
+        "item_id": 89243,
+        "recipe_id": 12911,
+        "teaches": "Superior Sigil of Accuracy"
+      },
+      {
+        "item": "Recipe: Sigil of Agony",
+        "item_id": 89246,
+        "recipe_id": 12944,
+        "teaches": "Superior Sigil of Agony"
+      },
+      {
+        "item": "Recipe: Sigil of Battle",
+        "item_id": 89215,
+        "recipe_id": 13000,
+        "teaches": "Superior Sigil of Battle"
+      },
+      {
+        "item": "Recipe: Sigil of Blood",
+        "item_id": 89176,
+        "recipe_id": 12878,
+        "teaches": "Superior Sigil of Blood"
+      },
+      {
+        "item": "Recipe: Sigil of Energy",
+        "item_id": 89249,
+        "recipe_id": 12954,
+        "teaches": "Superior Sigil of Energy"
+      },
+      {
+        "item": "Recipe: Sigil of Force",
+        "item_id": 89100,
+        "recipe_id": 12844,
+        "teaches": "Superior Sigil of Force"
+      },
+      {
+        "item": "Recipe: Sigil of Nullification",
+        "item_id": 89259,
+        "recipe_id": 12865,
+        "teaches": "Superior Sigil of Nullification"
+      },
+      {
+        "item": "Recipe: Sigil of Purity",
+        "item_id": 89270,
+        "recipe_id": 12937,
+        "teaches": "Superior Sigil of Purity"
+      },
+      {
+        "item": "Recipe: Sigil of Rage",
+        "item_id": 89147,
+        "recipe_id": 12920,
+        "teaches": "Superior Sigil of Rage"
+      },
+      {
+        "item": "Recipe: Sigil of Stamina",
+        "item_id": 89187,
+        "recipe_id": 12838,
+        "teaches": "Superior Sigil of Stamina"
+      },
+      {
+        "item": "Recipe: Sigil of Venom",
+        "item_id": 89250,
+        "recipe_id": 12991,
+        "teaches": "Superior Sigil of Venom"
+      },
+      {
+        "item": "Recipe: Relic of the Sunless",
+        "item_id": 100705,
+        "recipe_id": 14026,
+        "teaches": "Relic of the Sunless"
+      },
+      {
+        "item": "Recipe: Mystic Aspect",
+        "item_id": 91479,
+        "recipe_id": 12959,
+        "teaches": "Mystic Aspect"
+      },
+      {
+        "item": "Recipe: Mystic Mote",
+        "item_id": 91571,
+        "recipe_id": 12833,
+        "teaches": "Mystic Mote"
+      },
+      {
+        "item": "Recipe: Plate of Spicy Herbed Chicken",
+        "item_id": 41579,
+        "recipe_id": 7227,
+        "teaches": "Plate of Spicy Herbed Chicken"
+      },
+      {
+        "item": "Recipe: Spicy Marinated Mushroom",
+        "item_id": 41575,
+        "recipe_id": 7222,
+        "teaches": "Spicy Marinated Mushroom"
+      },
+      {
+        "item": "Recipe: Ascended Inscription",
+        "item_id": 45198,
+        "recipe_id": 7333,
+        "teaches": "Soros' Assassin Inscription",
+        "choice": true
+      },
+      {
+        "item": "Recipe: Ascended Inscription",
+        "item_id": 45198,
+        "recipe_id": 7329,
+        "teaches": "Stonecleaver's Valkyrie Inscription",
+        "choice": true
+      },
+      {
+        "item": "Recipe: Sigil of Air",
+        "item_id": 89112,
+        "recipe_id": 12867,
+        "teaches": "Superior Sigil of Air"
+      },
+      {
+        "item": "Recipe: Sigil of Fire",
+        "item_id": 89185,
+        "recipe_id": 13001,
+        "teaches": "Superior Sigil of Fire"
+      },
+      {
+        "item": "Recipe: Sigil of Ice",
+        "item_id": 89191,
+        "recipe_id": 12923,
+        "teaches": "Superior Sigil of Ice"
+      },
+      {
+        "item": "Recipe: Paintbrush",
+        "item_id": 72783,
+        "recipe_id": 10111,
+        "teaches": "Paint Brush"
       }
     ]
   }
