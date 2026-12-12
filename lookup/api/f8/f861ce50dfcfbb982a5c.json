@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/items:75299",
+ "request": {
+  "api": "/v2/items",
+  "id": "75299"
+ },
+ "fetched": "2026-12-08T11:02:32Z",
+ "source": "api",
+ "reply": {
+  "name": "Gift of Scales",
+  "description": "Purchase this recipe from Miyani.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 66,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75299,
+  "chat_link": "[&AgEjJgEA]",
+  "icon": "https://render.guildwars2.com/file/2CB33CA326C61A5350B4E40C0C621605CB456C25/1302184.png"
+ }
+}

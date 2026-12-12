@@ -47,6 +47,13 @@ import activity_matches as amatch  # noqa: E402
 import activity_categories as acats  # noqa: E402
 import raid_wings  # noqa: E402
 import audit_sources  # noqa: E402
+import achievement_progress  # noqa: E402
+import envoy_armor  # noqa: E402
+import daily_crafts  # noqa: E402
+import homestead_refining  # noqa: E402
+import laurel_sources  # noqa: E402
+import renown_hearts  # noqa: E402
+import research_note_gear as rng  # noqa: E402
 
 FORMAT_VERSION = 1
 GW2_API = "https://api.guildwars2.com"
@@ -156,7 +163,7 @@ class Http:
             return 0
         removed = 0
         for p in self.dir.rglob("*.json"):
-            if p == self._index_path or p.name in ("item-flags.json", "activity-catalog.json", "map-index.json") or p.relative_to(self.dir).parts[0] in ("wiki-pages", "wiki-sources"):
+            if p == self._index_path or p.name in ("item-flags.json", "item-unlocks.json", "achievement-flags.json", "activity-catalog.json", "map-index.json", rng.SNAPSHOT_NAME) or p.relative_to(self.dir).parts[0] in ("wiki-pages", "wiki-sources"):
                 continue   # wiki-pages/ belongs to the PageStore (revision-checked, not URL-keyed)
             key = self._key(p)
             if key not in self._used:
@@ -327,6 +334,105 @@ def untradeable_ids(http: Http, ids: list[int]) -> set[int]:
     return out
 
 
+def repeatable_achievement_ids(http: Http, ids: list[int]) -> set[int]:
+    """Achievements the official API flags ``Repeatable`` (``/v2/achievements`` ``flags``; DATA_HANDOVER 40).
+
+    Kept per id in snapshot/achievement-flags.json, like item-flags.json: the ids asked depend on the
+    reward sources this run found, so a URL-keyed snapshot alone misses them when the API is down."""
+    path = http.dir / "achievement-flags.json"
+    known: dict[str, bool] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    before = dict(known)
+    want = sorted(set(ids))
+    for i in range(0, len(want), 200):
+        part = want[i:i + 200]
+        try:
+            achs = http.get_json(f"{GW2_API}/v2/achievements?ids={','.join(map(str, part))}", max_age_h=24 * 7)
+        except SourceDown:
+            achs = []
+        for a in achs if isinstance(achs, list) else []:
+            known[str(a["id"])] = "Repeatable" in (a.get("flags") or [])
+    if known != before:
+        path.write_text(json.dumps(dict(sorted(known.items(), key=lambda kv: int(kv[0]))), indent=0) + "\n", encoding="utf-8")
+    return {i for i in want if known.get(str(i))}
+
+
+def item_unlocks(http: Http, ids: list[int]) -> dict[int, dict]:
+    """What using an item unlocks (``/v2/items`` ``details``: type, recipe_id, extra_recipe_ids), for recipe sheets.
+
+    Kept per id in snapshot/item-unlocks.json, like item-flags.json: the ids asked depend on the sheets the
+    config links, so a URL-keyed snapshot alone misses them when the API is down."""
+    path = http.dir / "item-unlocks.json"
+    known: dict[str, dict] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    before = json.loads(json.dumps(known))
+    want = sorted(set(ids))
+    for i in range(0, len(want), 200):
+        part = want[i:i + 200]
+        try:
+            items = http.get_json(f"{GW2_API}/v2/items?ids={','.join(map(str, part))}", max_age_h=24 * 7)
+        except SourceDown:
+            items = []
+        for it in items if isinstance(items, list) else []:
+            d = it.get("details") or {}
+            known[str(it["id"])] = {"type": it.get("type"), "details_type": d.get("type"),
+                                    "recipe_id": d.get("recipe_id"), "extra_recipe_ids": d.get("extra_recipe_ids", [])}
+    if known != before:
+        path.write_text(json.dumps(dict(sorted(known.items(), key=lambda kv: int(kv[0]))), indent=0) + "\n", encoding="utf-8")
+    return {i: known[str(i)] for i in want if str(i) in known}
+
+
+def mark_teaches_all(http: Http, nodes: dict) -> tuple[int, list[str]]:
+    """``teaches_all: true`` on a recipe sheet's node when one use teaches every recipe linked to it (queue D9,
+    DATA_HANDOVER 42; addon Pack.cpp AddRecipeSheets shares one sheet across them). Read from the official API: the
+    item's ``details.type`` is ``Unlock`` and its ``recipe_id`` plus ``extra_recipe_ids`` hold every linked recipe
+    (Boxes and Sheaves of Recipes, Recipe: Legendary Obsidian Armor). A book where the player chooses one recipe
+    (``type`` ``Container``: Dragonsblood Weapon Recipe Book, Recipe: Ascended Inscription) never gets it: one book
+    per recipe (owner 2026-12-11 21:08). Only sheets linked to two or more recipes are asked."""
+    linked: dict[str, set[int]] = {}
+    for n in nodes.values():
+        for s in n["sources"]:
+            if s.get("recipe_id"):
+                for sheet in ([s["recipe_sheet"]] if s.get("recipe_sheet") else []) + list(s.get("recipe_sheets") or []):
+                    linked.setdefault(sheet, set()).add(int(s["recipe_id"]))
+    several = {sid: r for sid, r in linked.items() if len(r) > 1 and sid in nodes and nodes[sid].get("item_id")}
+    api = item_unlocks(http, [nodes[sid]["item_id"] for sid in several])
+    marked, warn = 0, []
+    for sid, recipes in sorted(several.items()):
+        u = api.get(nodes[sid]["item_id"])
+        if u is None:
+            warn.append(f"teaches_all: {nodes[sid]['name']}: no API answer; one recipe a use")
+            continue
+        taught = {u["recipe_id"], *(u.get("extra_recipe_ids") or [])}
+        if u.get("details_type") == "Unlock" and recipes <= taught:
+            nodes[sid]["teaches_all"] = True
+            marked += 1
+        else:
+            warn.append(f"teaches_all: {nodes[sid]['name']}: API {u.get('type')}/{u.get('details_type')} does not teach "
+                        f"{sorted(recipes - taught) or sorted(recipes)} at once; one recipe a use")
+    return marked, warn
+
+
+def mark_repeatable_rewards(http: Http, nodes: dict) -> tuple[dict, list[str]]:
+    """``repeatable: true`` on every achievement reward source whose achievement the API flags Repeatable
+    (DATA_HANDOVER 40: Fractalline Spark's Incursive Investigation: Infinite Recursion, 8814), except those
+    config/extra_sources.json ``repeatable_kept_once`` keeps once, each with its reason."""
+    keep = {int(k): v for k, v in wp._EXTRA_CFG.get("repeatable_kept_once", {}).items() if not k.startswith("_")}
+    srcs = [s for n in nodes.values() for s in n["sources"] if s.get("kind") == "reward" and s.get("achievement_id")]
+    flagged = repeatable_achievement_ids(http, [s["achievement_id"] for s in srcs])
+    marked, kept, warn = set(), set(), []
+    for s in srcs:
+        aid = s["achievement_id"]
+        if aid not in flagged or s.get("repeatable"):
+            continue
+        if aid in keep:
+            kept.add(aid)
+            continue
+        s["repeatable"] = True
+        marked.add(aid)
+    warn += [f"repeatable kept once: {a} is no longer flagged Repeatable by the API; drop it from repeatable_kept_once"
+             for a in sorted(set(keep) - flagged)]
+    return {"api_repeatable": len(flagged), "marked": sorted(marked), "kept_once": sorted(kept)}, warn
+
+
 def currency_ids(http: Http) -> dict[str, int]:
     try:
         cur = http.get_json(f"{GW2_API}/v2/currencies?ids=all", max_age_h=24 * 7)
@@ -422,8 +528,33 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
                     "item_id": item["id"],
                     "root_node_id": f"item:{item['id']}" if f"item:{item['id']}" in tree.nodes else root_of.get(title, f"item:{item['id']}"),
                     "weapon_type": item.get("details", {}).get("type"),
+                    # one piece per account (owner 2026-12-11 11:33, DATA_HANDOVER 41): the API item flag
+                    **({"unique": True} if "Unique" in (item.get("flags") or []) else {}),
                     **(armor_set_fields(title, item) if fam_id == "armor" else {}),
                 })
+
+    # collection prerequisites no legendary tree walks to (DATA_HANDOVER 24, rule R23: Vision's Memory Essence
+    # Encapsulator, Astral and Dragonsblood weapons, Banner of the Commander, Mist Shard armor, Reinforced Olmakhan
+    # Bandolier): walked like a family, so every recipe, vendor and Trading Post source is the wiki's and the API's
+    roots = audit_sources.CONFIG["walk_roots"]["roots"]
+    if roots:
+        try:
+            tree = wp.walk(store, roots, currencies, lambda ids_: untradeable_ids(http, ids_), expand, sources=smw)
+        except (wp.WikiDown, wsrc.WikiSourcesDown) as e:
+            raise SourceDown(str(e)) from e
+        before = len(nodes)
+        for n in tree.nodes.values():
+            nodes.setdefault(n["id"], n)
+        for a in tree.activities.values():
+            acts.setdefault(a["id"], a)
+        for k, v in tree.random_seen.items():
+            random_seen.setdefault(k, v)
+        warnings += [f"walk roots: {w_}" for w_ in tree.warnings]
+        missing = [r for r in roots if not any(n["name"] == r for n in tree.nodes.values())]
+        warnings += [f"walk roots: no node for {r}" for r in missing]
+        stats["walk_roots"] = {"roots": len(roots), "walked_nodes": len(tree.nodes), "new_nodes": len(nodes) - before,
+                               "activities": len(tree.activities), "missing": missing}
+        print(f"walk roots: {stats['walk_roots']}")
 
     # collection-gated gifts (Data 4o (2)(a)): the collection's items, walked, as the gift's inputs
     cstats, cwarn = cgift.apply(nodes, acts, random_seen, http.get_json, store, smw, currencies,
@@ -534,6 +665,36 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     stats["audit_sources"], awarn = audit_sources.apply(final, nodes)
     warnings += awarn
     print(f"audit sources: {stats['audit_sources']}")
+    # recipe sheets that teach every linked recipe with one use (official API details; queue D9, DATA_HANDOVER 42)
+    marked, twarn = mark_teaches_all(http, nodes)
+    stats["teaches_all"] = {"sheets": marked}
+    warnings += twarn
+    print(f"teaches all: {marked} sheets")
+    # achievements that count progress (DATA_HANDOVER 34): the runs that count give it, the Recollection opens it
+    stats["achievement_progress"], pwarn = achievement_progress.apply(final, nodes)
+    warnings += pwarn
+    print(f"achievement progress: {stats['achievement_progress']}")
+    # Perfected Envoy's first set: the two Envoy collections and the chest they give (owner 2026-12-10)
+    stats["envoy_armor"], ewarn = envoy_armor.apply(final, nodes)
+    warnings += ewarn
+    print(f"envoy armor: {stats['envoy_armor']}")
+    # Laurels (DATA_HANDOVER 30): the vault's weekly chest and the Bag of Laurels it sells (config/laurel_sources.json)
+    stats["laurel_sources"], lwarn = laurel_sources.apply(final, nodes, store)
+    warnings += lwarn
+    print(f"laurel sources: {stats['laurel_sources']}")
+    # once-a-day crafts (config/daily_crafts.json, API /v2/dailycrafting): one limit per item, shared by its recipes
+    stats["daily_crafts"], dwarn = daily_crafts.apply(nodes)
+    warnings += dwarn
+    print(f"daily crafts: {stats['daily_crafts']}")
+    # homestead refining stations: one shared weekly limit each (config/homestead_refining.json, DATA_HANDOVER 33)
+    hs_dropped: dict = {}
+    stats["homestead_refining"], hwarn = homestead_refining.apply(nodes, out=hs_dropped)
+    warnings += hwarn
+    print(f"homestead refining: {stats['homestead_refining']}")
+    # achievements the official API flags Repeatable (DATA_HANDOVER 40): their reward sources can be earned again
+    stats["repeatable_rewards"], rwarn = mark_repeatable_rewards(http, nodes)
+    warnings += rwarn
+    print(f"repeatable rewards: {stats['repeatable_rewards']}")
     def places(names: list[str]) -> dict[str, list[dict]]:
         try:
             return smw.get("place", names)
@@ -544,6 +705,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     print(f"vendor waypoints: {vw['with_waypoint']}/{vw['vendors']} vendors ({vw['maps_indexed']} maps indexed)")
     if not maps:
         warnings.append("vendor waypoints: no map index (API down and nothing stored)")
+    # daily renown hearts as runs and the offers they open (DATA_HANDOVER 31, 32; publish only with Planner's R31)
+    stats["renown_hearts"], hwarn = renown_hearts.apply(final, nodes)
+    warnings += hwarn
+    print(f"renown hearts: {stats['renown_hearts']}")
     # festivals: windows from each festival page, tags on activities and vendor sources.
     # Catalog entries keep their _page/_cats/_map until here (stripped below).
     festivals, fwarn = fest.windows(store)
@@ -590,6 +755,11 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
         print(f"festival {f}: {v['activities']} activities, {v['vendor_sources']} vendor sources, {nwin.get(f, 0)} windows")
     for f, n in stats["festivals"]["unknown_festivals"].items():
         warnings.append(f"festivals: vendor requirement names unknown festival '{f}' ({n}x): add it to config/festivals.json")
+    # Research Note gear: the crafted gear cheapest per note today, from the official API (SPEC §6.7 daily top 20)
+    rn_gear, rwarn, rn_stale = rng.pack_section(http.dir, http.offline)
+    warnings += rwarn
+    if rn_gear:
+        print(f"research note gear: {len(rn_gear['items'])} items, ranked {rn_gear['ranked_at']}")
     act_list = sorted(final.values(), key=lambda a: a["id"])
     timed_n = sum(1 for a in act_list if a.get("est_minutes"))
     print(f"activities: {len(act_list)} ({timed_n} timed, {sum(1 for a in act_list if a['yields'])} with yields for these trees)")
@@ -603,8 +773,13 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
         "festivals": festivals,   # windows per festival; sources with "festival" are planned only inside one
         # Hosts that were down this run and served from snapshot instead.
         # The addon shows "wiki data from snapshot" when non-empty.
-        "stale_sources": sorted(set(http.stale) | ({"wiki.guildwars2.com"} if store.stale or smw.down else set())),
+        "stale_sources": sorted(set(http.stale) | ({"wiki.guildwars2.com"} if store.stale or smw.down else set())
+                                | ({"api.guildwars2.com"} if rn_stale else set())),
     }
+    # Homestead station upgrades (DATA_HANDOVER 43): facts only, nothing plannable; the addon does not read it yet
+    pack["homestead_upgrades"] = homestead_refining.section(hs_dropped)
+    if rn_gear:
+        pack["research_note_gear"] = rn_gear   # top 20 by cost per note: item id, notes per item, price ranked on
     if smw.down:
         warnings.insert(0, f"STALE: wiki item sources (vendors, achievements, rewards) from snapshot ({smw.stale})")
     if http.stale or store.stale:

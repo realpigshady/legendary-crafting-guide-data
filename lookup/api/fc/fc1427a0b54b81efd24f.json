@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:75564",
+ "request": {
+  "api": "/v2/items",
+  "id": "75564"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Advanced Warhorn Crafting",
+  "description": "Contains the book \"Expertise in Warhorn Crafting\" and recipes for second-tier Howl.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75564,
+  "chat_link": "[&AgEsJwEA]",
+  "icon": "https://render.guildwars2.com/file/DE0ADA0CB26F97FF714614E9713134B03AFC79DB/1204789.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

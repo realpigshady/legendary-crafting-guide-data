@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:73535",
+ "request": {
+  "api": "/v2/items",
+  "id": "73535"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of the Colossal",
+  "description": "Contains the Essence of the Colossal and recipes for first-tier The Colossus.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73535,
+  "chat_link": "[&AgE/HwEA]",
+  "icon": "https://render.guildwars2.com/file/2F062704445F587CCCC50E7153A2FCFD339C463C/1204746.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

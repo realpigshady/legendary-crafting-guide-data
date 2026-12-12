@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:8449",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8449"
+ },
+ "fetched": "2026-12-10T13:00:21Z",
+ "source": "api",
+ "reply": {
+  "id": 8449,
+  "name": "Klobjarne Geirr: Janthir Spear Kills",
+  "description": "This achievement can be reset by purchasing Recollection of Bearkin's Hunts to acquire additional copies of the reward.",
+  "requirement": "Defeat enemies with spears in Janthir Wilds maps.",
+  "locked_text": "Purchase the item Recollection of Bearkin's Hunts from a vendor in Maul Boneyards in Lowland Shore.",
+  "type": "Default",
+  "flags": [
+   "Repeatable",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 250,
+    "points": 5
+   }
+  ],
+  "point_cap": 5,
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 103766,
+    "count": 1
+   }
+  ]
+ }
+}

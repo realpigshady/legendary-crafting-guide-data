@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:2564",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "2564"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 2564,
+  "type": "Component",
+  "output_item_id": 19635,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Armorsmith"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 19685,
+    "count": 250
+   },
+   {
+    "item_id": 20000,
+    "count": 5
+   },
+   {
+    "item_id": 19665,
+    "count": 1
+   },
+   {
+    "item_id": 19746,
+    "count": 250
+   }
+  ],
+  "chat_link": "[&CQQKAAA=]",
+  "guild_ingredients": []
+ }
+}

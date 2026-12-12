@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:72830",
+ "request": {
+  "api": "/v2/items",
+  "id": "72830"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Howl (First Tier)",
+  "description": "Unlocks all recipes needed to craft Howl (First Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72830,
+  "chat_link": "[&AgF+HAEA]",
+  "icon": "https://render.guildwars2.com/file/93BB38D0F4094B077C740A9531923397BE65405F/849303.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11391,
+   "extra_recipe_ids": [
+    10996,
+    11343
+   ]
+  }
+ }
+}

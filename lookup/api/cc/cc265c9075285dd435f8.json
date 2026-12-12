@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:73762",
+ "request": {
+  "api": "/v2/items",
+  "id": "73762"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Technology",
+  "description": "Contains the Essence of Technology and recipes for first-tier The Hunter.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73762,
+  "chat_link": "[&AgEiIAEA]",
+  "icon": "https://render.guildwars2.com/file/A31673DF40112FA2D9532BD8E1DE9E4ECC1775AD/1204761.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

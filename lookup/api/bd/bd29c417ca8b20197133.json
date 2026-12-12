@@ -1,0 +1,103 @@
+{
+ "key": "api:/v2/achievements:5240",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5240"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5240,
+  "icon": "https://render.guildwars2.com/file/B3DA5159BA6318466403EA14A47F0760633C48C5/630734.png",
+  "name": "The Glitched Adventure",
+  "description": "",
+  "requirement": "Unlock all  Glitched Adventure weapon skins in your wardrobe.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 9340
+   },
+   {
+    "type": "Skin",
+    "id": 9342
+   },
+   {
+    "type": "Skin",
+    "id": 9338
+   },
+   {
+    "type": "Skin",
+    "id": 9353
+   },
+   {
+    "type": "Skin",
+    "id": 9360
+   },
+   {
+    "type": "Skin",
+    "id": 9336
+   },
+   {
+    "type": "Skin",
+    "id": 9358
+   },
+   {
+    "type": "Skin",
+    "id": 9344
+   },
+   {
+    "type": "Skin",
+    "id": 9345
+   },
+   {
+    "type": "Skin",
+    "id": 9359
+   },
+   {
+    "type": "Skin",
+    "id": 9354
+   },
+   {
+    "type": "Skin",
+    "id": 9356
+   },
+   {
+    "type": "Skin",
+    "id": 9346
+   },
+   {
+    "type": "Skin",
+    "id": 9348
+   },
+   {
+    "type": "Skin",
+    "id": 9341
+   },
+   {
+    "type": "Skin",
+    "id": 9351
+   }
+  ],
+  "tiers": [
+   {
+    "count": 16,
+    "points": 10
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 41886,
+    "count": 50
+   }
+  ]
+ }
+}

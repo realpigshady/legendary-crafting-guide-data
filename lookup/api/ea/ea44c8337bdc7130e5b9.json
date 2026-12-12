@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:72682",
+ "request": {
+  "api": "/v2/items",
+  "id": "72682"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Heroes",
+  "description": "Contains the Essence of Heroes and recipes for completing The Chosen.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72682,
+  "chat_link": "[&AgHqGwEA]",
+  "icon": "https://render.guildwars2.com/file/F64CA30D655DC4CAD1BFC2E7E8A23F7D97B505AC/1204769.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

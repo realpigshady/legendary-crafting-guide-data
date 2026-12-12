@@ -15,6 +15,10 @@ on:
         type: choice
         options: [latest, night]
         default: latest
+      gear_only:
+        description: 'Only refresh the Research Note gear list of latest (the daily step; with publish on main it replaces latest''s pack.json)'
+        type: boolean
+        default: false
   # main only: a push to night (the night runs' branch, addon docs/NIGHT.md) starts no dry run, snapshot commit or publish
   push:
     branches: [main]
@@ -45,6 +49,8 @@ jobs:
             echo "::error::target night runs on the night branch only (this run: $GITHUB_REF)"; exit 1; fi
           if [ "$TARGET" = latest ] && [ "$PUBLISH" = true ] && [ "$GITHUB_REF" = refs/heads/night ]; then
             echo "::error::the night branch never publishes to latest: use target night"; exit 1; fi
+          if [ "${{ inputs.gear_only }}" = true ] && [ "$TARGET" != latest ]; then
+            echo "::error::gear_only refreshes latest only"; exit 1; fi
           echo "target $TARGET, publish $PUBLISH, ref $GITHUB_REF"
 
       - uses: actions/checkout@v7
@@ -83,6 +89,9 @@ jobs:
       - name: Decide whether to build
         id: gate
         run: |
+          if [ "${{ inputs.gear_only }}" = true ] && [ -f prev/pack.json ]; then
+            printf 'run=false\ngear=true\n' >> "$GITHUB_OUTPUT"; exit 0
+          fi
           if [ "${{ github.event.schedule }}" != "43 5 * * *" ] || [ ! -f prev/pack.json ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
           fi
@@ -90,8 +99,49 @@ jobs:
           import json, datetime as dt
           p = json.load(open("prev/pack.json"))
           age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(p["generated_at"])
-          print("run=" + ("true" if p.get("stale_sources") or age.days >= 7 else "false"))
+          full = bool(p.get("stale_sources") or age.days >= 7)
+          print("run=" + ("true" if full else "false"))
+          # no full build today: refresh only the published pack's Research Note gear list (SPEC §6.7)
+          print("gear=" + ("false" if full else "true"))
           EOF
+
+      # Daily Research Note gear (addon SPEC §6.7 "Research Note gear: daily top 20"): the published pack
+      # with only research_note_gear replaced from today's API prices; the check fails if anything else differs.
+      - name: Refresh Research Note gear
+        if: steps.gate.outputs.gear == 'true'
+        run: |
+          python tools/research_note_gear.py refresh
+          python tools/research_note_gear.py patch --pack prev/pack.json --out dist
+          python - <<'EOF'
+          import json, sys
+          a, b = (json.load(open(f)) for f in ("prev/pack.json", "dist/pack.json"))
+          rest = lambda p: {k: v for k, v in p.items() if k != "research_note_gear"}
+          if rest(a) != rest(b):
+              print("::error::the refreshed pack differs outside research_note_gear"); sys.exit(1)
+          if len(b["research_note_gear"]["items"]) < 20:
+              print("::error::fewer than 20 Research Note gear items ranked"); sys.exit(1)
+          EOF
+
+      # Owner 2026-12-07: the list is never more than a day old, no one updates it by hand. Owner 2026-12-08 20:35:
+      # the daily step publishes latest on its own (no AUTO_PUBLISH); only the gear list may change (checked above),
+      # so latest's other content stays the gated pack. The files are replaced in place, no new pack-* tag.
+      # A manual gear_only run publishes only with publish on.
+      - name: Publish Research Note gear
+        if: success() && steps.gate.outputs.gear == 'true' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || env.PUBLISH == 'true')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add snapshot/research-note-gear.json
+          git diff --cached --quiet || { git commit -m "snapshot: Research Note gear $(date -u +%F)" && git push; }
+          gh release upload latest dist/pack.json dist/pack.json.sha256 --clobber
+          for i in 1 2 3 4 5 6; do
+            if curl -fsSL -o latest-check.json "https://github.com/${GITHUB_REPOSITORY}/releases/download/latest/pack.json" \
+               && cmp -s latest-check.json dist/pack.json; then echo "latest serves today's Research Note gear"; exit 0; fi
+            sleep 10
+          done
+          echo "::error::releases/download/latest/pack.json does not serve the refreshed pack"; exit 1
 
       - name: Build pack
         if: steps.gate.outputs.run == 'true'
@@ -109,7 +159,8 @@ jobs:
           python - <<'EOF'
           import json, sys
           a, b = (json.load(open(f"{d}/pack.json")) for d in ("dist", "dist-offline"))
-          key = lambda p: (sorted(l["id"] for l in p["legendaries"]), sorted(json.dumps(n, sort_keys=True) for n in p["nodes"]))
+          key = lambda p: (sorted(l["id"] for l in p["legendaries"]), sorted(json.dumps(n, sort_keys=True) for n in p["nodes"]),
+                           p.get("research_note_gear"))
           la, lb = len(a["legendaries"]), len(b["legendaries"])
           print(f"live: {la} legendaries, {len(a['nodes'])} nodes; offline: {lb}, {len(b['nodes'])}")
           if key(a) != key(b):

@@ -1,0 +1,134 @@
+{
+ "key": "api:/v2/achievements:2571",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2571"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2571,
+  "name": "Astralaria I: The Device",
+  "description": "The saying goes—the history of Tyria is written in the stars, and indeed the tales of the past and hints of the future are inscribed in the heavens. Help Ogden Stonehealer in revealing and gathering ancient knowledge in your quest to create the Device, the first of the precursors to the legendary axe Astralaria.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 73464,
+    "text": "Found in the chest at the end of the Buried Archives jumping puzzle in Cursed Shore."
+   },
+   {
+    "type": "Item",
+    "id": 72753,
+    "text": "Discover and read \"Rising Stars,\" the ancient jotun astronomy book in the Durmand Priory library in Lornar's Pass."
+   },
+   {
+    "type": "Item",
+    "id": 74545,
+    "text": "Ponder the world map on the floor of the Chamber of Ministers in Divinity's Reach."
+   },
+   {
+    "type": "Minipet",
+    "id": 354,
+    "text": "Obtained from completing the Zinn's Prize Student achievement."
+   },
+   {
+    "type": "Item",
+    "id": 74482,
+    "text": "Found in the treasure room of Old Oola's Lab in the Akk Wilds of Metrica Province."
+   },
+   {
+    "type": "Item",
+    "id": 75013,
+    "text": "Found in an Exalted chest within the trial rooms of Tarir, the Forgotten City of Auric Basin."
+   },
+   {
+    "type": "Item",
+    "id": 71209,
+    "text": "Attained from the Fallen Masks adventure in the Forgotten City of Auric Basin by reaching a rank of bronze or better."
+   },
+   {
+    "type": "Item",
+    "id": 74769,
+    "text": "Found in the treasure-room chest within the Forsaken Halls of Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 70494,
+    "text": "Found in the chest in the Tomb of Blackpowder within Kapellenburg in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 71039,
+    "text": "Search Omadd's Machine within the Cavern of Shining Lights of Dry Top to find his notes."
+   },
+   {
+    "type": "Item",
+    "id": 73909,
+    "text": "Take a rubbing of one of the jotun runestones near Leaning Grade in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 71399,
+    "text": "Take a rubbing of the jotun runestone in the Ghost Stones in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 72215,
+    "text": "Take a rubbing of the jotun runestone monument near Heimdahl's Last Stand in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 73428,
+    "text": "Take a rubbing of the ancient casket in the Azabe Qabar, Royal Tombs in Cursed Shore."
+   },
+   {
+    "type": "Item",
+    "id": 75104,
+    "text": "Offered for purchase by Albin Chronicler in Wayfarer Foothills after successfully helping trade with the jotun tribe."
+   },
+   {
+    "type": "Item",
+    "id": 73295,
+    "text": "Search the buried chests of Dry Top once they have been uncovered during a sandstorm."
+   },
+   {
+    "type": "Item",
+    "id": 73005,
+    "text": "Found in the Cliffside Fractal chest."
+   },
+   {
+    "type": "Item",
+    "id": 72234,
+    "text": "Found in the chest deep within King Jalis's Refuge in Snowden Drifts."
+   },
+   {
+    "type": "Item",
+    "id": 70747,
+    "text": "After completing your collection of ancient knowledge, speak with Ogden in the Durmand Priory library about your findings so that he may continue with research of his own."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 19,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 74236,
+    "count": 1
+   }
+  ]
+ }
+}

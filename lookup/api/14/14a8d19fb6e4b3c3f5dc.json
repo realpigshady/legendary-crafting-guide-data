@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:80533",
+ "request": {
+  "api": "/v2/items",
+  "id": "80533"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Refined Envoy Breastplate",
+  "description": "A recipe to make Refined Envoy Breastplate.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 165,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 80533,
+  "chat_link": "[&AgGVOgEA]",
+  "icon": "https://render.guildwars2.com/file/0F26173B2EDE1CCE9C06AFDFE3EB3E0F17C2ACEC/849294.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 12011
+  }
+ }
+}

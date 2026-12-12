@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13268",
+ "request": {
+  "api": "/v2/items",
+  "id": "13268"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Tiger's Eye Copper Stud",
+  "description": "",
+  "type": "Trinket",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 25,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13268,
+  "chat_link": "[&AgHUMwAA]",
+  "icon": "https://render.guildwars2.com/file/0F53BA0A018029BC2453FC245659FC9D66A3472A/340121.png",
+  "details": {
+   "type": "Accessory",
+   "infusion_slots": [],
+   "attribute_adjustment": 19.84,
+   "infix_upgrade": {
+    "id": 138,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 7
+     }
+    ]
+   },
+   "suffix_item_id": 24467,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

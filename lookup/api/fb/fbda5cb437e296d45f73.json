@@ -1,0 +1,155 @@
+{
+ "key": "api:/v2/achievements:6330",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6330"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6330,
+  "name": "Ascalonian Fisher",
+  "description": "<c=@flavor>The charm of fishing is in pursuing something elusive, though attainable. It is a simple yet profound practice of hope.</c>",
+  "requirement": "Collect  different fish from the waterways of Ascalon.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 96297,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97885,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 97074,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 95875,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96985,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Fish Eggs<br>Time of Day: Dusk/Dawn"
+   },
+   {
+    "type": "Item",
+    "id": 96105,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Freshwater Minnows<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 95609,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Freshwater Minnows<br>Time of Day: Dusk/Dawn"
+   },
+   {
+    "type": "Item",
+    "id": 97584,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96176,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Fish Eggs<br>Time of Day: Dusk/Dawn"
+   },
+   {
+    "type": "Item",
+    "id": 96942,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96226,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Fish Eggs<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 96672,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 95843,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Freshwater Minnows<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 97004,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Lake Fish<br>Favored Bait: Freshwater Minnows<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96532,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: None, Open Water<br>Favored Bait: Fish Eggs<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97121,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96931,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Noxious Water Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97887,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Noxious Water Fish<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 97479,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Noxious Water Fish<br>Favored Bait: Lightning Bugs<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97163,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Noxious Water Fish<br>Favored Bait: Lightning Bugs<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96081,
+    "text": "Found in the waters of Ascalon.<br>Fishing Hole: Noxious Water Fish<br>Favored Bait: Lightning Bugs<br>Time of Day: Nighttime"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 2
+   },
+   {
+    "count": 7,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 4
+   },
+   {
+    "count": 21,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96347,
+    "count": 6
+   }
+  ]
+ }
+}

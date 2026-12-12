@@ -1,0 +1,143 @@
+{
+ "key": "api:/v2/achievements:4376",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4376"
+ },
+ "fetched": "2026-12-08T14:06:44Z",
+ "source": "api",
+ "reply": {
+  "id": 4376,
+  "icon": "https://render.guildwars2.com/file/3FB1AE472DF109D022146F26B0F420140BFC26FE/1824200.png",
+  "name": "The Convergence of Sorrow I: Elegy",
+  "description": "<c=@Flavor>It can take a lifetime to learn how to live.</c>",
+  "requirement": "Console an Awakened armorsmith and change the heart of a Sunspear.",
+  "locked_text": "Complete Chapter 5 of Episode 4 to unlock this collection.",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 88490,
+    "text": "Find the Awakened armorsmith in Sun's Refuge."
+   },
+   {
+    "type": "Item",
+    "id": 88892,
+    "text": "Find one of the armorsmith's monuments in Jahai."
+   },
+   {
+    "type": "Item",
+    "id": 88482,
+    "text": "Investigate the monuments' destruction."
+   },
+   {
+    "type": "Item",
+    "id": 88821,
+    "text": "Return to the armorsmith."
+   },
+   {
+    "type": "Item",
+    "id": 88488,
+    "text": "Find Second Spear Riyid."
+   },
+   {
+    "type": "Item",
+    "id": 88932,
+    "text": "Listen to the Sunspear's fellow soldiers."
+   },
+   {
+    "type": "Item",
+    "id": 88782,
+    "text": "Find something left behind at an old homestead."
+   },
+   {
+    "type": "Item",
+    "id": 88960,
+    "text": "Find something else left behind at an old homestead."
+   },
+   {
+    "type": "Item",
+    "id": 88524,
+    "text": "Find the former Sunspear."
+   },
+   {
+    "type": "Item",
+    "id": 88945,
+    "text": "Bring an idea, and two memories, to the armorsmith."
+   },
+   {
+    "type": "Item",
+    "id": 88593,
+    "text": "A memorial among wurms and bones."
+   },
+   {
+    "type": "Item",
+    "id": 88659,
+    "text": "A memorial overlooking what flows and what grows."
+   },
+   {
+    "type": "Item",
+    "id": 88542,
+    "text": "A memorial preceding prosperity."
+   },
+   {
+    "type": "Item",
+    "id": 88639,
+    "text": "A memorial of secrets beside an ancient arch."
+   },
+   {
+    "type": "Item",
+    "id": 88950,
+    "text": "A memorial where a general meets an old foe anew."
+   },
+   {
+    "type": "Item",
+    "id": 88486,
+    "text": "A memorial where a tyrant rose."
+   },
+   {
+    "type": "Item",
+    "id": 88548,
+    "text": "Two memorials where one was destroyed."
+   },
+   {
+    "type": "Item",
+    "id": 88787,
+    "text": "Find the destroyer."
+   },
+   {
+    "type": "Item",
+    "id": 88870,
+    "text": "Where all things come together."
+   },
+   {
+    "type": "Item",
+    "id": 88931,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   },
+   {
+    "count": 20,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 88825,
+    "count": 1
+   }
+  ]
+ }
+}

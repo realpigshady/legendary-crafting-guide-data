@@ -1,0 +1,149 @@
+{
+ "key": "api:/v2/achievements:2270",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2270"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2270,
+  "name": "Howler I: The Experimental Warhorn",
+  "description": "You hear their cries on the wind in the mountain valleys and the far places of the world. They are the wolves, fierce as individuals, and united as a pack. Consider their combined power as you channel the wolf's hunting spirit in your initial steps to attack the legendary precursor, Howl.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 72495,
+    "text": "Purchase the recipe for this from Grandmaster Craftsman Hobbs."
+   },
+   {
+    "type": "Item",
+    "id": 76341,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill an armadillo."
+   },
+   {
+    "type": "Item",
+    "id": 74533,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a wild bull."
+   },
+   {
+    "type": "Item",
+    "id": 70539,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a chicken."
+   },
+   {
+    "type": "Item",
+    "id": 71052,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a crab."
+   },
+   {
+    "type": "Item",
+    "id": 75319,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a crow."
+   },
+   {
+    "type": "Item",
+    "id": 74517,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a deer."
+   },
+   {
+    "type": "Item",
+    "id": 73338,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill an eagle."
+   },
+   {
+    "type": "Item",
+    "id": 72410,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a frog."
+   },
+   {
+    "type": "Item",
+    "id": 74395,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a hawk."
+   },
+   {
+    "type": "Item",
+    "id": 76099,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a lightning bug."
+   },
+   {
+    "type": "Item",
+    "id": 74228,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a mosquito."
+   },
+   {
+    "type": "Item",
+    "id": 74641,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill an osprey."
+   },
+   {
+    "type": "Item",
+    "id": 74514,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a pig."
+   },
+   {
+    "type": "Item",
+    "id": 74454,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a rabbit."
+   },
+   {
+    "type": "Item",
+    "id": 73426,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a raccoon."
+   },
+   {
+    "type": "Item",
+    "id": 74149,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a rat."
+   },
+   {
+    "type": "Item",
+    "id": 77154,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a raven."
+   },
+   {
+    "type": "Item",
+    "id": 74613,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a snow owl."
+   },
+   {
+    "type": "Item",
+    "id": 72621,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a sparkfly."
+   },
+   {
+    "type": "Item",
+    "id": 76851,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a spider."
+   },
+   {
+    "type": "Item",
+    "id": 76154,
+    "text": "Using the Wolf Totem to channel the wolf's hunting spirit, track down and kill a tropical bird."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 22,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 71355,
+    "count": 1
+   }
+  ]
+ }
+}

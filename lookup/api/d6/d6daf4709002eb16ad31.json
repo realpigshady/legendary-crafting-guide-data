@@ -1,0 +1,127 @@
+{
+ "key": "api:/v2/achievements:5085",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5085"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5085,
+  "name": "Illuminated Boreal Weapons",
+  "description": "",
+  "requirement": "Unlock all  Illuminated Boreal Weapon skins in your wardrobe.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 9174
+   },
+   {
+    "type": "Skin",
+    "id": 9161
+   },
+   {
+    "type": "Skin",
+    "id": 9147
+   },
+   {
+    "type": "Skin",
+    "id": 9183
+   },
+   {
+    "type": "Skin",
+    "id": 9133
+   },
+   {
+    "type": "Skin",
+    "id": 9173
+   },
+   {
+    "type": "Skin",
+    "id": 9165
+   },
+   {
+    "type": "Skin",
+    "id": 9178
+   },
+   {
+    "type": "Skin",
+    "id": 9192
+   },
+   {
+    "type": "Skin",
+    "id": 9150
+   },
+   {
+    "type": "Skin",
+    "id": 9157
+   },
+   {
+    "type": "Skin",
+    "id": 9134
+   },
+   {
+    "type": "Skin",
+    "id": 9156
+   },
+   {
+    "type": "Skin",
+    "id": 9144
+   },
+   {
+    "type": "Skin",
+    "id": 9169
+   },
+   {
+    "type": "Skin",
+    "id": 9176
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 3,
+    "points": 3
+   },
+   {
+    "count": 5,
+    "points": 3
+   },
+   {
+    "count": 7,
+    "points": 3
+   },
+   {
+    "count": 9,
+    "points": 5
+   },
+   {
+    "count": 11,
+    "points": 5
+   },
+   {
+    "count": 13,
+    "points": 5
+   },
+   {
+    "count": 15,
+    "points": 10
+   },
+   {
+    "count": 16,
+    "points": 15
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:95831",
+ "request": {
+  "api": "/v2/items",
+  "id": "95831"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Weight",
+  "description": "Unlocks all recipes needed to craft the legendary precursor hammer Dragon's Weight.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 95831,
+  "chat_link": "[&AgFXdgEA]",
+  "icon": "https://render.guildwars2.com/file/3520E022E7E669026648DC6A280B3CDD7DBE1302/849327.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13802,
+   "extra_recipe_ids": [
+    13554,
+    13884,
+    13800
+   ]
+  }
+ }
+}

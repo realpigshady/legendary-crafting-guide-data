@@ -1,0 +1,45 @@
+{
+ "key": "api:/v2/recipes:14026",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "14026"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 14026,
+  "type": "UpgradeComponent",
+  "output_item_id": 100400,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Leatherworker",
+   "Armorsmith",
+   "Tailor"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 89271,
+    "count": 48
+   },
+   {
+    "item_id": 19717,
+    "count": 30
+   },
+   {
+    "item_id": 89216,
+    "count": 3
+   },
+   {
+    "item_id": 19721,
+    "count": 15
+   }
+  ],
+  "chat_link": "[&Cco2AAA=]",
+  "guild_ingredients": []
+ }
+}

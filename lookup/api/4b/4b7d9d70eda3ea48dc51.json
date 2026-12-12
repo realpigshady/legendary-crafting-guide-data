@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:10612",
+ "request": {
+  "api": "/v2/items",
+  "id": "10612"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Cleric's Draconic Gauntlets",
+  "description": "",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 240,
+  "default_skin": 246,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 10612,
+  "chat_link": "[&AgF0KQAA]",
+  "icon": "https://render.guildwars2.com/file/0AAAED031F08DDAF665339E8DC060D2BFDE60C7B/61564.png",
+  "details": {
+   "type": "Gloves",
+   "weight_class": "Heavy",
+   "defense": 182,
+   "infusion_slots": [],
+   "attribute_adjustment": 128.04,
+   "infix_upgrade": {
+    "id": 155,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 32
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 32
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 45
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

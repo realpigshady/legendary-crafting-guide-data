@@ -1,0 +1,434 @@
+{
+ "key": "ask:[[Contains item::Box of Recipes: Rage||Box of Recipes: Rage (First Tier)||Box of Recipes: Rage (Second Tier)||Box of Recipes: Research||Box of Recipes: Rodgort's Flame||Box of Recipes: Rodgort's Flame (First Tier)||Box of Recipes: Rodgort's Flame (Second Tier)||Box of Recipes: Spark||Box of Recipes: Spark (First Tier)||Box of Recipes: Spark (Second Tier)]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500",
+ "request": {
+  "ask": "[[Contains item::Box of Recipes: Rage||Box of Recipes: Rage (First Tier)||Box of Recipes: Rage (Second Tier)||Box of Recipes: Research||Box of Recipes: Rodgort's Flame||Box of Recipes: Rodgort's Flame (First Tier)||Box of Recipes: Rodgort's Flame (Second Tier)||Box of Recipes: Spark||Box of Recipes: Spark (First Tier)||Box of Recipes: Spark (Second Tier)]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T13:54:17Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Contained in",
+     "key": "Contained_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item chance",
+     "key": "Has_contained_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item quantity",
+     "key": "Has_contained_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 4,
+     "format": "",
+     "chain": "Contained in.Is historical"
+    }
+   ],
+   "results": {
+    "Chest of Burning#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Rodgort's Flame",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Rodgort%27s_Flame",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Burning",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Burning",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Burning#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Burning#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Chemistry#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Spark",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Spark",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Chemistry",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Chemistry",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Chemistry#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Chemistry#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Concoctions#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Research",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Research",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Concoctions",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Concoctions",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Concoctions#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Concoctions#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Fish#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Rage (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Rage_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Fish",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Fish",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Fish#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Fish#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Industry#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Spark (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Spark_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Industry",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Industry",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Industry#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Industry#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Quaggan Friendship#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Rage",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Rage",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Quaggan Friendship",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Quaggan_Friendship",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Quaggan Friendship#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Quaggan_Friendship#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of the Bonfire#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Rodgort's Flame (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Rodgort%27s_Flame_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of the Bonfire",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Bonfire",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of the Bonfire#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Bonfire#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Dagger Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Spark (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Spark_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Dagger Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Dagger_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Dagger Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Dagger_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Harpoon Gun Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Rage (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Rage_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Harpoon Gun Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Harpoon_Gun_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Harpoon Gun Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Harpoon_Gun_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Torch Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Rodgort's Flame (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Rodgort%27s_Flame_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Torch Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Torch_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Torch Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Torch_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "9fd6f02e5d130a1b105f22281eee6ae2",
+    "count": 10,
+    "offset": 0,
+    "source": "",
+    "time": "0.098158"
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:14521",
+ "request": {
+  "api": "/v2/items",
+  "id": "14521"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Cleric's Hard Wood Warhorn",
+  "description": "",
+  "type": "Weapon",
+  "level": 60,
+  "rarity": "Fine",
+  "vendor_value": 52,
+  "default_skin": 3998,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 14521,
+  "chat_link": "[&AgG5OAAA]",
+  "icon": "https://render.guildwars2.com/file/5A0593B5164DE87591029323F7D90775D716001D/65530.png",
+  "details": {
+   "type": "Warhorn",
+   "damage_type": "Physical",
+   "min_power": 435,
+   "max_power": 481,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 170.432,
+   "infix_upgrade": {
+    "id": 155,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 43
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 43
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 60
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

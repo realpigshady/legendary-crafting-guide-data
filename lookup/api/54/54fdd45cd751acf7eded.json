@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:75155",
+ "request": {
+  "api": "/v2/items",
+  "id": "75155"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Performance",
+  "description": "Contains the Essence of Performance and recipes for completing The Bard.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75155,
+  "chat_link": "[&AgGTJQEA]",
+  "icon": "https://render.guildwars2.com/file/AF9FE102B8F9ADF55540B83EA50FD03B0A27BBAE/1204742.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

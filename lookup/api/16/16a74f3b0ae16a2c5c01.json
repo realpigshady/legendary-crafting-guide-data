@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:96343",
+ "request": {
+  "api": "/v2/items",
+  "id": "96343"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Wisdom",
+  "description": "Unlocks all recipes needed to craft the legendary precursor scepter Dragon's Wisdom.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 96343,
+  "chat_link": "[&AgFXeAEA]",
+  "icon": "https://render.guildwars2.com/file/45FBC1B93A0E9C24E10269ADBD082905A0BB1A37/849321.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13620,
+   "extra_recipe_ids": [
+    13745,
+    13850,
+    13800
+   ]
+  }
+ }
+}

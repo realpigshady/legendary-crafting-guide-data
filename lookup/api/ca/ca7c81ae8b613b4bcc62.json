@@ -1,0 +1,125 @@
+{
+ "key": "api:/v2/achievements:4403",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4403"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 4403,
+  "name": "Exhibit Aye",
+  "description": "There's enough history in Jahai to fill several museums.",
+  "requirement": "Find  artifacts for Roenn around Jahai Bluffs.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 88598,
+    "text": "\"I seem to remember hearing that every village used to have one of these.\""
+   },
+   {
+    "type": "Item",
+    "id": 88667,
+    "text": "\"I wonder if anyone tossed them into the water for good luck.\""
+   },
+   {
+    "type": "Item",
+    "id": 88535,
+    "text": "\"Scrolls say heket used to live east of here.\""
+   },
+   {
+    "type": "Item",
+    "id": 88538,
+    "text": "\"I've heard this man had an entire garrison named after him.\""
+   },
+   {
+    "type": "Item",
+    "id": 88827,
+    "text": "\"Ntouka liked the dry desert to the north.\""
+   },
+   {
+    "type": "Item",
+    "id": 88743,
+    "text": "\"These probably have no value except to those trying to scam people, but I still want them.\""
+   },
+   {
+    "type": "Item",
+    "id": 88864,
+    "text": "\"I think you can figure out where you might find this.\""
+   },
+   {
+    "type": "Item",
+    "id": 88661,
+    "text": "\"Djinn like shiny things. Might be a good place to start.\""
+   },
+   {
+    "type": "Item",
+    "id": 88867,
+    "text": "\"The decree was supposedly issued near the great hall.\""
+   },
+   {
+    "type": "Item",
+    "id": 88971,
+    "text": "\"Did you know there used to be a way into the Realm of Torment from the Reclaimed Chantry?\""
+   },
+   {
+    "type": "Item",
+    "id": 88621,
+    "text": "\"I can't believe that tree is still standing.\""
+   },
+   {
+    "type": "Item",
+    "id": 88557,
+    "text": "\"The scroll trade route went straight from Jahai to Gandara. Search along that path, maybe?\""
+   },
+   {
+    "type": "Item",
+    "id": 88494,
+    "text": "???"
+   },
+   {
+    "type": "Item",
+    "id": 88668,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   },
+   {
+    "count": 2,
+    "points": 1
+   },
+   {
+    "count": 8,
+    "points": 1
+   },
+   {
+    "count": 14,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 88955,
+    "count": 5
+   },
+   {
+    "type": "Title",
+    "id": 317
+   }
+  ]
+ }
+}

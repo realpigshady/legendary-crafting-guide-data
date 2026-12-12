@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/recipes:6075",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "6075"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 6075,
+  "type": "UpgradeComponent",
+  "output_item_id": 24584,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Weaponsmith"
+  ],
+  "min_rating": 400,
+  "flags": [],
+  "ingredients": [
+   {
+    "item_id": 89271,
+    "count": 10
+   },
+   {
+    "item_id": 24330,
+    "count": 1
+   },
+   {
+    "item_id": 19721,
+    "count": 10
+   },
+   {
+    "item_id": 89141,
+    "count": 2
+   }
+  ],
+  "chat_link": "[&CbsXAAA=]",
+  "guild_ingredients": []
+ }
+}

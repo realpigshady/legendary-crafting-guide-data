@@ -1,0 +1,45 @@
+{
+ "key": "api:/v2/achievements:8444",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8444"
+ },
+ "fetched": "2026-12-10T13:00:21Z",
+ "source": "api",
+ "reply": {
+  "id": 8444,
+  "name": "Klobjarne Geirr: Journey of the Claw",
+  "description": "",
+  "requirement": "Honor the Claw of legend and his five closest allies who led their bearkin out of the dragonstorm to safety.",
+  "locked_text": "Complete Janthir Wilds Chapter 13: Balrior Peak",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Talk to Unending Tribute at Maul Boneyards in Lowland Shore to learn how you can help."
+   },
+   {
+    "type": "Text",
+    "text": "Bind Klobjarne Geirr to your account."
+   },
+   {
+    "type": "Text",
+    "text": "Return to Unending Tribute."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 5
+   }
+  ],
+  "prerequisites": [
+   8490
+  ]
+ }
+}

@@ -30,8 +30,7 @@ Runner side (GitHub Actions only, the wiki answers nowhere else):
   tools/lookup.py refresh [--max-age 7] [--limit N]  re-fetch every entry older than max-age
 Maintenance: tools/lookup.py stats | reindex
 
-Manners (data repo rules): 1 s between wiki page requests (up to 50 titles each, as the
-pack build), 2 s between SMW asks, 1 s between API calls; each request tried up to 10
+Manners (data repo rules): 1 s between wiki page requests (up to 6 titles each), 2 s between SMW asks, 1 s between API calls; each request tried up to 10
 times, 6 s apart (owner 2026-11-12)."""
 from __future__ import annotations
 
@@ -75,6 +74,8 @@ ID_ENDPOINTS = {
 }
 PRICE_PATHS = {"/v2/commerce/prices", "/v2/commerce/listings"}  # change by the minute: fresh for 1 hour only
 PRICE_MAX_AGE_DAYS = 1 / 24
+PAGES_PER_REQUEST = 6  # 50 full pages in one request got HTTP 403 on 2026-12-10, six worked
+WIKI_GIVE_UP = 2  # requests in a row that failed all 10 tries: the wiki refuses this runner, the job stops asking it
 
 
 # ---------------------------------------------------------------- requests and keys
@@ -242,21 +243,37 @@ def http_get(url: str, lane: str, gap: float) -> bytes:
     raise last
 
 
+_wiki_refused = 0
+
+
 def wiki_call(params: dict, gap: float) -> dict:
+    global _wiki_refused
+    if _wiki_refused >= WIKI_GIVE_UP:
+        raise RuntimeError(f"not asked: the wiki refused {_wiki_refused} requests in a row")
     url = f"{WIKI}?{urllib.parse.urlencode({'format': 'json', 'formatversion': '2', **params})}"
-    body = http_get(url, "wiki", gap).decode("utf-8", errors="replace")
+    try:
+        body = http_get(url, "wiki", gap).decode("utf-8", errors="replace")
+    except Exception:
+        _wiki_refused += 1
+        raise
+    _wiki_refused = 0
     data = json.loads(body)
     if isinstance(data, dict) and "error" in data:
         raise RuntimeError(f"wiki error: {data['error']}")
     return data
 
 
-def fetch_pages(titles: list[str]) -> dict[str, dict]:
+def fetch_pages(titles: list[str], log=print) -> dict[str, dict]:
+    """Titles of a request that keeps failing are left out of the answer; the others are still returned."""
     out = {}
-    for i in range(0, len(titles), 50):
-        chunk = titles[i:i + 50]
-        data = wiki_call({"action": "query", "prop": "revisions", "rvprop": "content|ids|timestamp",
-                          "rvslots": "main", "redirects": "1", "titles": "|".join(chunk)}, 1.0)
+    for i in range(0, len(titles), PAGES_PER_REQUEST):
+        chunk = titles[i:i + PAGES_PER_REQUEST]
+        try:
+            data = wiki_call({"action": "query", "prop": "revisions", "rvprop": "content|ids|timestamp",
+                              "rvslots": "main", "redirects": "1", "titles": "|".join(chunk)}, 1.0)
+        except Exception as e:  # noqa: BLE001
+            log(f"pages {chunk[0]} ... {chunk[-1]} failed: {e}")
+            continue
         q = data.get("query", {})
         alias = {}
         for n in q.get("normalized", []):
@@ -312,7 +329,7 @@ def fetch_units(units: list[dict], index: dict, log=print) -> list[str]:
     pages = [u["page"] for u in units if "page" in u]
     if pages:
         try:
-            got = fetch_pages(pages)
+            got = fetch_pages(pages, log)
             t = at()
             for title in pages:
                 if title in got:

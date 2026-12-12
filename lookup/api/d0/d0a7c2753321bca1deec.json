@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:8505",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8505"
+ },
+ "fetched": "2026-12-10T13:00:21Z",
+ "source": "api",
+ "reply": {
+  "id": 8505,
+  "name": "Klobjarne Geirr: World Boss or Meta-Event Completions",
+  "description": "Meta-events can include a majority of content from past expansions or Living World episodes.\n\nThis achievement can be reset by purchasing Recollection of Bearkin's Adversaries to acquire additional copies of the reward.",
+  "requirement": "Complete world boss encounters or meta-events.",
+  "locked_text": "Purchase the item Recollection of Bearkin's Adversaries from a vendor in Maul Boneyards in Lowland Shore.",
+  "type": "Default",
+  "flags": [
+   "Repeatable",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 6,
+    "points": 5
+   }
+  ],
+  "point_cap": 5,
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 103793,
+    "count": 1
+   }
+  ]
+ }
+}

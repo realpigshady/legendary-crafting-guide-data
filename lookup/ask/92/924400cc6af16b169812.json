@@ -1,0 +1,2348 @@
+{
+ "key": "ask:[[Sells item::Recipe: For Science||Recipe: Forgotten Brilliance||Recipe: Friendship||Recipe: Frigate||Recipe: Gift of Color||Recipe: Gift of Darkness||Recipe: Gift of Entertainment||Recipe: Gift of History||Recipe: Gift of Ice||Recipe: Gift of Light]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has vendor.Has context|?Has item cost|?Has item quantity|?Located in|?Has requirement|?Is historical|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=500",
+ "request": {
+  "ask": "[[Sells item::Recipe: For Science||Recipe: Forgotten Brilliance||Recipe: Friendship||Recipe: Frigate||Recipe: Gift of Color||Recipe: Gift of Darkness||Recipe: Gift of Entertainment||Recipe: Gift of History||Recipe: Gift of Ice||Recipe: Gift of Light]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has vendor.Has context|?Has item cost|?Has item quantity|?Located in|?Has requirement|?Is historical|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=500"
+ },
+ "fetched": "2026-12-10T12:36:35Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has context",
+     "key": "Has_context",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 4,
+     "format": "",
+     "chain": "Has vendor.Has context"
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item quantity",
+     "key": "Has_item_quantity",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Grandmaster Craftsman Hobbs#vendor78": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: For Science",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_For_Science",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10003"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Spirit Shard"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Hypothesis"
+      ],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor78",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor78",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor82": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Friendship",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Friendship",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10003"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Spirit Shard"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Loyalty"
+      ],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor82",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor82",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor84": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Frigate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Frigate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10003"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Spirit Shard"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Schooner"
+      ],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor84",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor84",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor86": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Forgotten Brilliance",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Forgotten_Brilliance",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10003"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor86",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor86",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Miyani#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Ice",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Ice",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Miyani",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Miyani",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Miyani#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Miyani#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Miyani#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of History",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_History",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Miyani",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Miyani",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Miyani#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Miyani#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Miyani#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Darkness",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Darkness",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Miyani",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Miyani",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Miyani#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Miyani#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Miyani#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Light",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Light",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Miyani",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Miyani",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Miyani#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Miyani#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Miyani#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Entertainment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Entertainment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Miyani",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Miyani",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Miyani#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Miyani#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Miyani#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Color",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Color",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Miyani",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Miyani",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Trader's Forum (Memory of Old Lion's Arch)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum_(Memory_of_Old_Lion%27s_Arch)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Miyani#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Miyani#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Attendant#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Ice",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Ice",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Attendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Plaza of Balthazar",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Plaza_of_Balthazar",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stonemist Castle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stonemist_Castle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Snowblind Peaks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Snowblind_Peaks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Noble Ledges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble_Ledges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Green Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Green_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Blue Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Blue_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Camp Resolve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Camp_Resolve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stoic Rampart",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stoic_Rampart",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Osprey Pillars",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Osprey_Pillars",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Armistice Bastion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Armistice_Bastion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Attendant#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Attendant#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of History",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_History",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Attendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Plaza of Balthazar",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Plaza_of_Balthazar",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stonemist Castle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stonemist_Castle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Snowblind Peaks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Snowblind_Peaks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Noble Ledges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble_Ledges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Green Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Green_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Blue Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Blue_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Camp Resolve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Camp_Resolve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stoic Rampart",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stoic_Rampart",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Osprey Pillars",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Osprey_Pillars",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Armistice Bastion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Armistice_Bastion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Attendant#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Attendant#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Darkness",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Darkness",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Attendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Plaza of Balthazar",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Plaza_of_Balthazar",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stonemist Castle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stonemist_Castle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Snowblind Peaks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Snowblind_Peaks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Noble Ledges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble_Ledges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Green Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Green_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Blue Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Blue_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Camp Resolve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Camp_Resolve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stoic Rampart",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stoic_Rampart",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Osprey Pillars",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Osprey_Pillars",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Armistice Bastion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Armistice_Bastion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Attendant#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Attendant#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Light",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Light",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Attendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Plaza of Balthazar",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Plaza_of_Balthazar",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stonemist Castle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stonemist_Castle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Snowblind Peaks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Snowblind_Peaks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Noble Ledges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble_Ledges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Green Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Green_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Blue Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Blue_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Camp Resolve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Camp_Resolve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stoic Rampart",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stoic_Rampart",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Osprey Pillars",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Osprey_Pillars",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Armistice Bastion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Armistice_Bastion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Attendant#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Attendant#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Entertainment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Entertainment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Attendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Plaza of Balthazar",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Plaza_of_Balthazar",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stonemist Castle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stonemist_Castle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Snowblind Peaks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Snowblind_Peaks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Noble Ledges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble_Ledges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Green Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Green_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Blue Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Blue_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Camp Resolve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Camp_Resolve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stoic Rampart",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stoic_Rampart",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Osprey Pillars",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Osprey_Pillars",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Armistice Bastion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Armistice_Bastion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Attendant#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Attendant#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Color",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Color",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Attendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Plaza of Balthazar",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Plaza_of_Balthazar",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stonemist Castle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stonemist_Castle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Snowblind Peaks",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Snowblind_Peaks",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Noble Ledges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble_Ledges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Green Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Green_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Blue Alpine Garrison",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Blue_Alpine_Garrison",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Camp Resolve",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Camp_Resolve",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Stoic Rampart",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Stoic_Rampart",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Osprey Pillars",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Osprey_Pillars",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Mistlock Sanctuary",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mistlock_Sanctuary",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Bay of Elon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bay_of_Elon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Armistice Bastion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Armistice_Bastion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Arborstone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Arborstone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Thousand Seas Pavilion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Thousand_Seas_Pavilion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Outer Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Outer_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Attendant#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Keeper#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Ice",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Ice",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Keeper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Keeper#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Keeper#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of History",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_History",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Keeper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Keeper#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Keeper#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Darkness",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Darkness",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Keeper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Keeper#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Keeper#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Light",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Light",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Keeper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Keeper#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Keeper#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Entertainment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Entertainment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Keeper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Keeper#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Keeper#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gift of Color",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gift_of_Color",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Keeper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Champion's Rest",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Champion%27s_Rest",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Mystic Forge Keeper#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "297d732369945f67c822d6829aac3872",
+    "count": 22,
+    "offset": 0,
+    "source": "",
+    "time": "0.216651"
+   }
+  }
+ }
+}

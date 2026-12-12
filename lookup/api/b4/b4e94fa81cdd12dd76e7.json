@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:74591",
+ "request": {
+  "api": "/v2/items",
+  "id": "74591"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Fish",
+  "description": "Contains the Essence of Fish and recipes for first-tier Rage.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 74591,
+  "chat_link": "[&AgFfIwEA]",
+  "icon": "https://render.guildwars2.com/file/7D68DD136DDDD30B2916C54DAA997A9CA1DA07D6/1204749.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

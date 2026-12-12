@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:11668",
+ "request": {
+  "api": "/v2/items",
+  "id": "11668"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Malign Seeker Pants",
+  "description": "",
+  "type": "Armor",
+  "level": 10,
+  "rarity": "Fine",
+  "vendor_value": 21,
+  "default_skin": 215,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 11668,
+  "chat_link": "[&AgGULQAA]",
+  "icon": "https://render.guildwars2.com/file/2E02E422A1E0C37635C724229F44712A9DE7034B/61420.png",
+  "details": {
+   "type": "Leggings",
+   "weight_class": "Medium",
+   "defense": 27,
+   "infusion_slots": [],
+   "attribute_adjustment": 17.232,
+   "infix_upgrade": {
+    "id": 176,
+    "attributes": [
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 6
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

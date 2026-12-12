@@ -1,0 +1,66 @@
+{
+ "key": "api:/v2/items:46759",
+ "request": {
+  "api": "/v2/items",
+  "id": "46759"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Zojja's Reaver",
+  "description": "<c=@flavor>Crafted in the style of the renowned asuran genius, Zojja.</c>",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 10000,
+  "default_skin": 4179,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 46759,
+  "chat_link": "[&AgGntgAA]",
+  "icon": "https://render.guildwars2.com/file/AE4909124900E1A3006CEA394670603D5B0C15EE/631536.png",
+  "details": {
+   "type": "Axe",
+   "damage_type": "Physical",
+   "min_power": 900,
+   "max_power": 1100,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 358.512,
+   "infix_upgrade": {
+    "id": 161,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 125
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 90
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 90
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

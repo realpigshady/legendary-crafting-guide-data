@@ -1,0 +1,21 @@
+{
+ "key": "api:/v2/commerce/prices:12892",
+ "request": {
+  "api": "/v2/commerce/prices",
+  "id": "12892"
+ },
+ "fetched": "2026-12-10T12:31:52Z",
+ "source": "api",
+ "reply": {
+  "id": 12892,
+  "whitelisted": false,
+  "buys": {
+   "quantity": 1780,
+   "unit_price": 207
+  },
+  "sells": {
+   "quantity": 4143,
+   "unit_price": 699
+  }
+ }
+}

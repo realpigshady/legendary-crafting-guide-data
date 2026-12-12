@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:3094",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "3094"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 3094,
+  "name": "Sensor Scouter—Lornar's Pass",
+  "description": "",
+  "requirement": "Locate all of the sensors.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 24323,
+    "count": 5
+   }
+  ]
+ }
+}

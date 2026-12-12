@@ -1,0 +1,51 @@
+{
+ "key": "api:/v2/items:30046",
+ "request": {
+  "api": "/v2/items",
+  "id": "30046"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Harpy Totem",
+  "description": "",
+  "type": "Weapon",
+  "level": 10,
+  "rarity": "Fine",
+  "vendor_value": 15,
+  "default_skin": 3863,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "NoSell"
+  ],
+  "restrictions": [],
+  "id": 30046,
+  "chat_link": "[&AgFedQAA]",
+  "icon": "https://render.guildwars2.com/file/0F3FED6ECD0A990BBC5B29501F590FC7052776CF/66170.png",
+  "details": {
+   "type": "Focus",
+   "damage_type": "Physical",
+   "min_power": 152,
+   "max_power": 161,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 22.976,
+   "infix_upgrade": {
+    "id": 140,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 8
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

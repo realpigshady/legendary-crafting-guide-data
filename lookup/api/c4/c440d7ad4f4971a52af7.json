@@ -1,0 +1,54 @@
+{
+ "key": "api:/v2/items:13435",
+ "request": {
+  "api": "/v2/items",
+  "id": "13435"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Chrysocola Mithril Earring",
+  "description": "",
+  "type": "Trinket",
+  "level": 70,
+  "rarity": "Fine",
+  "vendor_value": 74,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13435,
+  "chat_link": "[&AgF7NAAA]",
+  "icon": "https://render.guildwars2.com/file/2A0566A2B4C4106C6DB7D5CA2675666E450D495E/340202.png",
+  "details": {
+   "type": "Accessory",
+   "infusion_slots": [],
+   "attribute_adjustment": 132.88,
+   "infix_upgrade": {
+    "id": 160,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 33
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 33
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 47
+     }
+    ]
+   },
+   "suffix_item_id": 24511,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "key": "api:/v2/items:85098",
+ "request": {
+  "api": "/v2/items",
+  "id": "85098"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Zehtuka's Doublet",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 240,
+  "default_skin": 109,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 85098,
+  "chat_link": "[&AgFqTAEA]",
+  "icon": "https://render.guildwars2.com/file/6E0C12721BAA5E343813DE9F2C7EFE064AECCE0A/699212.png",
+  "details": {
+   "type": "Coat",
+   "weight_class": "Light",
+   "defense": 330,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 403.326,
+   "infix_upgrade": {
+    "id": 1363,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 141
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 101
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 101
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

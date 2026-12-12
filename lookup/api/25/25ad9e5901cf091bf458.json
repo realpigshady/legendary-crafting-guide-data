@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:14073",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "14073"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 14073,
+  "type": "Coat",
+  "output_item_id": 101521,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1500,
+  "disciplines": [
+   "Armorsmith"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 100509,
+    "count": 1
+   },
+   {
+    "item_id": 100852,
+    "count": 1
+   },
+   {
+    "item_id": 100288,
+    "count": 1
+   },
+   {
+    "item_id": 100512,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&Cfk2AAA=]",
+  "guild_ingredients": []
+ }
+}

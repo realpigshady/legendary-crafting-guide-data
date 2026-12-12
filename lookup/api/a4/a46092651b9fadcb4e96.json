@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:95646",
+ "request": {
+  "api": "/v2/items",
+  "id": "95646"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Wing",
+  "description": "Unlocks all recipes needed to craft the legendary precursor short bow Dragon's Wing.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 95646,
+  "chat_link": "[&AgGedQEA]",
+  "icon": "https://render.guildwars2.com/file/253A14641FBC6456C8F1FD2DB2DAAC045DDFEF6C/849319.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13836,
+   "extra_recipe_ids": [
+    13623,
+    13682,
+    13800
+   ]
+  }
+ }
+}

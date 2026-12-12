@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:71016",
+ "request": {
+  "api": "/v2/items",
+  "id": "71016"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Love",
+  "description": "Contains the Essence of Love and recipes for first-tier The Lover.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71016,
+  "chat_link": "[&AgFoFQEA]",
+  "icon": "https://render.guildwars2.com/file/120255696F4432C653D816AE0C76A99152F1549D/1204770.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

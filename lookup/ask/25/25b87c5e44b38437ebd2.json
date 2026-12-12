@@ -1,0 +1,161 @@
+{
+ "key": "ask:[[Rewards item::Recipe: Ascended Inscription||Recipe: Sigil of Air||Recipe: Sigil of Fire||Recipe: Sigil of Ice||Recipe: Plate of Spicy Herbed Chicken||Recipe: Spicy Marinated Mushroom]]|?Rewards item|?Rewarded by|?Rewarded by.Has context|?Rewarded by.Has location type|?Has rewarded item chance|?Has rewarded item quantity|limit=500",
+ "request": {
+  "ask": "[[Rewards item::Recipe: Ascended Inscription||Recipe: Sigil of Air||Recipe: Sigil of Fire||Recipe: Sigil of Ice||Recipe: Plate of Spicy Herbed Chicken||Recipe: Spicy Marinated Mushroom]]|?Rewards item|?Rewarded by|?Rewarded by.Has context|?Rewarded by.Has location type|?Has rewarded item chance|?Has rewarded item quantity|limit=500"
+ },
+ "fetched": "2026-12-10T14:38:05Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Rewards item",
+     "key": "Rewards_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Rewarded by",
+     "key": "Rewarded_by",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has context",
+     "key": "Has_context",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 4,
+     "format": "",
+     "chain": "Rewarded by.Has context"
+    },
+    {
+     "label": "Has location type",
+     "key": "Has_location_type",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 4,
+     "format": "",
+     "chain": "Rewarded by.Has location type"
+    },
+    {
+     "label": "Has rewarded item chance",
+     "key": "Has_rewarded_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has rewarded item quantity",
+     "key": "Has_rewarded_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Molten Facility#reward8": {
+     "printouts": {
+      "Rewards item": [
+       {
+        "fulltext": "Recipe: Plate of Spicy Herbed Chicken",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Plate_of_Spicy_Herbed_Chicken",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Rewarded by": [
+       {
+        "fulltext": "Molten Facility",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Molten_Facility",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "Location"
+      ],
+      "Has location type": [
+       "Dungeon"
+      ],
+      "Has rewarded item chance": [
+       "Chance"
+      ],
+      "Has rewarded item quantity": [
+       "1"
+      ]
+     },
+     "fulltext": "Molten Facility#reward8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Molten_Facility#reward8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Molten Facility#reward9": {
+     "printouts": {
+      "Rewards item": [
+       {
+        "fulltext": "Recipe: Spicy Marinated Mushroom",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Spicy_Marinated_Mushroom",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Rewarded by": [
+       {
+        "fulltext": "Molten Facility",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Molten_Facility",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "Location"
+      ],
+      "Has location type": [
+       "Dungeon"
+      ],
+      "Has rewarded item chance": [
+       "Chance"
+      ],
+      "Has rewarded item quantity": [
+       "1"
+      ]
+     },
+     "fulltext": "Molten Facility#reward9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Molten_Facility#reward9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "66a76579d497046693bbb00be391abfe",
+    "count": 2,
+    "offset": 0,
+    "source": "",
+    "time": "0.045660"
+   }
+  }
+ }
+}

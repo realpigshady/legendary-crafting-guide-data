@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:8883",
+ "request": {
+  "api": "/v2/items",
+  "id": "8883"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Powerful Potion of Sons of Svanir Slaying",
+  "type": "Consumable",
+  "level": 80,
+  "rarity": "Fine",
+  "vendor_value": 2,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 8883,
+  "chat_link": "[&AgGzIgAA]",
+  "icon": "https://render.guildwars2.com/file/3526D5AED4CE1DCB2153535BFC0FD6B217964BE6/63170.png",
+  "details": {
+   "type": "Utility",
+   "duration_ms": 3600000,
+   "apply_count": 1,
+   "name": "Enhancement",
+   "icon": "https://render.guildwars2.com/file/64976F59BF060718C9109D36C27AD0F40F06BB32/436368.png",
+   "description": "+10% Damage vs. Sons of Svanir\n-10% Damage from Sons of Svanir\n+10% Experience from Kills"
+  }
+ }
+}

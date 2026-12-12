@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:71788",
+ "request": {
+  "api": "/v2/items",
+  "id": "71788"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Advanced Trident Crafting",
+  "description": "Contains the book \"Expertise in Trident Crafting\" and recipes for second-tier Venom.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71788,
+  "chat_link": "[&AgFsGAEA]",
+  "icon": "https://render.guildwars2.com/file/05A3AB6BC31F91A95CED2D5EA4AF2AC0B7A29B9D/1204786.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

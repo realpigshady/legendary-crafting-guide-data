@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:86250",
+ "request": {
+  "api": "/v2/items",
+  "id": "86250"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Astral Apparatus",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 7875,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86250,
+  "chat_link": "[&AgHqUAEA]",
+  "icon": "https://render.guildwars2.com/file/9FE54F3001C0102C50DCFC41DB80053DCB67DD03/1894572.png",
+  "details": {
+   "type": "Focus",
+   "damage_type": "Physical",
+   "min_power": 832,
+   "max_power": 883,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 102
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 56
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "key": "api:/v2/achievements:2951",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2951"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2951,
+  "name": "Chuka and Champawat III: Tigris",
+  "description": "What set the tigers on their mysterious rampage? Were they simply crazed beasts, or is there a deeper story? Seek out the naturalist Cymbel for answers.",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 78279,
+    "text": "Talk to Cymbel at Cymbel's Rescue in the Fields of Ruin after completing any event involving her hounds."
+   },
+   {
+    "type": "Item",
+    "id": 78120,
+    "text": "Bring a crude leather book to Cymbel after gaining her trust."
+   },
+   {
+    "type": "Item",
+    "id": 78521,
+    "text": "Complete the Naturalist's Journal subcollection."
+   },
+   {
+    "type": "Item",
+    "id": 78150,
+    "text": "Complete the meta-event at the Ordnance Corps outpost in Verdant Brink."
+   },
+   {
+    "type": "Item",
+    "id": 78135,
+    "text": "Complete the meta-event at the Teku Nuhoch outpost in Tangled Depths."
+   },
+   {
+    "type": "Item",
+    "id": 78132,
+    "text": "Defeat the Mouth of Mordremoth in Dragon's Stand."
+   },
+   {
+    "type": "Item",
+    "id": 78347,
+    "text": "Complete any bandit event near the Wendon Steps or Gnashar's Hills in Brisban Wildlands."
+   },
+   {
+    "type": "Item",
+    "id": 78435,
+    "text": "Defeat the Champion Ice Drake in Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 78465,
+    "text": "Complete any Risen event near Serpent Stones in Timberline Falls."
+   },
+   {
+    "type": "Item",
+    "id": 78286,
+    "text": "Defeat the Champion Icebrood Goliath near Tromigar Valley in Snowden Drifts."
+   },
+   {
+    "type": "Item",
+    "id": 78420,
+    "text": "Complete any event at the Kenning Testing Ground near Theign Spiritwalk in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 78716,
+    "text": "Give a Slab of Poultry Meat to each of Elena's Kitties near the Mire Sea in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 78220,
+    "text": "Give a Slab of Poultry Meat to each of the three cats in Caer Aval in Straits of Devastation."
+   },
+   {
+    "type": "Item",
+    "id": 78317,
+    "text": "Give a Slab of Poultry Meat to Shadow in the Queen's Throne Room in Divinity's Reach."
+   },
+   {
+    "type": "Item",
+    "id": 78251,
+    "text": "Threaten the Colossus in the Cliffside fractal after freeing him from his bonds."
+   },
+   {
+    "type": "Item",
+    "id": 78545,
+    "text": "Defeat Old Tom in the Uncategorized Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 78376,
+    "text": "Defeat Captain Mai Trin in her fractal."
+   },
+   {
+    "type": "Item",
+    "id": 78567,
+    "text": "Defeat Captain Ashym in the Urban Battleground fractal."
+   },
+   {
+    "type": "Item",
+    "id": 78213,
+    "text": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track."
+   },
+   {
+    "type": "Item",
+    "id": 78524,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 20,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 78259,
+    "count": 1
+   }
+  ]
+ }
+}

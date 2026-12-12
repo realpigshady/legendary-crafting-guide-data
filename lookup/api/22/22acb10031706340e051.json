@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:85720",
+ "request": {
+  "api": "/v2/items",
+  "id": "85720"
+ },
+ "fetched": "2026-12-08T11:04:41Z",
+ "source": "api",
+ "reply": {
+  "name": "Pouch of Fractal Relics",
+  "description": "Contains 5 fractal relics. Right-click to consume them all.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Fine",
+  "vendor_value": 25,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "BulkConsume",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 85720,
+  "chat_link": "[&AgHYTgEA]",
+  "icon": "https://render.guildwars2.com/file/F435090B4D1205CD0491DA2D5D20A12FE2023B6E/740217.png",
+  "details": {
+   "type": "Generic"
+  }
+ }
+}

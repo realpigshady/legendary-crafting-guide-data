@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/achievements:2864",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2864"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2864,
+  "icon": "https://render.guildwars2.com/file/B3DA5159BA6318466403EA14A47F0760633C48C5/630734.png",
+  "name": "Adventuring 102",
+  "description": "",
+  "requirement": "Complete World 1, Zone 2 of Super Adventure Box.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Daily"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 39752,
+    "count": 16
+   }
+  ]
+ }
+}

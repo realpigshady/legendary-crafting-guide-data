@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:91571",
+ "request": {
+  "api": "/v2/items",
+  "id": "91571"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Mystic Mote",
+  "description": "Unlocks the Mystic Mote crafting recipe.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 91571,
+  "chat_link": "[&AgGzZQEA]",
+  "icon": "https://render.guildwars2.com/file/D201924467E3C9DF60B5F79631689F90DCE89478/849288.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 12833
+  }
+ }
+}

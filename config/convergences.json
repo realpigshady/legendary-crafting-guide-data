@@ -93,7 +93,17 @@
         "est_minutes": 20,
         "minutes_why": "the Gold objective is under 20:00 (wiki)",
         "emit": true,
-        "emit_why": "back since 2026-12-05 (held 2026-12-04 while [fast]'s per-boss CM records modelled this map's CM): matched in config/activity_matches.json (same_as) to the addon overlay's averaged CM record fast:open-world.meta:convergence-<map>-cm (addon branch data-convergence-cm, the boss random per instance), in the normal record's group. With the overlay on, MergeOverlay merges this row into that record; with it off, this row is the map's CM run. No choice-chest variants for it: the [fast] record holds the chest (FAST_OF)."
+        "emit_why": "back since 2026-12-05 (held 2026-12-04 while [fast]'s per-boss CM records modelled this map's CM): matched in config/activity_matches.json (same_as) to the addon overlay's averaged CM record fast:open-world.meta:convergence-<map>-cm (addon branch data-convergence-cm, the boss random per instance), in the normal record's group. With the overlay on, MergeOverlay merges this row into that record; with it off, this row is the map's CM run. No choice-chest variants for it: the [fast] record holds the chest (FAST_OF).",
+        "weekly": {
+          "name": "(Weekly) Challenge Mode Convergences: Outer Nayos",
+          "achievement_id": 8464,
+          "page": "Convergences: Outer Nayos",
+          "revid": 3212703,
+          "unique_bosses": 5,
+          "container": "Magnificent Convergence Extraction",
+          "containers": 2,
+          "gear": 10
+        }
       }
     },
     "evt:public-con:mount_balrior": {
@@ -173,7 +183,17 @@
         "est_minutes": 20,
         "minutes_why": "the Gold objective is under 20:00 (wiki)",
         "emit": true,
-        "emit_why": "back since 2026-12-05 (held 2026-12-04 while [fast]'s per-boss CM records modelled this map's CM): matched in config/activity_matches.json (same_as) to the addon overlay's averaged CM record fast:open-world.meta:convergence-<map>-cm (addon branch data-convergence-cm, the boss random per instance), in the normal record's group. With the overlay on, MergeOverlay merges this row into that record; with it off, this row is the map's CM run. No choice-chest variants for it: the [fast] record holds the chest (FAST_OF)."
+        "emit_why": "back since 2026-12-05 (held 2026-12-04 while [fast]'s per-boss CM records modelled this map's CM): matched in config/activity_matches.json (same_as) to the addon overlay's averaged CM record fast:open-world.meta:convergence-<map>-cm (addon branch data-convergence-cm, the boss random per instance), in the normal record's group. With the overlay on, MergeOverlay merges this row into that record; with it off, this row is the map's CM run. No choice-chest variants for it: the [fast] record holds the chest (FAST_OF).",
+        "weekly": {
+          "name": "(Weekly) Challenge Mode Convergences: Mount Balrior",
+          "achievement_id": 8776,
+          "page": "Convergences: Mount Balrior",
+          "revid": 2975058,
+          "unique_bosses": 3,
+          "container": "Magnificent Convergence Extraction",
+          "containers": 1,
+          "gear": 5
+        }
       }
     },
     "evt:public-con:nexus_of_eternity": {
@@ -243,11 +263,25 @@
         "other": "1 Unstable Rift Motivation (tier 1)"
       },
       "cm": {
-        "gold": {},
-        "why": "one CM boss (Vloxx); its Gold chest (110173) has no contents on the wiki: not counted",
+        "gold": {
+          "large": 1.0
+        },
+        "gold_assumed": true,
+        "why": "assumed (night D4, 2026-12-09): one CM boss (Vloxx). The wiki's Gold page (revid 3205271) has the Nexus of Eternity variant (item 110173) as a stub with no contents, noted 'Both daily and first time completion'; on the other two maps the variant given for a first-time completion is the large one (6 drops of 12-25 / 5-10 / 2-5), so the large contents are assumed. To change: set 'gold' to {\"small\": 1.0} or {} (not counted)",
+        "gold_text": "assumed to be the large chest (6 drops of 12-25 Fine, 5-10 Masterwork, 2-5 Rare): the wiki lists no contents for the Nexus of Eternity Gold chest (item 110173) and notes it serves both the daily and the first-time completion, which on the other two maps is the large chest",
         "id": "evt:public-con:nexus_of_eternity:cm",
         "est_minutes": 20,
-        "minutes_why": "the Gold objective is under 20:00 (wiki)"
+        "minutes_why": "the Gold objective is under 20:00 (wiki)",
+        "weekly": {
+          "name": "(Weekly) Challenge Mode Convergences: Nexus of Eternity",
+          "achievement_id": 9422,
+          "page": "Convergence: Nexus of Eternity (achievements)",
+          "revid": 3206048,
+          "unique_bosses": 1,
+          "container": "Marvelous Convergence Extraction",
+          "containers": 1,
+          "gear": 3
+        }
       }
     }
   },
@@ -275,7 +309,7 @@
     ]
   },
   "cm_chests": {
-    "_note": "Convergence Challenge Mode chests (wiki revids Gold 3205271, Silver 3205780, Bronze 3205779; Rift essence revid 3208850): tiers are cumulative (a Gold clear also gives Silver and Bronze; the event pages' hidden combined bonus chests are 5 + 3 + 2 = 10 gear boxes), once a day per boss. Gold has three sizes by boss: small (Demon Knight, Dreadwing, Decima: 2 drops of 12-25 / 5-10 / 2-5), medium (Hell Sister, Sorrow, Ura: 4 drops), large (Umbriel, Greer: 6 drops); the Nexus of Eternity Gold (item 110173) is a wiki stub with no contents, so it is not counted.",
+    "_note": "Convergence Challenge Mode chests (wiki revids Gold 3205271, Silver 3205780, Bronze 3205779; Rift essence revid 3208850): tiers are cumulative (a Gold clear also gives Silver and Bronze; the event pages' hidden combined bonus chests are 5 + 3 + 2 = 10 gear boxes), once a day per boss. Gold has three sizes by boss: small (Demon Knight, Dreadwing, Decima: 2 drops of 12-25 / 5-10 / 2-5), medium (Hell Sister, Sorrow, Ura: 4 drops), large (Umbriel, Greer: 6 drops); the Nexus of Eternity Gold (item 110173) is a wiki stub with no contents: its row assumes the large size (see its 'why').",
     "gold_page": "Convergence Challenge Mode: Gold",
     "silver_page": "Convergence Challenge Mode: Silver",
     "bronze_page": "Convergence Challenge Mode: Bronze",
@@ -360,5 +394,18 @@
         "expect": 3.5
       }
     ]
+  },
+  "cm_weekly_containers": {
+    "_note": "Weekly challenge-mode achievements (wiki pages named in each map's cm.weekly) give these containers. Not counted as yields: their guaranteed contents are 2 gold, 2 Thimbles of Liquid Karma and two random drops (Marvelous also one armor token of 20: Restless Captain, Extremis, Forge Guard's, Tenebral Ward shoulders / gloves / leggings / boots), and none of them is a legendary material in the pack; gold and karma are never counted on Convergence rows (the daily 2 gold and 2,000 karma are not either). The only pack node among the random drops, Supreme Rune of Holding, is no input of anything in the pack and turned up in 1 of 38 Magnificent openings (3 runes) and 1 of 8 Marvelous openings on the drop-rate pages. The CM row's guidance names the achievement and its rewards.",
+    "Magnificent Convergence Extraction": {
+      "item_id": 103848,
+      "revid": 3207901,
+      "drop_rate_revid": 3213406
+    },
+    "Marvelous Convergence Extraction": {
+      "item_id": 110244,
+      "revid": 3221447,
+      "drop_rate_revid": 3222639
+    }
   }
 }

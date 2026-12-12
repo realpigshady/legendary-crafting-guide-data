@@ -1,0 +1,108 @@
+{
+ "key": "api:/v2/achievements:9183",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "9183"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 9183,
+  "name": "Radiance of the Sun God",
+  "description": "\"And then Zintl gifted the hylek with endless summers, filled with warmth and guiding light. May the sun never set.\"",
+  "requirement": "Help Shaman Palak honor the hylek and their sun god, Zintl.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Speak to the hylek shaman in Shipwreck Strand."
+   },
+   {
+    "type": "Text",
+    "text": "Defeat Tequatl the Sunless."
+   },
+   {
+    "type": "Text",
+    "text": "Find the Shard of Zintl in Wychmire Swamp."
+   },
+   {
+    "type": "Text",
+    "text": "Find Palak's Acolyte in Jelako Cliffrise."
+   },
+   {
+    "type": "Text",
+    "text": "Help shore up hylek defenses in Jelako Cliffrise."
+   },
+   {
+    "type": "Text",
+    "text": "Speak to the Lapatl chieftain."
+   },
+   {
+    "type": "Text",
+    "text": "Track down the Lorantl hylek."
+   },
+   {
+    "type": "Text",
+    "text": "Recover the stolen shard from the trolls in Risewild Hills."
+   },
+   {
+    "type": "Text",
+    "text": "Find Palak's acolyte in Viathan's Arm."
+   },
+   {
+    "type": "Text",
+    "text": "Purchase a set of Dragonfly Steaks from the hylek cook in Michoan Marsh."
+   },
+   {
+    "type": "Text",
+    "text": "Return to the Togatl chief with the Dragonfly Steaks."
+   },
+   {
+    "type": "Text",
+    "text": "Find Palak's acolyte in the Hunting Banks."
+   },
+   {
+    "type": "Text",
+    "text": "Defeat krait or the krait witch at Nonmoa Lake."
+   },
+   {
+    "type": "Text",
+    "text": "Find Palak's acolyte in Whitland Flats."
+   },
+   {
+    "type": "Text",
+    "text": "Uncover the shard in the Inquest reactor by solving the zone puzzle."
+   },
+   {
+    "type": "Text",
+    "text": "Recover the shard stolen by the Keepers of the Elements."
+   },
+   {
+    "type": "Text",
+    "text": "Seek out the shaman in Astrozintli Forelands."
+   },
+   {
+    "type": "Text",
+    "text": "Meditate at the hylek holy site."
+   },
+   {
+    "type": "Text",
+    "text": "Return to Shaman Huelec."
+   },
+   {
+    "type": "Text",
+    "text": "Return to Palak."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 20,
+    "points": 5
+   }
+  ]
+ }
+}

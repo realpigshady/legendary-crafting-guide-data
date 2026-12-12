@@ -1,0 +1,93 @@
+{
+ "key": "api:/v2/items:76158",
+ "request": {
+  "api": "/v2/items",
+  "id": "76158"
+ },
+ "fetched": "2026-12-11T11:34:29Z",
+ "source": "api",
+ "reply": {
+  "name": "Astralaria",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Legendary",
+  "vendor_value": 100000,
+  "default_skin": 6506,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76158,
+  "chat_link": "[&AgF+KQEA]",
+  "icon": "https://render.guildwars2.com/file/13B9B1A4A85E775E267D33B6B7FA2D436DEA0BA1/1200325.png",
+  "details": {
+   "type": "Axe",
+   "damage_type": "Ice",
+   "min_power": 900,
+   "max_power": 1100,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 358.512,
+   "suffix_item_id": 24555,
+   "stat_choices": [
+    161,
+    155,
+    159,
+    157,
+    158,
+    160,
+    153,
+    605,
+    700,
+    616,
+    154,
+    156,
+    162,
+    686,
+    559,
+    754,
+    753,
+    799,
+    1026,
+    1067,
+    628,
+    1032,
+    1111,
+    1109,
+    1123,
+    1140,
+    1085,
+    1153,
+    1118,
+    1131,
+    1222,
+    1344,
+    1363,
+    1364,
+    1559,
+    1556,
+    1681,
+    1686,
+    1826
+   ],
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

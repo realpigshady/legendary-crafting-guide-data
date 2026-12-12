@@ -1,0 +1,153 @@
+{
+ "key": "ask:[[Gives item::Box of Recipes: Zap (First Tier)||Box of Recipes: Zap (Second Tier)||Recipe: Amalgamated Draconic Lodestone (mordrem)||Recipe: Amalgamated Draconic Lodestone (putrid)||Recipe: Plate of Spicy Herbed Chicken||Recipe: Sigil of Air||Recipe: Sigil of Fire||Recipe: Sigil of Ice||Recipe: Soros's Assassin Inscription||Recipe: Spicy Marinated Mushroom]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical|limit=500",
+ "request": {
+  "ask": "[[Gives item::Box of Recipes: Zap (First Tier)||Box of Recipes: Zap (Second Tier)||Recipe: Amalgamated Draconic Lodestone (mordrem)||Recipe: Amalgamated Draconic Lodestone (putrid)||Recipe: Plate of Spicy Herbed Chicken||Recipe: Sigil of Air||Recipe: Sigil of Fire||Recipe: Sigil of Ice||Recipe: Soros's Assassin Inscription||Recipe: Spicy Marinated Mushroom]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T13:54:35Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Gives item",
+     "key": "Gives_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Gives item quantity",
+     "key": "Gives_item_quantity",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has canonical name",
+     "key": "Has_canonical_name",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has achievement page",
+     "key": "Has_achievement_page",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Rare Collections#achievement5351": {
+     "printouts": {
+      "Gives item": [
+       {
+        "fulltext": "Gift of Lightning",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Lightning",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Season 4 Currency Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Season_4_Currency_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Amalgamated Draconic Lodestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Amalgamated_Draconic_Lodestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Charr Commendation",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Charr_Commendation",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Recipe: Amalgamated Draconic Lodestone (putrid)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Amalgamated_Draconic_Lodestone_(putrid)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Recipe: Amalgamated Draconic Lodestone (mordrem)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Amalgamated_Draconic_Lodestone_(mordrem)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Gives item quantity": [],
+      "Has game id": [
+       5351
+      ],
+      "Has canonical name": [
+       "Master of the Storms"
+      ],
+      "Has achievement page": [
+       {
+        "fulltext": "Master of the Storms",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Master_of_the_Storms",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Rare Collections#achievement5351",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rare_Collections#achievement5351",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "46004a44955e9d0342a5e43eef5274f5",
+    "count": 1,
+    "offset": 0,
+    "source": "",
+    "time": "0.048788"
+   }
+  }
+ }
+}

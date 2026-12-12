@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:75019",
+ "request": {
+  "api": "/v2/items",
+  "id": "75019"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Mechanism",
+  "description": "Unlocks all recipes needed to craft The Mechanism.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75019,
+  "chat_link": "[&AgELJQEA]",
+  "icon": "https://render.guildwars2.com/file/07D213ECABAE4201A04809374424ACCB7FC6989B/849313.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10155,
+   "extra_recipe_ids": [
+    11058,
+    11527
+   ]
+  }
+ }
+}

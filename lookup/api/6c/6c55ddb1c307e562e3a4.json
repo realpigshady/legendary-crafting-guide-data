@@ -1,0 +1,49 @@
+{
+ "key": "api:/v2/items:85959",
+ "request": {
+  "api": "/v2/items",
+  "id": "85959"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: The True Name",
+  "description": "Unlocks the recipe to craft the True Name.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 128,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 85959,
+  "chat_link": "[&AgHHTwEA]",
+  "icon": "https://render.guildwars2.com/file/0C12706107D16B1A782A19C9E3A052003438B95C/849339.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 12490,
+   "extra_recipe_ids": [
+    11851,
+    11847,
+    11854,
+    11849,
+    11852,
+    11867,
+    11850,
+    10442,
+    11987
+   ]
+  }
+ }
+}

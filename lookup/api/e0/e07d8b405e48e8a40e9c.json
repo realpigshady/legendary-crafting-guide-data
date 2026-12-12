@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/items:14394",
+ "request": {
+  "api": "/v2/items",
+  "id": "14394"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Malign Bronze Rifle",
+  "description": "",
+  "type": "Weapon",
+  "level": 10,
+  "rarity": "Fine",
+  "vendor_value": 23,
+  "default_skin": 4076,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 14394,
+  "chat_link": "[&AgE6OAAA]",
+  "icon": "https://render.guildwars2.com/file/167018D742BBF5120BE4ACE80DE5B049089D20F2/62700.png",
+  "details": {
+   "type": "Rifle",
+   "damage_type": "Physical",
+   "min_power": 180,
+   "max_power": 220,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 45.952,
+   "infix_upgrade": {
+    "id": 176,
+    "attributes": [
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 16
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:100705",
+ "request": {
+  "api": "/v2/items",
+  "id": "100705"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Relic of the Sunless",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 128,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 100705,
+  "chat_link": "[&AgFhiQEA]",
+  "icon": "https://render.guildwars2.com/file/6C0825D3781925E9C0F622C3483B01553FCEC12A/3161213.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 14026
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "key": "api:/v2/achievements:8900",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8900"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8900,
+  "name": "Castora Fisher",
+  "description": "<c=@flavor>The charm of fishing is in pursuing something elusive, though attainable. It is a simple yet profound practice of hope.</c>",
+  "requirement": "Collect  different fish from the waterways around Castora.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 105980,
+    "text": "Found in the waters of Castora.<br>Fishing Hole: Any<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 106654,
+    "text": "Found in the waters of Castora.<br>Fishing Hole: Any<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 106052,
+    "text": "Found in the waters of Shipwreck Strand.<br>Fishing Hole: Saltwater<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 105511,
+    "text": "Found in the waters of Shipwreck Strand.<br>Fishing Hole: Saltwater<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 105726,
+    "text": "Found in the waters of Castora.<br>Fishing Hole: Any<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 105862,
+    "text": "Found in the waters of Castora.<br>Fishing Hole: Any<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 105448,
+    "text": "Found in the waters of Shipwreck Strand.<br>Fishing Hole: Saltwater<br>Favored Bait: Any<br>Time of Day: Any, Night (Higher Chance)"
+   },
+   {
+    "type": "Item",
+    "id": 105695,
+    "text": "Found in the waters of Shipwreck Strand.<br>Fishing Hole: Saltwater<br>Favored Bait: Any<br>Time of Day: Any, Day (Higher Chance)"
+   },
+   {
+    "type": "Item",
+    "id": 105908,
+    "text": "Found in the waters of Shipwreck Strand.<br>Fishing Hole: Saltwater<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 105627,
+    "text": "Found in the waters of Castora.<br>Fishing Hole: Any<br>Favored Bait: Any<br>Time of Day: Day"
+   },
+   {
+    "type": "Item",
+    "id": 105678,
+    "text": "Found in the waters of Castora.<br>Fishing Hole: Any<br>Favored Bait: Shrimplings<br>Time of Day: Night"
+   },
+   {
+    "type": "Item",
+    "id": 106669,
+    "text": "Found in the waters of Castora.<br>Fishing Hole: Freshwater<br>Favored Bait: Sparkfly Larvae<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 105730,
+    "text": "Found in the waters of Shipwreck Strand.<br>Fishing Hole: Any<br>Favored Bait: Nightcrawlers<br>Time of Day: Any, Day (Higher Chance)"
+   },
+   {
+    "type": "Item",
+    "id": 105724,
+    "text": "Found in the waters of Starlit Weald.<br>Fishing Hole: Any<br>Favored Bait: Nightcrawlers<br>Time of Day: Any"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 7,
+    "points": 5
+   },
+   {
+    "count": 14,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96347,
+    "count": 4
+   }
+  ]
+ }
+}

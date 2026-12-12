@@ -1,0 +1,82 @@
+{
+ "key": "api:/v2/achievements:4112",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4112"
+ },
+ "fetched": "2026-12-08T14:06:44Z",
+ "source": "api",
+ "reply": {
+  "id": 4112,
+  "name": "Lasting Bonds: What Comes Next",
+  "description": "",
+  "requirement": "Collect  items to help Efi.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 86993,
+    "text": "Awarded from Lasting Bonds: What We Do Here."
+   },
+   {
+    "type": "Item",
+    "id": 87281,
+    "text": "Turn in a pocketed Olmakhan bandolier to Efi, near the southern gate of Atholma."
+   },
+   {
+    "type": "Item",
+    "id": 87170,
+    "text": "Defeat and collect the bounty for the legendary hydra Starcaller."
+   },
+   {
+    "type": "Item",
+    "id": 87199,
+    "text": "Defeat and collect the bounty for the legendary mummy Seneb the Desecrated."
+   },
+   {
+    "type": "Item",
+    "id": 87162,
+    "text": "Gain access to the Specimen Chamber and investigate it."
+   },
+   {
+    "type": "Item",
+    "id": 87108,
+    "text": "Found in a chest in the depths of a cave in the Whispering Grottos of Elon Riverlands."
+   },
+   {
+    "type": "Item",
+    "id": 87181,
+    "text": "Defeat both bosses in the Specimen Chamber."
+   },
+   {
+    "type": "Item",
+    "id": 87127,
+    "text": "Bring Mom's Bow to Efi."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 8,
+    "points": 4
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 87225,
+    "count": 1
+   }
+  ]
+ }
+}

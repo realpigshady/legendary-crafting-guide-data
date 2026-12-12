@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:2419",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2419"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2419,
+  "name": "Migraine",
+  "description": "Story Instance: \"Hearts and Minds\"",
+  "requirement": "Complete the mission while challenge mode is active. (Challenge mode is intended for parties of 5.)",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 5
+   }
+  ],
+  "prerequisites": [
+   2472
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 46683,
+    "count": 1
+   }
+  ]
+ }
+}

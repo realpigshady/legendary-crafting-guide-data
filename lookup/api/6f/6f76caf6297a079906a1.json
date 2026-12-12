@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:74636",
+ "request": {
+  "api": "/v2/items",
+  "id": "74636"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Hunter (First Tier)",
+  "description": "Unlocks all recipes needed to craft The Hunter (First Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 74636,
+  "chat_link": "[&AgGMIwEA]",
+  "icon": "https://render.guildwars2.com/file/B2185DEB0847396E0902B24A03A8CA36589F46A1/849300.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11006,
+   "extra_recipe_ids": [
+    10079,
+    11035
+   ]
+  }
+ }
+}

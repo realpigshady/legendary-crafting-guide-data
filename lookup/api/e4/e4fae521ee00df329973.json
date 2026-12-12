@@ -1,0 +1,55 @@
+{
+ "key": "api:/v2/items:13413",
+ "request": {
+  "api": "/v2/items",
+  "id": "13413"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Beryl Mithril Ring",
+  "description": "",
+  "type": "Trinket",
+  "level": 80,
+  "rarity": "Rare",
+  "vendor_value": 297,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 13413,
+  "chat_link": "[&AgFlNAAA]",
+  "icon": "https://render.guildwars2.com/file/517B031808EB6ADDCA6CF31441116A06680804D0/455585.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 226.368,
+   "infix_upgrade": {
+    "id": 157,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 79
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 57
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 57
+     }
+    ]
+   },
+   "suffix_item_id": 24919,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

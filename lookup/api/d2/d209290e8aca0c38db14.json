@@ -1,0 +1,54 @@
+{
+ "key": "api:/v2/items:11160",
+ "request": {
+  "api": "/v2/items",
+  "id": "11160"
+ },
+ "fetched": "2026-12-08T16:29:35Z",
+ "source": "api",
+ "reply": {
+  "name": "Rampager's Feathered Pants",
+  "description": "",
+  "type": "Armor",
+  "level": 75,
+  "rarity": "Fine",
+  "vendor_value": 77,
+  "default_skin": 150,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 11160,
+  "chat_link": "[&AgGYKwAA]",
+  "icon": "https://render.guildwars2.com/file/2C10104F2A0D2CFB1D9DE7121ABC04729EB50AF7/61470.png",
+  "details": {
+   "type": "Leggings",
+   "weight_class": "Light",
+   "defense": 134,
+   "infusion_slots": [],
+   "attribute_adjustment": 176.16,
+   "infix_upgrade": {
+    "id": 159,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 44
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 62
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 44
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,1662 @@
+{
+ "key": "ask:[[Has vendor::BUY-2046 PFR]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::BUY-2046 PFR]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:36:48Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "BUY-2046 PFR#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Fractal Relics",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Fractal_Relics",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crystalline Band",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crystalline_Band",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ring of Red Death",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ring_of_Red_Death",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Vassar's Band",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vassar%27s_Band",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ralena's Band",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ralena%27s_Band",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Vine of the Pale Tree",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vine_of_the_Pale_Tree",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bagh Nakh",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bagh_Nakh",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mellaggan's Whorl",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mellaggan%27s_Whorl",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Seal of the Khan-Ur",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Seal_of_the_Khan-Ur",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lunaria, Circle of the Moon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lunaria,_Circle_of_the_Moon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Solaria, Circle of the Sun",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Solaria,_Circle_of_the_Sun",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mists Stone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mists_Stone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Druid's Circle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Druid%27s_Circle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Healing Signet (ring)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Healing_Signet_(ring)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ettinband",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ettinband",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ossa Family Signet Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ossa_Family_Signet_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Barbed Signet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Barbed_Signet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Palawa Joko's Finger Cuff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Palawa_Joko%27s_Finger_Cuff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lucce Seal",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lucce_Seal",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Purge Signet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Purge_Signet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Band of the Brotherhood",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Band_of_the_Brotherhood",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cirque of Arah",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cirque_of_Arah",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fractal Weapon Crate",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Weapon_Crate",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mist Talisman",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Talisman",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Integrated Fractal Matrix"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mist Pendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Pendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Integrated Fractal Matrix"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor32": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mist Band (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Band_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Integrated Fractal Matrix"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor32",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor32",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mist Capacitor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mist_Capacitor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Integrated Fractal Matrix"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor34": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Defender of Ascalon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Defender_of_Ascalon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor34",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor34",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor35": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Dredge Spiral Drill",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dredge_Spiral_Drill",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "30"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor35",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor35",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor36": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Inquest Dragon Energy Research Cube",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Inquest_Dragon_Energy_Research_Cube",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor36",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor36",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor37": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Aetherblade Pirate Eye Patch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Aetherblade_Pirate_Eye_Patch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor37",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor37",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Royal Signet of Doric",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Royal_Signet_of_Doric",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Seal of Usoku",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Seal_of_Usoku",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Rurik's Royal Signet Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rurik%27s_Royal_Signet_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Adelbern's Royal Signet Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Adelbern%27s_Royal_Signet_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ouroboros Loop",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ouroboros_Loop",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "BUY-2046 PFR#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Khilbron's Phylactery",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Khilbron%27s_Phylactery",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pristine Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "BUY-2046 PFR#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/BUY-2046_PFR#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "a8404ffedef2beaaa2a8f9f7691019b4",
+    "count": 37,
+    "offset": 0,
+    "source": "",
+    "time": "0.136924"
+   }
+  }
+ }
+}

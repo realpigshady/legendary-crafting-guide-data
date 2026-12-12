@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5954",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5954"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5954,
+  "name": "Return to A Race to Arms",
+  "description": "",
+  "requirement": "Complete the story mission A Race to Arms in Living World Icebrood Saga Prologue.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 92072,
+    "count": 10
+   }
+  ]
+ }
+}

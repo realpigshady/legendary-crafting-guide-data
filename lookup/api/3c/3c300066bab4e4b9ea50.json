@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:76410",
+ "request": {
+  "api": "/v2/items",
+  "id": "76410"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Zap",
+  "description": "Unlocks all recipes needed to craft Zap.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76410,
+  "chat_link": "[&AgF6KgEA]",
+  "icon": "https://render.guildwars2.com/file/F1AEEAB8041F78F2B90515E55306A5260FA640BC/849286.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11440,
+   "extra_recipe_ids": [
+    11033,
+    11527
+   ]
+  }
+ }
+}

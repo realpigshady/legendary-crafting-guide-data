@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:103531",
+ "request": {
+  "api": "/v2/items",
+  "id": "103531"
+ },
+ "fetched": "2026-12-12T00:27:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Homestead Upgrade: Ore Trade Capacity",
+  "description": "Increases the maximum number of trades of ore for Homestead Metal allowed per week.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 103531,
+  "chat_link": "[&AgFrlAEA]",
+  "icon": "https://render.guildwars2.com/file/73477E184315E753F00D3DACBE65EA216CB7D127/1876174.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:76613",
+ "request": {
+  "api": "/v2/items",
+  "id": "76613"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Industry",
+  "description": "Contains the Essence of Industry and recipes for first-tier Spark.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76613,
+  "chat_link": "[&AgFFKwEA]",
+  "icon": "https://render.guildwars2.com/file/0065CBCAC2716C0E4002C35F780E2A4B132A77F0/1204737.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

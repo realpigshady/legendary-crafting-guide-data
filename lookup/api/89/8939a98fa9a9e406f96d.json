@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:48705",
+ "request": {
+  "api": "/v2/items",
+  "id": "48705"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Shaman's Emblazoned Helm",
+  "description": "",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 240,
+  "default_skin": 214,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 48705,
+  "chat_link": "[&AgFBvgAA]",
+  "icon": "https://render.guildwars2.com/file/00F20B809913F95FAB60AE057D98BB760C984AF8/61613.png",
+  "details": {
+   "type": "Helm",
+   "weight_class": "Medium",
+   "defense": 97,
+   "infusion_slots": [],
+   "attribute_adjustment": 170.72,
+   "infix_upgrade": {
+    "id": 153,
+    "attributes": [
+     {
+      "attribute": "Vitality",
+      "modifier": 60
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 43
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 43
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

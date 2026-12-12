@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/achievements:5198",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5198"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5198,
+  "name": "Emblem of the Avenger",
+  "description": "",
+  "requirement": "Defeat  players.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Repeatable",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 100,
+    "points": 5
+   }
+  ],
+  "point_cap": 25,
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 93075,
+    "count": 1
+   }
+  ]
+ }
+}

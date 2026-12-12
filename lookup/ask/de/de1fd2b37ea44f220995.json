@@ -1,0 +1,2065 @@
+{
+ "key": "ask:[[Has vendor::Natto]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::Natto]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:37:18Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Natto#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unstable Magic Volley (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unstable_Magic_Volley_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pile of Bloodstone Dust"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodstone Fen Portal Scroll",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodstone_Fen_Portal_Scroll",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Season 3 Portal Tome",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Season_3_Portal_Tome",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodstone Crystal Node",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodstone_Crystal_Node",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Bloodstone Elemental",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Bloodstone_Elemental",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Ghostly Justiciar Hablion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Ghostly_Justiciar_Hablion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Jade Construct",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Jade_Construct",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "3750"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "15000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Obsidian Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Obsidian_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "96"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Pristine Blood Ruby",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pristine_Blood_Ruby",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Blood Ruby"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to Endeavor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_Endeavor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "15"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to Friendship",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_Friendship",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Pacified Magical Storm (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pacified_Magical_Storm_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pile of Bloodstone Dust"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to the Man o' War",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_the_Man_o%27_War",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to the Queen",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_the_Queen",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "15"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to Liturgy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_Liturgy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to Arah",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_Arah",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to the Dark Arts",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_the_Dark_Arts",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to Resolution",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_Resolution",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "15"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to the Call of the Void",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_the_Call_of_the_Void",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to Tlehco",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_Tlehco",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "15"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to Spero",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_Spero",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tribute to the Exitare",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tribute_to_the_Exitare",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "20"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Dogfight or Flight (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dogfight_or_Flight_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "750"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "375"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pile of Bloodstone Dust"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unstable Magic Volley (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unstable_Magic_Volley_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "125"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pile of Bloodstone Dust"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Imperial Favor"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Pacified Magical Storm (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pacified_Magical_Storm_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pile of Bloodstone Dust"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Imperial Favor"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor32": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Dogfight or Flight (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dogfight_or_Flight_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "375"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pile of Bloodstone Dust"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "75"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Imperial Favor"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor32",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor32",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ride the Ley Line (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ride_the_Ley_Line_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pile of Bloodstone Dust"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Imperial Favor"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor34": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Unstable Magic Volley (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Unstable_Magic_Volley_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Static Charge"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pinch of Stardust"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor34",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor34",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor35": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Pacified Magical Storm (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Pacified_Magical_Storm_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Static Charge"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "35"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pinch of Stardust"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "75"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor35",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor35",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor36": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ride the Ley Line (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ride_the_Ley_Line_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "45"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Static Charge"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "45"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pinch of Stardust"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fine Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor36",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor36",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ride the Ley Line (consumable)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ride_the_Ley_Line_(consumable)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pile of Bloodstone Dust"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodstone Empowerment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodstone_Empowerment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodstone Empowerment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodstone_Empowerment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodstone Empowerment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodstone_Empowerment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": [
+       1
+      ]
+     },
+     "fulltext": "Natto#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magic-Warped Packet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magic-Warped_Packet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Natto#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magic-Warped Bundle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magic-Warped_Bundle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unbound Magic"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Natto#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Natto#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "8bbbd5f09a6c8abf86f03ff57abc31a8",
+    "count": 36,
+    "offset": 0,
+    "source": "",
+    "time": "0.351733"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "key": "api:/v2/achievements:3089",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "3089"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 3089,
+  "name": "Bloodstone Sightings",
+  "description": "",
+  "requirement": "Find and identify bloodstone-crazed creatures throughout Tyria.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 79312,
+    "text": "Carried to Wyvern Cliffs in Verdant Brink by a Consortium tracker."
+   },
+   {
+    "type": "Item",
+    "id": 79342,
+    "text": "Sightings reported in Snowden Drifts, Diessa Plateau, Kessex Hills, and Brisban Wildlands."
+   },
+   {
+    "type": "Item",
+    "id": 79320,
+    "text": "Sightings reported in Dry Top, Silverwastes, Blazeridge Steppes, and Fields of Ruin."
+   },
+   {
+    "type": "Item",
+    "id": 79322,
+    "text": "Sightings reported in Snowden Drifts, Lornar's Pass, and Gendarran Fields."
+   },
+   {
+    "type": "Item",
+    "id": 79343,
+    "text": "Sightings reported in Frostgorge Sound, Bloodtide Coast, and Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 79319,
+    "text": "Sightings reported in Verdant Brink and Tangled Depths."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 6,
+    "points": 4
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 79280,
+    "count": 10
+   }
+  ]
+ }
+}

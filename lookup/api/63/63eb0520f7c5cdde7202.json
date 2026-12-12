@@ -1,0 +1,94 @@
+{
+ "key": "api:/v2/achievements:2180",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2180"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2180,
+  "name": "Rodgort I: The Experimental Torch",
+  "description": "Fire is the most volatile and energetic of the elements. Consign the parts of magical beasts to the flames, and meditate on the flames that result, as you begin your journey to attain the legendary precursor known as Rodgort's Flame.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 75528,
+    "text": "Burn a Heart of the Flame Effigy in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 77036,
+    "text": "Burn a Heart of an Ember in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 70919,
+    "text": "Burn a Heart of a Fire Imp in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 75082,
+    "text": "Burn a Heart of a Fire Elemental in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 71743,
+    "text": "Burn a Destroyer Lodestone in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 71614,
+    "text": "Burn an Essence of Fire Magic in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 73101,
+    "text": "Burn Tequatl's Eye in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 74766,
+    "text": "Burn Claw of Jormag's Scale in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 75146,
+    "text": "Burn the Shatterer's Crystal in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 72588,
+    "text": "Burn the Vinewrath's Petals in the cauldron at Division Shrine in Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 74706,
+    "text": "Burn a Heart of the Megadestroyer in the cauldron at Division Shrine in Fireheart Rise."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 11,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 72201,
+    "count": 1
+   }
+  ]
+ }
+}

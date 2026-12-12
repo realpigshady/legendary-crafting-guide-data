@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:13013",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "13013"
+ },
+ "fetched": "2026-12-08T13:52:09Z",
+ "source": "api",
+ "reply": {
+  "id": 13013,
+  "type": "Mace",
+  "output_item_id": 89492,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Weaponsmith"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 89537,
+    "count": 10
+   },
+   {
+    "item_id": 89735,
+    "count": 1
+   },
+   {
+    "item_id": 12876,
+    "count": 1
+   },
+   {
+    "item_id": 12892,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CdUyAAA=]",
+  "guild_ingredients": []
+ }
+}

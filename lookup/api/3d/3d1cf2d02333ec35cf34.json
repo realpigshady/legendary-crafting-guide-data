@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:8855",
+ "request": {
+  "api": "/v2/items",
+  "id": "8855"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Strong Potion of Elemental Slaying",
+  "type": "Consumable",
+  "level": 55,
+  "rarity": "Fine",
+  "vendor_value": 2,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 8855,
+  "chat_link": "[&AgGXIgAA]",
+  "icon": "https://render.guildwars2.com/file/B1659FED114515F0694A05FB1609B0790FA96DF8/222780.png",
+  "details": {
+   "type": "Utility",
+   "duration_ms": 1800000,
+   "apply_count": 1,
+   "name": "Enhancement",
+   "icon": "https://render.guildwars2.com/file/64976F59BF060718C9109D36C27AD0F40F06BB32/436368.png",
+   "description": "+8% damage vs elementals\n-6% damage from elementals"
+  }
+ }
+}

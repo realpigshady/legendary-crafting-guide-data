@@ -1,0 +1,822 @@
+{
+ "key": "ask:[[Sells item::Chest of the End||Chest of the Garden||Chest of the Hunt (mace)||Chest of the Hunt (short bow)||Chest of the Krait||Chest of the Ooze||Chest of the Tiger||Chest of the Wild Spirit||Tricks and Tips for Advanced Axe Crafting||Tricks and Tips for Advanced Dagger Crafting]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has vendor.Has context|?Has item cost|?Has item quantity|?Located in|?Has requirement|?Is historical|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=500",
+ "request": {
+  "ask": "[[Sells item::Chest of the End||Chest of the Garden||Chest of the Hunt (mace)||Chest of the Hunt (short bow)||Chest of the Krait||Chest of the Ooze||Chest of the Tiger||Chest of the Wild Spirit||Tricks and Tips for Advanced Axe Crafting||Tricks and Tips for Advanced Dagger Crafting]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has vendor.Has context|?Has item cost|?Has item quantity|?Located in|?Has requirement|?Is historical|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=500"
+ },
+ "fetched": "2026-12-10T14:37:45Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has context",
+     "key": "Has_context",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 4,
+     "format": "",
+     "chain": "Has vendor.Has context"
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item quantity",
+     "key": "Has_item_quantity",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Grandmaster Craftsman Hobbs#vendor183": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of the Hunt (mace)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Hunt_(mace)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10003"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "The Moot I: The Experimental Mace"
+      ],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor183",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor183",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor185": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of the End",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_End",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10003"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Twilight I: The Experimental Nightsword"
+      ],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor185",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor185",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor189": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of the Hunt (short bow)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Hunt_(short_bow)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10003"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Chuka and Champawat I: The Hunt"
+      ],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor189",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor189",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor193": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Axe Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Axe_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "11432"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Frostfang II: The Perfected Axe"
+      ],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor193",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor193",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor195": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Dagger Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Dagger_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "11432"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Incinerator II: The Perfected Dagger"
+      ],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor195",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor195",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor220": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of the Ooze",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Ooze",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "11432"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor220",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor220",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor222": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of the Krait",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Krait",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "11432"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor222",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor222",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor223": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of the Garden",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Garden",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "11432"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor223",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor223",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor236": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of the Wild Spirit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Wild_Spirit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "11432"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor236",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor236",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Grandmaster Craftsman Hobbs#vendor237": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of the Tiger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Tiger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Grandmaster Craftsman Hobbs",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has context": [
+       "NPC"
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "11432"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Located in": [
+       {
+        "fulltext": "Trader's Forum",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trader%27s_Forum",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [],
+      "Is historical": [
+       "f"
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Grandmaster Craftsman Hobbs#vendor237",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Grandmaster_Craftsman_Hobbs#vendor237",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "05f84115802d7754d7c4993a9ae8a3db",
+    "count": 10,
+    "offset": 0,
+    "source": "",
+    "time": "0.121572"
+   }
+  }
+ }
+}

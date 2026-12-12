@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:4091",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4091"
+ },
+ "fetched": "2026-12-08T14:06:44Z",
+ "source": "api",
+ "reply": {
+  "id": 4091,
+  "name": "The Charge",
+  "description": "Journal: The Charge",
+  "requirement": "Stop Joko's invasion and rescue Taimi's friends.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 87011,
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/recipes:15",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "15"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 15,
+  "type": "Refinement",
+  "output_item_id": 19680,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Scribe",
+   "Jeweler"
+  ],
+  "min_rating": 0,
+  "flags": [
+   "AutoLearned"
+  ],
+  "ingredients": [
+   {
+    "item_id": 19697,
+    "count": 2
+   }
+  ],
+  "chat_link": "[&CQ8AAAA=]",
+  "guild_ingredients": []
+ }
+}

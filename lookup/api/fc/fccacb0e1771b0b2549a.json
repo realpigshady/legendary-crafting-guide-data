@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:45830",
+ "request": {
+  "api": "/v2/items",
+  "id": "45830"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Assassin's Noble Mask",
+  "description": "",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Rare",
+  "vendor_value": 160,
+  "default_skin": 262,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 45830,
+  "chat_link": "[&AgEGswAA]",
+  "icon": "https://render.guildwars2.com/file/E7340208602BBE9FCBADAD2C96FC02F8F2C5501D/61443.png",
+  "details": {
+   "type": "Helm",
+   "weight_class": "Medium",
+   "defense": 86,
+   "infusion_slots": [],
+   "attribute_adjustment": 150.912,
+   "infix_upgrade": {
+    "id": 753,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 38
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 53
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 38
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

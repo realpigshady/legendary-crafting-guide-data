@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:73389",
+ "request": {
+  "api": "/v2/items",
+  "id": "73389"
+ },
+ "fetched": "2026-12-08T11:04:41Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Gift of Venom",
+  "description": "",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 12500,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73389,
+  "chat_link": "[&AgGtHgEA]",
+  "icon": "https://render.guildwars2.com/file/3D423F6758A5265FF1195303529B32E239C6B0BF/849385.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11735
+  }
+ }
+}

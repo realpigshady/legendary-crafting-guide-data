@@ -1,0 +1,80 @@
+{
+ "key": "ask:[[Gives item::Box of Recipes: Carcharias||Box of Recipes: Carcharias (First Tier)||Box of Recipes: Carcharias (Second Tier)||Box of Recipes: Chaos Gun||Box of Recipes: Chaos Gun (First Tier)||Box of Recipes: Chaos Gun (Second Tier)||Box of Recipes: Dawn||Box of Recipes: Dawn (First Tier)||Box of Recipes: Dawn (Second Tier)||Box of Recipes: Development]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical|limit=500",
+ "request": {
+  "ask": "[[Gives item::Box of Recipes: Carcharias||Box of Recipes: Carcharias (First Tier)||Box of Recipes: Carcharias (Second Tier)||Box of Recipes: Chaos Gun||Box of Recipes: Chaos Gun (First Tier)||Box of Recipes: Chaos Gun (Second Tier)||Box of Recipes: Dawn||Box of Recipes: Dawn (First Tier)||Box of Recipes: Dawn (Second Tier)||Box of Recipes: Development]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T13:54:07Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Gives item",
+     "key": "Gives_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Gives item quantity",
+     "key": "Gives_item_quantity",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has canonical name",
+     "key": "Has_canonical_name",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has achievement page",
+     "key": "Has_achievement_page",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": [],
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "c93fd4d5609efb3077850863de9faeb5",
+    "count": 0,
+    "offset": 0,
+    "source": "",
+    "time": "0.004207"
+   }
+  }
+ }
+}

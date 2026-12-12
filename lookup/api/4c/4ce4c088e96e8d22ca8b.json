@@ -1,0 +1,118 @@
+{
+ "key": "api:/v2/achievements:8605",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8605"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8605,
+  "name": "Mistburned Barrens Renown Mastery",
+  "description": "The air is tense. It prickles as if imbued by unseen lightning.",
+  "requirement": "Gain favor by aiding the Tyrian Alliance and your allies at the Alliance Staging Ground.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 102891
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103518
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 102923
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 102444
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103116
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 7,
+    "points": 1
+   },
+   {
+    "count": 10,
+    "points": 1
+   },
+   {
+    "count": 14,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 103285,
+    "count": 1
+   },
+   {
+    "type": "Mastery",
+    "region": "Wild",
+    "id": 857
+   },
+   {
+    "type": "Title",
+    "id": 567
+   }
+  ]
+ }
+}

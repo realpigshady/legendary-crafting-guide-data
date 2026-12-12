@@ -1,0 +1,155 @@
+{
+ "key": "api:/v2/achievements:6363",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6363"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6363,
+  "name": "Orrian Fisher",
+  "description": "<c=@flavor>The charm of fishing is in pursuing something elusive, though attainable. It is a simple yet profound practice of hope.</c>",
+  "requirement": "Collect  different fish from the waterways of Orr.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 96132,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Dusk/Dawn"
+   },
+   {
+    "type": "Item",
+    "id": 97035,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96723,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97770,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97470,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96813,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Leeches<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96332,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Leeches<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 95924,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96055,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97556,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96631,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96135,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96874,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Sardines<br>Time of Day: Dusk/Dawn"
+   },
+   {
+    "type": "Item",
+    "id": 96936,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Sardines<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 95873,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96666,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96701,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Shore Fish<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 96551,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Shore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97302,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Shore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97186,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Shore Fish<br>Favored Bait: Leeches<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97017,
+    "text": "Found in the waters of the Ruins of Orr.<br>Fishing Hole: Shore Fish<br>Favored Bait: Leeches<br>Time of Day: Nighttime"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 2
+   },
+   {
+    "count": 7,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 4
+   },
+   {
+    "count": 21,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96347,
+    "count": 6
+   }
+  ]
+ }
+}

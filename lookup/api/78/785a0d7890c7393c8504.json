@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:73003",
+ "request": {
+  "api": "/v2/items",
+  "id": "73003"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Advanced Shield Crafting",
+  "description": "Contains the book \"Expertise in Shield Crafting\" and recipes for the second-tier shield The Chosen.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73003,
+  "chat_link": "[&AgErHQEA]",
+  "icon": "https://render.guildwars2.com/file/95224921B31B2CD0D093B4F966F016B39CC92168/1204768.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:96520",
+ "request": {
+  "api": "/v2/items",
+  "id": "96520"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Fang",
+  "description": "Unlocks all recipes needed to craft the legendary precursor sword Dragon's Fang.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 96520,
+  "chat_link": "[&AgEIeQEA]",
+  "icon": "https://render.guildwars2.com/file/6D0D731F0DB34D90B72CD1FC79340CC00C91C1D2/849314.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13629,
+   "extra_recipe_ids": [
+    13773,
+    13887,
+    13800
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:4715",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4715"
+ },
+ "fetched": "2026-12-08T13:48:21Z",
+ "source": "api",
+ "reply": {
+  "id": 4715,
+  "name": "Cutting Weeds",
+  "description": "",
+  "requirement": "Complete 10 events for the Mist Wardens in Melandru's Lost Domain.\nRequired to gain access to the Mist Warden quartermaster.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 5,
+    "points": 1
+   },
+   {
+    "count": 10,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 90884,
+    "count": 1
+   }
+  ]
+ }
+}

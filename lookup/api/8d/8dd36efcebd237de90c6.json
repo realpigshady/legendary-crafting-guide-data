@@ -1,0 +1,70 @@
+{
+ "key": "api:/v2/items:97508",
+ "request": {
+  "api": "/v2/items",
+  "id": "97508"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Togo's Revolver",
+  "description": "<c=@flavor>Crafted in the style of the beloved headmaster, Togo.</c>",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 10000,
+  "default_skin": 4171,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 97508,
+  "chat_link": "[&AgHkfAEA]",
+  "icon": "https://render.guildwars2.com/file/30CE6EC06B1F9C1F084E61101EFE0170504D0824/631983.png",
+  "details": {
+   "type": "Pistol",
+   "damage_type": "Physical",
+   "min_power": 920,
+   "max_power": 1080,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 358.512,
+   "infix_upgrade": {
+    "id": 1686,
+    "attributes": [
+     {
+      "attribute": "Vitality",
+      "modifier": 108
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 108
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 59
+     },
+     {
+      "attribute": "ConditionDuration",
+      "modifier": 59
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

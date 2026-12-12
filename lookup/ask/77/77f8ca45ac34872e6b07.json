@@ -1,0 +1,434 @@
+{
+ "key": "ask:[[Contains item::Box of Recipes: The Ravenswood Branch||Box of Recipes: The Ravenswood Staff||Box of Recipes: Tigris||Box of Recipes: Tooth of Frostfang||Box of Recipes: Tooth of Frostfang (First Tier)||Box of Recipes: Tooth of Frostfang (Second Tier)||Box of Recipes: Venom||Box of Recipes: Venom (First Tier)||Box of Recipes: Venom (Second Tier)||Box of Recipes: Zap]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500",
+ "request": {
+  "ask": "[[Contains item::Box of Recipes: The Ravenswood Branch||Box of Recipes: The Ravenswood Staff||Box of Recipes: Tigris||Box of Recipes: Tooth of Frostfang||Box of Recipes: Tooth of Frostfang (First Tier)||Box of Recipes: Tooth of Frostfang (Second Tier)||Box of Recipes: Venom||Box of Recipes: Venom (First Tier)||Box of Recipes: Venom (Second Tier)||Box of Recipes: Zap]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T13:54:33Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Contained in",
+     "key": "Contained_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item chance",
+     "key": "Has_contained_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item quantity",
+     "key": "Has_contained_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 4,
+     "format": "",
+     "chain": "Contained in.Is historical"
+    }
+   ],
+   "results": {
+    "Chest of Dragons#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Tooth of Frostfang (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Tooth_of_Frostfang_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Dragons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Dragons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Dragons#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Dragons#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Energy#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Zap",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Zap",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Energy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Energy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Energy#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Energy#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Freezing#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Tooth of Frostfang",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Tooth_of_Frostfang",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Freezing",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Freezing",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Freezing#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Freezing#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Natural Protection#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: The Ravenswood Branch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_The_Ravenswood_Branch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Natural Protection",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Natural_Protection",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Natural Protection#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Natural_Protection#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Tentacles#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Venom (First Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Venom_(First_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Tentacles",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Tentacles",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Tentacles#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Tentacles#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of the Krait#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Venom",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Venom",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of the Krait",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Krait",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of the Krait#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Krait#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of the Tiger#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Tigris",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Tigris",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of the Tiger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Tiger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of the Tiger#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_the_Tiger#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Axe Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Tooth of Frostfang (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Tooth_of_Frostfang_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Axe Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Axe_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Axe Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Axe_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Advanced Trident Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: Venom (Second Tier)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_Venom_(Second_Tier)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Advanced Trident Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Trident_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Advanced Trident Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Advanced_Trident_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Tricks and Tips for Runed Staff Crafting#contains2": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Box of Recipes: The Ravenswood Staff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Box_of_Recipes:_The_Ravenswood_Staff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Tricks and Tips for Runed Staff Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Runed_Staff_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Tricks and Tips for Runed Staff Crafting#contains2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Runed_Staff_Crafting#contains2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "e955c13018f56b1f452b6cb25837eaf3",
+    "count": 10,
+    "offset": 0,
+    "source": "",
+    "time": "0.099668"
+   }
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "key": "api:/v2/items:96261",
+ "request": {
+  "api": "/v2/items",
+  "id": "96261"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Dragon's Jade Tech Vest",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 396,
+  "default_skin": 10679,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 96261,
+  "chat_link": "[&AgEFeAEA]",
+  "icon": "https://render.guildwars2.com/file/2B2EECD504780105535FAF56B824E011DE5D10B1/2602265.png",
+  "details": {
+   "type": "Coat",
+   "weight_class": "Light",
+   "defense": 314,
+   "infusion_slots": [],
+   "attribute_adjustment": 384.12,
+   "infix_upgrade": {
+    "id": 1681,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 115
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 63
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 63
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 115
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

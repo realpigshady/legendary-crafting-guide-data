@@ -1,0 +1,52 @@
+{
+ "key": "api:/v2/achievements:2842",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2842"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2842,
+  "icon": "https://render.guildwars2.com/file/B3DA5159BA6318466403EA14A47F0760633C48C5/630734.png",
+  "name": "Locksmithing 203",
+  "description": "",
+  "requirement": "Open all the chests in World 2, Zone 3 of Super Adventure Box.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Daily"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Chest 1"
+   },
+   {
+    "type": "Text",
+    "text": "Chest 2"
+   },
+   {
+    "type": "Text",
+    "text": "Chest 3"
+   },
+   {
+    "type": "Text",
+    "text": "Chest 4"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 4,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 39752,
+    "count": 16
+   }
+  ]
+ }
+}

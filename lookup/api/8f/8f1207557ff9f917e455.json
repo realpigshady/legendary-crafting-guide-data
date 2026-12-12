@@ -1,0 +1,88 @@
+{
+ "key": "api:/v2/items:47929",
+ "request": {
+  "api": "/v2/items",
+  "id": "47929"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Wupwup Breastplate",
+  "description": "<c=@flavor>Crafted in the style of the ancient Wupwup grawl tribe.</c>",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 240,
+  "default_skin": 107,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 47929,
+  "chat_link": "[&AgE5uwAA]",
+  "icon": "https://render.guildwars2.com/file/64725E0CEBDA22C75C16B70B0CDE58E4E6E7400A/699218.png",
+  "details": {
+   "type": "Coat",
+   "weight_class": "Heavy",
+   "defense": 381,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 403.326,
+   "infix_upgrade": {
+    "id": 559,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 67
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 67
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 67
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 67
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 67
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 67
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 67
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 67
+     },
+     {
+      "attribute": "ConditionDuration",
+      "modifier": 67
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

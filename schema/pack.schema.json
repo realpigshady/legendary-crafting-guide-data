@@ -185,6 +185,20 @@
                     "null"
                   ]
                 },
+                "own_weekly_cap": {
+                  "description": "a source with cap_group: its own weekly limit next to the group limit in weekly_cap",
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "max_crafts_per_day": {
+                  "description": "craft sources only: crafts of this item a day per account, shared by all its craft sources",
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
                 "activity_id": {
                   "type": [
                     "string",
@@ -219,6 +233,45 @@
                   "type": "number",
                   "minimum": 0,
                   "description": "reward: minutes per step (0/absent = default estimate)"
+                },
+                "extra_minutes": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "activity: minutes the item takes on top of the run (charging the Matrix Cube Key: 30); the addon ignores it until Planner reads it"
+                },
+                "steps_per_day": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "description": "reward: at most this many steps a day (Brandstone Research: one task a day); the addon ignores it until Planner reads it"
+                },
+                "unlock_inputs": {
+                  "type": "array",
+                  "description": "reward: what opens the achievement ([{node_id, count}]: Klobjarne Geirr's Recollections), needed once before the first run that counts unless the account shows the achievement unlocked or under way; not part of inputs; the addon ignores it until Planner reads it",
+                  "items": {
+                    "type": "object",
+                    "required": ["node_id", "count"],
+                    "properties": {"node_id": {"type": "string"}, "count": {"type": "integer", "minimum": 1}}
+                  }
+                },
+                "tracked": {
+                  "type": "object",
+                  "description": "reward: the achievement fills up while the planned maps are played (R32): no run and no time, a note with its progress ({total, map_ids, text}: Klobjarne Geirr: Janthir Spear Kills); the addon ignores it until Planner reads it",
+                  "required": ["total", "map_ids", "text"],
+                  "properties": {
+                    "total": {"type": "integer", "minimum": 1},
+                    "map_ids": {"type": "array", "items": {"type": "integer"}},
+                    "text": {"type": "string"}
+                  }
+                },
+                "recipe_sheet": {
+                  "type": "string",
+                  "description": "craft: node id of the recipe sheet that teaches this recipe (Planner R25: a one-off cost while the account lacks the recipe); not an input"
+                },
+                "recipe_sheets": {
+                  "type": "array",
+                  "items": {"type": "string"},
+                  "minItems": 2,
+                  "description": "craft: node ids of the recipe sheets any one of which teaches this recipe (Planner D9 follow-up (c): Legendary Inscription, the Mystic Curio recipes, Transcendent Crystal); instead of recipe_sheet; not an input"
                 },
                 "after_activity": {
                   "type": "string",
@@ -279,6 +332,10 @@
                         "items": {
                           "type": "string"
                         }
+                      },
+                      "heart_activity": {
+                        "type": "string",
+                        "description": "this vendor sells the offer only on a day the player has done this renown heart (an activity id, once a day); a source with another vendor entry without it is open without the heart; the addon ignores it until Planner's R31"
                       },
                       "map_id": {
                         "type": "integer",
@@ -367,6 +424,10 @@
                 }
               }
             }
+          },
+          "teaches_all": {
+            "type": "boolean",
+            "description": "recipe sheet: one use teaches every recipe linked to it (official API details.type Unlock with extra_recipe_ids: Boxes and Sheaves of Recipes, Recipe: Legendary Obsidian Armor); absent: one recipe a use (a book where the player chooses one). Queue D9, DATA_HANDOVER 42"
           },
           "guidance": {
             "type": "object",
@@ -776,6 +837,78 @@
                   "format": "date",
                   "description": "day it closes (the release's end date on the wiki); null = not announced yet"
                 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "homestead_upgrades": {
+      "type": "array",
+      "description": "Homestead refining stations' Trade Capacity and Trade Efficiency upgrades (DATA_HANDOVER 43, night D10; tools/homestead_refining.py). Facts only: the addon does not read it yet (Planner R34 will read the upgrades the player ticks). efficiency_trades are the station's trades that need one or two efficiency upgrades; they stay out of the plannable sources.",
+      "items": {
+        "type": "object",
+        "required": ["station", "item_id", "weekly_trades", "weekly_trades_max", "upgrades", "efficiency_trades"],
+        "properties": {
+          "station": {"type": "string"},
+          "item_id": {"type": "integer", "description": "the refined item the station trades for"},
+          "item": {"type": "string"},
+          "weekly_trades": {"type": "integer", "description": "trades a week without upgrades, shared by the station's material trades"},
+          "weekly_trades_max": {"type": "integer", "description": "trades a week with every capacity upgrade"},
+          "wiki_revid": {"type": "integer", "description": "station page revision the facts come from"},
+          "upgrades": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "name", "kind", "rarity", "cost"],
+              "properties": {
+                "id": {"type": "integer"},
+                "name": {"type": "string"},
+                "kind": {"enum": ["capacity", "efficiency"]},
+                "rarity": {"type": "string"},
+                "adds_weekly_trades": {"type": "integer", "description": "capacity: trades a week it adds (100 masterwork or rare, 150 exotic)"},
+                "efficiency_step": {"type": "integer", "description": "efficiency: each one owned halves the station's prices (one step)"},
+                "cost": {"type": "array", "items": {"type": "object", "properties": {"node_id": {"type": "string"}, "name": {"type": "string"}, "count": {"type": "integer"}}}}
+              }
+            }
+          },
+          "efficiency_trades": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "efficiency_upgrades": {"type": ["integer", "null"], "description": "efficiency upgrades the trade needs (1 or 2)"},
+                "inputs": {"type": "array"},
+                "output_count": {"type": "number"},
+                "own_weekly_cap": {"type": "integer"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "research_note_gear": {
+      "type": "object",
+      "description": "Crafted gear cheapest per Research Note today (tools/research_note_gear.py, SPEC §6.7 'Research Note gear: daily top 20'), cheapest first. The addon buys an item on the Trading Post and researches it for its notes, pricing it live; price is what it cost when ranked.",
+      "required": ["ranked_at", "items"],
+      "properties": {
+        "ranked_at": {"type": "string", "format": "date-time", "description": "when the API prices were read"},
+        "price_rule": {"type": "string"},
+        "listings_rule": {"type": "string", "description": "how deep each item's listings go (config/research_note_gear.json listings); absent when the snapshot had no listing depth"},
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "notes", "price"],
+            "properties": {
+              "id": {"type": "integer", "description": "API item id"},
+              "name": {"type": "string"},
+              "notes": {"type": "number", "exclusiveMinimum": 0, "description": "Research Notes one item gives on average (rule by rarity, level and item type, config/research_note_gear.json)"},
+              "price": {"type": "integer", "minimum": 1, "description": "copper per item it ranked on: the lowest listing when ranked"},
+              "listings": {
+                "type": "array",
+                "description": "Trading Post sell listings when ranked (/v2/commerce/listings, night queue D11): [unit price in copper, units listed at that price], cheapest first, up to listings_rule's ceiling; empty = nothing listed when read. Planner caps the item's buys by these units.",
+                "items": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": 1}}
               }
             }
           }

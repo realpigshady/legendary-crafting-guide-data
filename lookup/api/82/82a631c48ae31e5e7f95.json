@@ -1,0 +1,66 @@
+{
+ "key": "api:/v2/items:46930",
+ "request": {
+  "api": "/v2/items",
+  "id": "46930"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Angchu Reaver",
+  "description": "<c=@flavor>Crafted in the style of the ancient Angchu tengu tribe.</c>",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 10000,
+  "default_skin": 4173,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 46930,
+  "chat_link": "[&AgFStwAA]",
+  "icon": "https://render.guildwars2.com/file/1CE674BA480BDC5BBF0749030E9B1E410BCE12C6/631808.png",
+  "details": {
+   "type": "Axe",
+   "damage_type": "Physical",
+   "min_power": 900,
+   "max_power": 1100,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 358.512,
+   "infix_upgrade": {
+    "id": 616,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 90
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 125
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 90
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

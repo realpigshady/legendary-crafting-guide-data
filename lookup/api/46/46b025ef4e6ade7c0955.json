@@ -1,0 +1,155 @@
+{
+ "key": "api:/v2/achievements:6336",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6336"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6336,
+  "name": "Seitung Province Fisher",
+  "description": "<c=@flavor>The charm of fishing is in pursuing something elusive, though attainable. It is a simple yet profound practice of hope.</c>",
+  "requirement": "Collect  different fish from the waterways around Seitung Province.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 95894,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96350,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97278,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Shore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96425,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Shore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97604,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Shore Fish<br>Favored Bait: Any<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 95603,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Shore Fish<br>Favored Bait: Shrimplings<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 97753,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Shore Fish<br>Favored Bait: Shrimplings<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 97865,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96719,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 95936,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97692,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97722,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Daytime"
+   },
+   {
+    "type": "Item",
+    "id": 96523,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Sardines<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 95926,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Sardines<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96757,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: None, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96071,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Any, Open Water<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96944,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97061,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 97714,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Any<br>Time of Day: Any"
+   },
+   {
+    "type": "Item",
+    "id": 96318,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Sardines<br>Time of Day: Nighttime"
+   },
+   {
+    "type": "Item",
+    "id": 97181,
+    "text": "Found in the waters of Seitung Province.<br>Fishing Hole: Offshore Fish<br>Favored Bait: Shrimplings<br>Time of Day: Daytime"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 2
+   },
+   {
+    "count": 7,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 4
+   },
+   {
+    "count": 21,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96347,
+    "count": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:45198",
+ "request": {
+  "api": "/v2/items",
+  "id": "45198"
+ },
+ "fetched": "2026-12-10T14:39:24Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Ascended Inscription",
+  "description": "Double-click and choose which Ascended Inscription recipe to receive.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 110,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 45198,
+  "chat_link": "[&AgGOsAAA]",
+  "icon": "https://render.guildwars2.com/file/162616E65F5D247791C12B0BA27442536637E1D8/631170.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

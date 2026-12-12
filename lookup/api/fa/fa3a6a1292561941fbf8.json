@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:12474",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "12474"
+ },
+ "fetched": "2026-12-08T13:53:59Z",
+ "source": "api",
+ "reply": {
+  "id": 12474,
+  "type": "Staff",
+  "output_item_id": 86012,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Artificer"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 12973,
+    "count": 1
+   },
+   {
+    "item_id": 13261,
+    "count": 1
+   },
+   {
+    "item_id": 83926,
+    "count": 1
+   },
+   {
+    "item_id": 85828,
+    "count": 50
+   }
+  ],
+  "chat_link": "[&CbowAAA=]",
+  "guild_ingredients": []
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:75891",
+ "request": {
+  "api": "/v2/items",
+  "id": "75891"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Advanced Sword Crafting",
+  "description": "Contains the book \"Expertise in Sword Crafting\" and recipes for second-tier Zap.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75891,
+  "chat_link": "[&AgFzKAEA]",
+  "icon": "https://render.guildwars2.com/file/493CD60790BCDB9045407FC2F4B8C74DAD4A3F78/1204780.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

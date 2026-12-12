@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13270",
+ "request": {
+  "api": "/v2/items",
+  "id": "13270"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Turquoise Copper Ring",
+  "description": "",
+  "type": "Trinket",
+  "level": 10,
+  "rarity": "Fine",
+  "vendor_value": 23,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13270,
+  "chat_link": "[&AgHWMwAA]",
+  "icon": "https://render.guildwars2.com/file/0E1EFE032E51BF771EE871519D676E2EE23EFCF5/340123.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 17.232,
+   "infix_upgrade": {
+    "id": 139,
+    "attributes": [
+     {
+      "attribute": "Vitality",
+      "modifier": 6
+     }
+    ]
+   },
+   "suffix_item_id": 24465,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

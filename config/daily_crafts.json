@@ -1,0 +1,10 @@
+{
+  "_note": "Items the game lets an account craft once a day (official API /v2/dailycrafting, lookup cache; tests/test_daily_crafts.py compares this list with the cached answer). The API gives names, not item ids, and spells Lump of Mithrillium with one l. tools/daily_crafts.py puts max_crafts_per_day on every craft source of the item; the limit belongs to the item, so its recipes share it (Lump of Mithrillium has two). Not daily_cap: the addon already reads daily_cap on a craft source as that recipe's own limit, which would allow two Lumps of Mithrillium a day.",
+  "items": [
+    {"api_id": "charged_quartz_crystal", "item_id": 43772, "name": "Charged Quartz Crystal"},
+    {"api_id": "glob_of_elder_spirit_residue", "item_id": 46744, "name": "Glob of Elder Spirit Residue"},
+    {"api_id": "lump_of_mithrilium", "item_id": 46742, "name": "Lump of Mithrillium"},
+    {"api_id": "spool_of_silk_weaving_thread", "item_id": 46740, "name": "Spool of Silk Weaving Thread"},
+    {"api_id": "spool_of_thick_elonian_cord", "item_id": 46745, "name": "Spool of Thick Elonian Cord"}
+  ]
+}

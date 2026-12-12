@@ -1,0 +1,114 @@
+{
+ "key": "api:/v2/achievements:2441",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2441"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2441,
+  "name": "Meteorlogicus I: The Experimental Scepter",
+  "description": "The power of the elements are some of the greatest powers in Tyria. Journey through the land and experience the fury of its storms and the might of its creatures as you begin your personal journey to create the legendary precursor Storm.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 72798,
+    "text": "Destroy the Elemental Source in the Snowblind Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 74698,
+    "text": "Obtain the grit of the sandstorm from Dust Mites or Dust Mite Twisters in Dry Top during the Sandstorm!"
+   },
+   {
+    "type": "Item",
+    "id": 76486,
+    "text": "Rescue a chicken from the Chickenado in Dry Top."
+   },
+   {
+    "type": "Item",
+    "id": 73609,
+    "text": "Experience the wind of the Cluster of Winds in Dierdre's Steps in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 76214,
+    "text": "Experience the nighttime fog of the cemetery in Shaemoor in Queensdale."
+   },
+   {
+    "type": "Item",
+    "id": 74747,
+    "text": "Experience the light given off by the Cluster of Light in Dierdre's Steps in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 73367,
+    "text": "Experience the trickery of the Chaos Crystal Cavern in Iron Marches."
+   },
+   {
+    "type": "Item",
+    "id": 73175,
+    "text": "Experience the peace of the ocean waves by sleeping on the beach in Southsun Cove at nighttime."
+   },
+   {
+    "type": "Item",
+    "id": 72333,
+    "text": "Experience the soothing mist of the hidden grotto of the Garden of Dawn in the Grove."
+   },
+   {
+    "type": "Item",
+    "id": 74404,
+    "text": "Obtain Icy Rime from the Ice Elemental summoned by the Svanir Shaman Chief at the Frozen Maw in Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 74721,
+    "text": "Obtain the heat of an ember."
+   },
+   {
+    "type": "Item",
+    "id": 76479,
+    "text": "Defeat Drakin Cinderspire in Iron Marches."
+   },
+   {
+    "type": "Item",
+    "id": 73232,
+    "text": "Find the icy bite of an Ice Elemental."
+   },
+   {
+    "type": "Item",
+    "id": 70626,
+    "text": "Obtain the energy of a spark."
+   },
+   {
+    "type": "Item",
+    "id": 74416,
+    "text": "Experience the nourishing rain of Melandru after cleansing her temple in Cursed Shore."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 15,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 73467,
+    "count": 1
+   }
+  ]
+ }
+}

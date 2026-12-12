@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:13014",
+ "request": {
+  "api": "/v2/items",
+  "id": "13014"
+ },
+ "fetched": "2026-12-08T13:54:37Z",
+ "source": "api",
+ "reply": {
+  "name": "Ancient Torch Handle",
+  "description": "Used to craft Torches.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 4,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 13014,
+  "chat_link": "[&AgHWMgAA]",
+  "icon": "https://render.guildwars2.com/file/0B95B4A13B583D01C250963050426B24480C0441/340059.png"
+ }
+}

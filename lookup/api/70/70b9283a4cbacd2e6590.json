@@ -1,0 +1,139 @@
+{
+ "key": "api:/v2/achievements:2450",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2450"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2450,
+  "name": "HOPE I: Research",
+  "description": "The froglike hylek are Tyria's best alchemists, the masters of potion and poison. Take the role of the apprentice in discovering the secrets of their work to create research, the first step in attaining the Hylek Optimized Projectile Experiment (HOPE).",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 70866,
+    "text": "Purchased from Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls."
+   },
+   {
+    "type": "Item",
+    "id": 75622,
+    "text": "Speak to Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls to start the Hylek Poison's Test once you have crafted the Vial of Potent Hylek Poison."
+   },
+   {
+    "type": "Item",
+    "id": 73976,
+    "text": "The secrets to crafting a quality hylek poison can be found among the alchemy supplies hidden in the treasure room of the Tears of Itlaocol in Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 73582,
+    "text": "Harvested from Veteran Mosquitos in Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 71446,
+    "text": "Found growing alone near the vista of Lightfoot Passage in Straits of Devastation."
+   },
+   {
+    "type": "Item",
+    "id": 72154,
+    "text": "Found on the Hylek of Morgatl Grounds in Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 71920,
+    "text": "Speak to Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls to start the Hylek Medicine's Test once you have crafted the Vial of Healing Breath."
+   },
+   {
+    "type": "Item",
+    "id": 71269,
+    "text": "Recipe purchased from Matlal after successfully helping her collect truffles for her starving tribe in the Eukaryan Caves of Kessex Hills."
+   },
+   {
+    "type": "Item",
+    "id": 73881,
+    "text": "Offered for purchase by Cook Huelic after helping the Michotl tribe within the Michoan Marsh of Metrica Province."
+   },
+   {
+    "type": "Item",
+    "id": 70861,
+    "text": "Found in the Great Jungle Wurm's chest in the Wychmire Swamp of Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 70940,
+    "text": "Purchase from Fiona Hastings in the apiary near Claypool in Queensdale after successfully defending her beehives from hungry bears."
+   },
+   {
+    "type": "Item",
+    "id": 72672,
+    "text": "Purchased from Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls."
+   },
+   {
+    "type": "Item",
+    "id": 76523,
+    "text": "Speak with Nochtli in the Prospect Valley of Dry Top about how to find this rare aloe."
+   },
+   {
+    "type": "Item",
+    "id": 76697,
+    "text": "Speak to Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls to start the Sun God's Breath test once you have crafted the Sun God's Breath Flask."
+   },
+   {
+    "type": "Item",
+    "id": 70893,
+    "text": "Offered for purchase by Cuadinti after helping him prepare Southwatch Post near the Astrozintli Forelands in Sparkfly Fen."
+   },
+   {
+    "type": "Item",
+    "id": 70447,
+    "text": "Found in Champion Mayatl the Fierce's chest near the Temple of Ameyalli in Verdant Brink."
+   },
+   {
+    "type": "Item",
+    "id": 75232,
+    "text": "Offered for purchase by Atzintli after helping the Atzintli and Zopatl tribes battle the krait in the Ventry Bay of Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 74253,
+    "text": "Attained from the Bugs in the Branches adventure of Jaka Itzel in Verdant Brink by reaching a rank of silver or better."
+   },
+   {
+    "type": "Item",
+    "id": 74596,
+    "text": "Harvested from the Bloomhunger in the Swamplands Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75861,
+    "text": "Complete this book by recording the three Hylek Alchemy Chapters in your Hylek Alchemy Apprentice Tome by passing each of Atlalli's tests with the tome in your inventory."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 20,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 70448,
+    "count": 1
+   }
+  ]
+ }
+}

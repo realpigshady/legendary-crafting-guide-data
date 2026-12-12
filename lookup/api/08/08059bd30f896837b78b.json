@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:76570",
+ "request": {
+  "api": "/v2/items",
+  "id": "76570"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Hope",
+  "description": "Contains the Essence of Hope, and recipes for first-tier Dawn.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76570,
+  "chat_link": "[&AgEaKwEA]",
+  "icon": "https://render.guildwars2.com/file/BBECD3BE3BCC012831AA04C2A67D66616BDC38AA/1204743.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:73441",
+ "request": {
+  "api": "/v2/items",
+  "id": "73441"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Venom (First Tier)",
+  "description": "Unlocks all recipes needed to craft Venom (First Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73441,
+  "chat_link": "[&AgHhHgEA]",
+  "icon": "https://render.guildwars2.com/file/593C1FA6EC60BC403AEFE64DAE09BA096BDE981A/849328.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11724,
+   "extra_recipe_ids": [
+    10102,
+    10916
+   ]
+  }
+ }
+}

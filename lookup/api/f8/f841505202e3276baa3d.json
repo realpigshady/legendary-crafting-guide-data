@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:72970",
+ "request": {
+  "api": "/v2/items",
+  "id": "72970"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Advanced Spear Crafting",
+  "description": "Contains the book \"Expertise in Spear Crafting\" and recipes for second-tier Carcharias.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72970,
+  "chat_link": "[&AgEKHQEA]",
+  "icon": "https://render.guildwars2.com/file/92099603DEA02DD02BD2313A0646460279A1CA0C/1204774.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

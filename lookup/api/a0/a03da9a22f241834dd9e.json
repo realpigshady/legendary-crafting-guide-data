@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:96630",
+ "request": {
+  "api": "/v2/items",
+  "id": "96630"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Claw",
+  "description": "Unlocks all recipes needed to craft the legendary precursor dagger Dragon's Claw.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 96630,
+  "chat_link": "[&AgF2eQEA]",
+  "icon": "https://render.guildwars2.com/file/D7ABB45DB032945542623BABC6291639C0B4C7B2/849317.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13713,
+   "extra_recipe_ids": [
+    13748,
+    13844,
+    13800
+   ]
+  }
+ }
+}

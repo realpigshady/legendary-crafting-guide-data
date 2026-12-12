@@ -1,0 +1,74 @@
+{
+ "key": "api:/v2/achievements:5565",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5565"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5565,
+  "name": "Dragon Fire Infuser",
+  "description": "",
+  "requirement": "Unlock all recipes to craft the Crimson Dragon Slayer weapons.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 1
+   },
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 6,
+    "points": 2
+   },
+   {
+    "count": 8,
+    "points": 2
+   },
+   {
+    "count": 10,
+    "points": 2
+   },
+   {
+    "count": 12,
+    "points": 3
+   },
+   {
+    "count": 14,
+    "points": 4
+   },
+   {
+    "count": 16,
+    "points": 5
+   }
+  ]
+ }
+}

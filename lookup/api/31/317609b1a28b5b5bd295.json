@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/items:71787",
+ "request": {
+  "api": "/v2/items",
+  "id": "71787"
+ },
+ "fetched": "2026-12-08T11:02:32Z",
+ "source": "api",
+ "reply": {
+  "name": "Gift of Venom",
+  "description": "Purchase this recipe from Miyani.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 66,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71787,
+  "chat_link": "[&AgFrGAEA]",
+  "icon": "https://render.guildwars2.com/file/7A58234EAA165603433A0B37E0E7CEB8C455E600/1302186.png"
+ }
+}

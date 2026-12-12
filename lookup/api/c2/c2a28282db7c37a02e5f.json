@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:6321",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6321"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6321,
+  "name": "Weekly Seitung Province Jade Treasure Recovery",
+  "description": "Bring recovered treasures to Myung-Hee, Keeper of the Jade Vault.",
+  "requirement": "Help the Seitung Province Neighborhood Watch Committee fend off Aetherblade attacks during the meta-event.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Weekly"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 95872,
+    "count": 1
+   }
+  ]
+ }
+}

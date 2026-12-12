@@ -1,0 +1,113 @@
+{
+ "key": "api:/v2/achievements:8185",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8185"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8185,
+  "name": "Journeykin Outpost Renown Mastery",
+  "description": "Diplomacy isn't always about paperwork or negotiations. Sometimes you gotta get your paws a little dirty.",
+  "requirement": "Gain favor with the lowlanders to grow your friendship.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 102891
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103518
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 102923
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 102444
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103116
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 7,
+    "points": 1
+   },
+   {
+    "count": 10,
+    "points": 1
+   },
+   {
+    "count": 14,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 103285,
+    "count": 1
+   },
+   {
+    "type": "Title",
+    "id": 531
+   }
+  ]
+ }
+}

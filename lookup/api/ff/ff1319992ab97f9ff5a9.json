@@ -1,0 +1,109 @@
+{
+ "key": "api:/v2/achievements:8995",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8995"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8995,
+  "icon": "https://render.guildwars2.com/file/98B1985F1A07664CE00F624B6A7BC775126408A5/3713020.png",
+  "name": "Hullgarden Renown Mastery",
+  "description": "Shipwrecked and far from home, the castaways find ways to survive and see another day.",
+  "requirement": "Assist the castaways around the village of Hullgarden.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 102891
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103518
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 102923
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 102444
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103174
+   },
+   {
+    "type": "Item",
+    "id": 103116
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 7,
+    "points": 1
+   },
+   {
+    "count": 10,
+    "points": 1
+   },
+   {
+    "count": 14,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Title",
+    "id": 599
+   }
+  ]
+ }
+}

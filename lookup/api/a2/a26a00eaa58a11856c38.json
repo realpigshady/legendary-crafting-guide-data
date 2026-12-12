@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:5743",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5743"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5743,
+  "name": "Return to Ember Bay",
+  "description": "",
+  "requirement": "Complete  Return to Rising Flames achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 10
+   },
+   {
+    "count": 4,
+    "points": 0
+   },
+   {
+    "count": 6,
+    "points": 0
+   },
+   {
+    "count": 8,
+    "points": 15
+   }
+  ]
+ }
+}

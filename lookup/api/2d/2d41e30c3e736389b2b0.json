@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:5758",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5758"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5758,
+  "name": "Return to Silverwastes 2",
+  "description": "",
+  "requirement": "Complete  Return to Seeds of Truth and Point of No Return achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 10
+   },
+   {
+    "count": 5,
+    "points": 0
+   },
+   {
+    "count": 7,
+    "points": 0
+   },
+   {
+    "count": 9,
+    "points": 15
+   }
+  ]
+ }
+}

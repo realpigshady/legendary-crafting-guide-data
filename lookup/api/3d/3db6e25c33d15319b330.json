@@ -1,0 +1,63 @@
+{
+ "key": "api:/v2/items:89492",
+ "request": {
+  "api": "/v2/items",
+  "id": "89492"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Dragonsblood Mace",
+  "description": "A mace roughly forged from Brand crystal using techniques learned from Forge Master Hilina.",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "default_skin": 8613,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 89492,
+  "chat_link": "[&AgGUXQEA]",
+  "icon": "https://render.guildwars2.com/file/5343C7E5C3AF46771CCD76977C040D0DC456D266/2083211.png",
+  "details": {
+   "type": "Mace",
+   "damage_type": "Choking",
+   "min_power": 895,
+   "max_power": 1010,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 56
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 102
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

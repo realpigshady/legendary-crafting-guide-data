@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:11982",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "11982"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 11982,
+  "type": "Leggings",
+  "output_item_id": 80275,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Tailor"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 49523,
+    "count": 1
+   },
+   {
+    "item_id": 80516,
+    "count": 1
+   },
+   {
+    "item_id": 45898,
+    "count": 1
+   },
+   {
+    "item_id": 45899,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&Cc4uAAA=]",
+  "guild_ingredients": []
+ }
+}

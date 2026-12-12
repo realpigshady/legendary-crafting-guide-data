@@ -1,0 +1,91 @@
+{
+ "key": "api:/v2/items:80399",
+ "request": {
+  "api": "/v2/items",
+  "id": "80399"
+ },
+ "fetched": "2026-12-11T11:34:29Z",
+ "source": "api",
+ "reply": {
+  "name": "Perfected Envoy Shoes",
+  "description": "<c=@flavor>This armor attempts to channel the power of the envoys.</c>",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Legendary",
+  "vendor_value": 240,
+  "default_skin": 7143,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 80399,
+  "chat_link": "[&AgEPOgEA]",
+  "icon": "https://render.guildwars2.com/file/FD60D4E3986FA46F4FEBB8131B65159195260B19/1634578.png",
+  "details": {
+   "type": "Boots",
+   "weight_class": "Light",
+   "defense": 140,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 134.442,
+   "stat_choices": [
+    161,
+    155,
+    159,
+    157,
+    158,
+    160,
+    153,
+    605,
+    700,
+    616,
+    154,
+    156,
+    162,
+    686,
+    559,
+    754,
+    753,
+    799,
+    1026,
+    1067,
+    628,
+    1032,
+    1111,
+    1109,
+    1123,
+    1140,
+    1085,
+    1153,
+    1118,
+    1131,
+    1222,
+    1344,
+    1363,
+    1364,
+    1559,
+    1556,
+    1681,
+    1686,
+    1826
+   ],
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

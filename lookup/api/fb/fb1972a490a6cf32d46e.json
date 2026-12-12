@@ -1,0 +1,45 @@
+{
+ "key": "api:/v2/recipes:13800",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "13800"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 13800,
+  "type": "Component",
+  "output_item_id": 95913,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Artificer",
+   "Weaponsmith",
+   "Huntsman"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 19721,
+    "count": 10
+   },
+   {
+    "item_id": 20852,
+    "count": 1
+   },
+   {
+    "item_id": 95813,
+    "count": 100
+   },
+   {
+    "item_id": 68063,
+    "count": 10
+   }
+  ],
+  "chat_link": "[&Ceg1AAA=]",
+  "guild_ingredients": []
+ }
+}

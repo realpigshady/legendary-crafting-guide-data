@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:101582",
+ "request": {
+  "api": "/v2/items",
+  "id": "101582"
+ },
+ "fetched": "2026-12-11T11:34:29Z",
+ "source": "api",
+ "reply": {
+  "name": "Legendary Relic",
+  "description": "Unused Relic Effect Slot",
+  "type": "Relic",
+  "level": 80,
+  "rarity": "Legendary",
+  "vendor_value": 640,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 101582,
+  "chat_link": "[&AgHOjAEA]",
+  "icon": "https://render.guildwars2.com/file/08DED07BF6DF37E69A08D1C49D9C45D81BD8A5CA/3255567.png"
+ }
+}

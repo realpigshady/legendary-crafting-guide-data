@@ -1,0 +1,55 @@
+{
+ "key": "api:/v2/items:38159",
+ "request": {
+  "api": "/v2/items",
+  "id": "38159"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Snowflake Platinum Ring",
+  "description": "",
+  "type": "Trinket",
+  "level": 65,
+  "rarity": "Rare",
+  "vendor_value": 248,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 38159,
+  "chat_link": "[&AgEPlQAA]",
+  "icon": "https://render.guildwars2.com/file/096DDC4D645D9F50467703ACC30241197232EB09/526267.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 168.102,
+   "infix_upgrade": {
+    "id": 625,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 59
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 42
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 42
+     }
+    ]
+   },
+   "suffix_item_id": 38141,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

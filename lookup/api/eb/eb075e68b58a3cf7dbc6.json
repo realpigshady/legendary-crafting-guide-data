@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:89696",
+ "request": {
+  "api": "/v2/items",
+  "id": "89696"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Exquisite Serpentite Jewel",
+  "description": "Double-click to apply to an accessory, amulet, or ring with an unused upgrade slot.",
+  "type": "UpgradeComponent",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 89696,
+  "chat_link": "[&AgFgXgEA]",
+  "icon": "https://render.guildwars2.com/file/DA99DBD87B3171202641F52B7098F99826BDA3AD/1203034.png",
+  "details": {
+   "type": "Default",
+   "flags": [
+    "Trinket"
+   ],
+   "infusion_upgrade_flags": [],
+   "attribute_adjustment": 0,
+   "infix_upgrade": {
+    "id": 1540,
+    "buff": {
+     "skill_id": 54761,
+     "description": "+20 Power\n+20 Concentration\n+10 Precision\n+10 Ferocity"
+    },
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 20
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 10
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 10
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 20
+     }
+    ]
+   },
+   "suffix": "of Serpentite"
+  }
+ }
+}

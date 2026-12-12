@@ -1,0 +1,66 @@
+{
+ "key": "api:/v2/items:47046",
+ "request": {
+  "api": "/v2/items",
+  "id": "47046"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Soros's Artifact",
+  "description": "<c=@flavor>Crafted in the style of the ancient Shining Blade weaponsmith, Soros.</c>",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 10000,
+  "default_skin": 4168,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 47046,
+  "chat_link": "[&AgHGtwAA]",
+  "icon": "https://render.guildwars2.com/file/AF7844D4EF68A592FBA04BF4C409FA745C3F4BC5/631703.png",
+  "details": {
+   "type": "Focus",
+   "damage_type": "Physical",
+   "min_power": 873,
+   "max_power": 927,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 358.512,
+   "infix_upgrade": {
+    "id": 753,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 90
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 125
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 90
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "key": "api:/v2/recipes:12700",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "12700"
+ },
+ "fetched": "2026-12-08T13:52:09Z",
+ "source": "api",
+ "reply": {
+  "id": 12700,
+  "type": "Backpack",
+  "output_item_id": 88057,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Leatherworker",
+   "Armorsmith",
+   "Tailor"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 87668,
+    "count": 1
+   },
+   {
+    "item_id": 87925,
+    "count": 1
+   },
+   {
+    "item_id": 19685,
+    "count": 25
+   },
+   {
+    "item_id": 20323,
+    "count": 20
+   }
+  ],
+  "chat_link": "[&CZwxAAA=]",
+  "guild_ingredients": []
+ }
+}

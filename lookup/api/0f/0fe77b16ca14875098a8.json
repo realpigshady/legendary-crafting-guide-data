@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12912",
+ "request": {
+  "api": "/v2/items",
+  "id": "12912"
+ },
+ "fetched": "2026-12-08T13:54:37Z",
+ "source": "api",
+ "reply": {
+  "name": "Orichalcum Shield Boss",
+  "description": "Used to craft Shields.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12912,
+  "chat_link": "[&AgFwMgAA]",
+  "icon": "https://render.guildwars2.com/file/2C391E0BDE5CC0E01192CC753249C6DC1B7EB57D/340036.png"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:77632",
+ "request": {
+  "api": "/v2/items",
+  "id": "77632"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Peppermint Oil",
+  "type": "Consumable",
+  "level": 80,
+  "rarity": "Fine",
+  "vendor_value": 33,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSell"
+  ],
+  "restrictions": [],
+  "id": 77632,
+  "chat_link": "[&AgFALwEA]",
+  "icon": "https://render.guildwars2.com/file/C9BD6C007004E3542F74C7623E92EAAF0D7C4135/1322538.png",
+  "details": {
+   "type": "Utility",
+   "duration_ms": 1800000,
+   "apply_count": 1,
+   "name": "Enhancement",
+   "icon": "https://render.guildwars2.com/file/64976F59BF060718C9109D36C27AD0F40F06BB32/436368.png",
+   "description": "Gain Concentration Equal to 3% of Your Precision\nGain Concentration Equal to 6% of Your Healing Power\n+10% Experience from Kills\n+10% Karma Bonus"
+  }
+ }
+}

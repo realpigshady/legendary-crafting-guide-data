@@ -1,0 +1,64 @@
+{
+ "key": "ask:[[Has canonical name::Lasting Bonds: Where We Come From]]|?Has game id|?Has canonical name",
+ "request": {
+  "ask": "[[Has canonical name::Lasting Bonds: Where We Come From]]|?Has game id|?Has canonical name"
+ },
+ "fetched": "2026-12-08T13:52:29Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has canonical name",
+     "key": "Has_canonical_name",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "A Bug in the System (achievements)#achievement4144": {
+     "printouts": {
+      "Has game id": [
+       4144
+      ],
+      "Has canonical name": [
+       "Lasting Bonds: Where We Come From"
+      ]
+     },
+     "fulltext": "A Bug in the System (achievements)#achievement4144",
+     "fullurl": "https://wiki.guildwars2.com/wiki/A_Bug_in_the_System_(achievements)#achievement4144",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "81f6d1d860049c0996eb21b21ec743ac",
+    "count": 1,
+    "offset": 0,
+    "source": "",
+    "time": "0.008826"
+   }
+  }
+ }
+}

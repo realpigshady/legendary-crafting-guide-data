@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/recipes:21",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "21"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 21,
+  "type": "Refinement",
+  "output_item_id": 19685,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Armorsmith",
+   "Artificer",
+   "Weaponsmith",
+   "Scribe",
+   "Huntsman",
+   "Jeweler"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "AutoLearned"
+  ],
+  "ingredients": [
+   {
+    "item_id": 19701,
+    "count": 2
+   }
+  ],
+  "chat_link": "[&CRUAAAA=]",
+  "guild_ingredients": []
+ }
+}

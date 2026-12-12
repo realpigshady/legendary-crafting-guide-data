@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/achievements:8229",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8229"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8229,
+  "name": "Event Collection: Southeast Janthir Syntri",
+  "description": "",
+  "requirement": "Participate in successful events around Forager's Hunt, River's Maw, and Storm's Border.\n\n(Some events can count toward multiple achievements.)",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Investigate Forager's Hunt for hidden enemies."
+   },
+   {
+    "type": "Text",
+    "text": "Defend the kodan base from the Mistburned creatures."
+   },
+   {
+    "type": "Text",
+    "text": "Help the kodan prepare for their expedition by distributing supplies. (Event 1 of 2)"
+   },
+   {
+    "type": "Text",
+    "text": "Follow Guiding Star and their team on the expedition. (Event 2 of 2)"
+   },
+   {
+    "type": "Text",
+    "text": "Clear Rising Bloom's garden of Mistburned flowers."
+   },
+   {
+    "type": "Text",
+    "text": "Help the kodan gather foraged plants and animal meat."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 6,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 102494,
+    "count": 5
+   },
+   {
+    "type": "Mastery",
+    "region": "Wild",
+    "id": 796
+   }
+  ]
+ }
+}

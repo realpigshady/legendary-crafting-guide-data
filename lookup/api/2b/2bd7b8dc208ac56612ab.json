@@ -1,0 +1,63 @@
+{
+ "key": "api:/v2/items:89771",
+ "request": {
+  "api": "/v2/items",
+  "id": "89771"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Dragonsblood Focus",
+  "description": "A focus roughly forged from Brand crystal using techniques learned from Forge Master Hilina.",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "default_skin": 8601,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 89771,
+  "chat_link": "[&AgGrXgEA]",
+  "icon": "https://render.guildwars2.com/file/0904D03035D6096CEE1C07ED74003AB9C307F606/2083199.png",
+  "details": {
+   "type": "Focus",
+   "damage_type": "Choking",
+   "min_power": 832,
+   "max_power": 883,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 56
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 102
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

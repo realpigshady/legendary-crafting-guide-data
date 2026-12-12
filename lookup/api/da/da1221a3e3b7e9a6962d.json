@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:71448",
+ "request": {
+  "api": "/v2/items",
+  "id": "71448"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Leaf of Kudzu",
+  "description": "Unlocks all recipes needed to craft Leaf of Kudzu.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71448,
+  "chat_link": "[&AgEYFwEA]",
+  "icon": "https://render.guildwars2.com/file/3AB66FABE1F5A5FD90E49851D0D9D8DDB591135E/849285.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 9937,
+   "extra_recipe_ids": [
+    10019,
+    10501
+   ]
+  }
+ }
+}

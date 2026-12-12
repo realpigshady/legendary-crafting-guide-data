@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:4687",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4687"
+ },
+ "fetched": "2026-12-08T13:48:21Z",
+ "source": "api",
+ "reply": {
+  "id": 4687,
+  "name": "My Beautiful Infrastructure",
+  "description": "If rewards were not granted on completion, they can be purchased from the traveling Elonian trader in Dragonfall.",
+  "requirement": "Participate in / bridge defense or bridge repair events in Dragonfall.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 5,
+    "points": 1
+   },
+   {
+    "count": 10,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 90195,
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:89756",
+ "request": {
+  "api": "/v2/items",
+  "id": "89756"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Diviner's Orichalcum-Imbued Inscription",
+  "description": "Double-click to learn an Exotic Inscription recipe.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 128,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 89756,
+  "chat_link": "[&AgGcXgEA]",
+  "icon": "https://render.guildwars2.com/file/54269235C84EC75ABAA8CA03CEA810BD6DFEFA73/849308.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13035
+  }
+ }
+}

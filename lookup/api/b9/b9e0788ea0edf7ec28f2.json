@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13356",
+ "request": {
+  "api": "/v2/items",
+  "id": "13356"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Pearl Copper Stud",
+  "description": "",
+  "type": "Trinket",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 25,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13356,
+  "chat_link": "[&AgEsNAAA]",
+  "icon": "https://render.guildwars2.com/file/FFC3670E6611E5B03C04196CFE15739C2EB5C630/340167.png",
+  "details": {
+   "type": "Accessory",
+   "infusion_slots": [],
+   "attribute_adjustment": 19.84,
+   "infix_upgrade": {
+    "id": 175,
+    "attributes": [
+     {
+      "attribute": "Healing",
+      "modifier": 7
+     }
+    ]
+   },
+   "suffix_item_id": 24500,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

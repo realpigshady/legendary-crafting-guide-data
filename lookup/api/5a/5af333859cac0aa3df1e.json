@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:9460",
+ "request": {
+  "api": "/v2/items",
+  "id": "9460"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Quality Maintenance Oil",
+  "type": "Consumable",
+  "level": 60,
+  "rarity": "Fine",
+  "vendor_value": 28,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 9460,
+  "chat_link": "[&AgH0JAAA]",
+  "icon": "https://render.guildwars2.com/file/5E5E80F612D7A1DE28A4294D1A5C449456368004/219366.png",
+  "details": {
+   "type": "Utility",
+   "duration_ms": 1800000,
+   "apply_count": 1,
+   "name": "Enhancement",
+   "icon": "https://render.guildwars2.com/file/64976F59BF060718C9109D36C27AD0F40F06BB32/436368.png",
+   "description": "Gain Concentration Equal to 2% of Your Precision\nGain Concentration Equal to 4% of Your Healing Power\n+10% Experience from Kills"
+  }
+ }
+}

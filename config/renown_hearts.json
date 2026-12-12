@@ -1,0 +1,350 @@
+{
+ "_note": "DATA_HANDOVER 31 and 32 (owner 2026-12-10 01:19, 01:29 and 01:33, Klobjarne Geirr groups 2 and 4; rules R15 and R31). Renown hearts that reset every day, each a 5-minute run once a day (owner: every heart 5 minutes), and the vendor offers they open: heart_activity on the vendor entry is the heart to do that day before that vendor sells the offer. An entry without it sells at any time. Not after_activity, which is once only. The addon ignores heart_activity until Planner's R31: without R31 the discounted shards below lean on up to seven free hearts a day, so this publishes only together with R31.",
+ "est_minutes": 5,
+ "time_source": "owner 2026-12-10: every heart 5 minutes",
+ "requirement": "the renown heart to be complete",
+ "_requirement": "Tiered hearts (Janthir Wilds, Visions of Eternity): the wiki's vendor rows say which offers need the heart done; only those get heart_activity (also where the requirement names something else too). An offer that needs the heart to be incomplete is open before the heart.",
+ "tiered": {
+  "_note": "activity = the pack's record of the heart (the walk's wiki:* record gets its time, limit, map and loot here; voe:heart:* comes from config/castora.json or is added here). yields = guaranteed loot of the wiki heart page's bonus chest (lookup cache 2026-12-10). Ursus Oblige: the page says 2-8, 10; counted at 5, the middle of 2-8. The unidentified gear and the weapons are one random pick with no odds on the wiki: named in the text, not counted.",
+  "hearts": [
+   {
+    "activity": "wiki:assist_the_kodan_inhabitants_of_harvest_den",
+    "event": "Assist the Kodan Inhabitants of Harvest Den",
+    "npc": "Guiding Breath",
+    "area": "Harvest Den",
+    "map": "Lowland Shore",
+    "map_id": 1550,
+    "expansion": "jw",
+    "yields": {
+     "item:103038": 2,
+     "currency:76": 5
+    }
+   },
+   {
+    "activity": "wiki:assist_the_kodan_around_autumn_s_vale",
+    "event": "Assist the Kodan around Autumn's Vale",
+    "npc": "Shading Willow",
+    "area": "Autumn's Vale",
+    "map": "Lowland Shore",
+    "map_id": 1550,
+    "expansion": "jw",
+    "yields": {
+     "item:103038": 2,
+     "currency:76": 5
+    }
+   },
+   {
+    "activity": "wiki:assist_the_kodan_in_their_coursing_upland_activities",
+    "event": "Assist the Kodan in Their Coursing Upland Activities",
+    "npc": "Vast Caldera",
+    "area": "Coursing Upland",
+    "map": "Lowland Shore",
+    "map_id": 1550,
+    "expansion": "jw",
+    "yields": {
+     "item:103038": 2,
+     "currency:76": 5
+    }
+   },
+   {
+    "activity": "wiki:help_the_kodan_study_and_settle_in_the_janthir_syntri_region",
+    "event": "Help the kodan study and settle in the Janthir Syntri region",
+    "npc": "Arid Esker",
+    "area": "Echoing Hills",
+    "map": "Janthir Syntri",
+    "map_id": 1554,
+    "expansion": "jw",
+    "yields": {
+     "item:102494": 2,
+     "currency:76": 5
+    }
+   },
+   {
+    "activity": "wiki:support_the_kodan_as_they_maintain_their_camp",
+    "event": "Support the kodan as they maintain their camp",
+    "npc": "Vigilant Dawn",
+    "area": "Old Hutment Site",
+    "map": "Janthir Syntri",
+    "map_id": 1554,
+    "expansion": "jw",
+    "yields": {
+     "item:102494": 2,
+     "currency:76": 5
+    }
+   },
+   {
+    "activity": "wiki:assist_the_kodan_in_researching_the_titan_blight",
+    "event": "Assist the kodan in researching the titan blight",
+    "npc": "Whispers of Wind",
+    "area": "Festering Basin",
+    "map": "Janthir Syntri",
+    "map_id": 1554,
+    "expansion": "jw",
+    "yields": {
+     "item:102494": 2,
+     "currency:76": 5
+    }
+   },
+   {
+    "activity": "wiki:assist_those_surveying_mistburned_barrens_in_keeping_their_camp_safe_and_running",
+    "event": "Assist those surveying Mistburned Barrens in keeping their camp safe and running",
+    "npc": "Kodan Landspeaker (Renown Heart NPC)",
+    "area": "Alliance Staging Ground",
+    "map": "Mistburned Barrens",
+    "map_id": 1575,
+    "expansion": "jw",
+    "yields": {
+     "item:104331": 1.5,
+     "currency:76": 5
+    }
+   },
+   {
+    "activity": "voe:heart:pilgrim_s_rest",
+    "event": "Help out with research and expedition tasks around Pilgrim's Rest",
+    "npc": "Historian Meliza",
+    "area": "Pilgrim's Rest",
+    "map": "Eternity's Garden",
+    "expansion": "voe"
+   },
+   {
+    "activity": "voe:heart:artificer_s_islet",
+    "event": "Assist the Stewards of Galdra around the forge",
+    "npc": "Steward Brizio",
+    "area": "Artificer's Islet",
+    "map": "Eternity's Garden",
+    "expansion": "voe",
+    "yields_by_name": {
+     "Shadowstone Fragment": 2
+    },
+    "_yields": "1, 2 with the Prosperity Unending mastery (mastery bonuses are counted)"
+   },
+   {
+    "activity": "voe:heart:ordnance_depot",
+    "event": "Assist Astral Ward Agent Snarlcrow and his associates in sabotaging the Inquest base of operations in Leyspring Hollows",
+    "npc": "Astral Ward Agent Snarlcrow",
+    "area": "Ordnance Depot",
+    "map": "Leyspring Hollows",
+    "expansion": "voe",
+    "yields": {},
+    "_yields": "the wiki page lists no reward"
+   }
+  ]
+ },
+ "repeatable": {
+  "_note": "Wiki Renown Heart: the hearts of the Living World Season 3, Path of Fire, Living World Season 4 and End of Dragons maps repeat each day after server reset (not Bloodstone Fen, Dragonfall and Dragon's End, which have none). Their merchants sell only once the heart is done, and the wiki's vendor rows carry no requirement, so every offer of these NPCs gets heart_activity. npcs = the pack's vendors that are in the wiki's Category:Renown Heart NPCs (lookup cache 2026-12-10). No loot is counted: the hearts' pages were not read.",
+  "maps": {
+   "Ember Bay": {
+    "expansion": "hot",
+    "npcs": [
+     "Explorer Rakk",
+     "Research Assistant Ulaa",
+     "Scientist Vratt",
+     "Second-to-Last-Or-So Mate Bowz",
+     "Vice Chief Hernandez"
+    ]
+   },
+   "Bitterfrost Frontier": {
+    "expansion": "hot",
+    "npcs": [
+     "Farmer Simooba",
+     "Sun Warming",
+     "Svanir Seer (Renown Heart NPC)",
+     "Woomulla"
+    ]
+   },
+   "Lake Doric": {
+    "expansion": "hot",
+    "npcs": [
+     "Baron Jon Xander",
+     "Cin Fursarai",
+     "Elder Vern",
+     "Exemplar Ylan",
+     "Lieutenant Bran",
+     "Noran"
+    ]
+   },
+   "Draconis Mons": {
+    "expansion": "hot",
+    "npcs": [
+     "Escaped Prisoner Arissea",
+     "Mark I Golemite (Renown Heart NPC)",
+     "Tactician Tunelle",
+     "Z.O.X."
+    ]
+   },
+   "Siren's Landing": {
+    "expansion": "hot",
+    "npcs": [
+     "King Reza",
+     "King Zoran",
+     "Queen Bahar",
+     "Queen Mahtab",
+     "Queen Yasamin"
+    ]
+   },
+   "Crystal Oasis": {
+    "expansion": "pof",
+    "npcs": [
+     "Aksim",
+     "Mayor Kabir",
+     "Priest Hakim",
+     "Priestess Karima"
+    ]
+   },
+   "Desert Highlands": {
+    "expansion": "pof",
+    "npcs": [
+     "Groffmok",
+     "Stablemaster Unja",
+     "Tendaji",
+     "Veteran Choya Chief"
+    ]
+   },
+   "Elon Riverlands": {
+    "expansion": "pof",
+    "npcs": [
+     "Adisa",
+     "Assistant Foreman Kofi",
+     "Ebele",
+     "Follower Dawnwynn",
+     "Follower Xunn",
+     "Skimmer Trainer Ardra"
+    ]
+   },
+   "The Desolation": {
+    "expansion": "pof",
+    "npcs": [
+     "Drojkor, Spirit Squall",
+     "Dunkoro",
+     "Keeper Pamir",
+     "Kisha Odili",
+     "Tariq Ayim"
+    ]
+   },
+   "Domain of Vabbi": {
+    "expansion": "pof",
+    "npcs": [
+     "Amusement Adjunct Cagri",
+     "Awakened Servant Tooraj",
+     "Director Abioye Bayu",
+     "Distinguished Professor Nazimi",
+     "Embalmer Boran",
+     "Fallen Awakened Soldier",
+     "Prince Bakkal",
+     "Supreme Training Specialist Tozan"
+    ]
+   },
+   "Domain of Istan": {
+    "expansion": "pof",
+    "npcs": [
+     "Archivist Salwa",
+     "Priest Sazeer",
+     "Shipmate Hadhi"
+    ]
+   },
+   "Sandswept Isles": {
+    "expansion": "pof",
+    "npcs": [
+     "Malor",
+     "Researcher Thale"
+    ]
+   },
+   "Domain of Kourna": {
+    "expansion": "pof",
+    "npcs": [
+     "Milin",
+     "Quartermaster Akina"
+    ]
+   },
+   "Jahai Bluffs": {
+    "expansion": "pof",
+    "npcs": [
+     "Shadows Agent Kito",
+     "Village Head Azi",
+     "Warmaster Steelburn"
+    ]
+   },
+   "Thunderhead Peaks": {
+    "expansion": "pof",
+    "npcs": [
+     "Dredge Supplier Yuliya",
+     "Gorrik",
+     "Rhoban",
+     "Sayida the Sly"
+    ]
+   },
+   "Seitung Province": {
+    "expansion": "eod",
+    "npcs": [
+     "Fisherman Benyo",
+     "Grand Master Kyren",
+     "Hall Director Soohee"
+    ]
+   },
+   "New Kaineng City": {
+    "expansion": "eod",
+    "npcs": [
+     "Elora",
+     "Lieutenant Zhao",
+     "Strigidae"
+    ]
+   },
+   "The Echovald Wilds": {
+    "expansion": "eod",
+    "npcs": [
+     "Eiko Broadcrest",
+     "Kestrel Floi Grubbeak",
+     "Kestrel Michiko"
+    ]
+   }
+  }
+ },
+ "discounted": {
+  "_note": "DATA_HANDOVER 31 (1) and (4): the shard's second offer at the same vendor once its heart is done, a container that always holds one shard (wiki Discounted Shard of ..., API 103991 / 103846 / 104433), 1 map currency + 1 Amalgamated Gemstone + 1,050 karma. The container's description: the purchase limit is shared with the non-discounted shard of this vendor, so both rows carry one cap_group.",
+  "offers": [
+   {
+    "item": "item:102569",
+    "container": "Discounted Shard of Lowland Shore",
+    "container_id": 103991,
+    "currency": "item:103038",
+    "npcs": [
+     "Guiding Breath",
+     "Shading Willow",
+     "Vast Caldera"
+    ],
+    "weekly_cap": 7
+   },
+   {
+    "item": "item:103316",
+    "container": "Discounted Shard of Janthir Syntri",
+    "container_id": 103846,
+    "currency": "item:102494",
+    "npcs": [
+     "Arid Esker",
+     "Vigilant Dawn",
+     "Whispers of Wind"
+    ],
+    "weekly_cap": 7
+   },
+   {
+    "item": "item:104282",
+    "container": "Discounted Shard of Mistburned Barrens",
+    "container_id": 104433,
+    "currency": "item:104331",
+    "npcs": [
+     "Kodan Landspeaker (Renown Heart NPC)"
+    ],
+    "weekly_cap": 20
+   }
+  ],
+  "gemstones": 1,
+  "karma": 1050
+ },
+ "split_per_vendor": {
+  "_note": "DATA_HANDOVER 31 (3): offers once a day at each of these vendors, one row a vendor instead of one row (and one daily limit) for all three.",
+  "items": [
+   "item:103038",
+   "item:102494"
+  ]
+ }
+}

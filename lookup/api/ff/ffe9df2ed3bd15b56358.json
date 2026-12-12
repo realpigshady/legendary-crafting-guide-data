@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:9937",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "9937"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 9937,
+  "type": "LegendaryComponent",
+  "output_item_id": 29172,
+  "output_item_count": 1,
+  "time_to_craft_ms": 10000,
+  "disciplines": [
+   "Huntsman"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 76405,
+    "count": 1
+   },
+   {
+    "item_id": 76249,
+    "count": 1
+   },
+   {
+    "item_id": 73966,
+    "count": 1
+   },
+   {
+    "item_id": 72849,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CdEmAAA=]",
+  "guild_ingredients": []
+ }
+}

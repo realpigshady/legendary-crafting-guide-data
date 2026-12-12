@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:6016",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6016"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6016,
+  "name": "Ore Miner: Forging Steel",
+  "description": "",
+  "requirement": "Mine ore  times in Forging Steel.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 30,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68137,
+    "count": 3
+   }
+  ]
+ }
+}

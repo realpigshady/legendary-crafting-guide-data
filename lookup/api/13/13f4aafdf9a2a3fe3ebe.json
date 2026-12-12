@@ -1,0 +1,103 @@
+{
+ "key": "api:/v2/achievements:4686",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4686"
+ },
+ "fetched": "2026-12-08T13:48:21Z",
+ "source": "api",
+ "reply": {
+  "id": 4686,
+  "name": "Chasing Waterfalls",
+  "description": "",
+  "requirement": "Look behind / waterfalls in Dragonfall.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Verdance Falls, in the heart of Melandru's Chalice."
+   },
+   {
+    "type": "Text",
+    "text": "West of a lost wing."
+   },
+   {
+    "type": "Text",
+    "text": "A mystical grotto in the Skein."
+   },
+   {
+    "type": "Text",
+    "text": "Near the Pact, protected by three pairs of fangs."
+   },
+   {
+    "type": "Text",
+    "text": "Near Pact and Skein, guarded by the trees."
+   },
+   {
+    "type": "Text",
+    "text": "The Gnarlgrove, where Melandru sleeps."
+   },
+   {
+    "type": "Text",
+    "text": "The Mosswood, where Howling is heard on the wind."
+   },
+   {
+    "type": "Text",
+    "text": "In Melandru's Chalice, an inlet betwixt great roots."
+   },
+   {
+    "type": "Text",
+    "text": "A hidden grove in Melandru's Chalice."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 2,
+    "points": 1
+   },
+   {
+    "count": 3,
+    "points": 1
+   },
+   {
+    "count": 4,
+    "points": 1
+   },
+   {
+    "count": 5,
+    "points": 1
+   },
+   {
+    "count": 6,
+    "points": 1
+   },
+   {
+    "count": 7,
+    "points": 1
+   },
+   {
+    "count": 8,
+    "points": 1
+   },
+   {
+    "count": 9,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 90678,
+    "count": 1
+   }
+  ]
+ }
+}

@@ -10,6 +10,11 @@ GitHub Actions, and the probe job is how pages get there).
 
     python3 tools/seed_snapshot.py pages voe_metas voe_chests
     python3 tools/seed_snapshot.py ask rewarded voe_rewarded_exact "Aether-Rich Sap" "Antiquated Ducat"
+
+  lookup: pages already in the lookup cache (lookup/, tools/lookup.py page ... --fetch) ->
+          snapshot/wiki-pages, same title and revision id (no redirects)
+
+    python3 tools/seed_snapshot.py lookup "Bag of Laurels (fine)"
 """
 from __future__ import annotations
 
@@ -58,8 +63,22 @@ def ask(kind: str, name: str, items: list[str]) -> None:
         print(f"{kind} {i}: {len(got.get(i, []))} rows")
 
 
+def from_lookup(titles: list[str]) -> None:
+    import lookup as lk
+    store = wp.PageStore(SNAP, lambda url: (_ for _ in ()).throw(RuntimeError("offline")))
+    for t in titles:
+        e = lk.read_entry(lk.key_of({"page": lk.norm_title(t)}))
+        r = (e or {}).get("reply") or {}
+        if not r or r.get("missing") or r.get("redirected_from"):
+            sys.exit(f"{t}: not in the lookup cache, missing or a redirect; fetch it first (tools/lookup.py --fetch page ...)")
+        store._save(wp.Page(r["title"], r["revid"], r["content"]))
+        print(f"page {r['title']} rev {r['revid']}")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "pages":
         pages(sys.argv[2:])
+    elif sys.argv[1] == "lookup":
+        from_lookup(sys.argv[2:])
     else:
         ask(sys.argv[2], sys.argv[3], sys.argv[4:])

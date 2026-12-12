@@ -1,0 +1,109 @@
+{
+ "key": "api:/v2/achievements:2528",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2528"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2528,
+  "name": "Nevermore I: Ravenswood Branch",
+  "description": "The bounty of Tyria's nature is immense but not without limit, and as such must be cultivated, encouraged, and most of all protected. Get in touch with nature of Tyria in your quest to create the Ravenswood Branch, the first of the precursors to the legendary staff, Nevermore.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 71206,
+    "text": "Unite the four cantles of the elements and use them to unlock the Sylvan Chest within Dierdre's Steps in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 72197,
+    "text": "Found within the Swamplands Fractal chest."
+   },
+   {
+    "type": "Item",
+    "id": 76989,
+    "text": "Offered for purchase by the Heart of the Terebinth after successfully recovering the Revered Terebinth from the Nightmare Court."
+   },
+   {
+    "type": "Item",
+    "id": 72996,
+    "text": "Stop Mordrem from spreading corrupted tendrils in the Iron Marches."
+   },
+   {
+    "type": "Item",
+    "id": 75398,
+    "text": "Found within the Thaumanova Reactor chest after defeating the Fire Elemental in Metrica Province."
+   },
+   {
+    "type": "Item",
+    "id": 76448,
+    "text": "Found within the Dragon Chest after defeating Tequatl the Sunless."
+   },
+   {
+    "type": "Item",
+    "id": 71876,
+    "text": "Defeat the Corrupted Veteran Oakheart in the Greatheart Weald of Queensdale."
+   },
+   {
+    "type": "Item",
+    "id": 71887,
+    "text": "Purchased from Arias after assisting him in maintaining his garden."
+   },
+   {
+    "type": "Item",
+    "id": 76705,
+    "text": "Offered for purchase by Cesseilia after helping her defend and research the oasis in the Whisperwill Bogs of Bloodtide Coast."
+   },
+   {
+    "type": "Item",
+    "id": 73703,
+    "text": "Found in the chest after killing the Jungle Wurm terrorizing the Wychmire Swamp in Caledon Forest."
+   },
+   {
+    "type": "Item",
+    "id": 72760,
+    "text": "Successfully drive the Mordrem from the Great Tree in Tangled Depths."
+   },
+   {
+    "type": "Item",
+    "id": 77234,
+    "text": "Defeat the Vinetooth Prime in Auric Basin."
+   },
+   {
+    "type": "Item",
+    "id": 74755,
+    "text": "Destroy the blighting tree in the Corpse Grove of Verdant Brink."
+   },
+   {
+    "type": "Item",
+    "id": 76751,
+    "text": "Destroy one of the blighting towers in Dragon's Stand to take the fight to Mordremoth."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 14,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 71338,
+    "count": 1
+   }
+  ]
+ }
+}

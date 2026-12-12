@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:74499",
+ "request": {
+  "api": "/v2/items",
+  "id": "74499"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Illumination",
+  "description": "Contains the Essence of Illumination and recipes for completing Dawn.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 74499,
+  "chat_link": "[&AgEDIwEA]",
+  "icon": "https://render.guildwars2.com/file/290017D0C6085823959A0B5B6005D43BA9F5FF01/1204745.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "key": "api:/v2/items:96203",
+ "request": {
+  "api": "/v2/items",
+  "id": "96203"
+ },
+ "fetched": "2026-12-11T11:34:29Z",
+ "source": "api",
+ "reply": {
+  "name": "Aurene's Claw",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Legendary",
+  "vendor_value": 660,
+  "default_skin": 10334,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 96203,
+  "chat_link": "[&AgHLdwEA]",
+  "icon": "https://render.guildwars2.com/file/08769D9DC9EC1A9D94EC19A802DA2106CB0CF741/2594358.png",
+  "details": {
+   "type": "Dagger",
+   "damage_type": "Physical",
+   "min_power": 970,
+   "max_power": 1030,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 358.512,
+   "stat_choices": [
+    161,
+    155,
+    159,
+    157,
+    158,
+    160,
+    153,
+    605,
+    700,
+    616,
+    154,
+    156,
+    162,
+    686,
+    559,
+    754,
+    753,
+    799,
+    1026,
+    1067,
+    628,
+    1032,
+    1111,
+    1109,
+    1123,
+    1140,
+    1085,
+    1153,
+    1118,
+    1131,
+    1222,
+    1344,
+    1363,
+    1364,
+    1559,
+    1556,
+    1681,
+    1686,
+    1826
+   ],
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

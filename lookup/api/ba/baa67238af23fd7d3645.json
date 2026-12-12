@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12864",
+ "request": {
+  "api": "/v2/items",
+  "id": "12864"
+ },
+ "fetched": "2026-12-08T13:54:37Z",
+ "source": "api",
+ "reply": {
+  "name": "Orichalcum Hammer Head",
+  "description": "Used to craft Hammers.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12864,
+  "chat_link": "[&AgFAMgAA]",
+  "icon": "https://render.guildwars2.com/file/B2E9C2ED1C53A6BBFAF30294CEEDF3FAA71B3EBA/340022.png"
+ }
+}

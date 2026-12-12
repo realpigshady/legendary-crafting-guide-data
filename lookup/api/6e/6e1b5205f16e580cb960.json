@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:74039",
+ "request": {
+  "api": "/v2/items",
+  "id": "74039"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of the Krait",
+  "description": "Contains the Essence of the Krait and recipes for completing Venom.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 74039,
+  "chat_link": "[&AgE3IQEA]",
+  "icon": "https://render.guildwars2.com/file/2B972CAFC556CEF5A6C619155F62F06F1C3421AC/1204787.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/items:73236",
+ "request": {
+  "api": "/v2/items",
+  "id": "73236"
+ },
+ "fetched": "2026-12-08T11:02:32Z",
+ "source": "api",
+ "reply": {
+  "name": "Gift of Totems",
+  "description": "Purchase this recipe from Miyani.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 66,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73236,
+  "chat_link": "[&AgEUHgEA]",
+  "icon": "https://render.guildwars2.com/file/0DFC0F6DF2BEE3C83DB2EA28150FEB7A94FEA9F6/1302185.png"
+ }
+}

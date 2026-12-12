@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:96886",
+ "request": {
+  "api": "/v2/items",
+  "id": "96886"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Flight",
+  "description": "Unlocks all recipes needed to craft the legendary precursor longbow Dragon's Flight.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 96886,
+  "chat_link": "[&AgF2egEA]",
+  "icon": "https://render.guildwars2.com/file/1A060693BEC1773D0F07514442E81F60CF270D07/849330.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13609,
+   "extra_recipe_ids": [
+    13587,
+    13682,
+    13800
+   ]
+  }
+ }
+}

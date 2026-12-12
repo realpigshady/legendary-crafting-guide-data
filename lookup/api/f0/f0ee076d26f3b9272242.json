@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:95909",
+ "request": {
+  "api": "/v2/items",
+  "id": "95909"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Insight",
+  "description": "Unlocks all recipes needed to craft the legendary precursor staff Dragon's Insight.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 95909,
+  "chat_link": "[&AgGldgEA]",
+  "icon": "https://render.guildwars2.com/file/6233E7A2A3C9BE1E3DB8B2735819C3A13F1A7912/849322.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13810,
+   "extra_recipe_ids": [
+    13666,
+    13828,
+    13800
+   ]
+  }
+ }
+}

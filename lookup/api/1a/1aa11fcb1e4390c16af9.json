@@ -1,0 +1,114 @@
+{
+ "key": "api:/v2/achievements:5325",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5325"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5325,
+  "name": "Tengu Weapon Etchings",
+  "description": "",
+  "requirement": "Make a weapon etching from each curious carving.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Bird Whisperer"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Axe Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Dagger Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Focus Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Greatsword Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Hammer Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Longbow Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Mace Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Pistol Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Rifle Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Scepter Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Shield Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Short Bow Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Staff Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Sword Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Torch Etching"
+   },
+   {
+    "type": "Text",
+    "text": "Mysterious Warhorn Etching"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   },
+   {
+    "count": 5,
+    "points": 1
+   },
+   {
+    "count": 9,
+    "points": 2
+   },
+   {
+    "count": 13,
+    "points": 3
+   },
+   {
+    "count": 17,
+    "points": 4
+   }
+  ]
+ }
+}

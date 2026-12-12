@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:11799",
+ "request": {
+  "api": "/v2/items",
+  "id": "11799"
+ },
+ "fetched": "2026-12-08T16:29:35Z",
+ "source": "api",
+ "reply": {
+  "name": "Carrion Emblazoned Coat",
+  "description": "",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 240,
+  "default_skin": 188,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 11799,
+  "chat_link": "[&AgEXLgAA]",
+  "icon": "https://render.guildwars2.com/file/6CC34DCB24B953F6DB78619CD4FF3D7D5EB8721B/61611.png",
+  "details": {
+   "type": "Coat",
+   "weight_class": "Medium",
+   "defense": 338,
+   "infusion_slots": [],
+   "attribute_adjustment": 384.12,
+   "infix_upgrade": {
+    "id": 160,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 96
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 96
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 134
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

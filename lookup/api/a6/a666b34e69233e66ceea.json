@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:90311",
+ "request": {
+  "api": "/v2/items",
+  "id": "90311"
+ },
+ "fetched": "2026-12-08T14:06:43Z",
+ "source": "api",
+ "reply": {
+  "name": "Mist Shard Leggings Box",
+  "description": "Contains Mist Shard leggings recipes and a choice of exotic Mist Shard leggings.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90311,
+  "chat_link": "[&AgHHYAEA]",
+  "icon": "https://render.guildwars2.com/file/46340B43F923BBA0610A4CBBCCFE253AA708C5BA/2140902.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

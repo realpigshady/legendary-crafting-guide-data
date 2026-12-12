@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:4156",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4156"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 4156,
+  "name": "(Annual) Flight of the Bumble Pugs",
+  "description": "The scientific term is \"bee dogs\"—please ignore the discrepancy.",
+  "requirement": "Complete the race event or adventure in the Super Adventure Box lobby in under five minutes. This achievement can be completed once a year.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 41886,
+    "count": 2
+   }
+  ]
+ }
+}

@@ -101,3 +101,15 @@ def test_cancelled_run_is_asked_once_more(cache, monkeypatch, capsys):
     monkeypatch.setattr(lookup, "dispatch", lambda units, ref, wait: calls.append(ref) or ("cancelled" if len(calls) == 1 else "success"))
     lookup.main(["--fetch", "page", "Nope"])
     assert calls == ["data-lookup-cache", "data-lookup-cache"]
+
+
+def test_a_wiki_that_refuses_the_runner_is_not_asked_again(monkeypatch):
+    asked = []
+
+    def refuse(url, lane, gap):
+        asked.append(url)
+        raise OSError("HTTP Error 403: Forbidden")
+    monkeypatch.setattr(lookup, "http_get", refuse)
+    monkeypatch.setattr(lookup, "_wiki_refused", 0)
+    assert lookup.fetch_pages([f"Page {i}" for i in range(60)], log=lambda *_: None) == {}
+    assert len(asked) == lookup.WIKI_GIVE_UP

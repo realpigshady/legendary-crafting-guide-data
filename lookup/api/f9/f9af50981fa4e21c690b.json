@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:76983",
+ "request": {
+  "api": "/v2/items",
+  "id": "76983"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Tricks and Tips for Advanced Hammer Crafting",
+  "description": "Contains the book \"Expertise in Hammer Crafting\" and recipes for second-tier The Colossus.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76983,
+  "chat_link": "[&AgG3LAEA]",
+  "icon": "https://render.guildwars2.com/file/76550EAF429CB233D2796AA2D5E95CE5609B33C3/1204747.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

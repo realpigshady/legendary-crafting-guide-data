@@ -1,0 +1,134 @@
+{
+ "key": "api:/v2/achievements:2409",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2409"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2409,
+  "name": "Frenzy III: Rage",
+  "description": "Quaggans are a peaceful people, but when provoked, quaggans become engines of anger and fury. Usually, though, quaggans like friends. Quaggans want give them friendship bracelets. Will you be quaggans' friend? Consider your reply carefully as you seek to attain the legendary precursor Rage.",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 71231,
+    "text": "Token of friendship given by Ooolpon in Brooloonu village in Sparkfly Fen after defeating Tequatl."
+   },
+   {
+    "type": "Item",
+    "id": 71048,
+    "text": "Token of friendship purchased from Fisher Leudap in Caledon Forest after helping support the fishers of the area."
+   },
+   {
+    "type": "Item",
+    "id": 74511,
+    "text": "Token of friendship given by the Quaggan Mayor in Sunken Droknah in Mount Maelstrom after defeating Golem Mark II."
+   },
+   {
+    "type": "Item",
+    "id": 75149,
+    "text": "Token of friendship given by Drenikroovah in Bloodtide Coast after defeating Taidha Covington."
+   },
+   {
+    "type": "Item",
+    "id": 70812,
+    "text": "Token of friendship given by Wuaruakoo in Bloodtide Coast after retrieving the quaggan egg for them from Professor Portmatt's Lab."
+   },
+   {
+    "type": "Item",
+    "id": 72471,
+    "text": "Token of friendship given by Varonos Porook in Bloodtide Coast after helping him activate anemones or defending against the Risen."
+   },
+   {
+    "type": "Item",
+    "id": 74040,
+    "text": "Token of friendship purchased from Doolsileep in Kessex Hills after helping him protect his village."
+   },
+   {
+    "type": "Item",
+    "id": 70753,
+    "text": "Token of friendship given by the quaggan pastkeeper after defending him at Mellaggan Shrine in Gendarran Fields."
+   },
+   {
+    "type": "Item",
+    "id": 74579,
+    "text": "Token of friendship given by Varonos Parump in Malchor's Leap after successfully defending Kahloipoi from Risen krait."
+   },
+   {
+    "type": "Item",
+    "id": 74098,
+    "text": "Token of friendship given by Captain Suwash in Lornar's Pass after he fulfills his dream to become a pirate captain."
+   },
+   {
+    "type": "Item",
+    "id": 71634,
+    "text": "Token of friendship given by Varonos Marlooga after clearing the poisonous urchins from Lashoosh village in Snowden Drifts."
+   },
+   {
+    "type": "Item",
+    "id": 74422,
+    "text": "Token of friendship given by Varonos Kassplip after defending Moshpoipoi village in Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 71199,
+    "text": "Token of friendship purchased from Qualdup in Frostgorge Sound after helping him train the trainees."
+   },
+   {
+    "type": "Item",
+    "id": 70520,
+    "text": "Token of friendship given by Twoloop Varanos Saszglop after the quaggan games are complete."
+   },
+   {
+    "type": "Item",
+    "id": 71727,
+    "text": "Token of friendship given by Commander Plipdoolb in Timberline Falls after either training with him, protecting the quaggan from krait, or preventing quaggans from reaching the krait tower."
+   },
+   {
+    "type": "Item",
+    "id": 74529,
+    "text": "Token of friendship purchased from Guard Lugung in Snowden Drifts after helping the quaggan settle into their village."
+   },
+   {
+    "type": "Item",
+    "id": 76647,
+    "text": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track."
+   },
+   {
+    "type": "Item",
+    "id": 75949,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 18,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 72962,
+    "count": 1
+   }
+  ]
+ }
+}

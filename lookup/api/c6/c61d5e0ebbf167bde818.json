@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:75599",
+ "request": {
+  "api": "/v2/items",
+  "id": "75599"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Tentacles",
+  "description": "Contains the Essence of Tentacles and recipes for first-tier Venom.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75599,
+  "chat_link": "[&AgFPJwEA]",
+  "icon": "https://render.guildwars2.com/file/BC6E401D94B2DFAD14B2E8C9739D4913DB1305E8/1204785.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "key": "api:/v2/items:46868",
+ "request": {
+  "api": "/v2/items",
+  "id": "46868"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Zintl Spire",
+  "description": "<c=@flavor>Crafted in the style of the holy Zintl hylek tribe.</c>",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 10000,
+  "default_skin": 4247,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 46868,
+  "chat_link": "[&AgEUtwAA]",
+  "icon": "https://render.guildwars2.com/file/64A03A65AC6859D8C14BEF0C020C57051D507010/632156.png",
+  "details": {
+   "type": "Staff",
+   "damage_type": "Physical",
+   "min_power": 1034,
+   "max_power": 1166,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    },
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 717.024,
+   "infix_upgrade": {
+    "id": 153,
+    "attributes": [
+     {
+      "attribute": "Vitality",
+      "modifier": 251
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 179
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 179
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

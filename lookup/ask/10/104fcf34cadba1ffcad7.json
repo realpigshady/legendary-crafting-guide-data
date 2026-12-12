@@ -1,0 +1,2805 @@
+{
+ "key": "ask:[[Has vendor::Rend Scorchmaul]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::Rend Scorchmaul]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:36:54Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Rend Scorchmaul#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Lump of Mithrillium"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Exotic Equipment Satchel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Exotic_Equipment_Satchel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Craftsmanship",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Craftsmanship",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Axe",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Axe",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Dagger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Dagger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Focus",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Focus",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Greatsword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Greatsword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Hammer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Hammer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Spear",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Spear",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Longbow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Longbow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Mace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Mace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Glob of Elder Spirit Residue"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Pistol",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Pistol",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Rifle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Rifle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Scepter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Scepter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Shield",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Shield",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Short Bow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Short_Bow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Harpoon Gun",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Harpoon_Gun",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Staff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Staff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Sword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Sword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Trident",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Trident",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Torch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Torch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Spool of Thick Elonian Cord"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Warhorn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Warhorn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Adjuster",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Adjuster",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor32": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Focus",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Focus",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor32",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor32",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Scepter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Scepter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor34": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Staff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Staff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor34",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor34",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor35": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Longbow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Longbow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor35",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor35",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor36": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Pistol",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Pistol",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor36",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor36",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor37": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Rifle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Rifle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor37",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor37",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor38": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Short Bow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Short_Bow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor38",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor38",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor39": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Torch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Torch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor39",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor39",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Charged Quartz Crystal"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor40": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Warhorn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Warhorn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor40",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor40",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor41": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Axe",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Axe",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor41",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor41",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor42": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Dagger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Dagger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor42",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor42",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor43": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Greatsword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Greatsword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor43",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor43",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor44": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Hammer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Hammer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor44",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor44",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor45": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Mace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Mace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor45",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor45",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Shield",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Shield",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor47": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stormforged Sword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stormforged_Sword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor47",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor47",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Focus",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Focus",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor49": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Scepter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Scepter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor49",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor49",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Research Note"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor50": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Staff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Staff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor50",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor50",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor51": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Longbow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Longbow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor51",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor51",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor52": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Pistol",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Pistol",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor52",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor52",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor53": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Rifle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Rifle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor53",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor53",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor54": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Short Bow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Short_Bow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor54",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor54",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Torch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Torch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Warhorn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Warhorn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor57": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Axe",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Axe",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor57",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor57",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor58": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Dagger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Dagger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor58",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor58",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor59": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Greatsword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Greatsword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor59",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor59",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini R'tchikk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_R%27tchikk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50001"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pouch of Stardust"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Case of Captured Lightning"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Amalgamated Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor60": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Hammer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Hammer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor60",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor60",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor61": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Mace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Mace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor61",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor61",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor62": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Shield",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Shield",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor62",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor62",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor63": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Storm's Eye Sword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Storm%27s_Eye_Sword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ancient Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor63",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor63",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor64": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ancient Coin",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ancient_Coin",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Unusual Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor64",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor64",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Zizel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Zizel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50001"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Karma"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Pouch of Stardust"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Case of Captured Lightning"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Amalgamated Rift Essence"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Polished Aurillium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Polished_Aurillium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rend Scorchmaul#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Rend Scorchmaul#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rend_Scorchmaul#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "a6ffd121c50d84d96b23ecd45dd4e93b",
+    "count": 64,
+    "offset": 0,
+    "source": "",
+    "time": "0.248317"
+   }
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:89215",
+ "request": {
+  "api": "/v2/items",
+  "id": "89215"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Sigil of Battle",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 108,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 89215,
+  "chat_link": "[&AgF/XAEA]",
+  "icon": "https://render.guildwars2.com/file/066F0AB6170D56AAC780AC68CA04C3EBF20C18D7/849268.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13000,
+   "extra_recipe_ids": [
+    12999
+   ]
+  }
+ }
+}

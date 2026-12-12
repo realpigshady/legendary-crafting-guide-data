@@ -1,0 +1,1100 @@
+{
+ "key": "ask:[[Has vendor::Scavenger Rakatin]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::Scavenger Rakatin]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:36:56Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Scavenger Rakatin#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Provisioner Token",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Provisioner_Token",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Auric Ingot"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [
+       7
+      ],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Hammer",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Hammer",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Spear",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Spear",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Longbow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Longbow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Mace",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Mace",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Pistol",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Pistol",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Rifle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Rifle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Scepter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Scepter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Shield",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Shield",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Short Bow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Short_Bow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Harpoon Gun",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Harpoon_Gun",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Polished Aurillium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Polished_Aurillium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Staff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Staff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Sword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Sword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Trident",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Trident",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Torch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Torch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Warhorn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Warhorn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Adjuster",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Adjuster",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crafter's Supply Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crafter%27s_Supply_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Exotic Equipment Satchel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Exotic_Equipment_Satchel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Craftsmanship",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Craftsmanship",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Axe",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Axe",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Dagger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Dagger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Focus",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Focus",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scavenger Rakatin#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bloodbound Greatsword",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bloodbound_Greatsword",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Provisioner Token"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scavenger Rakatin#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scavenger_Rakatin#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "c446c9a64769c1c310d78095801e1def",
+    "count": 25,
+    "offset": 0,
+    "source": "",
+    "time": "0.105918"
+   }
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "key": "api:/v2/items:37036",
+ "request": {
+  "api": "/v2/items",
+  "id": "37036"
+ },
+ "fetched": "2026-12-09T11:19:03Z",
+ "source": "api",
+ "reply": {
+  "name": "Beta Fractal Capacitor (Infused)",
+  "description": "",
+  "type": "Back",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 330,
+  "default_skin": 2378,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "NotUpgradeable",
+   "Unique",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 37036,
+  "chat_link": "[&AgGskAAA]",
+  "icon": "https://render.guildwars2.com/file/A4970276A9E49524A944C3CD66F3D7E237485CFF/511806.png",
+  "details": {
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    },
+    {
+     "flags": [
+      "Infusion"
+     ],
+     "item_id": 49428
+    }
+   ],
+   "attribute_adjustment": 89.628,
+   "stat_choices": [
+    584,
+    656,
+    658,
+    1119,
+    657,
+    1038,
+    1097,
+    659,
+    690,
+    583,
+    585,
+    1037,
+    586,
+    1035,
+    588,
+    1114,
+    1128,
+    1163,
+    1066,
+    1064,
+    660,
+    1430,
+    1436,
+    591,
+    581,
+    592,
+    1263,
+    1271,
+    1265,
+    1270,
+    1262,
+    1268,
+    1264,
+    1267,
+    1269,
+    1366,
+    1367,
+    1374,
+    1549,
+    1566,
+    1691,
+    1706,
+    1827
+   ],
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

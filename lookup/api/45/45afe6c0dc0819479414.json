@@ -1,0 +1,51 @@
+{
+ "key": "api:/v2/items:13531",
+ "request": {
+  "api": "/v2/items",
+  "id": "13531"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Carnelian Gold Band",
+  "description": "",
+  "type": "Trinket",
+  "level": 50,
+  "rarity": "Rare",
+  "vendor_value": 203,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 13531,
+  "chat_link": "[&AgHbNAAA]",
+  "icon": "https://render.guildwars2.com/file/CD7AFD1B6C1F5BA2451F5250E040B50FDC6A115C/455617.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 117.612,
+   "infix_upgrade": {
+    "id": 142,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 41
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 29
+     }
+    ]
+   },
+   "suffix_item_id": 24906,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

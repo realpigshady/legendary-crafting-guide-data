@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:6024",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6024"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6024,
+  "name": "Return to Bjora Marches 2",
+  "description": "",
+  "requirement": "Complete  Return to Shadow in the Ice achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 10
+   },
+   {
+    "count": 3,
+    "points": 0
+   },
+   {
+    "count": 4,
+    "points": 0
+   },
+   {
+    "count": 6,
+    "points": 15
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:87988",
+ "request": {
+  "api": "/v2/items",
+  "id": "87988"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Banner Pennon",
+  "description": "Banner Pennon is used to craft the Banner of the Commander.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 128,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 87988,
+  "chat_link": "[&AgG0VwEA]",
+  "icon": "https://render.guildwars2.com/file/9E676FEA12E7780C35A223FA12E10F542A0F7818/1201549.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 12706
+  }
+ }
+}

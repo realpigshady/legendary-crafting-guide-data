@@ -1,0 +1,74 @@
+{
+ "key": "api:/v2/achievements:2990",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2990"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2990,
+  "name": "Chuka and Champawat I: The Hunt",
+  "description": "Great game is what makes a great hunt, and few beasts are greater than the ferocious tiger. Sightings of such a creature have been made around Tyria. With a veteran hunter's tutelage, this glorious hunt could be yours.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 78310,
+    "text": "Speak with Bagred the Hunter in Snowden Drifts to learn to craft a book that Bagred can use to create a hunter's journal."
+   },
+   {
+    "type": "Item",
+    "id": 78464,
+    "text": "Complete the Hunter's Journal subcollection."
+   },
+   {
+    "type": "Item",
+    "id": 78518,
+    "text": "Speak with Bagred the Hunter near Hrothgar's Pass in Snowden Drifts to learn this huntsman's recipe."
+   },
+   {
+    "type": "Item",
+    "id": 78593,
+    "text": "Drops rarely from tigers."
+   },
+   {
+    "type": "Item",
+    "id": 78149,
+    "text": "Slay the Giant Boar in Queen's Forest in Queensdale."
+   },
+   {
+    "type": "Item",
+    "id": 23916,
+    "text": "Purchased from Seraph Watchman Morina in Brisban Wildlands."
+   },
+   {
+    "type": "Item",
+    "id": 78404,
+    "text": "Defeat the largos attacking the Song of Final Exile in Snowden Drifts."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 7,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 78626,
+    "count": 1
+   }
+  ]
+ }
+}

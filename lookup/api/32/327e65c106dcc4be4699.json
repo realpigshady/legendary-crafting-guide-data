@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:74272",
+ "request": {
+  "api": "/v2/items",
+  "id": "74272"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Dusk (Second Tier)",
+  "description": "Unlocks all recipes needed to craft Dusk (Second Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 74272,
+  "chat_link": "[&AgEgIgEA]",
+  "icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10057,
+   "extra_recipe_ids": [
+    10296,
+    11559
+   ]
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13277",
+ "request": {
+  "api": "/v2/items",
+  "id": "13277"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Garnet Copper Ring",
+  "description": "",
+  "type": "Trinket",
+  "level": 10,
+  "rarity": "Fine",
+  "vendor_value": 23,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13277,
+  "chat_link": "[&AgHdMwAA]",
+  "icon": "https://render.guildwars2.com/file/ED80DCFCCEAE4423FC97BE05F00DDE192F3C2AE2/340130.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 17.232,
+   "infix_upgrade": {
+    "id": 137,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 6
+     }
+    ]
+   },
+   "suffix_item_id": 24464,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

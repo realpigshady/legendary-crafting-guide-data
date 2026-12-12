@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:97177",
+ "request": {
+  "api": "/v2/items",
+  "id": "97177"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Sheaf of Recipes: Dragon's Breath",
+  "description": "Unlocks all recipes needed to craft the legendary precursor torch Dragon's Breath.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 160,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 97177,
+  "chat_link": "[&AgGZewEA]",
+  "icon": "https://render.guildwars2.com/file/96A924E9F149E20BF5341E6478D00DA3EA49ACEE/849336.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13560,
+   "extra_recipe_ids": [
+    13594,
+    13797,
+    13800
+   ]
+  }
+ }
+}

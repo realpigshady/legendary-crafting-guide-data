@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:71129",
+ "request": {
+  "api": "/v2/items",
+  "id": "71129"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Carcharias (First Tier)",
+  "description": "Unlocks all recipes needed to craft Carcharias (First Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71129,
+  "chat_link": "[&AgHZFQEA]",
+  "icon": "https://render.guildwars2.com/file/043DA2FD01D8DD0B03C369B9B2020CC81138FFCF/849287.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11091,
+   "extra_recipe_ids": [
+    10150,
+    10453
+   ]
+  }
+ }
+}

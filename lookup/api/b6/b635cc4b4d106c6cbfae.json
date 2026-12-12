@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:100137",
+ "request": {
+  "api": "/v2/items",
+  "id": "100137"
+ },
+ "fetched": "2026-12-08T23:12:54Z",
+ "source": "api",
+ "reply": {
+  "name": "Wizard's Vault Weekly Completion Chest",
+  "description": "Contains 10 Laurels, 1 Celebration Booster, 1 Tome of Knowledge, and 450 Astral Acclaim.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 100137,
+  "chat_link": "[&AgEphwEA]",
+  "icon": "https://render.guildwars2.com/file/01E7C8B0EB04F6E0CB25AA0403C96E0355B63A39/924581.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

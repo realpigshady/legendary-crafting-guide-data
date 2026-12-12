@@ -1,0 +1,50 @@
+{
+ "key": "api:/v2/items:10380",
+ "request": {
+  "api": "/v2/items",
+  "id": "10380"
+ },
+ "fetched": "2026-12-08T16:29:35Z",
+ "source": "api",
+ "reply": {
+  "name": "Vigorous Splint Pauldrons",
+  "description": "",
+  "type": "Armor",
+  "level": 40,
+  "rarity": "Fine",
+  "vendor_value": 42,
+  "default_skin": 133,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 10380,
+  "chat_link": "[&AgGMKAAA]",
+  "icon": "https://render.guildwars2.com/file/9CF1C1B3E37D02C8FD942365B4944F45ACA6C77D/61395.png",
+  "details": {
+   "type": "Shoulders",
+   "weight_class": "Heavy",
+   "defense": 38,
+   "infusion_slots": [],
+   "attribute_adjustment": 36.576,
+   "infix_upgrade": {
+    "id": 146,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 13
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 9
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

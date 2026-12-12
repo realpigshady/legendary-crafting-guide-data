@@ -1,0 +1,88 @@
+{
+ "key": "api:/v2/items:47945",
+ "request": {
+  "api": "/v2/items",
+  "id": "47945"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Wupwup Shoulderguard",
+  "description": "<c=@flavor>Crafted in the style of the ancient Wupwup grawl tribe.</c>",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 240,
+  "default_skin": 121,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 47945,
+  "chat_link": "[&AgFJuwAA]",
+  "icon": "https://render.guildwars2.com/file/D52D7C621150ADD5AC264256194D9A58B85E447B/699202.png",
+  "details": {
+   "type": "Shoulders",
+   "weight_class": "Medium",
+   "defense": 102,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 134.442,
+   "infix_upgrade": {
+    "id": 559,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 22
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 22
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 22
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 22
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 22
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 22
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 22
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 22
+     },
+     {
+      "attribute": "ConditionDuration",
+      "modifier": 22
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

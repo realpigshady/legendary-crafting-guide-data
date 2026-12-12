@@ -1,0 +1,50 @@
+{
+ "key": "api:/v2/items:11547",
+ "request": {
+  "api": "/v2/items",
+  "id": "11547"
+ },
+ "fetched": "2026-12-08T16:29:35Z",
+ "source": "api",
+ "reply": {
+  "name": "Strong Outlaw Coat",
+  "description": "",
+  "type": "Armor",
+  "level": 30,
+  "rarity": "Fine",
+  "vendor_value": 47,
+  "default_skin": 220,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 11547,
+  "chat_link": "[&AgEbLQAA]",
+  "icon": "https://render.guildwars2.com/file/F75CBD4A7903080464AA1775A466F71EA1BBF266/61423.png",
+  "details": {
+   "type": "Coat",
+   "weight_class": "Medium",
+   "defense": 79,
+   "infusion_slots": [],
+   "attribute_adjustment": 75.24,
+   "infix_upgrade": {
+    "id": 142,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 26
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 19
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

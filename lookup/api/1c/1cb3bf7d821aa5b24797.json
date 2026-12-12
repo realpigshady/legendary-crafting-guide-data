@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:72332",
+ "request": {
+  "api": "/v2/items",
+  "id": "72332"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Freezing",
+  "description": "Contains the Essence of Freezing and recipes for completing Tooth of Frostfang.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72332,
+  "chat_link": "[&AgGMGgEA]",
+  "icon": "https://render.guildwars2.com/file/03DC2BE10305F1A9F96439FAA7EACF96A95432CD/1204736.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

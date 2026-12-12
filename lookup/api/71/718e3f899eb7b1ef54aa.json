@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/items:76292",
+ "request": {
+  "api": "/v2/items",
+  "id": "76292"
+ },
+ "fetched": "2026-12-08T11:02:32Z",
+ "source": "api",
+ "reply": {
+  "name": "Finite Wings",
+  "description": "Used in crafting ascended backpacks. Made from crystalline dust, condensed mist essence, and a vision crystal.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 10,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 76292,
+  "chat_link": "[&AgEEKgEA]",
+  "icon": "https://render.guildwars2.com/file/254BC8EFC296C8BF71C64716A4220CB95102B4A0/223929.png"
+ }
+}

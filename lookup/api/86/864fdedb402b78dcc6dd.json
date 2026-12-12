@@ -1,0 +1,69 @@
+{
+ "key": "api:/v2/achievements:2642",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2642"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2642,
+  "name": "Kamohoali'i Kotaki I: The Experimental Spear",
+  "description": "They move through the sea, silent and remorseless. They are respected and feared for their unrelenting savagery. They are sharks. Consider the place of these great beasts in the world, for good and ill, as you take your first steps in creating the legendary precursor known as Carcharias.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 71646,
+    "text": "Pulled from sharks in Bloodtide Coast, Sparkfly Fen, or Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 71660,
+    "text": "Pulled from sharks in Plains of Ashford, Timberline Falls, Kessex Hills, and Gendarran Fields."
+   },
+   {
+    "type": "Item",
+    "id": 71572,
+    "text": "Pulled from sharks in Southsun Cove."
+   },
+   {
+    "type": "Item",
+    "id": 74269,
+    "text": "Pulled from ice sharks in Lornar's Pass, Frostgorge Sound, and Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 76838,
+    "text": "Pulled from the risen bull sharks in Orr."
+   },
+   {
+    "type": "Item",
+    "id": 72328,
+    "text": "Pulled from the Champion Risen Megalodon in Sparkfly Fen, Straits of Devastation, and Cursed Shore."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 6,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 72067,
+    "count": 1
+   }
+  ]
+ }
+}

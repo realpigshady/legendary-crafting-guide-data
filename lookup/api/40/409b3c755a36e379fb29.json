@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:5804",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5804"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5804,
+  "name": "Return to Dry Top 2",
+  "description": "",
+  "requirement": "Complete  Return to The Dragon's Reach, Part 1 and Part 2 achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 10
+   },
+   {
+    "count": 5,
+    "points": 0
+   },
+   {
+    "count": 7,
+    "points": 0
+   },
+   {
+    "count": 9,
+    "points": 15
+   }
+  ]
+ }
+}

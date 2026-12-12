@@ -1,0 +1,63 @@
+{
+ "key": "api:/v2/items:89989",
+ "request": {
+  "api": "/v2/items",
+  "id": "89989"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Dragonsblood Pistol",
+  "description": "A pistol roughly forged from Brand crystal using techniques learned from Forge Master Hilina.",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "default_skin": 8611,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 89989,
+  "chat_link": "[&AgGFXwEA]",
+  "icon": "https://render.guildwars2.com/file/7AE295B597CC6C6D923E0EFCF90F31CA5DDE764D/2083214.png",
+  "details": {
+   "type": "Pistol",
+   "damage_type": "Choking",
+   "min_power": 876,
+   "max_power": 1029,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 56
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 102
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

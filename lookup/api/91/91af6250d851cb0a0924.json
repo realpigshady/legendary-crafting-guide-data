@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:86376",
+ "request": {
+  "api": "/v2/items",
+  "id": "86376"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Astral Knobkerrie",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 7838,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86376,
+  "chat_link": "[&AgFoUQEA]",
+  "icon": "https://render.guildwars2.com/file/A806995E05A82DC601D101F8300CB3F1919DFA98/1894579.png",
+  "details": {
+   "type": "Mace",
+   "damage_type": "Physical",
+   "min_power": 895,
+   "max_power": 1010,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 102
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 56
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

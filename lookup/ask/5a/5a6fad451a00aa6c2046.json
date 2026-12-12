@@ -1,0 +1,1465 @@
+{
+ "key": "ask:[[Has vendor::Yasna]]|?Sells item|?Has item cost|?Has requirement|limit=100",
+ "request": {
+  "ask": "[[Has vendor::Yasna]]|?Sells item|?Has item cost|?Has requirement|limit=100"
+ },
+ "fetched": "2026-12-08T13:48:29Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Yasna#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Vision of Equipment: Astral Weapons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vision_of_Equipment:_Astral_Weapons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has requirement": []
+     },
+     "fulltext": "Yasna#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Beacon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Beacon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Harbinger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Harbinger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Cleaver",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Cleaver",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Razor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Razor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Avenger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Avenger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Orrery",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Orrery",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Knobkerrie",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Knobkerrie",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Disk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Disk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Khopesh",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Khopesh",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Apparatus",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Apparatus",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Kralkatite Ingot",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Kralkatite_Ingot",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Scepter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Scepter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Spire",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Spire",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Longbow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Longbow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Short Bow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Short_Bow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Revolver",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Revolver",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Cannon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Cannon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Beacon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Beacon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Harbinger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Harbinger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Cleaver",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Cleaver",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Razor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Razor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Apparatus",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Apparatus",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Avenger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Avenger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Orrery",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Orrery",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor32": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Knobkerrie",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Knobkerrie",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor32",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor32",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Disk",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Disk",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor34": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Stellar Khopesh",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stellar_Khopesh",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research",
+       "Astral Purification"
+      ]
+     },
+     "fulltext": "Yasna#vendor34",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor34",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Scepter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Scepter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Spire",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Spire",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Longbow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Longbow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Short Bow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Short_Bow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Revolver",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Revolver",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Yasna#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Astral Cannon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Astral_Cannon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Kralkatite Ore"
+         ]
+        }
+       }
+      ],
+      "Has requirement": [
+       "Brandstone Research"
+      ]
+     },
+     "fulltext": "Yasna#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Yasna#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "ebaaa08e97fb29eddd51221e2a5fa9db",
+    "count": 34,
+    "offset": 0,
+    "source": "",
+    "time": "0.169541"
+   }
+  }
+ }
+}

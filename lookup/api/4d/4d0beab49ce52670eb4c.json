@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:13556",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "13556"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 13556,
+  "type": "Rifle",
+  "output_item_id": 97267,
+  "output_item_count": 1,
+  "time_to_craft_ms": 2000,
+  "disciplines": [
+   "Huntsman"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 97598,
+    "count": 1
+   },
+   {
+    "item_id": 96040,
+    "count": 1
+   },
+   {
+    "item_id": 95913,
+    "count": 1
+   },
+   {
+    "item_id": 96088,
+    "count": 100
+   }
+  ],
+  "chat_link": "[&CfQ0AAA=]",
+  "guild_ingredients": []
+ }
+}

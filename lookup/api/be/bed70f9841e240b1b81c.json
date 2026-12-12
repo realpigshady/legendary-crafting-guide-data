@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:75259",
+ "request": {
+  "api": "/v2/items",
+  "id": "75259"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Venom",
+  "description": "Unlocks all recipes needed to craft Venom.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75259,
+  "chat_link": "[&AgH7JQEA]",
+  "icon": "https://render.guildwars2.com/file/593C1FA6EC60BC403AEFE64DAE09BA096BDE981A/849328.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10377,
+   "extra_recipe_ids": [
+    11254,
+    11347
+   ]
+  }
+ }
+}

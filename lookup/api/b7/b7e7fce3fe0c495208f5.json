@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:73919",
+ "request": {
+  "api": "/v2/items",
+  "id": "73919"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Hunter",
+  "description": "Unlocks all recipes needed to craft The Hunter.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73919,
+  "chat_link": "[&AgG/IAEA]",
+  "icon": "https://render.guildwars2.com/file/B2185DEB0847396E0902B24A03A8CA36589F46A1/849300.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10276,
+   "extra_recipe_ids": [
+    10820,
+    11587
+   ]
+  }
+ }
+}

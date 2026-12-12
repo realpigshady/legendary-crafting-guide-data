@@ -1,0 +1,75 @@
+{
+ "key": "api:/v2/items:86354",
+ "request": {
+  "api": "/v2/items",
+  "id": "86354"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Stellar Orrery",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 0,
+  "default_skin": 7876,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86354,
+  "chat_link": "[&AgFSUQEA]",
+  "icon": "https://render.guildwars2.com/file/260A0E0ED34F740CAB02DE25AD061A1C04B2BB60/1894577.png",
+  "details": {
+   "type": "Hammer",
+   "damage_type": "Physical",
+   "min_power": 1034,
+   "max_power": 1166,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    },
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 717.024,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 215
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 118
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 215
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 118
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

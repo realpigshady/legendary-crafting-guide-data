@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/items:103846",
+ "request": {
+  "api": "/v2/items",
+  "id": "103846"
+ },
+ "fetched": "2026-12-10T01:03:02Z",
+ "source": "api",
+ "reply": {
+  "name": "Discounted Shard of Janthir Syntri",
+  "description": "Used in the crafting of Janthir Wilds legendary items.\n\nPurchased from Janthir Syntri Renown Heart vendors or from the Trading Post.\n\n<c=#Warning>Purchase Limit is shared with the non-discounted Shards of Janthir Syntri from this vendor.</c>",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 640,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 103846,
+  "chat_link": "[&AgGmlQEA]",
+  "icon": "https://render.guildwars2.com/file/59E1E1DC15232E1E7CADED9E68C66B04B5FCA27C/3441850.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

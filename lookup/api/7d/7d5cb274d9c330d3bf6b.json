@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/items:38375",
+ "request": {
+  "api": "/v2/items",
+  "id": "38375"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Giver's Bronze Rifle",
+  "description": "",
+  "type": "Weapon",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 30,
+  "default_skin": 4076,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 38375,
+  "chat_link": "[&AgHnlQAA]",
+  "icon": "https://render.guildwars2.com/file/167018D742BBF5120BE4ACE80DE5B049089D20F2/62700.png",
+  "details": {
+   "type": "Rifle",
+   "damage_type": "Physical",
+   "min_power": 201,
+   "max_power": 245,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 63.488,
+   "infix_upgrade": {
+    "id": 1031,
+    "attributes": [
+     {
+      "attribute": "ConditionDuration",
+      "modifier": 22
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

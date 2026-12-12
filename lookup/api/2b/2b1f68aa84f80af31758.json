@@ -1,0 +1,48 @@
+{
+ "key": "api:/v2/achievements:7800",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "7800"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 7800,
+  "name": "Inner Nayos Mastery II",
+  "description": "Now it's more of a dream and less of a nightmare.",
+  "requirement": "Complete achievements throughout Nyedra Surrounds in Inner Nayos.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "CategoryDisplay",
+   "MoveToTop",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 7,
+    "points": 0
+   },
+   {
+    "count": 14,
+    "points": 5
+   },
+   {
+    "count": 21,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 101595,
+    "count": 1
+   },
+   {
+    "type": "Mastery",
+    "region": "Sky",
+    "id": 753
+   }
+  ]
+ }
+}

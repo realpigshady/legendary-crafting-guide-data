@@ -1,0 +1,16 @@
+{
+ "_note": "Queue D9 (DATA_HANDOVER 36, rule R25), 2026-12-10: recipe sheets that are researched but not linked yet, because the addon would plan them wrongly. Not read by the builder. Ids and taught recipes: official API (details.recipe_id and extra_recipe_ids, achievement rewards); prices, sellers and what a chest holds: wiki vendor and contents rows (lookup cache, 2026-12-10). To link a sheet, move it to config/audit_sources.json (extra_nodes and recipe_sheets). Only recipes the pack crafts are listed under teaches. 2026-12-12 (Data): all 100 waiting sheets are linked (the 85 of several_recipes and the 15 of cheapest_leaves_part: 14 superior sigil sheets and Relic of the Sunless) now that the addon plans them (Planner D9 follow-ups on addon main); the groups stay for any later sheet that has to wait.",
+ "part_left_to_player": {
+  "_why": "The craft needs a part nothing in the data makes (no_source_for, every strategy) or a part Cheapest leaves to the player because only the Trading Post sells it (left_in_cheapest). Behind a sheet the crafted item itself may be left to the player, so the plan drops the whole craft with its other materials instead of that one part (addon src/plan/v2/Engine.cpp, unlimitedCand: !UnlockOf(s)). Branch data-36-waiting links these 38 and the two of trading_post_only, for Planner's test.",
+  "sheets": []
+ },
+ "trading_post_only": {
+  "_why": "Cheapest buys nothing on the Trading Post: it leaves the sheet to the player and crafts anyway, which CheckLimits R25 fails (Orrax Manifested).",
+  "sheets": []
+ },
+ "several_recipes": {
+  "_why": "One sheet teaches several recipes of the pack; the addon buys one sheet per recipe (src/plan/Pack.cpp, AddRecipeSheets).",
+  "sheets": [],
+  "_planner_2026_12_12": "Planner D9 follow-ups (data branch planner-d9-waiting, gated and merged into data main 2026-12-12): the 12 sheets of Hobbs whose every recipe other sheets teach and the free Recipe: Legendary Inscription are linked; a recipe several sheets teach goes on its craft as recipe_sheets (any of these sheets; addon Pack.cpp AddRecipeSheets)."
+ }
+}

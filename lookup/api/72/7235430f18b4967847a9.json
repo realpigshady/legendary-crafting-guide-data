@@ -1,0 +1,122 @@
+{
+ "key": "api:/v2/achievements:5351",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5351"
+ },
+ "fetched": "2026-12-10T14:08:41Z",
+ "source": "api",
+ "reply": {
+  "id": 5351,
+  "name": "Master of the Storms",
+  "description": "",
+  "requirement": "Unlock all  Charged Stormcaller Weapon skins in your wardrobe.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 9488
+   },
+   {
+    "type": "Skin",
+    "id": 9489
+   },
+   {
+    "type": "Skin",
+    "id": 9513
+   },
+   {
+    "type": "Skin",
+    "id": 9506
+   },
+   {
+    "type": "Skin",
+    "id": 9536
+   },
+   {
+    "type": "Skin",
+    "id": 9516
+   },
+   {
+    "type": "Skin",
+    "id": 9527
+   },
+   {
+    "type": "Skin",
+    "id": 9512
+   },
+   {
+    "type": "Skin",
+    "id": 9534
+   },
+   {
+    "type": "Skin",
+    "id": 9517
+   },
+   {
+    "type": "Skin",
+    "id": 9533
+   },
+   {
+    "type": "Skin",
+    "id": 9485
+   },
+   {
+    "type": "Skin",
+    "id": 9511
+   },
+   {
+    "type": "Skin",
+    "id": 9508
+   },
+   {
+    "type": "Skin",
+    "id": 9499
+   },
+   {
+    "type": "Skin",
+    "id": 9510
+   }
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 1
+   },
+   {
+    "count": 4,
+    "points": 3
+   },
+   {
+    "count": 6,
+    "points": 3
+   },
+   {
+    "count": 8,
+    "points": 5
+   },
+   {
+    "count": 10,
+    "points": 5
+   },
+   {
+    "count": 12,
+    "points": 8
+   },
+   {
+    "count": 14,
+    "points": 10
+   },
+   {
+    "count": 16,
+    "points": 15
+   }
+  ]
+ }
+}

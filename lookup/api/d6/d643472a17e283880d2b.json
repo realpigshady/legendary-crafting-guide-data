@@ -1,0 +1,59 @@
+{
+ "key": "api:/v2/items:72686",
+ "request": {
+  "api": "/v2/items",
+  "id": "72686"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Ebony Orichalcum Earring",
+  "description": "",
+  "type": "Trinket",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 330,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72686,
+  "chat_link": "[&AgHuGwEA]",
+  "icon": "https://render.guildwars2.com/file/AE94AD05E9296F38C3F068627C57E353765A02E7/1203065.png",
+  "details": {
+   "type": "Accessory",
+   "infusion_slots": [],
+   "attribute_adjustment": 213.4,
+   "infix_upgrade": {
+    "id": 1111,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 64
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 64
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 35
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 35
+     }
+    ]
+   },
+   "suffix_item_id": 76765,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

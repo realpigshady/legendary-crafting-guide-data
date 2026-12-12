@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13286",
+ "request": {
+  "api": "/v2/items",
+  "id": "13286"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Malachite Copper Stud",
+  "description": "",
+  "type": "Trinket",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 25,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13286,
+  "chat_link": "[&AgHmMwAA]",
+  "icon": "https://render.guildwars2.com/file/E0E02D0F0F9CBBF590392777391AD3E0C5FE706B/340134.png",
+  "details": {
+   "type": "Accessory",
+   "infusion_slots": [],
+   "attribute_adjustment": 19.84,
+   "infix_upgrade": {
+    "id": 140,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 7
+     }
+    ]
+   },
+   "suffix_item_id": 24466,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

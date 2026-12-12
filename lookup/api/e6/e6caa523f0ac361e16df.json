@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12870",
+ "request": {
+  "api": "/v2/items",
+  "id": "12870"
+ },
+ "fetched": "2026-12-08T13:54:37Z",
+ "source": "api",
+ "reply": {
+  "name": "Orichalcum Sword Blade",
+  "description": "Used to craft Swords.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12870,
+  "chat_link": "[&AgFGMgAA]",
+  "icon": "https://render.guildwars2.com/file/65A82B78415563523AE9C3E4CD22767A58346518/340024.png"
+ }
+}

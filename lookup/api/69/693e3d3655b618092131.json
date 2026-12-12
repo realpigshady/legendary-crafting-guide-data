@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:99961",
+ "request": {
+  "api": "/v2/items",
+  "id": "99961"
+ },
+ "fetched": "2026-12-08T23:12:54Z",
+ "source": "api",
+ "reply": {
+  "name": "Wizard's Vault Daily Completion Chest",
+  "description": "Contains 1 Essence of Luck, 1 gold, and 20 Astral Acclaim. Includes PvP and WvW Reward Track bonuses for up to four completed daily competitive tasks.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 99961,
+  "chat_link": "[&AgF5hgEA]",
+  "icon": "https://render.guildwars2.com/file/BE19C537BE63BA0E40593CB014C605576B37B8D1/1423781.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

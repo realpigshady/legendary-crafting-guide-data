@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13353",
+ "request": {
+  "api": "/v2/items",
+  "id": "13353"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Pearl Copper Ring",
+  "description": "",
+  "type": "Trinket",
+  "level": 15,
+  "rarity": "Fine",
+  "vendor_value": 30,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13353,
+  "chat_link": "[&AgEpNAAA]",
+  "icon": "https://render.guildwars2.com/file/B86C9D0425335B1F5EDC0FA736F3F9D17B781EEE/340165.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 23.808,
+   "infix_upgrade": {
+    "id": 175,
+    "attributes": [
+     {
+      "attribute": "Healing",
+      "modifier": 8
+     }
+    ]
+   },
+   "suffix_item_id": 24500,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

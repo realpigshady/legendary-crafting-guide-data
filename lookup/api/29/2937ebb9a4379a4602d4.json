@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:89541",
+ "request": {
+  "api": "/v2/items",
+  "id": "89541"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Dragonsblood Weapon Recipe Book",
+  "description": "Double-click to choose a recipe for crafting gear with the Diviner's stat combination.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 89541,
+  "chat_link": "[&AgHFXQEA]",
+  "icon": "https://render.guildwars2.com/file/D2E203D80177DBEF0853033032EDDFC7B050B834/904657.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

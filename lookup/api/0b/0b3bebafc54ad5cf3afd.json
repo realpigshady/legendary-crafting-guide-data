@@ -1,0 +1,54 @@
+{
+ "key": "api:/v2/items:45925",
+ "request": {
+  "api": "/v2/items",
+  "id": "45925"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Opal Mithril Earring",
+  "description": "",
+  "type": "Trinket",
+  "level": 75,
+  "rarity": "Fine",
+  "vendor_value": 78,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 45925,
+  "chat_link": "[&AgFlswAA]",
+  "icon": "https://render.guildwars2.com/file/D967E8DD9CF6575498243D6DE8116AEC70B22BDE/340206.png",
+  "details": {
+   "type": "Accessory",
+   "infusion_slots": [],
+   "attribute_adjustment": 146.8,
+   "infix_upgrade": {
+    "id": 753,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 37
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 51
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 37
+     }
+    ]
+   },
+   "suffix_item_id": 24521,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

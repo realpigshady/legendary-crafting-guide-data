@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5971",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5971"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5971,
+  "name": "Ore Miner: Bjora Marches",
+  "description": "",
+  "requirement": "Mine ore  times in Bjora Marches.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 30,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68137,
+    "count": 3
+   }
+  ]
+ }
+}

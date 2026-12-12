@@ -1,0 +1,71 @@
+{
+ "key": "api:/v2/items:47067",
+ "request": {
+  "api": "/v2/items",
+  "id": "47067"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Mathilde's Warhammer",
+  "description": "<c=@flavor>Crafted in the style of the ancient Kurzick weaponsmith, Mathilde.</c>",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 10000,
+  "default_skin": 4232,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 47067,
+  "chat_link": "[&AgHbtwAA]",
+  "icon": "https://render.guildwars2.com/file/396D663DF0730E9579AF5D3AD9B499EE06E462D8/631953.png",
+  "details": {
+   "type": "Hammer",
+   "damage_type": "Physical",
+   "min_power": 1034,
+   "max_power": 1166,
+   "defense": 0,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    },
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 717.024,
+   "infix_upgrade": {
+    "id": 754,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 179
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 179
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 251
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

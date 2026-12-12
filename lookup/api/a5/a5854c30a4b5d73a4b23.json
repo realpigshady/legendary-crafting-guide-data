@@ -1,0 +1,74 @@
+{
+ "key": "api:/v2/achievements:2483",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2483"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2483,
+  "name": "Kraitkin I: The Experimental Trident",
+  "description": "Versatile, flexible, and strong; tentacles invoke a feeling of strangeness and otherworldliness. Meditate on the virtues of such tentacled beasts as wind riders and jellyfish as you take your first steps in attaining the legendary precursor Venom.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 72906,
+    "text": "Harvested from the Reef Riders of Southsun Cove."
+   },
+   {
+    "type": "Item",
+    "id": 71682,
+    "text": "Harvested from the Breeze Riders of Maguuma Jungle and Ascalon."
+   },
+   {
+    "type": "Item",
+    "id": 77224,
+    "text": "Harvested from the Dune Soarer in Dry Top."
+   },
+   {
+    "type": "Item",
+    "id": 75121,
+    "text": "Harvested from the Wind Riders of the Maguuma Wastes and Ascalon."
+   },
+   {
+    "type": "Item",
+    "id": 71476,
+    "text": "Harvested from the Irukandji of the Solid Ocean Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 73066,
+    "text": "Harvested from the common Jellyfish of Central Tyria."
+   },
+   {
+    "type": "Item",
+    "id": 75150,
+    "text": "Harvested from the Arctic Jellyfish of Frostgorge Sound, Snowden Drifts, and Lornar's Pass."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 7,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 75599,
+    "count": 1
+   }
+  ]
+ }
+}

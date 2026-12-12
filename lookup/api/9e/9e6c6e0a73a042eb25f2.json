@@ -1,0 +1,63 @@
+{
+ "key": "api:/v2/items:89651",
+ "request": {
+  "api": "/v2/items",
+  "id": "89651"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Dragonsblood Axe",
+  "description": "An axe roughly forged from Brand crystal using techniques learned from Forge Master Hilina.",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "default_skin": 8596,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 89651,
+  "chat_link": "[&AgEzXgEA]",
+  "icon": "https://render.guildwars2.com/file/02F9A43AC33FCB1BD2032549BB3D402BB7B5D408/2083193.png",
+  "details": {
+   "type": "Axe",
+   "damage_type": "Choking",
+   "min_power": 857,
+   "max_power": 1048,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 56
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 102
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

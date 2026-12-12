@@ -1,0 +1,109 @@
+{
+ "key": "api:/v2/achievements:2177",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2177"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2177,
+  "name": "The Moot I: The Experimental Mace",
+  "description": "First comes the hunt—the matching of martial prowess against the bestial cunning. Mighty creatures roam the land, and as you stalk them, consider their place, in these initial steps to creating the legendary precursor known as The Energizer. Hurry! Before someone gets eaten!",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 74553,
+    "text": "Dropped by Cave Trolls found in caves around Central Tyria."
+   },
+   {
+    "type": "Item",
+    "id": 75489,
+    "text": "Dropped by colocals found in Dry Top and Harathi Hinterlands."
+   },
+   {
+    "type": "Item",
+    "id": 76913,
+    "text": "Dropped by the Veteran Giant Devourer in Ascalon."
+   },
+   {
+    "type": "Item",
+    "id": 70427,
+    "text": "Dropped by the Reef Shark in Sawtooth Bay at Southsun Cove."
+   },
+   {
+    "type": "Item",
+    "id": 72799,
+    "text": "Dropped by Ice Wurms in the Shiverpeaks."
+   },
+   {
+    "type": "Item",
+    "id": 73197,
+    "text": "Dropped by the Jellyfish Beast in the Aquatic Ruins Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75859,
+    "text": "Dropped by the Karka Queen in Southsun Cove."
+   },
+   {
+    "type": "Item",
+    "id": 71009,
+    "text": "Dropped by an Ice Drake Broodmother in the Shiverpeaks or Fireheart Rise."
+   },
+   {
+    "type": "Item",
+    "id": 73500,
+    "text": "Dropped by the Marsh Drake Broodmother in Metrica Province."
+   },
+   {
+    "type": "Item",
+    "id": 74792,
+    "text": "Dropped by the Reef Drake Broodmother in Southsun Cove."
+   },
+   {
+    "type": "Item",
+    "id": 71657,
+    "text": "Dropped by a Risen Drake Broodmother in Orr."
+   },
+   {
+    "type": "Item",
+    "id": 77023,
+    "text": "Dropped by a River Drake Broodmother in Kryta or Ascalon."
+   },
+   {
+    "type": "Item",
+    "id": 77126,
+    "text": "Dropped by the Rock Drake Broodmother in the Plains of Ashford."
+   },
+   {
+    "type": "Item",
+    "id": 72888,
+    "text": "Dropped by a Salamander Drake Broodmother in Ascalon or Dry Top."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 14,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 74731,
+    "count": 1
+   }
+  ]
+ }
+}

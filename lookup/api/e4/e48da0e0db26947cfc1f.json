@@ -1,0 +1,109 @@
+{
+ "key": "api:/v2/achievements:2498",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2498"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2498,
+  "name": "Quip II: The Perfected Pistol",
+  "description": "Your first attempt at crafting the legendary precursor Chaos Gun has been modestly successful but has not yet yielded the weapon you ultimately desire. This journey has only just begun. Find a teacher, research your procedures, and hone your skills before you try a second time.",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 73698,
+    "text": "Speak to a Master Huntsman to learn his needs for the war effort."
+   },
+   {
+    "type": "Item",
+    "id": 70415,
+    "text": "Speak to a Master Huntsman to discover the art of woodworking."
+   },
+   {
+    "type": "Item",
+    "id": 76720,
+    "text": "Speak to a Master Huntsman to discover the secret to balancing a pistol frame."
+   },
+   {
+    "type": "Item",
+    "id": 74418,
+    "text": "Speak to a Master Huntsman to discover the art of forging."
+   },
+   {
+    "type": "Item",
+    "id": 71778,
+    "text": "Speak to a Master Huntsman to learn the secret to weighting a barrel."
+   },
+   {
+    "type": "Item",
+    "id": 74803,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics."
+   },
+   {
+    "type": "Item",
+    "id": 74271,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics."
+   },
+   {
+    "type": "Item",
+    "id": 70623,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics."
+   },
+   {
+    "type": "Item",
+    "id": 70725,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics."
+   },
+   {
+    "type": "Item",
+    "id": 71378,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics."
+   },
+   {
+    "type": "Item",
+    "id": 76176,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics."
+   },
+   {
+    "type": "Item",
+    "id": 75302,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 75846,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 13,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 76235,
+    "count": 1
+   }
+  ]
+ }
+}

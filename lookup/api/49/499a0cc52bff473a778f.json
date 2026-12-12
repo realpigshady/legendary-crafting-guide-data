@@ -1,0 +1,114 @@
+{
+ "key": "api:/v2/achievements:2420",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2420"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2420,
+  "name": "Twilight I: The Experimental Nightsword",
+  "description": "All things must end, all kingdoms must perish, and every day must finish in the fall of night. Consider the finality of all things by meditating on the transience of power and glory throughout Tyria, all in order to take your first steps in creating the legendary precursor known as Dusk.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 76644,
+    "text": "A gift from the ghost of Elise after helping Fen visit her grave in the Bonerattler Caverns of Harathi Hinterlands."
+   },
+   {
+    "type": "Item",
+    "id": 71212,
+    "text": "Cleanse the Cathedral of Zephyrs in Malchor's Leap and loot this from the chest."
+   },
+   {
+    "type": "Item",
+    "id": 72972,
+    "text": "Visit the Vizier's Tower, where the fall of Orr originated, and loot this from the chest there."
+   },
+   {
+    "type": "Item",
+    "id": 72431,
+    "text": "Read about the end of the Ascalonian human civilization at the Shards of War in the Plains of Ashford."
+   },
+   {
+    "type": "Item",
+    "id": 75711,
+    "text": "Examine the wreckage of the Breachmaker in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 70908,
+    "text": "Examine the wreckage of the clockwork marionette in Lornar's Pass."
+   },
+   {
+    "type": "Item",
+    "id": 77184,
+    "text": "Experience the meltdown of the Thaumanova Reactor in the Fractals of the Mists, and loot this from the chest."
+   },
+   {
+    "type": "Item",
+    "id": 73742,
+    "text": "Experience the end of Mai Trin in the Fractals of the Mists, and loot this from her chest."
+   },
+   {
+    "type": "Item",
+    "id": 72876,
+    "text": "Experience the end of the Molten Alliance Leaders in the Fractals of the Mists, and loot this from their chest."
+   },
+   {
+    "type": "Item",
+    "id": 76260,
+    "text": "Defeat the Toxic Alchemist in Kessex Hills and loot this from her corpse."
+   },
+   {
+    "type": "Item",
+    "id": 76591,
+    "text": "Sink the Ash Horizon in Sparkfly Fen."
+   },
+   {
+    "type": "Item",
+    "id": 73401,
+    "text": "Destroy the Inquest research facility at Bauxite Alchemicals in Malchor's Leap, and loot this from the chest there."
+   },
+   {
+    "type": "Item",
+    "id": 77094,
+    "text": "Defeat Taidha Covington in Bloodtide Coast and loot this from her chest."
+   },
+   {
+    "type": "Item",
+    "id": 74649,
+    "text": "Defeat the Harathi Overlord in Kessex Hills and loot this from his corpse."
+   },
+   {
+    "type": "Item",
+    "id": 72104,
+    "text": "Defeat the Modniir Ulgoth in Harathi Hinterlands and loot this from his chest."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 15,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 74838,
+    "count": 1
+   }
+  ]
+ }
+}

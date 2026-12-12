@@ -1,0 +1,58 @@
+{
+ "key": "api:/v2/items:46053",
+ "request": {
+  "api": "/v2/items",
+  "id": "46053"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Assassin's Godskull Targe",
+  "description": "<c=@flavor>Handcrafted in the style of the greatest grawl artisans</c>",
+  "type": "Weapon",
+  "level": 65,
+  "rarity": "Rare",
+  "vendor_value": 165,
+  "default_skin": 3935,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 46053,
+  "chat_link": "[&AgHlswAA]",
+  "icon": "https://render.guildwars2.com/file/80CDE4EC26EAFA2BF76CBCB40A9A32B94935C91D/68492.png",
+  "details": {
+   "type": "Shield",
+   "damage_type": "Physical",
+   "min_power": 549,
+   "max_power": 620,
+   "defense": 40,
+   "infusion_slots": [],
+   "attribute_adjustment": 224.136,
+   "infix_upgrade": {
+    "id": 753,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 56
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 78
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 56
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

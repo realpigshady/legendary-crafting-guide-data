@@ -1,0 +1,35 @@
+{
+ "key": "api:/v2/achievements:7831",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "7831"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 7831,
+  "name": "Secrets of the Obscure: The Realm of Dreams Mastery",
+  "description": "",
+  "requirement": "Complete  Secrets of the Obscure: The Realm of Dreams achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 12,
+    "points": 6
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 101595,
+    "count": 1
+   }
+  ]
+ }
+}

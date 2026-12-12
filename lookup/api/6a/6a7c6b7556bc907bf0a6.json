@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:87217",
+ "request": {
+  "api": "/v2/items",
+  "id": "87217"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Handwoven Olmakhan Bandolier",
+  "description": "24 slots. If possible, containers and consumable items will fill this box before other empty spaces. The contents of this box will not move when inventory is sorted.",
+  "type": "Bag",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 192,
+  "game_types": [
+   "Pvp",
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "DeleteWarning",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 87217,
+  "chat_link": "[&AgGxVAEA]",
+  "icon": "https://render.guildwars2.com/file/E676A6C2176DE1D5CD6BA61FE11AD0ABB2725108/1947048.png",
+  "details": {
+   "no_sell_or_sort": false,
+   "size": 24
+  }
+ }
+}

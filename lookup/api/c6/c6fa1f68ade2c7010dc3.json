@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:3165",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "3165"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 3165,
+  "type": "Component",
+  "output_item_id": 19638,
+  "output_item_count": 1,
+  "time_to_craft_ms": 5000,
+  "disciplines": [
+   "Chef"
+  ],
+  "min_rating": 400,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 20323,
+    "count": 100
+   },
+   {
+    "item_id": 24522,
+    "count": 100
+   },
+   {
+    "item_id": 24277,
+    "count": 250
+   },
+   {
+    "item_id": 19669,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CV0MAAA=]",
+  "guild_ingredients": []
+ }
+}

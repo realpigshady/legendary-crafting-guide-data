@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:74290",
+ "request": {
+  "api": "/v2/items",
+  "id": "74290"
+ },
+ "fetched": "2026-12-10T12:39:05Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Exalted Warhorn Core",
+  "description": "Used to craft Auric weapons.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 128,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 74290,
+  "chat_link": "[&AgEyIgEA]",
+  "icon": "https://render.guildwars2.com/file/54269235C84EC75ABAA8CA03CEA810BD6DFEFA73/849308.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11500
+  }
+ }
+}

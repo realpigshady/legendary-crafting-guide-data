@@ -1,0 +1,314 @@
+{
+ "key": "api:/v2/achievements:2268",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2268"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 2268,
+  "name": "Astralaria IV: The Cosmos",
+  "description": "The heavens have aligned to support you in your quest! Chart their places within the heavens to discern their wisdom, and defeat the Elder Dragons and their spawn that threaten the world. Complete these tasks, and earn the Gift of the Cosmos, the penultimate step in attaining the legendary axe known as Astralaria.",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 74607,
+    "text": "Take the Sextant, Astrolabe, Incomplete Star Charts, and Star Charter's Bag along with Ogden's Notes to the Durmand Priory, and use the Cartographer's Workbench to create the Celestial Cartographer's Gear."
+   },
+   {
+    "type": "Item",
+    "id": 74008,
+    "text": "Take the Counterweighting Mechanism, Dredge Cogs, Magnification Lens, and Hollow Saurian Bone to the Durmand Priory and use the Cartographer's Workbench to craft a Sextant."
+   },
+   {
+    "type": "Item",
+    "id": 73886,
+    "text": "Take the Ancient Charting Device, Ancient Planetarium Slide, Finely Tuned Watchwork Mechanism, and Flawless Ancient Karka Husk to the Durmand Priory and use the Cartographer's Workbench to craft an Astrolabe."
+   },
+   {
+    "type": "Item",
+    "id": 76841,
+    "text": "Found in the chest inside the treasure room of the Collapsed Observatory in Kessex Hills."
+   },
+   {
+    "type": "Item",
+    "id": 73153,
+    "text": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 70965,
+    "text": ""
+   },
+   {
+    "type": "Item",
+    "id": 71208,
+    "text": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 75885,
+    "text": "Found by looting the Champion Dredge Commissar at Tribulation Rift in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 70444,
+    "text": "Found by looting the Eye of Zhaitan while helping the Pact capture the Promenade of the Gods in Cursed Shore."
+   },
+   {
+    "type": "Item",
+    "id": 76181,
+    "text": "Occasionally looted from saurians in Auric Basin."
+   },
+   {
+    "type": "Item",
+    "id": 75641,
+    "text": "Found in the chest after defeating the statue of Dwayna located at the Cathedral of Zephyrs in Malchor's Leap."
+   },
+   {
+    "type": "Item",
+    "id": 70499,
+    "text": "Found in chest after defeating the Legendary Risen High Wizard in Cursed Shore."
+   },
+   {
+    "type": "Item",
+    "id": 72422,
+    "text": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 76589,
+    "text": "Found in the chest after defeating the Legendary Karka Queen in Southsun Cove."
+   },
+   {
+    "type": "Item",
+    "id": 72583,
+    "text": "Occasionally found while looting a krait's possessions."
+   },
+   {
+    "type": "Item",
+    "id": 75147,
+    "text": "Looted from the Mossman in the Swampland Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 72052,
+    "text": "Found in the treasure room of the Windy Cave in Lornar's Pass."
+   },
+   {
+    "type": "Item",
+    "id": 75279,
+    "text": "Speak with Ogden in the Durmand Priory in Lornar's Pass to get his notes."
+   },
+   {
+    "type": "Item",
+    "id": 75587,
+    "text": "Take the long way around to loot this from the Grand Chest near Fryxx in Straits of Devastation."
+   },
+   {
+    "type": "Item",
+    "id": 71955,
+    "text": "Found in the chest at the end of the Aetherblade Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 76393,
+    "text": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 70806,
+    "text": "Combine the four human star charts into the Human Constellation Chapter."
+   },
+   {
+    "type": "Item",
+    "id": 75810,
+    "text": "During the night, use the Celestial Cartographer's Gear near the chest at the top of the Vizier's Tower in the Straits of Devastation to chart the human constellation Eye of Grenth."
+   },
+   {
+    "type": "Item",
+    "id": 77205,
+    "text": "During the night, use the Celestial Cartographer's Gear near the Sylvan Chest after uncovering the secrets of the hidden garden in Mount Maelstrom to chart the human constellation, Gnarl of Melandru."
+   },
+   {
+    "type": "Item",
+    "id": 73899,
+    "text": "During the night, use the Celestial Cartographer's Gear at Balthazar's Rest in Auric Basin."
+   },
+   {
+    "type": "Item",
+    "id": 71762,
+    "text": "During the night, use the Celestial Cartographer's Gear in the Ossan Quarter of Divinity's Reach."
+   },
+   {
+    "type": "Item",
+    "id": 72522,
+    "text": "Combine the four charr star charts into the Charr Constellation Chapter."
+   },
+   {
+    "type": "Item",
+    "id": 72675,
+    "text": "Use the Celestial Cartographer's Gear near the chest after completing the Urban Battleground Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75403,
+    "text": "During the night, use the Celestial Cartographer's Gear near the chest at the end of Wall Breach Blitz in Diessa Plateau."
+   },
+   {
+    "type": "Item",
+    "id": 70445,
+    "text": "During the night, use the Celestial Cartographer's Gear at Steeleye Span in Blazeridge Steppes."
+   },
+   {
+    "type": "Item",
+    "id": 72841,
+    "text": "During the night, climb up to the canopy in Verdant Brink to the Pact wreckage above Stonetwist Paths and use the Celestial Cartographer's Gear near the Maguuma Mastery Insight."
+   },
+   {
+    "type": "Item",
+    "id": 70710,
+    "text": "Combine the four norn star charts into the Norn Constellation Chapter."
+   },
+   {
+    "type": "Item",
+    "id": 73159,
+    "text": "During the night, use the Celestial Cartographer's Gear near Shifting Waves, who stands in Snow Climb at Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 74892,
+    "text": "During the night, use the Celestial Cartographer's Gear near the chest of the Griffonrook Run in Lornar's Pass."
+   },
+   {
+    "type": "Item",
+    "id": 76864,
+    "text": "During the night, use the Celestial Cartographer's Gear near the chest of the Tribulation Rift Scaffolding in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 71088,
+    "text": "During the night, use the Celestial Cartographer's Gear near the chest at the Shattered Ice Ruins in Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 72382,
+    "text": "Combine the Magic of the Elder Dragons, Power of the Ley Lines, Energy from the Mists, and a Vision Crystal to create the Cosmic Power."
+   },
+   {
+    "type": "Item",
+    "id": 72387,
+    "text": "After gathering the four elder dragons' magic, combine them into the Magic of the Elder Dragons."
+   },
+   {
+    "type": "Item",
+    "id": 76677,
+    "text": "Obtained from the chest after defeating Tequatl the Sunless in Sparkfly Fen."
+   },
+   {
+    "type": "Item",
+    "id": 72122,
+    "text": "Obtained from the chest after defeating Claw of Jormag in Frostgorge Sound."
+   },
+   {
+    "type": "Item",
+    "id": 74429,
+    "text": "Obtained from the chest after defeating the Shatterer in Blazeridge Steppes."
+   },
+   {
+    "type": "Item",
+    "id": 74692,
+    "text": "Obtained from the chest after defeating Mordremoth in Dragon's Stand."
+   },
+   {
+    "type": "Item",
+    "id": 70696,
+    "text": "Combine the four energies to create the Power of the Ley Lines."
+   },
+   {
+    "type": "Item",
+    "id": 76037,
+    "text": "Energy gathered from earning a rank of silver or better in the Ley-Line Run adventure in Tangled Depths."
+   },
+   {
+    "type": "Item",
+    "id": 74417,
+    "text": "Energy gathered while ley-line gliding through the Ley-Line Confluence in Tangled Depths."
+   },
+   {
+    "type": "Item",
+    "id": 73313,
+    "text": "Energy gathered by earning rank silver or better in the Wings of Gold adventure located inside Auric Basin."
+   },
+   {
+    "type": "Item",
+    "id": 73438,
+    "text": "Energy gathered from communing with the hero challenge point near Serenity's Cove in Dragon's Stand."
+   },
+   {
+    "type": "Item",
+    "id": 71594,
+    "text": "Combine the four Mists energies to create the Energy from the Mists."
+   },
+   {
+    "type": "Item",
+    "id": 72397,
+    "text": "An artifact full of Mists energy found in the chest after defeating the Jade Maw in the Solid Ocean Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 73942,
+    "text": "Mists energy found by communing with the Temple of Ages hero challenge in Queensdale."
+   },
+   {
+    "type": "Item",
+    "id": 75410,
+    "text": "A wisp of Foefire and Mists energy occasionally found when killing those cursed by the Foefire."
+   },
+   {
+    "type": "Item",
+    "id": 76882,
+    "text": "An artifact laced with Mists energy, granted by Sage Salim in the Forgotten City of Tarir in Auric Basin after training the Exalted Acceptance Mastery ability."
+   },
+   {
+    "type": "Item",
+    "id": 72051,
+    "text": "Purchased from Grandmaster Craftsman Hobbs after training the Scholar of Secrets ability in the Legendary Crafting Mastery Track."
+   },
+   {
+    "type": "Item",
+    "id": 71426,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 54,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 72083,
+    "count": 1
+   }
+  ]
+ }
+}

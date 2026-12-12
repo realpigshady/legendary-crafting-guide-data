@@ -1,0 +1,63 @@
+{
+ "key": "api:/v2/items:89486",
+ "request": {
+  "api": "/v2/items",
+  "id": "89486"
+ },
+ "fetched": "2026-12-08T13:48:22Z",
+ "source": "api",
+ "reply": {
+  "name": "Dragonsblood Longbow",
+  "description": "A longbow roughly forged from Brand crystal using techniques learned from Forge Master Hilina.",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 396,
+  "default_skin": 8583,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 89486,
+  "chat_link": "[&AgGOXQEA]",
+  "icon": "https://render.guildwars2.com/file/EE5BBA77FBC8636AD17AEEB1FF3729F1F3541F93/2083208.png",
+  "details": {
+   "type": "LongBow",
+   "damage_type": "Choking",
+   "min_power": 920,
+   "max_power": 1080,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 682.88,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 205
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 113
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 113
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 205
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

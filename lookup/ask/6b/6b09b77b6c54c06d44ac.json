@@ -1,0 +1,218 @@
+{
+ "key": "ask:[[Contains item::Refined Envoy Cowl||Refined Envoy Helmet||Refined Envoy Mask||Refined Envoy Boots]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=100",
+ "request": {
+  "ask": "[[Contains item::Refined Envoy Cowl||Refined Envoy Helmet||Refined Envoy Mask||Refined Envoy Boots]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=100"
+ },
+ "fetched": "2026-12-10T18:27:53Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Contained in",
+     "key": "Contained_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item chance",
+     "key": "Has_contained_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item quantity",
+     "key": "Has_contained_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 4,
+     "format": "",
+     "chain": "Contained in.Is historical"
+    }
+   ],
+   "results": {
+    "Chest of Heavy Refined Envoy Armor#contains4": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Refined Envoy Helmet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Refined_Envoy_Helmet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Heavy Refined Envoy Armor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Heavy_Refined_Envoy_Armor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Heavy Refined Envoy Armor#contains4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Heavy_Refined_Envoy_Armor#contains4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Light Refined Envoy Armor#contains1": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Refined Envoy Cowl",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Refined_Envoy_Cowl",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Light Refined Envoy Armor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Light_Refined_Envoy_Armor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Light Refined Envoy Armor#contains1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Light_Refined_Envoy_Armor#contains1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Medium Refined Envoy Armor#contains3": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Refined Envoy Boots",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Refined_Envoy_Boots",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Medium Refined Envoy Armor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Medium_Refined_Envoy_Armor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Medium Refined Envoy Armor#contains3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Medium_Refined_Envoy_Armor#contains3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Medium Refined Envoy Armor#contains4": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Refined Envoy Mask",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Refined_Envoy_Mask",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Medium Refined Envoy Armor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Medium_Refined_Envoy_Armor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Medium Refined Envoy Armor#contains4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Medium_Refined_Envoy_Armor#contains4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "39a270901d41d1bf82166075d91ee097",
+    "count": 4,
+    "offset": 0,
+    "source": "",
+    "time": "0.052014"
+   }
+  }
+ }
+}

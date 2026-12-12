@@ -1,0 +1,88 @@
+{
+ "key": "api:/v2/items:47944",
+ "request": {
+  "api": "/v2/items",
+  "id": "47944"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Wupwup Leggings",
+  "description": "<c=@flavor>Crafted in the style of the ancient Wupwup grawl tribe.</c>",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Ascended",
+  "vendor_value": 240,
+  "default_skin": 112,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 47944,
+  "chat_link": "[&AgFIuwAA]",
+  "icon": "https://render.guildwars2.com/file/0D284759AF7E3E9454210A3E7DECF0000B7E5D7F/699203.png",
+  "details": {
+   "type": "Leggings",
+   "weight_class": "Medium",
+   "defense": 229,
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 268.884,
+   "infix_upgrade": {
+    "id": 559,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 44
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 44
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 44
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 44
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 44
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 44
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 44
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 44
+     },
+     {
+      "attribute": "ConditionDuration",
+      "modifier": 44
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

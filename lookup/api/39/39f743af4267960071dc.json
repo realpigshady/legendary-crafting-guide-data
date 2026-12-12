@@ -1,0 +1,57 @@
+{
+ "key": "api:/v2/items:84707",
+ "request": {
+  "api": "/v2/items",
+  "id": "84707"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Mordant Bonespitter",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 396,
+  "default_skin": 7360,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 84707,
+  "chat_link": "[&AgHjSgEA]",
+  "icon": "https://render.guildwars2.com/file/0B3A081352FE60FB11FC9DCAE87B2F050348307A/1767227.png",
+  "details": {
+   "type": "Rifle",
+   "damage_type": "Choking",
+   "min_power": 986,
+   "max_power": 1205,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 682.88,
+   "infix_upgrade": {
+    "id": 1363,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 239
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 171
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 171
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "key": "api:/v2/items:37054",
+ "request": {
+  "api": "/v2/items",
+  "id": "37054"
+ },
+ "fetched": "2026-12-09T11:19:03Z",
+ "source": "api",
+ "reply": {
+  "name": "Prototype Fractal Capacitor",
+  "description": "",
+  "type": "Back",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "default_skin": 2377,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "NotUpgradeable",
+   "Unique",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 37054,
+  "chat_link": "[&AgG+kAAA]",
+  "icon": "https://render.guildwars2.com/file/DC1D512B917D1C01B34BC5279ED12571730F7635/511805.png",
+  "details": {
+   "infusion_slots": [],
+   "attribute_adjustment": 85.36,
+   "infix_upgrade": {
+    "id": 161,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 30
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 21
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 21
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

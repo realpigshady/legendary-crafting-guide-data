@@ -1,0 +1,47 @@
+{
+ "key": "api:/v2/achievements:5790",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5790"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5790,
+  "name": "Seasons of the Dragons",
+  "description": "",
+  "requirement": "Complete  Return meta-achievements. Return meta-achievements will become available over time, and they are permanently available once introduced.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 4,
+    "points": 25
+   },
+   {
+    "count": 10,
+    "points": 25
+   },
+   {
+    "count": 16,
+    "points": 25
+   },
+   {
+    "count": 24,
+    "points": 25
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Title",
+    "id": 369
+   }
+  ]
+ }
+}

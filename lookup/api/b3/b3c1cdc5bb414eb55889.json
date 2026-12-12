@@ -1,0 +1,58 @@
+{
+ "key": "api:/v2/items:14886",
+ "request": {
+  "api": "/v2/items",
+  "id": "14886"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Rabid Beaded Crusher",
+  "description": "",
+  "type": "Weapon",
+  "level": 60,
+  "rarity": "Rare",
+  "vendor_value": 234,
+  "default_skin": 4003,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 14886,
+  "chat_link": "[&AgEmOgAA]",
+  "icon": "https://render.guildwars2.com/file/D5389DEC0D6C141F23080C2ED360646EA05BDA52/534144.png",
+  "details": {
+   "type": "Hammer",
+   "damage_type": "Physical",
+   "min_power": 614,
+   "max_power": 692,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 401.76,
+   "infix_upgrade": {
+    "id": 154,
+    "attributes": [
+     {
+      "attribute": "Precision",
+      "modifier": 100
+     },
+     {
+      "attribute": "Toughness",
+      "modifier": 100
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 141
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "key": "api:/v2/items:90931",
+ "request": {
+  "api": "/v2/items",
+  "id": "90931"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Diviner's Mist Shard Epaulets",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 8682,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 90931,
+  "chat_link": "[&AgEzYwEA]",
+  "icon": "https://render.guildwars2.com/file/EC240C6E7E3E079764B3101DBFFE22DD052F60F2/2140920.png",
+  "details": {
+   "type": "Shoulders",
+   "weight_class": "Light",
+   "defense": 73,
+   "infusion_slots": [],
+   "attribute_adjustment": 128.04,
+   "infix_upgrade": {
+    "id": 1539,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 38
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 21
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 21
+     },
+     {
+      "attribute": "BoonDuration",
+      "modifier": 38
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "key": "api:/v2/achievements:6423",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6423"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6423,
+  "icon": "https://render.guildwars2.com/file/EEB87DB9BDC5CCCB20F4D6F353E16A7C020A0F0E/3009909.png",
+  "name": "Playing with the Infants",
+  "description": "Our guardians said we could play here!",
+  "requirement": "Play with all of the shrine guardian infants in Gyala Delve at least once.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Lounging on an island."
+   },
+   {
+    "type": "Text",
+    "text": "Sitting under a tree's shade."
+   },
+   {
+    "type": "Text",
+    "text": "Loves shipwrecks."
+   },
+   {
+    "type": "Text",
+    "text": "Hiding under a lieutenant's platform."
+   },
+   {
+    "type": "Text",
+    "text": "Listening to the sounds of a waterfall."
+   },
+   {
+    "type": "Text",
+    "text": "Pretending to be a giant hermit crab."
+   },
+   {
+    "type": "Text",
+    "text": "Admiring mushrooms."
+   },
+   {
+    "type": "Text",
+    "text": "Staring at underground crystals."
+   },
+   {
+    "type": "Text",
+    "text": "Snoozing by an air filter."
+   },
+   {
+    "type": "Text",
+    "text": "At the bottom of a ravine."
+   },
+   {
+    "type": "Text",
+    "text": "At a recently established camp."
+   },
+   {
+    "type": "Text",
+    "text": "Sightseeing at a jade wall."
+   },
+   {
+    "type": "Text",
+    "text": "Likes to watch jade being cut down."
+   },
+   {
+    "type": "Text",
+    "text": "Camping around a crashed mining rig."
+   },
+   {
+    "type": "Text",
+    "text": "Hiding in a water-pump system."
+   },
+   {
+    "type": "Text",
+    "text": "Hiding among ancient seashells."
+   },
+   {
+    "type": "Text",
+    "text": "Likes to watch trains."
+   },
+   {
+    "type": "Text",
+    "text": "Near a giant chainsaw."
+   },
+   {
+    "type": "Text",
+    "text": "Playing lookout near a bridge."
+   },
+   {
+    "type": "Text",
+    "text": "Splashing near underground vegetation."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 5,
+    "points": 1
+   },
+   {
+    "count": 10,
+    "points": 1
+   },
+   {
+    "count": 15,
+    "points": 1
+   },
+   {
+    "count": 20,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96722,
+    "count": 2
+   }
+  ]
+ }
+}

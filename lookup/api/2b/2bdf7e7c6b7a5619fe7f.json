@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13360",
+ "request": {
+  "api": "/v2/items",
+  "id": "13360"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Malachite Copper Amulet",
+  "description": "",
+  "type": "Trinket",
+  "level": 20,
+  "rarity": "Fine",
+  "vendor_value": 48,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13360,
+  "chat_link": "[&AgEwNAAA]",
+  "icon": "https://render.guildwars2.com/file/53B62E070C00D9B268F7B72CE30806076A09172B/340136.png",
+  "details": {
+   "type": "Amulet",
+   "infusion_slots": [],
+   "attribute_adjustment": 42.112,
+   "infix_upgrade": {
+    "id": 140,
+    "attributes": [
+     {
+      "attribute": "Toughness",
+      "modifier": 15
+     }
+    ]
+   },
+   "suffix_item_id": 24466,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

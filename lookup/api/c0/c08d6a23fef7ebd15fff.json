@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:15236",
+ "request": {
+  "api": "/v2/items",
+  "id": "15236"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Valkyrie Darksteel Dagger",
+  "description": "",
+  "type": "Weapon",
+  "level": 55,
+  "rarity": "Fine",
+  "vendor_value": 48,
+  "default_skin": 4061,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 15236,
+  "chat_link": "[&AgGEOwAA]",
+  "icon": "https://render.guildwars2.com/file/3254C66ED1675657E0B7C2FBBC09FBF2FBAA74A6/62762.png",
+  "details": {
+   "type": "Dagger",
+   "damage_type": "Physical",
+   "min_power": 447,
+   "max_power": 475,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 150.464,
+   "infix_upgrade": {
+    "id": 157,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 53
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 38
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 38
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

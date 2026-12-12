@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/items:78148",
+ "request": {
+  "api": "/v2/items",
+  "id": "78148"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Hunt",
+  "description": "Unlocks all recipes needed to craft the Hunt.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 78148,
+  "chat_link": "[&AgFEMQEA]",
+  "icon": "https://render.guildwars2.com/file/1314795BA50A14086164EB3D290502C79D0F4E43/849301.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11822,
+   "extra_recipe_ids": [
+    11832,
+    11826
+   ]
+  }
+ }
+}

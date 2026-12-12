@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12963",
+ "request": {
+  "api": "/v2/items",
+  "id": "12963"
+ },
+ "fetched": "2026-12-08T13:54:37Z",
+ "source": "api",
+ "reply": {
+  "name": "Hardened String",
+  "description": "Used to craft bows.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12963,
+  "chat_link": "[&AgGjMgAA]",
+  "icon": "https://render.guildwars2.com/file/E72748786F3494FA777EA6540E1E4C780100BE70/340051.png"
+ }
+}

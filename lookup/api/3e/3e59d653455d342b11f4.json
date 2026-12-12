@@ -1,0 +1,41 @@
+{
+ "key": "api:/v2/achievements:5779",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5779"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5779,
+  "name": "Return to Bitterfrost Frontier",
+  "description": "",
+  "requirement": "Complete  Return to A Crack in the Ice achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 2,
+    "points": 10
+   },
+   {
+    "count": 4,
+    "points": 0
+   },
+   {
+    "count": 6,
+    "points": 0
+   },
+   {
+    "count": 8,
+    "points": 15
+   }
+  ]
+ }
+}

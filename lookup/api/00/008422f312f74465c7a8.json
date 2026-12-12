@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:9629",
+ "request": {
+  "api": "/v2/items",
+  "id": "9629"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Gift of Stealth",
+  "description": "Double-click to learn how to make a gift of stealth used to craft The Predator.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 12500,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 9629,
+  "chat_link": "[&AgGdJQAA]",
+  "icon": "https://render.guildwars2.com/file/3D423F6758A5265FF1195303529B32E239C6B0BF/849385.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 2565
+  }
+ }
+}

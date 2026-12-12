@@ -1,0 +1,110 @@
+{
+ "key": "ask:[[Contains item::Recipe: Stonecleaver's Valkyrie Inscription]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500",
+ "request": {
+  "ask": "[[Contains item::Recipe: Stonecleaver's Valkyrie Inscription]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T13:54:41Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Contained in",
+     "key": "Contained_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item chance",
+     "key": "Has_contained_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item quantity",
+     "key": "Has_contained_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 4,
+     "format": "",
+     "chain": "Contained in.Is historical"
+    }
+   ],
+   "results": {
+    "Recipe: Ascended Inscription#contains12": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Recipe: Stonecleaver's Valkyrie Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Stonecleaver%27s_Valkyrie_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Recipe: Ascended Inscription",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Choice"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Recipe: Ascended Inscription#contains12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Ascended_Inscription#contains12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "4b460fb779825c1e848f786453e879ed",
+    "count": 1,
+    "offset": 0,
+    "source": "",
+    "time": "0.045981"
+   }
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "key": "api:/v2/achievements:6186",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "6186"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 6186,
+  "name": "Dead Play",
+  "description": "Only the bravest or most absentminded spirits frolic in such a dangerous place.",
+  "requirement": "Play with all the shrine guardian infants in Dragon's End at least once.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Hint: Around Brotherhood's Watch."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Lounging around a tropical stop."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Wants to catch a glimpse of a Jade Maw."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Hiding under a ramp."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Watching the Chantry of the Crab from a distance."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Hiding in Emerald Bluff."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Blending in outside a Jade Brotherhood outpost."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Admiring jade blocks."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Guarding an abandoned merchant's cart."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: In awe of a massive feat of engineering magitech."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Below the residential district."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Has a keen interest in logistics."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Standing watch over the miners' camp."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Enjoying the breeze beneath a massive turbine."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Plotting to steal food offerings at a serpent's shrine."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Quietly watching the Shrine of Hanuku."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Watching a silent beach."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Watching over the Harvest Temple Observatory from a safe distance."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Spying on the Jade Brotherhood from above."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Listening in on the Speakers."
+   },
+   {
+    "type": "Text",
+    "text": "Hint: Standing on a crane platform."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 7,
+    "points": 1
+   },
+   {
+    "count": 14,
+    "points": 2
+   },
+   {
+    "count": 21,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 96722,
+    "count": 2
+   }
+  ]
+ }
+}

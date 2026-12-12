@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:74787",
+ "request": {
+  "api": "/v2/items",
+  "id": "74787"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: The Lover (Second Tier)",
+  "description": "Unlocks all recipes needed to craft The Lover (Second Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 74787,
+  "chat_link": "[&AgEjJAEA]",
+  "icon": "https://render.guildwars2.com/file/1314795BA50A14086164EB3D290502C79D0F4E43/849301.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11652,
+   "extra_recipe_ids": [
+    10296,
+    11559
+   ]
+  }
+ }
+}

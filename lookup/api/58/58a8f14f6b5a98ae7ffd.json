@@ -1,0 +1,114 @@
+{
+ "key": "api:/v2/achievements:4412",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4412"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 4412,
+  "icon": "https://render.guildwars2.com/file/B0564CD9E97C6D630EA6C6A593DC6CDCC903F42D/1302678.png",
+  "name": "Coalescence II: The Gift",
+  "description": "Its bloodlust somewhat lessened, your energy friend now desires to learn more about being. Also it wants a name.",
+  "requirement": "",
+  "locked_text": "Defeat a raid boss. (Only available to owners of Path of Fire.)",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 88975
+   },
+   {
+    "type": "Item",
+    "id": 88797
+   },
+   {
+    "type": "Item",
+    "id": 88972
+   },
+   {
+    "type": "Item",
+    "id": 88718
+   },
+   {
+    "type": "Item",
+    "id": 88741
+   },
+   {
+    "type": "Item",
+    "id": 88662
+   },
+   {
+    "type": "Item",
+    "id": 88772
+   },
+   {
+    "type": "Item",
+    "id": 88533
+   },
+   {
+    "type": "Item",
+    "id": 88697
+   },
+   {
+    "type": "Item",
+    "id": 88925
+   },
+   {
+    "type": "Item",
+    "id": 88861
+   },
+   {
+    "type": "Item",
+    "id": 88832
+   },
+   {
+    "type": "Item",
+    "id": 88769
+   },
+   {
+    "type": "Item",
+    "id": 88785
+   },
+   {
+    "type": "Item",
+    "id": 88584
+   },
+   {
+    "type": "Item",
+    "id": 88835
+   },
+   {
+    "type": "Item",
+    "id": 88887
+   },
+   {
+    "type": "Item",
+    "id": 88879
+   }
+  ],
+  "tiers": [
+   {
+    "count": 18,
+    "points": 10
+   }
+  ],
+  "prerequisites": [
+   4035
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 88909,
+    "count": 1
+   }
+  ]
+ }
+}

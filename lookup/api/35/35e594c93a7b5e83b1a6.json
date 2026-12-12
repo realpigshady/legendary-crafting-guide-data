@@ -1,0 +1,54 @@
+{
+ "key": "api:/v2/items:13437",
+ "request": {
+  "api": "/v2/items",
+  "id": "13437"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Beryl Mithril Earring",
+  "description": "",
+  "type": "Trinket",
+  "level": 70,
+  "rarity": "Fine",
+  "vendor_value": 74,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13437,
+  "chat_link": "[&AgF9NAAA]",
+  "icon": "https://render.guildwars2.com/file/B5560307A891D69A5780ED62AC03063E3E2FBD92/340204.png",
+  "details": {
+   "type": "Accessory",
+   "infusion_slots": [],
+   "attribute_adjustment": 132.88,
+   "infix_upgrade": {
+    "id": 157,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 47
+     },
+     {
+      "attribute": "Vitality",
+      "modifier": 33
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 33
+     }
+    ]
+   },
+   "suffix_item_id": 24519,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

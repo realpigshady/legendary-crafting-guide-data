@@ -1,0 +1,57 @@
+{
+ "key": "api:/v2/achievements:8455",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8455"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 8455,
+  "name": "Janthir Wilds: Godspawn Mastery",
+  "description": "",
+  "requirement": "Complete  Janthir Wilds: Godspawn achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "MoveToTop",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 3,
+    "points": 2
+   },
+   {
+    "count": 6,
+    "points": 2
+   },
+   {
+    "count": 9,
+    "points": 2
+   },
+   {
+    "count": 12,
+    "points": 2
+   },
+   {
+    "count": 15,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 104022,
+    "count": 1
+   },
+   {
+    "type": "Mastery",
+    "region": "Wild",
+    "id": 839
+   }
+  ]
+ }
+}

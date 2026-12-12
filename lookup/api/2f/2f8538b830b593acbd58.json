@@ -1,0 +1,119 @@
+{
+ "key": "api:/v2/achievements:2389",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2389"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2389,
+  "name": "Quip I: The Experimental Pistol",
+  "description": "Humor is in the mind of the beholder, and a prankster is welcome everywhere. Well, most places. Well, among your friends. Consider this quirk in the nature of the universe as you take your first steps in creating the legendary precursor the Chaos Gun.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 8711,
+    "text": "Purchase from Wark near Terra Combusta in Blazeridge Steppes after rescuing him from the infatuated harpy matriarch."
+   },
+   {
+    "type": "Item",
+    "id": 75716,
+    "text": "Throw a Jar of Harpy Pheromones at the Modniir Ulgoth in Harathi Hinterlands."
+   },
+   {
+    "type": "Item",
+    "id": 72824,
+    "text": "Throw a Jar of Harpy Pheromones at Taidha Covington in Bloodtide Coast."
+   },
+   {
+    "type": "Item",
+    "id": 77090,
+    "text": "Throw a Jar of Harpy Pheromones at Mai Trin in her boss fractal."
+   },
+   {
+    "type": "Item",
+    "id": 72649,
+    "text": "Throw a Jar of Harpy Pheromones at the Molten Firestorm in the Molten Boss Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 76203,
+    "text": "Throw a Jar of Harpy Pheromones at the Molten Berserker in the Molten Boss Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75345,
+    "text": "Throw a Jar of Harpy Pheromones at the Champion Grawl Shaman in the Volcanic Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 75828,
+    "text": "Laugh at Marcello DiGiacomo in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 76349,
+    "text": "Laugh at the weak ogres of Degun Shun in Blazeridge Steppes when they ask for help taming pets."
+   },
+   {
+    "type": "Item",
+    "id": 73732,
+    "text": "Point and laugh at Gort when he has been kicked out of his home in Kessex Hills."
+   },
+   {
+    "type": "Item",
+    "id": 77031,
+    "text": "Consume too much candy corn and be sick in the Mystic Forge of Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 76739,
+    "text": "In response to the Colossus bowing to you, eat too much candy corn and be sick in the Cliffside Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 72935,
+    "text": "Eat too much candy corn and be sick on a newly cleansed Temple of Dwayna in Malchor's Leap."
+   },
+   {
+    "type": "Item",
+    "id": 72086,
+    "text": "Go to the top of the Astrozintli temple in Sparkfly Fen to eat too much candy corn and be sick."
+   },
+   {
+    "type": "Item",
+    "id": 71469,
+    "text": "Eat too much candy corn and be sick on the stage of the Crow's Nest Tavern in Lion's Arch."
+   },
+   {
+    "type": "Item",
+    "id": 71047,
+    "text": "Eat too much candy corn in the Chamber of Ministers in Divinity's Reach and be sick on the world map."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 16,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 71499,
+    "count": 1
+   }
+  ]
+ }
+}

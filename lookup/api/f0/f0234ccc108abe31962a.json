@@ -1,0 +1,57 @@
+{
+ "key": "api:/v2/items:49821",
+ "request": {
+  "api": "/v2/items",
+  "id": "49821"
+ },
+ "fetched": "2026-12-08T16:29:35Z",
+ "source": "api",
+ "reply": {
+  "name": "Zealot's Pearl Sabre",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "default_skin": 4112,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 49821,
+  "chat_link": "[&AgGdwgAA]",
+  "icon": "https://render.guildwars2.com/file/9BBF12452129E90C7FD30C0EF60A630A507ECDEF/67808.png",
+  "details": {
+   "type": "Sword",
+   "damage_type": "Physical",
+   "min_power": 905,
+   "max_power": 1000,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 799,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 120
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 85
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 85
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

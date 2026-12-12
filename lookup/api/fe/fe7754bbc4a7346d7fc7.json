@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:75957",
+ "request": {
+  "api": "/v2/items",
+  "id": "75957"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Chemistry",
+  "description": "Contains the Essence of Chemistry and recipes for completing Spark.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75957,
+  "chat_link": "[&AgG1KAEA]",
+  "icon": "https://render.guildwars2.com/file/14EB9B043824AEC6A11D9735990E735F5C083F1A/1204739.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

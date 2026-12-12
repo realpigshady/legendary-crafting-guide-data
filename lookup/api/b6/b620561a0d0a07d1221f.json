@@ -1,0 +1,118 @@
+{
+ "key": "api:/v2/achievements:1751",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "1751"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 1751,
+  "name": "Rare Regalia",
+  "description": "",
+  "requirement": "Unlock all  crafted rare armor skins in your wardrobe.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 229
+   },
+   {
+    "type": "Skin",
+    "id": 212
+   },
+   {
+    "type": "Skin",
+    "id": 241
+   },
+   {
+    "type": "Skin",
+    "id": 259
+   },
+   {
+    "type": "Skin",
+    "id": 211
+   },
+   {
+    "type": "Skin",
+    "id": 226
+   },
+   {
+    "type": "Skin",
+    "id": 234
+   },
+   {
+    "type": "Skin",
+    "id": 217
+   },
+   {
+    "type": "Skin",
+    "id": 247
+   },
+   {
+    "type": "Skin",
+    "id": 255
+   },
+   {
+    "type": "Skin",
+    "id": 213
+   },
+   {
+    "type": "Skin",
+    "id": 228
+   },
+   {
+    "type": "Skin",
+    "id": 238
+   },
+   {
+    "type": "Skin",
+    "id": 222
+   },
+   {
+    "type": "Skin",
+    "id": 252
+   },
+   {
+    "type": "Skin",
+    "id": 262
+   },
+   {
+    "type": "Skin",
+    "id": 221
+   },
+   {
+    "type": "Skin",
+    "id": 233
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 9,
+    "points": 1
+   },
+   {
+    "count": 18,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 49523,
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "key": "api:/v2/achievements:4160",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4160"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 4160,
+  "name": "(Annual) World 2 Challenge",
+  "description": "If you never climb, you'll never see the view from the top.",
+  "requirement": "Complete Zone 1, Zone 2, and Zone 3 in World 2 in Tribulation Mode.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Text",
+    "text": "Zone 01"
+   },
+   {
+    "type": "Text",
+    "text": "Zone 02"
+   },
+   {
+    "type": "Text",
+    "text": "Zone 03"
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   },
+   {
+    "count": 2,
+    "points": 0
+   },
+   {
+    "count": 3,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 41886,
+    "count": 3
+   }
+  ]
+ }
+}

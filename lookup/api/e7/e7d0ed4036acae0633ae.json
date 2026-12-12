@@ -1,0 +1,105 @@
+{
+ "key": "api:/v2/items:91234",
+ "request": {
+  "api": "/v2/items",
+  "id": "91234"
+ },
+ "fetched": "2026-12-11T11:34:29Z",
+ "source": "api",
+ "reply": {
+  "name": "Coalescence",
+  "description": "Swirls around your finger, a constant reminder of the impact an individual can have.",
+  "type": "Trinket",
+  "level": 80,
+  "rarity": "Legendary",
+  "vendor_value": 0,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "NotUpgradeable",
+   "Unique",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 91234,
+  "chat_link": "[&AgFiZAEA]",
+  "icon": "https://render.guildwars2.com/file/962F99162FDE4AF471DF9E3BCA712CD6F5050B53/2149899.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [
+    {
+     "flags": [
+      "Infusion"
+     ]
+    },
+    {
+     "flags": [
+      "Infusion"
+     ]
+    },
+    {
+     "flags": [
+      "Infusion"
+     ]
+    }
+   ],
+   "attribute_adjustment": 268.884,
+   "stat_choices": [
+    584,
+    656,
+    658,
+    1119,
+    657,
+    1038,
+    1097,
+    659,
+    690,
+    583,
+    585,
+    1037,
+    586,
+    1035,
+    588,
+    1114,
+    1128,
+    1163,
+    1066,
+    1064,
+    660,
+    1430,
+    1436,
+    591,
+    581,
+    592,
+    1145,
+    1098,
+    1134,
+    1162,
+    1115,
+    1130,
+    1139,
+    1125,
+    1220,
+    1329,
+    1345,
+    1337,
+    1486,
+    1538,
+    1697,
+    1694,
+    1827
+   ],
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

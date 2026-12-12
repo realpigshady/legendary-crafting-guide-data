@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:86337",
+ "request": {
+  "api": "/v2/items",
+  "id": "86337"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Astral Disk",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 7842,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86337,
+  "chat_link": "[&AgFBUQEA]",
+  "icon": "https://render.guildwars2.com/file/754B3E0CFD94B503B2BADE1FDDBD637BA79993F7/1894587.png",
+  "details": {
+   "type": "Shield",
+   "damage_type": "Physical",
+   "min_power": 806,
+   "max_power": 909,
+   "defense": 61,
+   "infusion_slots": [],
+   "attribute_adjustment": 341.44,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 102
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 56
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 102
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 56
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:72041",
+ "request": {
+  "api": "/v2/items",
+  "id": "72041"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of Mischief",
+  "description": "Contains the Essence of Mischief and recipes for completing Chaos Gun.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72041,
+  "chat_link": "[&AgFpGQEA]",
+  "icon": "https://render.guildwars2.com/file/347FEF759D4A2B04B2D2CE050F452BB01309EAF6/1204760.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

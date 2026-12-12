@@ -1,0 +1,33 @@
+{
+ "key": "api:/v2/achievements:5941",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "5941"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 5941,
+  "name": "Woodland Management: Thunderhead Peaks",
+  "description": "",
+  "requirement": "Log wood  times in Thunderhead Peaks.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 30,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 68135,
+    "count": 3
+   }
+  ]
+ }
+}

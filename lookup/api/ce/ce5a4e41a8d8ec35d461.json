@@ -1,0 +1,42 @@
+{
+ "key": "api:/v2/items:73603",
+ "request": {
+  "api": "/v2/items",
+  "id": "73603"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Box of Recipes: Rage (Second Tier)",
+  "description": "Unlocks all recipes needed to craft Rage (Second Tier).",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 73603,
+  "chat_link": "[&AgGDHwEA]",
+  "icon": "https://render.guildwars2.com/file/4DC06DB73F095613CB6CB2D5E007C3AF1634990F/849284.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11173,
+   "extra_recipe_ids": [
+    10296,
+    11559
+   ]
+  }
+ }
+}

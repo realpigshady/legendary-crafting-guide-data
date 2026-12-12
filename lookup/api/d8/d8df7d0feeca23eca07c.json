@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:46315",
+ "request": {
+  "api": "/v2/items",
+  "id": "46315"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Assassin's Darksteel Axe",
+  "description": "",
+  "type": "Weapon",
+  "level": 60,
+  "rarity": "Fine",
+  "vendor_value": 52,
+  "default_skin": 4008,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 46315,
+  "chat_link": "[&AgHrtAAA]",
+  "icon": "https://render.guildwars2.com/file/C8EAC643C02F41B918D79031B6060B0CBFE40CAD/64967.png",
+  "details": {
+   "type": "Axe",
+   "damage_type": "Physical",
+   "min_power": 458,
+   "max_power": 559,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 170.432,
+   "infix_upgrade": {
+    "id": 753,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 43
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 60
+     },
+     {
+      "attribute": "CritDamage",
+      "modifier": 43
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

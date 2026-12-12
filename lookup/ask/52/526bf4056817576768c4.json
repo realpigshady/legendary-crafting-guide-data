@@ -1,0 +1,155 @@
+{
+ "key": "ask:[[Gives item::Tricks and Tips for Runed Staff Crafting||Tricks and Tips for Short Bow Crafting]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical|limit=500",
+ "request": {
+  "ask": "[[Gives item::Tricks and Tips for Runed Staff Crafting||Tricks and Tips for Short Bow Crafting]]|?Gives item|?Gives item quantity|?Has game id|?Has canonical name|?Has achievement page|?Is historical|limit=500"
+ },
+ "fetched": "2026-12-10T14:37:55Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Gives item",
+     "key": "Gives_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Gives item quantity",
+     "key": "Gives_item_quantity",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has canonical name",
+     "key": "Has_canonical_name",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has achievement page",
+     "key": "Has_achievement_page",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Legendary Weapons (achievements)#achievement2288": {
+     "printouts": {
+      "Gives item": [
+       {
+        "fulltext": "Tricks and Tips for Runed Staff Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Runed_Staff_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Gives item quantity": [],
+      "Has game id": [
+       2288
+      ],
+      "Has canonical name": [
+       "Nevermore II: Ravenswood Staff"
+      ],
+      "Has achievement page": [
+       {
+        "fulltext": "Nevermore II: Ravenswood Staff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Nevermore_II:_Ravenswood_Staff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Legendary Weapons (achievements)#achievement2288",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Legendary_Weapons_(achievements)#achievement2288",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Legendary Weapons (achievements)#achievement2921": {
+     "printouts": {
+      "Gives item": [
+       {
+        "fulltext": "Tricks and Tips for Short Bow Crafting",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tricks_and_Tips_for_Short_Bow_Crafting",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Gives item quantity": [],
+      "Has game id": [
+       2921
+      ],
+      "Has canonical name": [
+       "Chuka and Champawat II: Ambush"
+      ],
+      "Has achievement page": [
+       {
+        "fulltext": "Chuka and Champawat II: Ambush",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chuka_and_Champawat_II:_Ambush",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Legendary Weapons (achievements)#achievement2921",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Legendary_Weapons_(achievements)#achievement2921",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "126720d987b469b85ff4cf770814a536",
+    "count": 2,
+    "offset": 0,
+    "source": "",
+    "time": "0.057547"
+   }
+  }
+ }
+}

@@ -1,0 +1,621 @@
+{
+ "key": "ask:[[Sells item::Icy Runestone||Mystic Runestone]]|?Sells item|?Has vendor|?Has item cost|limit=100",
+ "request": {
+  "ask": "[[Sells item::Icy Runestone||Mystic Runestone]]|?Sells item|?Has vendor|?Has item cost|limit=100"
+ },
+ "fetched": "2026-12-08T11:04:44Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Acolyte of Balance Dexx#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Acolyte of Balance Dexx",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Acolyte_of_Balance_Dexx",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Acolyte of Balance Dexx#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Acolyte_of_Balance_Dexx#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Astral Ward Agent Snarlcrow#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Astral Ward Agent Snarlcrow",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Agent_Snarlcrow",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gold"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Astral Ward Agent Snarlcrow#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Astral_Ward_Agent_Snarlcrow#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Historian Meliza#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Historian Meliza",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Historian_Meliza",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Historian Meliza#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Historian_Meliza#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Miyani#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Miyani",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Miyani",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Miyani#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Miyani#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Miyani#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Miyani",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Miyani",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Icy Runestone"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Miyani#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Miyani#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Attendant#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Attendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Mystic Forge Attendant#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Attendant#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Attendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Icy Runestone"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Mystic Forge Attendant#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Keeper#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Keeper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Mystic Forge Keeper#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Keeper#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Keeper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Icy Runestone"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Mystic Forge Keeper#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rojan the Penitent#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Icy Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Icy_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rojan the Penitent",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rojan_the_Penitent",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Rojan the Penitent#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rojan_the_Penitent#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Rojan the Penitent#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Icy Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Icy_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Rojan the Penitent",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rojan_the_Penitent",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mystic Runestone"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Rojan the Penitent#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Rojan_the_Penitent#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Steward Brizio#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mystic Runestone",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Runestone",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Steward Brizio",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Steward_Brizio",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ]
+     },
+     "fulltext": "Steward Brizio#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Steward_Brizio#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "5c36ab3f885986b06f53eb7e51a8a096",
+    "count": 12,
+    "offset": 0,
+    "source": "",
+    "time": "0.137907"
+   }
+  }
+ }
+}

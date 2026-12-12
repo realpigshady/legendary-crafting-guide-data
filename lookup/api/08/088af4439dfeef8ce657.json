@@ -1,0 +1,56 @@
+{
+ "key": "api:/v2/items:48663",
+ "request": {
+  "api": "/v2/items",
+  "id": "48663"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Shaman's Exalted Gloves",
+  "description": "",
+  "type": "Armor",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 240,
+  "default_skin": 178,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 48663,
+  "chat_link": "[&AgEXvgAA]",
+  "icon": "https://render.guildwars2.com/file/77EC710506D20A724036E55D12054903D2F42763/61522.png",
+  "details": {
+   "type": "Gloves",
+   "weight_class": "Light",
+   "defense": 133,
+   "infusion_slots": [],
+   "attribute_adjustment": 128.04,
+   "infix_upgrade": {
+    "id": 153,
+    "attributes": [
+     {
+      "attribute": "Vitality",
+      "modifier": 45
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 32
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 32
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/recipes:3412",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "3412"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 3412,
+  "type": "Refinement",
+  "output_item_id": 24468,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1000,
+  "disciplines": [
+   "Jeweler"
+  ],
+  "min_rating": 50,
+  "flags": [
+   "AutoLearned"
+  ],
+  "ingredients": [
+   {
+    "item_id": 24465,
+    "count": 1
+   },
+   {
+    "item_id": 24467,
+    "count": 1
+   },
+   {
+    "item_id": 24272,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&CVQNAAA=]",
+  "guild_ingredients": []
+ }
+}

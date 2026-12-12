@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/achievements:4844",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4844"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 4844,
+  "name": "Paper Smasher",
+  "description": "",
+  "requirement": "Gain a medal from the Piñata Bashing adventure in Hoelbrak.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "Daily"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 0
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 43319,
+    "count": 100
+   }
+  ]
+ }
+}

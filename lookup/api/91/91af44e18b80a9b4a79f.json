@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12906",
+ "request": {
+  "api": "/v2/items",
+  "id": "12906"
+ },
+ "fetched": "2026-12-08T13:54:37Z",
+ "source": "api",
+ "reply": {
+  "name": "Orichalcum Shield Backing",
+  "description": "Used to craft Shields.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12906,
+  "chat_link": "[&AgFqMgAA]",
+  "icon": "https://render.guildwars2.com/file/B4F1D0A8125D9906DFAC27547B03362BFFC7FC2A/340034.png"
+ }
+}

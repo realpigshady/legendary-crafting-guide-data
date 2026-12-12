@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13367",
+ "request": {
+  "api": "/v2/items",
+  "id": "13367"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Amber Copper Ring",
+  "description": "",
+  "type": "Trinket",
+  "level": 10,
+  "rarity": "Fine",
+  "vendor_value": 23,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13367,
+  "chat_link": "[&AgE3NAAA]",
+  "icon": "https://render.guildwars2.com/file/DED65F5701125755C725ACC8B10CFAEF6DD8201E/340170.png",
+  "details": {
+   "type": "Ring",
+   "infusion_slots": [],
+   "attribute_adjustment": 17.232,
+   "infix_upgrade": {
+    "id": 176,
+    "attributes": [
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 6
+     }
+    ]
+   },
+   "suffix_item_id": 24534,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

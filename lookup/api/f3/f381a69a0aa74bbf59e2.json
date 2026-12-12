@@ -1,0 +1,52 @@
+{
+ "key": "api:/v2/items:14226",
+ "request": {
+  "api": "/v2/items",
+  "id": "14226"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Strong Soft Wood Short Bow",
+  "description": "",
+  "type": "Weapon",
+  "level": 30,
+  "rarity": "Fine",
+  "vendor_value": 47,
+  "default_skin": 3906,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 14226,
+  "chat_link": "[&AgGSNwAA]",
+  "icon": "https://render.guildwars2.com/file/0EFDC626FD430DA00CD9240C95EC6DF0500DB45E/67068.png",
+  "details": {
+   "type": "ShortBow",
+   "damage_type": "Physical",
+   "min_power": 258,
+   "max_power": 285,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 133.76,
+   "infix_upgrade": {
+    "id": 142,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 47
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 33
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

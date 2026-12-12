@@ -1,0 +1,2369 @@
+{
+ "key": "ask:[[Has vendor::Fractal Reliquary]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::Fractal Reliquary]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:36:40Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Fractal Reliquary#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Fractal Encryption Key",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Encryption_Key",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Large Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Large_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "1 Agony Infusion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/1_Agony_Infusion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "1 Agony Infusion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/1_Agony_Infusion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "1 Agony Infusion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/1_Agony_Infusion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "5 Simple Infusion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/5_Simple_Infusion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ascended Salvage Kit",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ascended_Salvage_Kit",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ascended Salvage Tool",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ascended_Salvage_Tool",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "20 Slot Fractal Uncommon Equipment Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/20_Slot_Fractal_Uncommon_Equipment_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Gear",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Gear",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "20 Slot Fractal Rare Equipment Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/20_Slot_Fractal_Rare_Equipment_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "20 Slot Fractal Exotic Equipment Box",
+        "fullurl": "https://wiki.guildwars2.com/wiki/20_Slot_Fractal_Exotic_Equipment_Box",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Adelbern's Royal Signet Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Adelbern%27s_Royal_Signet_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bagh Nakh",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bagh_Nakh",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Band of the Brotherhood",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Band_of_the_Brotherhood",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Barbed Signet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Barbed_Signet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cirque of Arah",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cirque_of_Arah",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crystalline Band",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crystalline_Band",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Druid's Circle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Druid%27s_Circle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ettinband",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ettinband",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Bag of Rare Gear",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Rare_Gear",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Healing Signet (ring)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Healing_Signet_(ring)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Khilbron's Phylactery",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Khilbron%27s_Phylactery",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor32": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Seal of Usoku",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Seal_of_Usoku",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor32",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor32",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lucce Seal",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lucce_Seal",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor34": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lunaria, Circle of the Moon",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lunaria,_Circle_of_the_Moon",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor34",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor34",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor35": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mellaggan's Whorl",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mellaggan%27s_Whorl",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor35",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor35",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor36": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ossa Family Signet Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ossa_Family_Signet_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor36",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor36",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor37": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ouroboros Loop",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ouroboros_Loop",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor37",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor37",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor38": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Palawa Joko's Finger Cuff",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Palawa_Joko%27s_Finger_Cuff",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor38",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor38",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor39": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Purge Signet",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Purge_Signet",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor39",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor39",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Obsidian Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Obsidian_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor40": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ralena's Band",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ralena%27s_Band",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor40",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor40",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor41": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ring of Red Death",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ring_of_Red_Death",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor41",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor41",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor42": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Royal Signet of Doric",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Royal_Signet_of_Doric",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor42",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor42",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor43": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Rurik's Royal Signet Ring",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Rurik%27s_Royal_Signet_Ring",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor43",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor43",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor44": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Seal of the Khan-Ur",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Seal_of_the_Khan-Ur",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor44",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor44",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor45": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Solaria, Circle of the Sun",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Solaria,_Circle_of_the_Sun",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor45",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor45",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Vassar's Band",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vassar%27s_Band",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor47": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Vine of the Pale Tree",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vine_of_the_Pale_Tree",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor47",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor47",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Cirque of Arah (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Cirque_of_Arah_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor49": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Crystalline Band (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Crystalline_Band_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor49",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor49",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Dessa's Experiment Journal",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Dessa%27s_Experiment_Journal",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor50": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Healing Signet (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Healing_Signet_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor50",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor50",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor51": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Khilbron's Phylactery (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Khilbron%27s_Phylactery_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor51",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor51",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor52": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Lost Seal of Usoku (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Lost_Seal_of_Usoku_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor52",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor52",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor53": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ralena's Band (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ralena%27s_Band_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor53",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor53",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor54": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Seal of the Khan-Ur (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Seal_of_the_Khan-Ur_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor54",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor54",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Solaria, Circle of the Sun (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Solaria,_Circle_of_the_Sun_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Vine of the Pale Tree (Infused)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Vine_of_the_Pale_Tree_(Infused)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Ascension",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Ascension",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Tiny Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tiny_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Small Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Small_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Fractal Reliquary#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Light Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Fractal Relic"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Fractal Reliquary#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Fractal_Reliquary#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "1ad92bb9edfe0dd205490b83fcfad87d",
+    "count": 56,
+    "offset": 0,
+    "source": "",
+    "time": "0.130479"
+   }
+  }
+ }
+}

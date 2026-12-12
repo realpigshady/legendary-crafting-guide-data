@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/items:87865",
+ "request": {
+  "api": "/v2/items",
+  "id": "87865"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Banner of the Commander",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 128,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 87865,
+  "chat_link": "[&AgE5VwEA]",
+  "icon": "https://render.guildwars2.com/file/E40A9F310C01B7C7024B64DE0E5206DBCE430CC4/1998871.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 12700
+  }
+ }
+}

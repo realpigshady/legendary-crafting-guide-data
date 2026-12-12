@@ -1,0 +1,43 @@
+{
+ "key": "api:/v2/recipes:14075",
+ "request": {
+  "api": "/v2/recipes",
+  "id": "14075"
+ },
+ "fetched": "2026-12-10T01:03:15Z",
+ "source": "api",
+ "reply": {
+  "id": 14075,
+  "type": "Leggings",
+  "output_item_id": 101579,
+  "output_item_count": 1,
+  "time_to_craft_ms": 1500,
+  "disciplines": [
+   "Leatherworker"
+  ],
+  "min_rating": 500,
+  "flags": [
+   "LearnedFromItem"
+  ],
+  "ingredients": [
+   {
+    "item_id": 100198,
+    "count": 1
+   },
+   {
+    "item_id": 100852,
+    "count": 1
+   },
+   {
+    "item_id": 100288,
+    "count": 1
+   },
+   {
+    "item_id": 100933,
+    "count": 1
+   }
+  ],
+  "chat_link": "[&Cfs2AAA=]",
+  "guild_ingredients": []
+ }
+}

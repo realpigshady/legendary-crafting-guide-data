@@ -1,0 +1,50 @@
+{
+ "key": "api:/v2/items:11990",
+ "request": {
+  "api": "/v2/items",
+  "id": "11990"
+ },
+ "fetched": "2026-12-08T16:29:35Z",
+ "source": "api",
+ "reply": {
+  "name": "Rejuvenating Outlaw Boots",
+  "description": "",
+  "type": "Armor",
+  "level": 30,
+  "rarity": "Fine",
+  "vendor_value": 31,
+  "default_skin": 237,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 11990,
+  "chat_link": "[&AgHWLgAA]",
+  "icon": "https://render.guildwars2.com/file/2D346FFED65F7151FA906B95E7EBB67CA71560D1/61422.png",
+  "details": {
+   "type": "Boots",
+   "weight_class": "Medium",
+   "defense": 37,
+   "infusion_slots": [],
+   "attribute_adjustment": 25.08,
+   "infix_upgrade": {
+    "id": 145,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 6
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 9
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

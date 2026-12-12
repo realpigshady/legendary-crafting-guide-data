@@ -1,0 +1,104 @@
+{
+ "key": "api:/v2/achievements:2213",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2213"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2213,
+  "name": "The Minstrel II: The Perfected Focus",
+  "description": "Your first attempt at crafting the legendary precursor The Bard has been modestly successful but has not yet yielded the weapon you ultimately desire. This journey has only just begun. Find a teacher, research your procedures, and hone your skills before you try a second time.",
+  "requirement": "",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "Hidden",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 71882,
+    "text": "Speak to a Master Artificer to learn his needs for the war effort."
+   },
+   {
+    "type": "Item",
+    "id": 72033,
+    "text": "Speak to a Master Artificer to discover the art of magical woodworking."
+   },
+   {
+    "type": "Item",
+    "id": 73418,
+    "text": "Speak to a Master Artificer to discover the secret to polishing a focus core."
+   },
+   {
+    "type": "Item",
+    "id": 74462,
+    "text": "Speak to a Master Artificer to discover the art of magical woodworking."
+   },
+   {
+    "type": "Item",
+    "id": 70560,
+    "text": "Speak to a Master Artificer to discover the secret to balancing a focus casing."
+   },
+   {
+    "type": "Item",
+    "id": 77142,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics."
+   },
+   {
+    "type": "Item",
+    "id": 73384,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics."
+   },
+   {
+    "type": "Item",
+    "id": 74502,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics."
+   },
+   {
+    "type": "Item",
+    "id": 71804,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics."
+   },
+   {
+    "type": "Item",
+    "id": 77070,
+    "text": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics."
+   },
+   {
+    "type": "Item",
+    "id": 72668,
+    "text": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track."
+   },
+   {
+    "type": "Item",
+    "id": 72167,
+    "text": ""
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 12,
+    "points": 2
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 74415,
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:8856",
+ "request": {
+  "api": "/v2/items",
+  "id": "8856"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Strong Potion of Demon Slaying",
+  "type": "Consumable",
+  "level": 55,
+  "rarity": "Fine",
+  "vendor_value": 2,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 8856,
+  "chat_link": "[&AgGYIgAA]",
+  "icon": "https://render.guildwars2.com/file/55230193D85D0E04456B34B411763DF490E348C9/222636.png",
+  "details": {
+   "type": "Utility",
+   "duration_ms": 1800000,
+   "apply_count": 1,
+   "name": "Enhancement",
+   "icon": "https://render.guildwars2.com/file/64976F59BF060718C9109D36C27AD0F40F06BB32/436368.png",
+   "description": "+8% Damage vs. Demons\n-6% Damage from Demons\n+10% Experience from Kills"
+  }
+ }
+}

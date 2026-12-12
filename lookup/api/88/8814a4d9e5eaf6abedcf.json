@@ -1,0 +1,46 @@
+{
+ "key": "api:/v2/items:13354",
+ "request": {
+  "api": "/v2/items",
+  "id": "13354"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Pearl Copper Amulet",
+  "description": "",
+  "type": "Trinket",
+  "level": 20,
+  "rarity": "Fine",
+  "vendor_value": 48,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix"
+  ],
+  "restrictions": [],
+  "id": 13354,
+  "chat_link": "[&AgEqNAAA]",
+  "icon": "https://render.guildwars2.com/file/37CAB869081423B1F04E191F07E54E1CFD0B64AD/340166.png",
+  "details": {
+   "type": "Amulet",
+   "infusion_slots": [],
+   "attribute_adjustment": 42.112,
+   "infix_upgrade": {
+    "id": 175,
+    "attributes": [
+     {
+      "attribute": "Healing",
+      "modifier": 15
+     }
+    ]
+   },
+   "suffix_item_id": 24500,
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

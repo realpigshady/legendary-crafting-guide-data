@@ -1,0 +1,124 @@
+{
+ "key": "api:/v2/achievements:2534",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "2534"
+ },
+ "fetched": "2026-12-10T15:20:03Z",
+ "source": "api",
+ "reply": {
+  "id": 2534,
+  "name": "The Predator I: The Experimental Rifle",
+  "description": "The rifle, whether it fires bullets or magical rays, is one of the most complex common weapons of Tyria. Understand its wonders by researching the technology of such weapons as you take your first steps in the personal journey to create the legendary precursor known as The Hunter.",
+  "requirement": "",
+  "locked_text": "Unlock the Mastery ability Revered Antiquarian in the Legendary Crafting Mastery line, and speak to Grandmaster Craftsman Hobbs in Lion's Arch.",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "RequiresUnlock",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Item",
+    "id": 76724,
+    "text": "Collect a functional Steam Gizmo from a steam creature primarily found in Lornar's Pass."
+   },
+   {
+    "type": "Item",
+    "id": 75366,
+    "text": "Collect an Aetherblade Power Source from the Aetherblade Base in the Broadhollow Bluffs of Gendarran Fields."
+   },
+   {
+    "type": "Item",
+    "id": 76408,
+    "text": "Find Scarlet's research notes in her secret lair in Dry Top."
+   },
+   {
+    "type": "Item",
+    "id": 74088,
+    "text": "Find the prototype mechanism left behind in Scarlet's hideout in Lornar's Pass."
+   },
+   {
+    "type": "Item",
+    "id": 72492,
+    "text": "Find and kill the Grey Terror somewhere near the Grey Road in Dredgehaunt Cliffs."
+   },
+   {
+    "type": "Item",
+    "id": 75867,
+    "text": "Read the book on black powder found inside the Durmand Priory in Lornar's Pass."
+   },
+   {
+    "type": "Item",
+    "id": 71143,
+    "text": "Find the Prototype Dredge Weapon in Wayfarer Foothills."
+   },
+   {
+    "type": "Item",
+    "id": 72574,
+    "text": "Notes found in the chest from the Molten Furnace Fractal on the weapons testing being done by the Molten Engineers."
+   },
+   {
+    "type": "Item",
+    "id": 72174,
+    "text": "Purchased from Legionnaire Crunchbone in Fields of Ruin after assisting the charr delegation."
+   },
+   {
+    "type": "Item",
+    "id": 23637,
+    "text": "Purchased from Torruh Sweptweave after helping her disrupt the Separatist activities."
+   },
+   {
+    "type": "Item",
+    "id": 23686,
+    "text": "Purchased from EVAC-U-ATOR 9000 on the Jinx Isle in Malchor's Leap after defeating the Mark V Golem."
+   },
+   {
+    "type": "Item",
+    "id": 72552,
+    "text": "Collected from a barrel of sniper rifles from the Dry Step Mesas in Verdant Brink."
+   },
+   {
+    "type": "Item",
+    "id": 76126,
+    "text": "Weapon manual for Mai Trin's airship obtained from Mai Trin's chest after defeating her in her boss fractal."
+   },
+   {
+    "type": "Item",
+    "id": 73568,
+    "text": "Acquire the notes of the researchers from the chest inside the Thaumanova Reactor Fractal."
+   },
+   {
+    "type": "Item",
+    "id": 8733,
+    "text": "Purchased from Agent Livilla in the Karst Plains of Malchor's Leap after defeating the Inquest Ornithologist."
+   },
+   {
+    "type": "Item",
+    "id": 73463,
+    "text": "Collect an experimental weapon from a weapon rack near the Quandry Scratch in Mount Maelstrom."
+   },
+   {
+    "type": "Item",
+    "id": 70953,
+    "text": "Decrypt Professor Portmatt's weapon research from the console inside his lab in Bloodtide Coast."
+   }
+  ],
+  "tiers": [
+   {
+    "count": 17,
+    "points": 3
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 73762,
+    "count": 1
+   }
+  ]
+ }
+}

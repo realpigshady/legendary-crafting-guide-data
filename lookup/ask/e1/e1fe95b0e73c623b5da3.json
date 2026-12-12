@@ -1,0 +1,6105 @@
+{
+ "key": "ask:[[Has vendor::Scholar Glenna (Spirit Vale)]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400",
+ "request": {
+  "ask": "[[Has vendor::Scholar Glenna (Spirit Vale)]]|?Sells item|?Has item cost|?Has daily purchase cap|?Has weekly purchase cap|?Has total purchase cap|limit=400"
+ },
+ "fetched": "2026-12-08T00:37:23Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has weekly purchase cap",
+     "key": "Has_weekly_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Scholar Glenna (Spirit Vale)#vendor1": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Legendary Insight",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Legendary_Insight",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight (consumable)"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor10": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Vale Guardian"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor10",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor10",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor100": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Sabetha Flamethrower Fragment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Sabetha_Flamethrower_Fragment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor100",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor100",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor101": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Bronze Sabetha Trophy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Bronze_Sabetha_Trophy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor101",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor101",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor102": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Silver Sabetha Trophy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Silver_Sabetha_Trophy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor102",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor102",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor103": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gold Sabetha Trophy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gold_Sabetha_Trophy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor103",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor103",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor104": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Envoy Insignia",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Envoy_Insignia",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor104",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor104",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor105": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Raider's Headgear",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Raider%27s_Headgear",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "175"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "75000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor105",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor105",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor106": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Raider's Shoulders",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Raider%27s_Shoulders",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor106",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor106",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor107": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Raider's Chest Armor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Raider%27s_Chest_Armor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor107",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor107",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor108": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Raider's Gloves",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Raider%27s_Gloves",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor108",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor108",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor109": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Raider's Leggings",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Raider%27s_Leggings",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "275"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor109",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor109",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor11": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Gorseval the Multifarious"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor11",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor11",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor110": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Raider's Boots",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Raider%27s_Boots",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor110",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor110",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor111": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Raider's One-Handed Weapons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Raider%27s_One-Handed_Weapons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor111",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor111",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor112": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Chest of Raider's Two-Handed Weapons",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Raider%27s_Two-Handed_Weapons",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "500"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor112",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor112",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor12": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini \"Knuckles\""
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor12",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor12",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor13": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Kernan"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor13",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor13",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor14": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Karde"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor14",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor14",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor15": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Slubling"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor15",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor15",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor16": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Slothasor"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor16",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor16",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor17": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Berg"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor17",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor17",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor18": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Zane"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor18",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor18",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor19": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Narella"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor2": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Legendary Insight",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Legendary_Insight",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Divination"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor20": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Matthias Abomination"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor20",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor20",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor21": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini McLeod the Silent"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor21",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor21",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor22": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Keep Construct"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor22",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor22",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor23": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Xera"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor23",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor23",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor24": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Cairn the Indomitable"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor24",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor24",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor25": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Mursaat Overseer"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor25",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor25",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor26": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Samarog"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor26",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor26",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Ragged White Mantle Figurehead"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor28": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini White Mantle Figurehead"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor28",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor28",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor29": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Desmina"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor29",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor29",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor3": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Prowess",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Prowess",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Eldritch Scroll"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Obsidian Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Cube of Stabilized Dark Energy"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor30": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Broken King"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor30",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor30",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor31": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Dhuum"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor31",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor31",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor32": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Zommoros"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor32",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor32",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor33": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Nikare"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor33",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor33",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor34": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Kenut"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor34",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor34",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor35": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Qadim"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor35",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor35",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor36": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Key of Ahdashim"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor36",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor36",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor37": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Djinn Lamp"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor37",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor37",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor38": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Qadim the Peerless"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor38",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor38",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor39": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "White Mantle Portal Device"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor39",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor39",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor4": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Gift of Compassion",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_of_Compassion",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "150"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Legendary Insight"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gift of Complex Emotions"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Gift of Desert Mastery"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "6"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Ball of Dark Energy"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor40": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Assaulter's Sparking Dagger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Assaulter%27s_Sparking_Dagger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor40",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor40",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor41": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Defender's Sparking Dagger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Defender%27s_Sparking_Dagger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor41",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor41",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor42": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Healer's Sparking Dagger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Healer%27s_Sparking_Dagger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor42",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor42",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor43": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Malicious Sparking Dagger",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Malicious_Sparking_Dagger",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor43",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor43",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor44": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Assaulter's Sparking Vanquisher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Assaulter%27s_Sparking_Vanquisher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor44",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor44",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor45": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Defender's Sparking Vanquisher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Defender%27s_Sparking_Vanquisher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor45",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor45",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Healer's Sparking Vanquisher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Healer%27s_Sparking_Vanquisher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor47": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Malicious Sparking Vanquisher",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Malicious_Sparking_Vanquisher",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor47",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor47",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Assaulter's Energized Loop",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Assaulter%27s_Energized_Loop",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor49": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Defender's Energized Loop",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Defender%27s_Energized_Loop",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor49",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor49",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor5": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Trophy Shipment",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Trophy_Shipment",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "50"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor50": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Healer's Energized Loop",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Healer%27s_Energized_Loop",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor50",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor50",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor51": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Malicious Energized Loop",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Malicious_Energized_Loop",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor51",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor51",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor52": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Red Guardian",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Red_Guardian",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor52",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor52",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor53": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Blue Guardian",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Blue_Guardian",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor53",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor53",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor54": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Green Guardian",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Green_Guardian",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor54",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor54",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor55": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Vale Guardian",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Vale_Guardian",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor55",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor55",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor56": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Vale Guardian Pieces",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Vale_Guardian_Pieces",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor56",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor56",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor57": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Bronze Vale Guardian Trophy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Bronze_Vale_Guardian_Trophy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor57",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor57",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor58": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Silver Vale Guardian Trophy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Silver_Vale_Guardian_Trophy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor58",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor58",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor59": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gold Vale Guardian Trophy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gold_Vale_Guardian_Trophy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor59",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor59",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor6": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard Catalyst",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard_Catalyst",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor6",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor6",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor60": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Assaulter's Spirit Ward",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Assaulter%27s_Spirit_Ward",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor60",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor60",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor61": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Defender's Spirit Ward",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Defender%27s_Spirit_Ward",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor61",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor61",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor62": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Healer's Spirit Ward",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Healer%27s_Spirit_Ward",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor62",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor62",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor63": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Malicious Spirit Ward",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Malicious_Spirit_Ward",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor63",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor63",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor64": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Assaulter's Spirit Branch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Assaulter%27s_Spirit_Branch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor64",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor64",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor65": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Defender's Spirit Branch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Defender%27s_Spirit_Branch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor65",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor65",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor66": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Healer's Spirit Branch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Healer%27s_Spirit_Branch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor66",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor66",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor67": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Malicious Spirit Branch",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Malicious_Spirit_Branch",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor67",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor67",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor68": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Spectral Talisman",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Spectral_Talisman",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor68",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor68",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor69": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Spectral Ward",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Spectral_Ward",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor69",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor69",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor7": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Red Guardian"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor7",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor7",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor70": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Spectral Balm",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Spectral_Balm",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor70",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor70",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor71": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Spectral Juju",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Spectral_Juju",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor71",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor71",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor72": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ghostly Infusion#itemct77274",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ghostly_Infusion#itemct77274",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor72",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor72",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor73": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ghostly Infusion#itemct77303",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ghostly_Infusion#itemct77303",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor73",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor73",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor74": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ghostly Infusion#itemct77310",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ghostly_Infusion#itemct77310",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor74",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor74",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor75": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ghostly Infusion#itemct77316",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ghostly_Infusion#itemct77316",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor75",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor75",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor76": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ghostly Infusion#itemct77366",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ghostly_Infusion#itemct77366",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor76",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor76",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor77": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ghostly Infusion#itemct77394",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ghostly_Infusion#itemct77394",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor77",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor77",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor78": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ghostly Infusion#itemct85945",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ghostly_Infusion#itemct85945",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor78",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor78",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor79": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Ghostly Infusion#itemct85644",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Ghostly_Infusion#itemct85644",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor79",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor79",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor8": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Blue Guardian"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor8",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor8",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor80": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Gorseval the Multifarious",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Gorseval_the_Multifarious",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor80",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor80",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor81": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gorseval Tentacle",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gorseval_Tentacle",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor81",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor81",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor82": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Bronze Gorseval Trophy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Bronze_Gorseval_Trophy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "100"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor82",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor82",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor83": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Silver Gorseval Trophy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Silver_Gorseval_Trophy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor83",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor83",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor84": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Recipe: Gold Gorseval Trophy",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Recipe:_Gold_Gorseval_Trophy",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "400"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor84",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor84",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor85": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sabetha's Assaulter Boomstick",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sabetha%27s_Assaulter_Boomstick",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor85",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor85",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor86": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sabetha's Defender Boomstick",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sabetha%27s_Defender_Boomstick",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor86",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor86",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor87": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sabetha's Healer Boomstick",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sabetha%27s_Healer_Boomstick",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor87",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor87",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor88": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sabetha's Malicious Boomstick",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sabetha%27s_Malicious_Boomstick",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor88",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor88",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor89": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sabetha's Assaulter Crucible",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sabetha%27s_Assaulter_Crucible",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor89",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor89",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor9": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Magnetite Shard",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Magnetite_Shard",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "1"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Mini Green Guardian"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor9",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor9",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor90": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sabetha's Defender Crucible",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sabetha%27s_Defender_Crucible",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor90",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor90",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor91": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sabetha's Healer Crucible",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sabetha%27s_Healer_Crucible",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor91",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor91",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor92": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sabetha's Malicious Crucible",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sabetha%27s_Malicious_Crucible",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "600"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "200000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor92",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor92",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor93": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Assaulter's Talisman of Manton",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Assaulter%27s_Talisman_of_Manton",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor93",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor93",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor94": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Defender's Talisman of Holt",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Defender%27s_Talisman_of_Holt",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor94",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor94",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor95": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Healer's Talisman of Garr",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Healer%27s_Talisman_of_Garr",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor95",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor95",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor96": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Malicious Talisman of Irwyn",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Malicious_Talisman_of_Irwyn",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "250"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "40000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor96",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor96",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor97": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini \"Knuckles\"",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_%22Knuckles%22",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor97",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor97",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor98": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Kernan",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Kernan",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor98",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor98",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Scholar Glenna (Spirit Vale)#vendor99": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Mini Karde",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mini_Karde",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "10000"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "300"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Magnetite Shard"
+         ]
+        }
+       }
+      ],
+      "Has daily purchase cap": [],
+      "Has weekly purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Scholar Glenna (Spirit Vale)#vendor99",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Scholar_Glenna_(Spirit_Vale)#vendor99",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "6e0f0f79b2d840467165bb265f27d9c7",
+    "count": 112,
+    "offset": 0,
+    "source": "",
+    "time": "0.648877"
+   }
+  }
+ }
+}

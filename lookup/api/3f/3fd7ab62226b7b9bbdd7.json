@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:78626",
+ "request": {
+  "api": "/v2/items",
+  "id": "78626"
+ },
+ "fetched": "2026-12-10T15:20:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Chest of the Hunt",
+  "description": "Contains the Essence of the Hunt and a Recipe: The Great Hunt.",
+  "type": "Container",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 264,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 78626,
+  "chat_link": "[&AgEiMwEA]",
+  "icon": "https://render.guildwars2.com/file/120255696F4432C653D816AE0C76A99152F1549D/1204770.png",
+  "details": {
+   "type": "Default"
+  }
+ }
+}

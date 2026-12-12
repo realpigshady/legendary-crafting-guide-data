@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:8862",
+ "request": {
+  "api": "/v2/items",
+  "id": "8862"
+ },
+ "fetched": "2026-12-08T16:34:16Z",
+ "source": "api",
+ "reply": {
+  "name": "Strong Potion of Dredge Slaying",
+  "type": "Consumable",
+  "level": 55,
+  "rarity": "Fine",
+  "vendor_value": 2,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [],
+  "restrictions": [],
+  "id": 8862,
+  "chat_link": "[&AgGeIgAA]",
+  "icon": "https://render.guildwars2.com/file/E70461792EE1FE4F3FE47A0E2AF33F5ED9F13A3B/222784.png",
+  "details": {
+   "type": "Utility",
+   "duration_ms": 1800000,
+   "apply_count": 1,
+   "name": "Enhancement",
+   "icon": "https://render.guildwars2.com/file/64976F59BF060718C9109D36C27AD0F40F06BB32/436368.png",
+   "description": "+8% Damage vs. Dredge\n-6% Damage from Dredge\n+10% Experience from Kills"
+  }
+ }
+}

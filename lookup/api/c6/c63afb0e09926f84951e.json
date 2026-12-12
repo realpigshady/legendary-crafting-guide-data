@@ -1,0 +1,52 @@
+{
+ "key": "api:/v2/achievements:4689",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4689"
+ },
+ "fetched": "2026-12-08T13:48:21Z",
+ "source": "api",
+ "reply": {
+  "id": 4689,
+  "name": "\"War Eternal\" Mastery",
+  "description": "",
+  "requirement": "Complete all  \"War Eternal\" achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "CategoryDisplay",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 5
+   },
+   {
+    "count": 5,
+    "points": 5
+   },
+   {
+    "count": 10,
+    "points": 5
+   },
+   {
+    "count": 15,
+    "points": 5
+   },
+   {
+    "count": 18,
+    "points": 5
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 90843,
+    "count": 1
+   }
+  ]
+ }
+}

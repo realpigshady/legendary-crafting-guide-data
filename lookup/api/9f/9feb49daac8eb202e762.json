@@ -1,0 +1,113 @@
+{
+ "key": "api:/v2/achievements:9344",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "9344"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 9344,
+  "name": "Glimmering Resin Weapon Collector",
+  "description": "",
+  "requirement": "Unlock all  Glimmering Resin weapon skins by crafting them after unlocking their recipe or by purchasing them from completed renown heart vendors in Eternity's Garden.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 13959
+   },
+   {
+    "type": "Skin",
+    "id": 13861
+   },
+   {
+    "type": "Skin",
+    "id": 13971
+   },
+   {
+    "type": "Skin",
+    "id": 13986
+   },
+   {
+    "type": "Skin",
+    "id": 13985
+   },
+   {
+    "type": "Skin",
+    "id": 13945
+   },
+   {
+    "type": "Skin",
+    "id": 13856
+   },
+   {
+    "type": "Skin",
+    "id": 13978
+   },
+   {
+    "type": "Skin",
+    "id": 13866
+   },
+   {
+    "type": "Skin",
+    "id": 13934
+   },
+   {
+    "type": "Skin",
+    "id": 13850
+   },
+   {
+    "type": "Skin",
+    "id": 13990
+   },
+   {
+    "type": "Skin",
+    "id": 13982
+   },
+   {
+    "type": "Skin",
+    "id": 13964
+   },
+   {
+    "type": "Skin",
+    "id": 13933
+   },
+   {
+    "type": "Skin",
+    "id": 13865
+   },
+   {
+    "type": "Skin",
+    "id": 13917
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 8,
+    "points": 1
+   },
+   {
+    "count": 17,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 109489,
+    "count": 1
+   }
+  ]
+ }
+}

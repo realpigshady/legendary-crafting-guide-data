@@ -1,0 +1,326 @@
+{
+ "key": "ask:[[Contains item::Laurel]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical",
+ "request": {
+  "ask": "[[Contains item::Laurel]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical"
+ },
+ "fetched": "2026-12-08T23:12:12Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Contains item",
+     "key": "Contains_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Contained in",
+     "key": "Contained_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item chance",
+     "key": "Has_contained_item_chance",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has contained item quantity",
+     "key": "Has_contained_item_quantity",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Is historical",
+     "key": "Is_historical",
+     "redi": "",
+     "typeid": "_boo",
+     "mode": 4,
+     "format": "",
+     "chain": "Contained in.Is historical"
+    }
+   ],
+   "results": {
+    "Bag of Laurels (10 laurels)#contains1": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Laurel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Bag of Laurels (10 laurels)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(10_laurels)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "10"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Bag of Laurels (10 laurels)#contains1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(10_laurels)#contains1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Bag of Laurels (15 laurels)#contains1": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Laurel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Bag of Laurels (15 laurels)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(15_laurels)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "15"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Bag of Laurels (15 laurels)#contains1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(15_laurels)#contains1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Bag of Laurels (exotic)#contains1": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Laurel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Bag of Laurels (exotic)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(exotic)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "4"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Bag of Laurels (exotic)#contains1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(exotic)#contains1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Bag of Laurels (fine)#contains1": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Laurel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Bag of Laurels (fine)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(fine)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "1"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Bag of Laurels (fine)#contains1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(fine)#contains1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Bag of Laurels (masterwork)#contains1": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Laurel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Bag of Laurels (masterwork)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(masterwork)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "2"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Bag of Laurels (masterwork)#contains1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(masterwork)#contains1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Bag of Laurels (rare)#contains1": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Laurel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Bag of Laurels (rare)",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(rare)",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "3"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Bag of Laurels (rare)#contains1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Bag_of_Laurels_(rare)#contains1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Chest of Plentiful Laurels#contains1": {
+     "printouts": {
+      "Contains item": [
+       {
+        "fulltext": "Laurel",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Contained in": [
+       {
+        "fulltext": "Chest of Plentiful Laurels",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Plentiful_Laurels",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has contained item chance": [
+       "Guaranteed"
+      ],
+      "Has contained item quantity": [
+       "20"
+      ],
+      "Is historical": [
+       "f"
+      ]
+     },
+     "fulltext": "Chest of Plentiful Laurels#contains1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Chest_of_Plentiful_Laurels#contains1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "abdaafe79d44130fa871797e93f48724",
+    "count": 7,
+    "offset": 0,
+    "source": "",
+    "time": "0.056292"
+   }
+  }
+ }
+}

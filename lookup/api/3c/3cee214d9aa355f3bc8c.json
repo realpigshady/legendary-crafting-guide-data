@@ -1,0 +1,36 @@
+{
+ "key": "api:/v2/achievements:4079",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "4079"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 4079,
+  "name": "New Year's Benevolence",
+  "description": "",
+  "requirement": "Donate Lunar New Year food to the celestial pigs for good luck in the new year.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Pvp",
+   "Repeatable",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 100,
+    "points": 5
+   }
+  ],
+  "point_cap": 25,
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 45175,
+    "count": 8
+   }
+  ]
+ }
+}

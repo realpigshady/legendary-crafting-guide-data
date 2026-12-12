@@ -1,0 +1,131 @@
+{
+ "key": "ask:[[Sells item::Recipe: Gift of Metal]]|?Has vendor|?Has item cost.Has item value|?Has item cost.Has item currency|limit=50",
+ "request": {
+  "ask": "[[Sells item::Recipe: Gift of Metal]]|?Has vendor|?Has item cost.Has item value|?Has item cost.Has item currency|limit=50"
+ },
+ "fetched": "2026-12-10T01:03:19Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item value",
+     "key": "Has_item_value",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 4,
+     "format": "",
+     "chain": "Has item cost.Has item value"
+    },
+    {
+     "label": "Has item currency",
+     "key": "Has_item_currency",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 4,
+     "format": "",
+     "chain": "Has item cost.Has item currency"
+    }
+   ],
+   "results": {
+    "Miyani#vendor19": {
+     "printouts": {
+      "Has vendor": [
+       {
+        "fulltext": "Miyani",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Miyani",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "100000"
+      ],
+      "Has item currency": [
+       "Coin"
+      ]
+     },
+     "fulltext": "Miyani#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Miyani#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Attendant#vendor19": {
+     "printouts": {
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Attendant",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "100000"
+      ],
+      "Has item currency": [
+       "Coin"
+      ]
+     },
+     "fulltext": "Mystic Forge Attendant#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Attendant#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Mystic Forge Keeper#vendor19": {
+     "printouts": {
+      "Has vendor": [
+       {
+        "fulltext": "Mystic Forge Keeper",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item value": [
+       "100000"
+      ],
+      "Has item currency": [
+       "Coin"
+      ]
+     },
+     "fulltext": "Mystic Forge Keeper#vendor19",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Mystic_Forge_Keeper#vendor19",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "5a03c7525a14e330f4db2f8548f19f22",
+    "count": 3,
+    "offset": 0,
+    "source": "",
+    "time": "0.038302"
+   }
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:9631",
+ "request": {
+  "api": "/v2/items",
+  "id": "9631"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Liquid Flame",
+  "description": "Double-click to learn how to make a liquid flame used to craft Incinerator and Rodgort.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Legendary",
+  "vendor_value": 12500,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse",
+   "DeleteWarning"
+  ],
+  "restrictions": [],
+  "id": 9631,
+  "chat_link": "[&AgGfJQAA]",
+  "icon": "https://render.guildwars2.com/file/3D423F6758A5265FF1195303529B32E239C6B0BF/849385.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 3164
+  }
+ }
+}

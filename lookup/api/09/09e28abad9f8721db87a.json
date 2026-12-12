@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/achievements:8814",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "8814"
+ },
+ "fetched": "2026-12-11T10:46:41Z",
+ "source": "api",
+ "reply": {
+  "id": 8814,
+  "name": "Incursive Investigation: Infinite Recursion",
+  "description": "",
+  "requirement": "Earn fractalline dust by completing quickplay fractals and related Fractal Incursion achievements.",
+  "locked_text": "",
+  "type": "Default",
+  "flags": [
+   "Repeatable",
+   "Permanent"
+  ],
+  "tiers": [
+   {
+    "count": 150,
+    "points": 0
+   }
+  ],
+  "prerequisites": [
+   8835
+  ],
+  "point_cap": -1,
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 105196,
+    "count": 1
+   }
+  ]
+ }
+}

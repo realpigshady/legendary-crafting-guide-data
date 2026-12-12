@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:93802",
+ "request": {
+  "api": "/v2/items",
+  "id": "93802"
+ },
+ "fetched": "2026-12-10T13:55:18Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Amalgamated Draconic Lodestone",
+  "description": "A recipe to make an Amalgamated Draconic Lodestone with Mordrem materials.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 93802,
+  "chat_link": "[&AgFqbgEA]",
+  "icon": "https://render.guildwars2.com/file/9E676FEA12E7780C35A223FA12E10F542A0F7818/1201549.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 13385
+  }
+ }
+}

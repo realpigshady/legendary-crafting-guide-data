@@ -1,0 +1,64 @@
+{
+ "key": "api:/v2/items:86317",
+ "request": {
+  "api": "/v2/items",
+  "id": "86317"
+ },
+ "fetched": "2026-12-08T13:52:10Z",
+ "source": "api",
+ "reply": {
+  "name": "Marshal's Astral Cannon",
+  "type": "Weapon",
+  "level": 80,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "default_skin": 7851,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "HideSuffix",
+   "AccountBound",
+   "NoSell",
+   "SoulBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 86317,
+  "chat_link": "[&AgEtUQEA]",
+  "icon": "https://render.guildwars2.com/file/1F04C716E42E6240A7EE2D700396CC7C2CF40A80/1894583.png",
+  "details": {
+   "type": "Rifle",
+   "damage_type": "Physical",
+   "min_power": 986,
+   "max_power": 1205,
+   "defense": 0,
+   "infusion_slots": [],
+   "attribute_adjustment": 682.88,
+   "infix_upgrade": {
+    "id": 1378,
+    "attributes": [
+     {
+      "attribute": "Power",
+      "modifier": 205
+     },
+     {
+      "attribute": "Precision",
+      "modifier": 113
+     },
+     {
+      "attribute": "Healing",
+      "modifier": 205
+     },
+     {
+      "attribute": "ConditionDamage",
+      "modifier": 113
+     }
+    ]
+   },
+   "secondary_suffix_item_id": ""
+  }
+ }
+}

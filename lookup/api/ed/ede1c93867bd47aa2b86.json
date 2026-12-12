@@ -1,0 +1,118 @@
+{
+ "key": "api:/v2/achievements:1731",
+ "request": {
+  "api": "/v2/achievements",
+  "id": "1731"
+ },
+ "fetched": "2026-12-11T13:52:17Z",
+ "source": "api",
+ "reply": {
+  "id": 1731,
+  "name": "Exotic Attire",
+  "description": "",
+  "requirement": "Unlock these  crafted exotic armor skins in your wardrobe.",
+  "locked_text": "",
+  "type": "ItemSet",
+  "flags": [
+   "IgnoreNearlyComplete",
+   "Pvp",
+   "RepairOnLogin",
+   "Permanent"
+  ],
+  "bits": [
+   {
+    "type": "Skin",
+    "id": 140
+   },
+   {
+    "type": "Skin",
+    "id": 131
+   },
+   {
+    "type": "Skin",
+    "id": 246
+   },
+   {
+    "type": "Skin",
+    "id": 152
+   },
+   {
+    "type": "Skin",
+    "id": 132
+   },
+   {
+    "type": "Skin",
+    "id": 138
+   },
+   {
+    "type": "Skin",
+    "id": 172
+   },
+   {
+    "type": "Skin",
+    "id": 161
+   },
+   {
+    "type": "Skin",
+    "id": 178
+   },
+   {
+    "type": "Skin",
+    "id": 185
+   },
+   {
+    "type": "Skin",
+    "id": 162
+   },
+   {
+    "type": "Skin",
+    "id": 169
+   },
+   {
+    "type": "Skin",
+    "id": 198
+   },
+   {
+    "type": "Skin",
+    "id": 188
+   },
+   {
+    "type": "Skin",
+    "id": 204
+   },
+   {
+    "type": "Skin",
+    "id": 214
+   },
+   {
+    "type": "Skin",
+    "id": 187
+   },
+   {
+    "type": "Skin",
+    "id": 195
+   }
+  ],
+  "tiers": [
+   {
+    "count": 1,
+    "points": 1
+   },
+   {
+    "count": 9,
+    "points": 1
+   },
+   {
+    "count": 18,
+    "points": 1
+   }
+  ],
+  "rewards": [
+   {
+    "type": "Item",
+    "id": 67222,
+    "count": 1
+   }
+  ]
+ }
+}
