@@ -3,8 +3,430 @@
   "weekly_trades": 200,
   "upgrade": "Trade Efficiency",
   "stations": [
-    {"item_id": 102205, "item": "Refined Homestead Metal", "npc": "Homestead Refinement—Metal Forge"},
-    {"item_id": 102306, "item": "Refined Homestead Fiber", "npc": "Homestead Refinement—Farm"},
-    {"item_id": 103049, "item": "Refined Homestead Wood", "npc": "Homestead Refinement—Lumber Mill"}
-  ]
+    {
+      "item_id": 102205,
+      "item": "Refined Homestead Metal",
+      "npc": "Homestead Refinement—Metal Forge",
+      "wiki_revid": 3090512,
+      "upgrades": [
+        {
+          "id": 102415,
+          "name": "Homestead Upgrade: Ore Trade Efficiency",
+          "kind": "efficiency",
+          "rarity": "Rare",
+          "efficiency_step": 1,
+          "cost": [
+            {
+              "node_id": "currency:76",
+              "name": "Ursus Oblige",
+              "count": 200
+            },
+            {
+              "node_id": "item:102558",
+              "name": "Honey Flower",
+              "count": 30
+            }
+          ]
+        },
+        {
+          "id": 102416,
+          "name": "Homestead Upgrade: Ore Trade Efficiency",
+          "kind": "efficiency",
+          "rarity": "Exotic",
+          "efficiency_step": 1,
+          "cost": [
+            {
+              "node_id": "currency:1",
+              "name": "Coin",
+              "count": 80000
+            },
+            {
+              "node_id": "item:103279",
+              "name": "Charged Titan Ore",
+              "count": 30
+            }
+          ]
+        },
+        {
+          "id": 103146,
+          "name": "Homestead Upgrade: Ore Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Masterwork",
+          "adds_weekly_trades": 100,
+          "cost": [
+            {
+              "node_id": "currency:1",
+              "name": "Coin",
+              "count": 30000
+            },
+            {
+              "node_id": "currency:76",
+              "name": "Ursus Oblige",
+              "count": 100
+            }
+          ]
+        },
+        {
+          "id": 103531,
+          "name": "Homestead Upgrade: Ore Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Rare",
+          "adds_weekly_trades": 100,
+          "cost": [
+            {
+              "node_id": "currency:76",
+              "name": "Ursus Oblige",
+              "count": 200
+            },
+            {
+              "node_id": "item:102503",
+              "name": "Lowland Pine Log",
+              "count": 45
+            }
+          ]
+        },
+        {
+          "id": 102500,
+          "name": "Homestead Upgrade: Ore Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Rare",
+          "adds_weekly_trades": 100,
+          "cost": [
+            {
+              "node_id": "currency:1",
+              "name": "Coin",
+              "count": 70000
+            },
+            {
+              "node_id": "item:102306",
+              "name": "Refined Homestead Fiber",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "id": 103247,
+          "name": "Homestead Upgrade: Ore Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Exotic",
+          "adds_weekly_trades": 150,
+          "cost": [
+            {
+              "node_id": "item:102255",
+              "name": "Rotted Titan Amber",
+              "count": 100
+            },
+            {
+              "node_id": "item:19732",
+              "name": "Hardened Leather Section",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "id": 102653,
+          "name": "Homestead Upgrade: Ore Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Exotic",
+          "adds_weekly_trades": 150,
+          "cost": [
+            {
+              "node_id": "item:103049",
+              "name": "Refined Homestead Wood",
+              "count": 100
+            },
+            {
+              "node_id": "item:19745",
+              "name": "Gossamer Scrap",
+              "count": 250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "item_id": 102306,
+      "item": "Refined Homestead Fiber",
+      "npc": "Homestead Refinement—Farm",
+      "wiki_revid": 3114660,
+      "upgrades": [
+        {
+          "id": 102728,
+          "name": "Homestead Upgrade: Fiber Trade Efficiency",
+          "kind": "efficiency",
+          "rarity": "Rare",
+          "efficiency_step": 1,
+          "cost": [
+            {
+              "node_id": "currency:76",
+              "name": "Ursus Oblige",
+              "count": 200
+            },
+            {
+              "node_id": "item:102558",
+              "name": "Honey Flower",
+              "count": 30
+            }
+          ]
+        },
+        {
+          "id": 102803,
+          "name": "Homestead Upgrade: Fiber Trade Efficiency",
+          "kind": "efficiency",
+          "rarity": "Exotic",
+          "efficiency_step": 1,
+          "cost": [
+            {
+              "node_id": "currency:1",
+              "name": "Coin",
+              "count": 80000
+            },
+            {
+              "node_id": "item:103279",
+              "name": "Charged Titan Ore",
+              "count": 30
+            }
+          ]
+        },
+        {
+          "id": 103432,
+          "name": "Homestead Upgrade: Fiber Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Masterwork",
+          "adds_weekly_trades": 100,
+          "cost": [
+            {
+              "node_id": "currency:1",
+              "name": "Coin",
+              "count": 30000
+            },
+            {
+              "node_id": "currency:76",
+              "name": "Ursus Oblige",
+              "count": 100
+            }
+          ]
+        },
+        {
+          "id": 102304,
+          "name": "Homestead Upgrade: Fiber Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Rare",
+          "adds_weekly_trades": 100,
+          "cost": [
+            {
+              "node_id": "currency:76",
+              "name": "Ursus Oblige",
+              "count": 200
+            },
+            {
+              "node_id": "item:102503",
+              "name": "Lowland Pine Log",
+              "count": 45
+            }
+          ]
+        },
+        {
+          "id": 103447,
+          "name": "Homestead Upgrade: Fiber Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Rare",
+          "adds_weekly_trades": 100,
+          "cost": [
+            {
+              "node_id": "currency:1",
+              "name": "Coin",
+              "count": 70000
+            },
+            {
+              "node_id": "item:103049",
+              "name": "Refined Homestead Wood",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "id": 102989,
+          "name": "Homestead Upgrade: Fiber Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Exotic",
+          "adds_weekly_trades": 150,
+          "cost": [
+            {
+              "node_id": "item:102255",
+              "name": "Rotted Titan Amber",
+              "count": 100
+            },
+            {
+              "node_id": "item:19732",
+              "name": "Hardened Leather Section",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "id": 102883,
+          "name": "Homestead Upgrade: Fiber Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Exotic",
+          "adds_weekly_trades": 150,
+          "cost": [
+            {
+              "node_id": "item:102205",
+              "name": "Refined Homestead Metal",
+              "count": 100
+            },
+            {
+              "node_id": "item:19745",
+              "name": "Gossamer Scrap",
+              "count": 250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "item_id": 103049,
+      "item": "Refined Homestead Wood",
+      "npc": "Homestead Refinement—Lumber Mill",
+      "wiki_revid": 3090511,
+      "upgrades": [
+        {
+          "id": 103462,
+          "name": "Homestead Upgrade: Wood Trade Efficiency",
+          "kind": "efficiency",
+          "rarity": "Rare",
+          "efficiency_step": 1,
+          "cost": [
+            {
+              "node_id": "currency:76",
+              "name": "Ursus Oblige",
+              "count": 200
+            },
+            {
+              "node_id": "item:102558",
+              "name": "Honey Flower",
+              "count": 30
+            }
+          ]
+        },
+        {
+          "id": 102537,
+          "name": "Homestead Upgrade: Wood Trade Efficiency",
+          "kind": "efficiency",
+          "rarity": "Exotic",
+          "efficiency_step": 1,
+          "cost": [
+            {
+              "node_id": "currency:1",
+              "name": "Coin",
+              "count": 80000
+            },
+            {
+              "node_id": "item:103279",
+              "name": "Charged Titan Ore",
+              "count": 30
+            }
+          ]
+        },
+        {
+          "id": 102604,
+          "name": "Homestead Upgrade: Wood Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Masterwork",
+          "adds_weekly_trades": 100,
+          "cost": [
+            {
+              "node_id": "currency:1",
+              "name": "Coin",
+              "count": 30000
+            },
+            {
+              "node_id": "currency:76",
+              "name": "Ursus Oblige",
+              "count": 100
+            }
+          ]
+        },
+        {
+          "id": 102576,
+          "name": "Homestead Upgrade: Wood Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Rare",
+          "adds_weekly_trades": 100,
+          "cost": [
+            {
+              "node_id": "currency:76",
+              "name": "Ursus Oblige",
+              "count": 200
+            },
+            {
+              "node_id": "item:102503",
+              "name": "Lowland Pine Log",
+              "count": 45
+            }
+          ]
+        },
+        {
+          "id": 103380,
+          "name": "Homestead Upgrade: Wood Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Rare",
+          "adds_weekly_trades": 100,
+          "cost": [
+            {
+              "node_id": "currency:1",
+              "name": "Coin",
+              "count": 70000
+            },
+            {
+              "node_id": "item:102205",
+              "name": "Refined Homestead Metal",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "id": 102351,
+          "name": "Homestead Upgrade: Wood Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Exotic",
+          "adds_weekly_trades": 150,
+          "cost": [
+            {
+              "node_id": "item:102255",
+              "name": "Rotted Titan Amber",
+              "count": 100
+            },
+            {
+              "node_id": "item:19732",
+              "name": "Hardened Leather Section",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "id": 102196,
+          "name": "Homestead Upgrade: Wood Trade Capacity",
+          "kind": "capacity",
+          "rarity": "Exotic",
+          "adds_weekly_trades": 150,
+          "cost": [
+            {
+              "node_id": "item:102306",
+              "name": "Refined Homestead Fiber",
+              "count": 100
+            },
+            {
+              "node_id": "item:19745",
+              "name": "Gossamer Scrap",
+              "count": 250
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekly_trades_max": 800,
+  "_upgrades_note": "DATA_HANDOVER 43 (owner 2026-12-11 23:58, R34; night 2026-12-12 D10): each station's Trade Capacity and Trade Efficiency upgrades, for the pack field homestead_upgrades the addon does not read yet (nothing becomes plannable). Ids, costs and the order of rows: the station pages' \"Trade Upgrades\" tables (wiki_revid per station, lookup cache 2026-12-10), the same as the SMW vendor rows of each upgrade's item variants (lookup asks [[-Has subobject::Homestead Upgrade: <kind> Trade <Capacity|Efficiency>]], 2026-12-12). Rarity: official API /v2/items (2026-12-12). Capacity: +100 trades a week for a masterwork or rare, +150 for an exotic, 800 fully upgraded (station pages; Homestead Upgrade: Fiber Trade Capacity). Efficiency: each one owned halves the station's prices (upgrade pages); the trades it opens are the station's rows that require one or two efficiency upgrades, which the builder takes from the walk (left out of the plannable sources, listed in the field). Cost node ids: the pack's own nodes (Ursus Oblige is currency 76)."
 }
