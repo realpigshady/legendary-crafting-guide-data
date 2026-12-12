@@ -1,0 +1,4613 @@
+{
+"body": [
+{
+"chat_link": "[&AgGOsAAA]",
+"description": "Double-click and choose which Ascended Inscription recipe to receive.",
+"details": {
+"type": "Default"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"Activity",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/162616E65F5D247791C12B0BA27442536637E1D8/631170.png",
+"id": 45198,
+"level": 0,
+"name": "Recipe: Ascended Inscription",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Container",
+"vendor_value": 110
+},
+{
+"chat_link": "[&AgEGFAEA]",
+"description": "Unlocks all recipes needed to craft Carcharias.",
+"details": {
+"extra_recipe_ids": [
+10250,
+10005
+],
+"recipe_id": 10425,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/043DA2FD01D8DD0B03C369B9B2020CC81138FFCF/849287.png",
+"id": 70662,
+"level": 0,
+"name": "Box of Recipes: Carcharias",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEUFAEA]",
+"description": "Contains all recipes required to craft the ascended backpack Finite Result:\n•Finite Result\n•Pristine Mist Essence\n•First Order Mist Frame\n•Finite Wings",
+"details": {
+"extra_recipe_ids": [
+10584,
+10866,
+10947
+],
+"recipe_id": 10117,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse",
+"DeleteWarning"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3F14127FC641215E51E157BD4C32790351D8E0DD/849271.png",
+"id": 70676,
+"level": 0,
+"name": "Recipe: Finite Result",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 0
+},
+{
+"chat_link": "[&AgEXFAEA]",
+"description": "Unlocks all recipes needed to craft Tooth of Frostfang (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11273,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D1CC662DD44379089A64450B395C4B54BE2EE756/849298.png",
+"id": 70679,
+"level": 0,
+"name": "Box of Recipes: Tooth of Frostfang (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEbFAEA]",
+"description": "Contains all recipes required to craft the ascended backpack Unbound:\n• Unbound\n• Third Order Mist Frame\n• Unbound Wings",
+"details": {
+"extra_recipe_ids": [
+10672,
+10733
+],
+"recipe_id": 10853,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse",
+"DeleteWarning"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3F14127FC641215E51E157BD4C32790351D8E0DD/849271.png",
+"id": 70683,
+"level": 0,
+"name": "Recipe: Unbound",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 0
+},
+{
+"chat_link": "[&AgE5FAEA]",
+"description": "Unlocks all recipes needed to craft Rage (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10319,
+10833
+],
+"recipe_id": 10966,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/4DC06DB73F095613CB6CB2D5E007C3AF1634990F/849284.png",
+"id": 70713,
+"level": 0,
+"name": "Box of Recipes: Rage (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHyFAEA]",
+"description": "Unlocks all recipes needed to craft The Chosen.",
+"details": {
+"extra_recipe_ids": [
+11468,
+10059
+],
+"recipe_id": 10351,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D201924467E3C9DF60B5F79631689F90DCE89478/849288.png",
+"id": 70898,
+"level": 0,
+"name": "Box of Recipes: The Chosen",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHZFQEA]",
+"description": "Unlocks all recipes needed to craft Carcharias (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10150,
+10453
+],
+"recipe_id": 11091,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/043DA2FD01D8DD0B03C369B9B2020CC81138FFCF/849287.png",
+"id": 71129,
+"level": 0,
+"name": "Box of Recipes: Carcharias (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgECFgEA]",
+"description": "Unlocks all recipes needed to craft Storm (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10756,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/4B0EB245A6ABB5A52C3A533E2D571920E8D9E509/849325.png",
+"id": 71170,
+"level": 0,
+"name": "Box of Recipes: Storm (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGGFgEA]",
+"description": "Unlocks all recipes needed to craft Rodgort's Flame (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10206,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/2AA251A1001C64AFAEFFBC2443B4D8BFE0373B52/849302.png",
+"id": 71302,
+"level": 0,
+"name": "Box of Recipes: Rodgort's Flame (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGUFgEA]",
+"description": "Unlocks all recipes needed to craft The Lover.",
+"details": {
+"extra_recipe_ids": [
+10922,
+10740,
+10614
+],
+"recipe_id": 11008,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/1314795BA50A14086164EB3D290502C79D0F4E43/849301.png",
+"id": 71316,
+"level": 0,
+"name": "Box of Recipes: The Lover",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHtFgEA]",
+"description": "Unlocks all recipes needed to craft The Ravenswood Branch.",
+"details": {
+"extra_recipe_ids": [
+11357,
+11525
+],
+"recipe_id": 11232,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B00E062899E80C806A7BB83DDCCDE213E19151B9/849329.png",
+"id": 71405,
+"level": 0,
+"name": "Box of Recipes: The Ravenswood Branch",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEYFwEA]",
+"description": "Unlocks all recipes needed to craft Leaf of Kudzu.",
+"details": {
+"extra_recipe_ids": [
+10019,
+10501
+],
+"recipe_id": 9937,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3AB66FABE1F5A5FD90E49851D0D9D8DDB591135E/849285.png",
+"id": 71448,
+"level": 0,
+"name": "Box of Recipes: Leaf of Kudzu",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFFFwEA]",
+"description": "Unlocks all recipes needed to craft The Energizer (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10615,
+10428
+],
+"recipe_id": 11160,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/802E0895B53955AC0E23CAB89C01D42C6E3525AF/849289.png",
+"id": 71493,
+"level": 0,
+"name": "Box of Recipes: The Energizer (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgFHFwEA]",
+"description": "Unlocks all recipes needed to craft Research.",
+"details": {
+"extra_recipe_ids": [
+10080,
+11569
+],
+"recipe_id": 10942,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0FE244BAD2EF262F95F17948AA23076A2AB407EF/849299.png",
+"id": 71495,
+"level": 0,
+"name": "Box of Recipes: Research",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgF4FwEA]",
+"description": "Unlocks all recipes needed to craft Rodgort's Flame.",
+"details": {
+"extra_recipe_ids": [
+11522,
+11177,
+10332
+],
+"recipe_id": 11076,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/2AA251A1001C64AFAEFFBC2443B4D8BFE0373B52/849302.png",
+"id": 71544,
+"level": 0,
+"name": "Box of Recipes: Rodgort's Flame",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHxFwEA]",
+"description": "Unlocks all recipes needed to craft Dawn.",
+"details": {
+"extra_recipe_ids": [
+11462,
+11642
+],
+"recipe_id": 11390,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+"id": 71665,
+"level": 0,
+"name": "Box of Recipes: Dawn",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgH9FwEA]",
+"description": "Unlocks all recipes needed to craft The Legend (First Tier).",
+"details": {
+"extra_recipe_ids": [
+11357,
+11525
+],
+"recipe_id": 11352,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B00E062899E80C806A7BB83DDCCDE213E19151B9/849329.png",
+"id": 71677,
+"level": 0,
+"name": "Box of Recipes: The Legend (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgH/FwEA]",
+"description": "Unlocks all recipes needed to craft Zap (First Tier).",
+"details": {
+"extra_recipe_ids": [
+9936,
+10506
+],
+"recipe_id": 11629,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F1AEEAB8041F78F2B90515E55306A5260FA640BC/849286.png",
+"id": 71679,
+"level": 0,
+"name": "Box of Recipes: Zap (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGeGAEA]",
+"description": "Unlocks all recipes needed to craft Leaf of Kudzu (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10050,
+10582
+],
+"recipe_id": 9957,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3AB66FABE1F5A5FD90E49851D0D9D8DDB591135E/849285.png",
+"id": 71838,
+"level": 0,
+"name": "Box of Recipes: Leaf of Kudzu (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHTGAEA]",
+"description": "Unlocks all recipes needed to craft The Lover (First Tier).",
+"details": {
+"extra_recipe_ids": [
+11122,
+11474
+],
+"recipe_id": 11533,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/1314795BA50A14086164EB3D290502C79D0F4E43/849301.png",
+"id": 71891,
+"level": 0,
+"name": "Box of Recipes: The Lover (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHDGQEA]",
+"description": "Unlocks all recipes needed to craft Howl.",
+"details": {
+"extra_recipe_ids": [
+11178,
+10892
+],
+"recipe_id": 10066,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/93BB38D0F4094B077C740A9531923397BE65405F/849303.png",
+"id": 72131,
+"level": 0,
+"name": "Box of Recipes: Howl",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEmGgEA]",
+"description": "Unlocks all recipes needed to craft Dusk (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10335,
+11013
+],
+"recipe_id": 10098,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+"id": 72230,
+"level": 0,
+"name": "Box of Recipes: Dusk (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGwGgEA]",
+"description": "Unlocks all recipes needed to craft Spark.",
+"details": {
+"extra_recipe_ids": [
+10734,
+11499
+],
+"recipe_id": 11227,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/A4334E5830B017094A03FBF208A79B4BBF392917/849292.png",
+"id": 72368,
+"level": 0,
+"name": "Box of Recipes: Spark",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFJHAEA]",
+"description": "Unlocks all recipes needed to craft Chaos Gun (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11397,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0FE244BAD2EF262F95F17948AA23076A2AB407EF/849299.png",
+"id": 72777,
+"level": 0,
+"name": "Box of Recipes: Chaos Gun (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgF+HAEA]",
+"description": "Unlocks all recipes needed to craft Howl (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10996,
+11343
+],
+"recipe_id": 11391,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/93BB38D0F4094B077C740A9531923397BE65405F/849303.png",
+"id": 72830,
+"level": 0,
+"name": "Box of Recipes: Howl (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGLHAEA]",
+"description": "Unlocks all recipes needed to craft Storm (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10421,
+10697
+],
+"recipe_id": 10527,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/4B0EB245A6ABB5A52C3A533E2D571920E8D9E509/849325.png",
+"id": 72843,
+"level": 0,
+"name": "Box of Recipes: Storm (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHbHAEA]",
+"description": "Unlocks all recipes needed to craft Chaos Gun.",
+"details": {
+"extra_recipe_ids": [
+11447,
+11424
+],
+"recipe_id": 10519,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0FE244BAD2EF262F95F17948AA23076A2AB407EF/849299.png",
+"id": 72923,
+"level": 0,
+"name": "Box of Recipes: Chaos Gun",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGmHQEA]",
+"description": "Unlocks all recipes needed to craft Tooth of Frostfang.",
+"details": {
+"extra_recipe_ids": [
+10931,
+11409
+],
+"recipe_id": 10795,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D1CC662DD44379089A64450B395C4B54BE2EE756/849298.png",
+"id": 73126,
+"level": 0,
+"name": "Box of Recipes: Tooth of Frostfang",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEHHgEA]",
+"description": "Unlocks all recipes needed to craft Dusk.",
+"details": {
+"extra_recipe_ids": [
+11462,
+11642
+],
+"recipe_id": 11180,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+"id": 73223,
+"level": 0,
+"name": "Box of Recipes: Dusk",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFOHgEA]",
+"description": "Unlocks all recipes needed to craft Dawn (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11348,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+"id": 73294,
+"level": 0,
+"name": "Box of Recipes: Dawn (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGJHgEA]",
+"description": "Unlocks all recipes needed to craft Spark (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10503,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/A4334E5830B017094A03FBF208A79B4BBF392917/849292.png",
+"id": 73353,
+"level": 0,
+"name": "Box of Recipes: Spark (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGeHgEA]",
+"description": "Contains all recipes required to craft the ascended backpack Upper Bound:\n• Upper Bound\n• Second Order Mist Frame\n• Bound Wings",
+"details": {
+"extra_recipe_ids": [
+10077,
+10393
+],
+"recipe_id": 11144,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse",
+"DeleteWarning"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3F14127FC641215E51E157BD4C32790351D8E0DD/849271.png",
+"id": 73374,
+"level": 0,
+"name": "Recipe: Upper Bound",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 0
+},
+{
+"chat_link": "[&AgHhHgEA]",
+"description": "Unlocks all recipes needed to craft Venom (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10102,
+10916
+],
+"recipe_id": 11724,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/593C1FA6EC60BC403AEFE64DAE09BA096BDE981A/849328.png",
+"id": 73441,
+"level": 0,
+"name": "Box of Recipes: Venom (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGDHwEA]",
+"description": "Unlocks all recipes needed to craft Rage (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11173,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/4DC06DB73F095613CB6CB2D5E007C3AF1634990F/849284.png",
+"id": 73603,
+"level": 0,
+"name": "Box of Recipes: Rage (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFZIAEA]",
+"description": "Unlocks all recipes needed to craft The Colossus (First Tier).",
+"details": {
+"extra_recipe_ids": [
+11272,
+11184
+],
+"recipe_id": 10220,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0E6ECF2B7D5B300979A70325120A646195C213F0/849290.png",
+"id": 73817,
+"level": 0,
+"name": "Box of Recipes: The Colossus (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgG/IAEA]",
+"description": "Unlocks all recipes needed to craft The Hunter.",
+"details": {
+"extra_recipe_ids": [
+10820,
+11587
+],
+"recipe_id": 10276,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B2185DEB0847396E0902B24A03A8CA36589F46A1/849300.png",
+"id": 73919,
+"level": 0,
+"name": "Box of Recipes: The Hunter",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHNIQEA]",
+"description": "Unlocks all recipes needed to craft The Apparatus.",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11593,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D1CC662DD44379089A64450B395C4B54BE2EE756/849298.png",
+"id": 74189,
+"level": 0,
+"name": "Box of Recipes: The Apparatus",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEgIgEA]",
+"description": "Unlocks all recipes needed to craft Dusk (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10057,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+"id": 74272,
+"level": 0,
+"name": "Box of Recipes: Dusk (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEzIgEA]",
+"description": "Unlocks all recipes needed to craft Venom (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10586,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/593C1FA6EC60BC403AEFE64DAE09BA096BDE981A/849328.png",
+"id": 74291,
+"level": 0,
+"name": "Box of Recipes: Venom (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgE9IgEA]",
+"description": "Unlocks all recipes needed to craft The Legend.",
+"details": {
+"extra_recipe_ids": [
+10064,
+10772
+],
+"recipe_id": 11134,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B00E062899E80C806A7BB83DDCCDE213E19151B9/849329.png",
+"id": 74301,
+"level": 0,
+"name": "Box of Recipes: The Legend",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFzIgEA]",
+"description": "Unlocks all recipes needed to craft Carcharias (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10581,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/043DA2FD01D8DD0B03C369B9B2020CC81138FFCF/849287.png",
+"id": 74355,
+"level": 0,
+"name": "Box of Recipes: Carcharias (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGHIgEA]",
+"description": "Unlocks all recipes needed to craft Development.",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10875,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0FE244BAD2EF262F95F17948AA23076A2AB407EF/849299.png",
+"id": 74375,
+"level": 0,
+"name": "Box of Recipes: Development",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHDIgEA]",
+"description": "Unlocks all recipes needed to craft The Colossus.",
+"details": {
+"extra_recipe_ids": [
+11618,
+10681
+],
+"recipe_id": 10000,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0E6ECF2B7D5B300979A70325120A646195C213F0/849290.png",
+"id": 74435,
+"level": 0,
+"name": "Box of Recipes: The Colossus",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHhIgEA]",
+"description": "Unlocks all recipes needed to craft Dawn (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10770,
+11442
+],
+"recipe_id": 11303,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+"id": 74465,
+"level": 0,
+"name": "Box of Recipes: Dawn (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGMIwEA]",
+"description": "Unlocks all recipes needed to craft The Hunter (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10079,
+11035
+],
+"recipe_id": 11006,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B2185DEB0847396E0902B24A03A8CA36589F46A1/849300.png",
+"id": 74636,
+"level": 0,
+"name": "Box of Recipes: The Hunter (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEjJAEA]",
+"description": "Unlocks all recipes needed to craft The Lover (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11652,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/1314795BA50A14086164EB3D290502C79D0F4E43/849301.png",
+"id": 74787,
+"level": 0,
+"name": "Box of Recipes: The Lover (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFyJAEA]",
+"description": "Unlocks all recipes needed to craft Rage.",
+"details": {
+"extra_recipe_ids": [
+10469,
+11203
+],
+"recipe_id": 11316,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/4DC06DB73F095613CB6CB2D5E007C3AF1634990F/849284.png",
+"id": 74866,
+"level": 0,
+"name": "Box of Recipes: Rage",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHoJAEA]",
+"description": "Unlocks all recipes needed to craft The Energizer.",
+"details": {
+"extra_recipe_ids": [
+11541,
+10029
+],
+"recipe_id": 11327,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/802E0895B53955AC0E23CAB89C01D42C6E3525AF/849289.png",
+"id": 74984,
+"level": 0,
+"name": "Box of Recipes: The Energizer",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgELJQEA]",
+"description": "Unlocks all recipes needed to craft The Mechanism.",
+"details": {
+"extra_recipe_ids": [
+11058,
+11527
+],
+"recipe_id": 10155,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/07D213ECABAE4201A04809374424ACCB7FC6989B/849313.png",
+"id": 75019,
+"level": 0,
+"name": "Box of Recipes: The Mechanism",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEkJQEA]",
+"description": "Unlocks all recipes needed to craft The Bard.",
+"details": {
+"extra_recipe_ids": [
+10471,
+10549
+],
+"recipe_id": 11415,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0C12706107D16B1A782A19C9E3A052003438B95C/849339.png",
+"id": 75044,
+"level": 0,
+"name": "Box of Recipes: The Bard",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFvJQEA]",
+"description": "Unlocks all recipes needed to craft The Bard (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10616,
+10818
+],
+"recipe_id": 11574,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0C12706107D16B1A782A19C9E3A052003438B95C/849339.png",
+"id": 75119,
+"level": 0,
+"name": "Box of Recipes: The Bard (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgH7JQEA]",
+"description": "Unlocks all recipes needed to craft Venom.",
+"details": {
+"extra_recipe_ids": [
+11254,
+11347
+],
+"recipe_id": 10377,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/593C1FA6EC60BC403AEFE64DAE09BA096BDE981A/849328.png",
+"id": 75259,
+"level": 0,
+"name": "Box of Recipes: Venom",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgG4JwEA]",
+"description": "Unlocks all recipes needed to craft The Energizer (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11265,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/802E0895B53955AC0E23CAB89C01D42C6E3525AF/849289.png",
+"id": 75704,
+"level": 0,
+"name": "Box of Recipes: The Energizer (Second Tier)",
+"rarity": "Rare",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 96
+},
+{
+"chat_link": "[&AgHMJwEA]",
+"description": "Unlocks all recipes needed to craft Prototype.",
+"details": {
+"extra_recipe_ids": [
+11070,
+10131
+],
+"recipe_id": 10913,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/01C770B1294490176DB874720555FCAD9E9A5514/849334.png",
+"id": 75724,
+"level": 0,
+"name": "Box of Recipes: Prototype",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHoJwEA]",
+"description": "Unlocks all recipes needed to craft The Legend (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10796,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B00E062899E80C806A7BB83DDCCDE213E19151B9/849329.png",
+"id": 75752,
+"level": 0,
+"name": "Box of Recipes: The Legend (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgE4KAEA]",
+"description": "Unlocks all recipes needed to craft Leaf of Kudzu (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11038,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3AB66FABE1F5A5FD90E49851D0D9D8DDB591135E/849285.png",
+"id": 75832,
+"level": 0,
+"name": "Box of Recipes: Leaf of Kudzu (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgE9KAEA]",
+"description": "Unlocks all recipes needed to craft The Bard (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10988,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0C12706107D16B1A782A19C9E3A052003438B95C/849339.png",
+"id": 75837,
+"level": 0,
+"name": "Box of Recipes: The Bard (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGSKAEA]",
+"description": "Unlocks all recipes needed to craft The Device.",
+"details": {
+"extra_recipe_ids": [
+11627,
+11722
+],
+"recipe_id": 11279,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D1CC662DD44379089A64450B395C4B54BE2EE756/849298.png",
+"id": 75922,
+"level": 0,
+"name": "Box of Recipes: The Device",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGTKAEA]",
+"description": "Unlocks all recipes needed to craft Storm.",
+"details": {
+"extra_recipe_ids": [
+10067,
+11448
+],
+"recipe_id": 11401,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/4B0EB245A6ABB5A52C3A533E2D571920E8D9E509/849325.png",
+"id": 75923,
+"level": 0,
+"name": "Box of Recipes: Storm",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgF6KgEA]",
+"description": "Unlocks all recipes needed to craft Zap.",
+"details": {
+"extra_recipe_ids": [
+11033,
+11527
+],
+"recipe_id": 11440,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F1AEEAB8041F78F2B90515E55306A5260FA640BC/849286.png",
+"id": 76410,
+"level": 0,
+"name": "Box of Recipes: Zap",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgESKwEA]",
+"description": "Unlocks all recipes needed to craft The Chosen (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10244,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D201924467E3C9DF60B5F79631689F90DCE89478/849288.png",
+"id": 76562,
+"level": 0,
+"name": "Box of Recipes: The Chosen (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEoKwEA]",
+"description": "Unlocks all recipes needed to craft The Colossus (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10607,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0E6ECF2B7D5B300979A70325120A646195C213F0/849290.png",
+"id": 76584,
+"level": 0,
+"name": "Box of Recipes: The Colossus (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgG8KwEA]",
+"description": "Unlocks all recipes needed to craft Tooth of Frostfang (First Tier).",
+"details": {
+"extra_recipe_ids": [
+11627,
+11722
+],
+"recipe_id": 10542,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D1CC662DD44379089A64450B395C4B54BE2EE756/849298.png",
+"id": 76732,
+"level": 0,
+"name": "Box of Recipes: Tooth of Frostfang (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHaKwEA]",
+"description": "Unlocks all recipes needed to craft The Ravenswood Staff.",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11550,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B00E062899E80C806A7BB83DDCCDE213E19151B9/849329.png",
+"id": 76762,
+"level": 0,
+"name": "Box of Recipes: The Ravenswood Staff",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHeKwEA]",
+"description": "Unlocks all recipes needed to craft The Chosen (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10619,
+11551
+],
+"recipe_id": 10158,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D201924467E3C9DF60B5F79631689F90DCE89478/849288.png",
+"id": 76766,
+"level": 0,
+"name": "Box of Recipes: The Chosen (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgEZLAEA]",
+"description": "Unlocks all recipes needed to craft Chaos Gun (First Tier).",
+"details": {
+"extra_recipe_ids": [
+11569,
+10080
+],
+"recipe_id": 10970,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0FE244BAD2EF262F95F17948AA23076A2AB407EF/849299.png",
+"id": 76825,
+"level": 0,
+"name": "Box of Recipes: Chaos Gun (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFXLAEA]",
+"description": "Unlocks all recipes needed to craft Howl (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10333,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/93BB38D0F4094B077C740A9531923397BE65405F/849303.png",
+"id": 76887,
+"level": 0,
+"name": "Box of Recipes: Howl (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFjLAEA]",
+"description": "Unlocks all recipes needed to craft Zap (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 10433,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F1AEEAB8041F78F2B90515E55306A5260FA640BC/849286.png",
+"id": 76899,
+"level": 0,
+"name": "Box of Recipes: Zap (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgF/LAEA]",
+"description": "Unlocks all recipes needed to craft Spark (First Tier).",
+"details": {
+"extra_recipe_ids": [
+11034,
+11403
+],
+"recipe_id": 10563,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/A4334E5830B017094A03FBF208A79B4BBF392917/849292.png",
+"id": 76927,
+"level": 0,
+"name": "Box of Recipes: Spark (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHNLAEA]",
+"description": "Unlocks all recipes needed to craft The Raven Staff.",
+"details": {
+"extra_recipe_ids": [
+11678,
+11192
+],
+"recipe_id": 10078,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/6233E7A2A3C9BE1E3DB8B2735819C3A13F1A7912/849322.png",
+"id": 77005,
+"level": 0,
+"name": "Box of Recipes: The Raven Staff",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFqLQEA]",
+"description": "Unlocks all recipes needed to craft Rodgort's Flame (First Tier).",
+"details": {
+"extra_recipe_ids": [
+10045,
+10023
+],
+"recipe_id": 10187,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/2AA251A1001C64AFAEFFBC2443B4D8BFE0373B52/849302.png",
+"id": 77162,
+"level": 0,
+"name": "Box of Recipes: Rodgort's Flame (First Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFzLQEA]",
+"description": "Unlocks all recipes needed to craft The Hunter (Second Tier).",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11181,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B2185DEB0847396E0902B24A03A8CA36589F46A1/849300.png",
+"id": 77171,
+"level": 0,
+"name": "Box of Recipes: The Hunter (Second Tier)",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgFEMQEA]",
+"description": "Unlocks all recipes needed to craft the Hunt.",
+"details": {
+"extra_recipe_ids": [
+11832,
+11826
+],
+"recipe_id": 11822,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/1314795BA50A14086164EB3D290502C79D0F4E43/849301.png",
+"id": 78148,
+"level": 0,
+"name": "Box of Recipes: The Hunt",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgGUMQEA]",
+"description": "Unlocks all recipes needed to craft the Ambush.",
+"details": {
+"extra_recipe_ids": [
+10296,
+11559
+],
+"recipe_id": 11831,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/1314795BA50A14086164EB3D290502C79D0F4E43/849301.png",
+"id": 78228,
+"level": 0,
+"name": "Box of Recipes: The Ambush",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHTMgEA]",
+"description": "Unlocks all recipes needed to craft Tigris.",
+"details": {
+"extra_recipe_ids": [
+11805,
+11825
+],
+"recipe_id": 11803,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoMysticForge",
+"NoSalvage",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/253A14641FBC6456C8F1FD2DB2DAAC045DDFEF6C/849319.png",
+"id": 78547,
+"level": 0,
+"name": "Box of Recipes: Tigris",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 132
+},
+{
+"chat_link": "[&AgHRNgEA]",
+"description": "Unlocks the recipe to craft For Science.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 11860,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/802E0895B53955AC0E23CAB89C01D42C6E3525AF/849289.png",
+"id": 79569,
+"level": 0,
+"name": "Recipe: For Science",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgH5NgEA]",
+"description": "Unlocks the recipe to craft Endeavor.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 11870,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/BB7898A431A3B9190EEEF3B408226B9E20CED208/849316.png",
+"id": 79609,
+"level": 0,
+"name": "Recipe: Endeavor",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgH7NgEA]",
+"description": "Unlocks all recipes needed to craft Hypothesis.",
+"details": {
+"extra_recipe_ids": [
+11866,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 11859,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/802E0895B53955AC0E23CAB89C01D42C6E3525AF/849289.png",
+"id": 79611,
+"level": 0,
+"name": "Recipe: Hypothesis",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgFkNwEA]",
+"description": "Unlocks the recipe to craft Loyalty.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 11884,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D201924467E3C9DF60B5F79631689F90DCE89478/849288.png",
+"id": 79716,
+"level": 0,
+"name": "Recipe: Loyalty",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgF9NwEA]",
+"description": "Unlocks the recipe to craft Friendship.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 11886,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/583E335F780D3FD5AA2E149DBC9F28CEF6224F09/849315.png",
+"id": 79741,
+"level": 0,
+"name": "Recipe: Friendship",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgHhNwEA]",
+"description": "Unlocks all recipes needed to craft Trust.",
+"details": {
+"extra_recipe_ids": [
+11880,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 11877,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D201924467E3C9DF60B5F79631689F90DCE89478/849288.png",
+"id": 79841,
+"level": 0,
+"name": "Recipe: Trust",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgF8OAEA]",
+"description": "Unlocks the Legendary Inscription crafting recipe.",
+"details": {
+"extra_recipe_ids": [
+10963,
+11987
+],
+"recipe_id": 10442,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D201924467E3C9DF60B5F79631689F90DCE89478/849288.png",
+"id": 79996,
+"level": 0,
+"name": "Recipe: Legendary Inscription",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 0
+},
+{
+"chat_link": "[&AgGtOQEA]",
+"description": "Unlocks the recipe to craft Frigate.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 11916,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B2185DEB0847396E0902B24A03A8CA36589F46A1/849300.png",
+"id": 80301,
+"level": 0,
+"name": "Recipe: Frigate",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgGWOgEA]",
+"description": "Unlocks the recipe to craft Man o' War.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 11999,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/7178B149E19C65A5FEF44FFB71EBFA0968946B99/849335.png",
+"id": 80534,
+"level": 0,
+"name": "Recipe: Man o' War",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgEAOwEA]",
+"description": "Unlocks all recipes needed to craft Schooner.",
+"details": {
+"extra_recipe_ids": [
+11926,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 11955,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/B2185DEB0847396E0902B24A03A8CA36589F46A1/849300.png",
+"id": 80640,
+"level": 0,
+"name": "Recipe: Schooner",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgHSPAEA]",
+"description": "Unlocks the recipe to craft Liturgy.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12046,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/96A924E9F149E20BF5341E6478D00DA3EA49ACEE/849336.png",
+"id": 81106,
+"level": 0,
+"name": "Recipe: Liturgy",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgEDPQEA]",
+"description": "Unlocks the recipe to craft Neophyte's Beacon.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12044,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/2AA251A1001C64AFAEFFBC2443B4D8BFE0373B52/849302.png",
+"id": 81155,
+"level": 0,
+"name": "Recipe: Neophyte's Beacon",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgEtPQEA]",
+"description": "Unlocks all recipes needed to craft Forgotten Brilliance.",
+"details": {
+"extra_recipe_ids": [
+12048,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12042,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/2AA251A1001C64AFAEFFBC2443B4D8BFE0373B52/849302.png",
+"id": 81197,
+"level": 0,
+"name": "Recipe: Forgotten Brilliance",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgHTPgEA]",
+"description": "Unlocks all recipes needed to craft an Exemplar's Edge.",
+"details": {
+"extra_recipe_ids": [
+12056,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12055,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F1AEEAB8041F78F2B90515E55306A5260FA640BC/849286.png",
+"id": 81619,
+"level": 0,
+"name": "Recipe: Exemplar's Edge",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgEbPwEA]",
+"description": "Unlocks the recipe to craft Might of Arah.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12057,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3520E022E7E669026648DC6A280B3CDD7DBE1302/849327.png",
+"id": 81691,
+"level": 0,
+"name": "Recipe: Might of Arah",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFAPwEA]",
+"description": "Unlocks the recipe to craft Reclamation.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12051,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0E6ECF2B7D5B300979A70325120A646195C213F0/849290.png",
+"id": 81728,
+"level": 0,
+"name": "Recipe: Reclamation",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgFRQAEA]",
+"description": "Unlocks the recipe to craft Save the Queen.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12060,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/6D0D731F0DB34D90B72CD1FC79340CC00C91C1D2/849314.png",
+"id": 82001,
+"level": 0,
+"name": "Recipe: Save the Queen",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgF4QAEA]",
+"description": "Unlocks all recipes needed to craft Vizier's Folly.",
+"details": {
+"extra_recipe_ids": [
+12064,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12054,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0E6ECF2B7D5B300979A70325120A646195C213F0/849290.png",
+"id": 82040,
+"level": 0,
+"name": "Recipe: Vizier's Folly",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgGGQAEA]",
+"description": "Unlocks the recipe to craft Vengeance.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12061,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F1AEEAB8041F78F2B90515E55306A5260FA640BC/849286.png",
+"id": 82054,
+"level": 0,
+"name": "Recipe: Vengeance",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgH6TgEA]",
+"description": "Unlocks the recipe to craft Ars Goetia.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12497,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/077B91E457CFA9ABE67DAFF923570A4BDB974D47/849320.png",
+"id": 85754,
+"level": 0,
+"name": "Recipe: Ars Goetia",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgHHTwEA]",
+"description": "Unlocks the recipe to craft the True Name.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12490,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0C12706107D16B1A782A19C9E3A052003438B95C/849339.png",
+"id": 85959,
+"level": 0,
+"name": "Recipe: The True Name",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgFkUQEA]",
+"description": "Unlocks all recipes needed to craft the Mark of the Unnamed.",
+"details": {
+"extra_recipe_ids": [
+12483,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12466,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/0C12706107D16B1A782A19C9E3A052003438B95C/849339.png",
+"id": 86372,
+"level": 0,
+"name": "Recipe: Mark of the Unnamed",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgEEVAEA]",
+"description": "Unlocks the recipe to craft Claw of Resolution.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12657,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D7ABB45DB032945542623BABC6291639C0B4C7B2/849317.png",
+"id": 87044,
+"level": 0,
+"name": "Recipe: Claw of Resolution",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFGVAEA]",
+"description": "Unlocks the recipe to craft Claw of Retribution.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12662,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/A4334E5830B017094A03FBF208A79B4BBF392917/849292.png",
+"id": 87110,
+"level": 0,
+"name": "Recipe: Claw of Retribution",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgHWVAEA]",
+"description": "Unlocks all recipes needed to craft Claw of Execution.",
+"details": {
+"extra_recipe_ids": [
+12651,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12649,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/A4334E5830B017094A03FBF208A79B4BBF392917/849292.png",
+"id": 87254,
+"level": 0,
+"name": "Recipe: Claw of Execution",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgGLVgEA]",
+"description": "Unlocks the recipe to craft Lament.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12725,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/93BB38D0F4094B077C740A9531923397BE65405F/849303.png",
+"id": 87691,
+"level": 0,
+"name": "Recipe: Lament",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgE4VwEA]",
+"description": "Unlocks all recipes needed to craft Hifthorn.",
+"details": {
+"extra_recipe_ids": [
+12699,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12724,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/93BB38D0F4094B077C740A9531923397BE65405F/849303.png",
+"id": 87864,
+"level": 0,
+"name": "Recipe: Hifthorn",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgG4VwEA]",
+"description": "Unlocks the recipe to craft Call of the Void.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12717,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/98B83AED2BFA9B24D46797DC95E0A0112D6C3D64/849338.png",
+"id": 87992,
+"level": 0,
+"name": "Recipe: Call of the Void",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFBWgEA]",
+"description": "Unlocks the recipe to craft Anima.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12804,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/4B0EB245A6ABB5A52C3A533E2D571920E8D9E509/849325.png",
+"id": 88641,
+"level": 0,
+"name": "Recipe: Anima",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgEMWwEA]",
+"description": "Unlocks the recipe to craft Tlehco.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12810,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/45FBC1B93A0E9C24E10269ADBD082905A0BB1A37/849321.png",
+"id": 88844,
+"level": 0,
+"name": "Recipe: Tlehco",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFOWwEA]",
+"description": "Unlocks all recipes needed to craft Obelisk.",
+"details": {
+"extra_recipe_ids": [
+12809,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 12788,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/4B0EB245A6ABB5A52C3A533E2D571920E8D9E509/849325.png",
+"id": 88910,
+"level": 0,
+"name": "Recipe: Obelisk",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgHFXQEA]",
+"description": "Double-click to choose a recipe for crafting gear with the Diviner's stat combination.",
+"details": {
+"type": "Default"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D2E203D80177DBEF0853033032EDDFC7B050B834/904657.png",
+"id": 89541,
+"level": 0,
+"name": "Dragonsblood Weapon Recipe Book",
+"rarity": "Rare",
+"restrictions": [],
+"type": "Container",
+"vendor_value": 0
+},
+{
+"chat_link": "[&AgGaXgEA]",
+"description": "Unlocks the recipe to craft Doctrina.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 13014,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3AB66FABE1F5A5FD90E49851D0D9D8DDB591135E/849285.png",
+"id": 89754,
+"level": 0,
+"name": "Recipe: Doctrina",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgGjXgEA]",
+"description": "Unlocks all recipes needed to craft Exitus.",
+"details": {
+"extra_recipe_ids": [
+13067,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 13129,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3AB66FABE1F5A5FD90E49851D0D9D8DDB591135E/849285.png",
+"id": 89763,
+"level": 0,
+"name": "Recipe: Exitus",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgFtXwEA]",
+"description": "Unlocks the recipe to craft Spero.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 13081,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/1A060693BEC1773D0F07514442E81F60CF270D07/849330.png",
+"id": 89965,
+"level": 0,
+"name": "Recipe: Spero",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgHYYAEA]",
+"description": "Unlocks all recipes needed to craft Malumres.",
+"details": {
+"extra_recipe_ids": [
+13160,
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 13207,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+"id": 90328,
+"level": 0,
+"name": "Recipe: Malumres",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgFfYQEA]",
+"description": "Unlocks the recipe to craft Visiospei.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 13163,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/F634A41B46C73C3AD3A70E02697C9370A2F9F34B/849291.png",
+"id": 90463,
+"level": 0,
+"name": "Recipe: Visiospei",
+"rarity": "Exotic",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 128
+},
+{
+"chat_link": "[&AgGjYQEA]",
+"description": "Unlocks the recipe to craft Exitare.",
+"details": {
+"extra_recipe_ids": [
+11851,
+11847,
+11854,
+11849,
+11852,
+11867,
+11850,
+10442,
+11987
+],
+"recipe_id": 13205,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"DeleteWarning",
+"AccountBindOnUse"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/04ADE6C44959217F7B2A05720DBFB25B55AA42E4/849318.png",
+"id": 90531,
+"level": 0,
+"name": "Recipe: Exitare",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgGedQEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor short bow Dragon's Wing.",
+"details": {
+"extra_recipe_ids": [
+13623,
+13682,
+13800
+],
+"recipe_id": 13836,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/253A14641FBC6456C8F1FD2DB2DAAC045DDFEF6C/849319.png",
+"id": 95646,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Wing",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFXdgEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor hammer Dragon's Weight.",
+"details": {
+"extra_recipe_ids": [
+13554,
+13884,
+13800
+],
+"recipe_id": 13802,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3520E022E7E669026648DC6A280B3CDD7DBE1302/849327.png",
+"id": 95831,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Weight",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgGldgEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor staff Dragon's Insight.",
+"details": {
+"extra_recipe_ids": [
+13666,
+13828,
+13800
+],
+"recipe_id": 13810,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/6233E7A2A3C9BE1E3DB8B2735819C3A13F1A7912/849322.png",
+"id": 95909,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Insight",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgGvdgEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor pistol Dragon's Argument.",
+"details": {
+"extra_recipe_ids": [
+13642,
+13754,
+13800
+],
+"recipe_id": 13705,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/01C770B1294490176DB874720555FCAD9E9A5514/849334.png",
+"id": 95919,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Argument",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgEueAEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor focus Dragon's Gaze.",
+"details": {
+"extra_recipe_ids": [
+13635,
+13652,
+13800
+],
+"recipe_id": 13564,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/077B91E457CFA9ABE67DAFF923570A4BDB974D47/849320.png",
+"id": 96302,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Gaze",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFWeAEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor shield Dragon's Scale.",
+"details": {
+"extra_recipe_ids": [
+13668,
+13691,
+13800
+],
+"recipe_id": 13868,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/583E335F780D3FD5AA2E149DBC9F28CEF6224F09/849315.png",
+"id": 96342,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Scale",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFXeAEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor scepter Dragon's Wisdom.",
+"details": {
+"extra_recipe_ids": [
+13745,
+13850,
+13800
+],
+"recipe_id": 13620,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/45FBC1B93A0E9C24E10269ADBD082905A0BB1A37/849321.png",
+"id": 96343,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Wisdom",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgEIeQEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor sword Dragon's Fang.",
+"details": {
+"extra_recipe_ids": [
+13773,
+13887,
+13800
+],
+"recipe_id": 13629,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/6D0D731F0DB34D90B72CD1FC79340CC00C91C1D2/849314.png",
+"id": 96520,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Fang",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgF2eQEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor dagger Dragon's Claw.",
+"details": {
+"extra_recipe_ids": [
+13748,
+13844,
+13800
+],
+"recipe_id": 13713,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D7ABB45DB032945542623BABC6291639C0B4C7B2/849317.png",
+"id": 96630,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Claw",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgF2egEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor longbow Dragon's Flight.",
+"details": {
+"extra_recipe_ids": [
+13587,
+13682,
+13800
+],
+"recipe_id": 13609,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/1A060693BEC1773D0F07514442E81F60CF270D07/849330.png",
+"id": 96886,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Flight",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgHRegEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor mace Dragon's Tail.",
+"details": {
+"extra_recipe_ids": [
+13765,
+13645,
+13800
+],
+"recipe_id": 13888,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/BB7898A431A3B9190EEEF3B408226B9E20CED208/849316.png",
+"id": 96977,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Tail",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgH9egEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor warhorn Dragon's Horn.",
+"details": {
+"extra_recipe_ids": [
+13532,
+13520,
+13800
+],
+"recipe_id": 13653,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/98B83AED2BFA9B24D46797DC95E0A0112D6C3D64/849338.png",
+"id": 97021,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Horn",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFmewEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor rifle Dragon's Persuasion.",
+"details": {
+"extra_recipe_ids": [
+13742,
+13777,
+13800
+],
+"recipe_id": 13556,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/7178B149E19C65A5FEF44FFB71EBFA0968946B99/849335.png",
+"id": 97126,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Persuasion",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgGZewEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor torch Dragon's Breath.",
+"details": {
+"extra_recipe_ids": [
+13594,
+13797,
+13800
+],
+"recipe_id": 13560,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/96A924E9F149E20BF5341E6478D00DA3EA49ACEE/849336.png",
+"id": 97177,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Breath",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgG5ewEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor greatsword Dragon's Bite.",
+"details": {
+"extra_recipe_ids": [
+13703,
+13717,
+13800
+],
+"recipe_id": 13562,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/04ADE6C44959217F7B2A05720DBFB25B55AA42E4/849318.png",
+"id": 97209,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Bite",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgHxfAEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor axe Dragon's Rending.",
+"details": {
+"extra_recipe_ids": [
+13718,
+13645,
+13800
+],
+"recipe_id": 13865,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/07D213ECABAE4201A04809374424ACCB7FC6989B/849313.png",
+"id": 97521,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Rending",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFrjAEA]",
+"details": {
+"extra_recipe_ids": [
+14073,
+14080,
+14079,
+14074,
+14084,
+14076,
+14077,
+14081,
+14078,
+14075,
+14082,
+14034,
+13972,
+13983,
+13946,
+14005,
+13948
+],
+"recipe_id": 14083,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/E19734B71C949924A1353106E513DE62729A5313/849374.png",
+"id": 101483,
+"level": 0,
+"name": "Recipe: Legendary Obsidian Armor",
+"rarity": "Masterwork",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 64
+}
+],
+"url": "https://api.guildwars2.com/v2/items?ids=45198,70662,70676,70679,70683,70713,70898,71129,71170,71302,71316,71405,71448,71493,71495,71544,71665,71677,71679,71838,71891,72131,72230,72368,72777,72830,72843,72923,73126,73223,73294,73353,73374,73441,73603,73817,73919,74189,74272,74291,74301,74355,74375,74435,74465,74636,74787,74866,74984,75019,75044,75119,75259,75704,75724,75752,75832,75837,75922,75923,76410,76562,76584,76732,76762,76766,76825,76887,76899,76927,77005,77162,77171,78148,78228,78547,79569,79609,79611,79716,79741,79841,79996,80301,80534,80640,81106,81155,81197,81619,81691,81728,82001,82040,82054,85754,85959,86372,87044,87110,87254,87691,87864,87992,88641,88844,88910,89541,89754,89763,89965,90328,90463,90531,95646,95831,95909,95919,96302,96342,96343,96520,96630,96886,96977,97021,97126,97177,97209,97521,101483"
+}
