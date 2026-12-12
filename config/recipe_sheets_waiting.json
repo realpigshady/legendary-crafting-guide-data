@@ -898,5 +898,412 @@
     ]
    }
   ]
+ },
+ "cheapest_leaves_part": {
+  "_why": "Night 2026-12-12 (D9): linked, Cheapest leaves the part itself to the player instead of buying it on the Trading Post as before (R12 swapped the craft for a Trading Post buy; with the sheet the LP leaves the part, and R12 does not swap a part left to the player). The sheet costs Symbols of Enhancement / Control or Charms of Skill, which Cheapest cannot have, or is sold only on the Trading Post. 18 Cheapest plans of gen-1 legendaries and Endless Summer (data branch night-2026-12-12-D9, commit 3cdd996). Waits for Planner: buy the part when its sheet cannot be had.",
+  "sheets": [
+   {
+    "item": "Recipe: Relic of the Sunless",
+    "item_id": 100705,
+    "teaches": [
+     {
+      "recipe_id": 14026,
+      "makes": "Relic of the Sunless",
+      "node": "item:100400"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Charm of Skill",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Abram",
+       "Aluta",
+       "Apprentice (armorsmithing)",
+       "Apprentice (leatherworking)",
+       "Apprentice (tailoring)",
+       "and 75 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Charm (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Accuracy",
+    "item_id": 89243,
+    "teaches": [
+     {
+      "recipe_id": 12911,
+      "makes": "Superior Sigil of Accuracy",
+      "node": "item:24618"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Enhancement",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Agony",
+    "item_id": 89246,
+    "teaches": [
+     {
+      "recipe_id": 12944,
+      "makes": "Superior Sigil of Agony",
+      "node": "item:24612"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Enhancement",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Air",
+    "item_id": 89112,
+    "teaches": [
+     {
+      "recipe_id": 12867,
+      "makes": "Superior Sigil of Air",
+      "node": "item:24554"
+     }
+    ],
+    "offers": [],
+    "chance_drop_from": "Inquest Resources",
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Battle",
+    "item_id": 89215,
+    "teaches": [
+     {
+      "recipe_id": 13000,
+      "makes": "Superior Sigil of Battle",
+      "node": "item:24601"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Control",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Blood",
+    "item_id": 89176,
+    "teaches": [
+     {
+      "recipe_id": 12878,
+      "makes": "Superior Sigil of Blood",
+      "node": "item:24570"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Control",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Energy",
+    "item_id": 89249,
+    "teaches": [
+     {
+      "recipe_id": 12954,
+      "makes": "Superior Sigil of Energy",
+      "node": "item:24607"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Control",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Fire",
+    "item_id": 89185,
+    "teaches": [
+     {
+      "recipe_id": 13001,
+      "makes": "Superior Sigil of Fire",
+      "node": "item:24548"
+     }
+    ],
+    "offers": [],
+    "chance_drop_from": "Ancient Treasure",
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Force",
+    "item_id": 89100,
+    "teaches": [
+     {
+      "recipe_id": 12844,
+      "makes": "Superior Sigil of Force",
+      "node": "item:24615"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Enhancement",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Ice",
+    "item_id": 89191,
+    "teaches": [
+     {
+      "recipe_id": 12923,
+      "makes": "Superior Sigil of Ice",
+      "node": "item:24555"
+     }
+    ],
+    "offers": [],
+    "chance_drop_from": "Frost Chest",
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Nullification",
+    "item_id": 89259,
+    "teaches": [
+     {
+      "recipe_id": 12865,
+      "makes": "Superior Sigil of Nullification",
+      "node": "item:24572"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Control",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Purity",
+    "item_id": 89270,
+    "teaches": [
+     {
+      "recipe_id": 12937,
+      "makes": "Superior Sigil of Purity",
+      "node": "item:24571"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Enhancement",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Rage",
+    "item_id": 89147,
+    "teaches": [
+     {
+      "recipe_id": 12920,
+      "makes": "Superior Sigil of Rage",
+      "node": "item:24561"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Enhancement",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Stamina",
+    "item_id": 89187,
+    "teaches": [
+     {
+      "recipe_id": 12838,
+      "makes": "Superior Sigil of Stamina",
+      "node": "item:24592"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Control",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   },
+   {
+    "item": "Recipe: Sigil of Venom",
+    "item_id": 89250,
+    "teaches": [
+     {
+      "recipe_id": 12991,
+      "makes": "Superior Sigil of Venom",
+      "node": "item:24632"
+     }
+    ],
+    "offers": [
+     {
+      "cost": [
+       {
+        "currency": "Symbol of Enhancement",
+        "count": 5
+       }
+      ],
+      "sellers": [
+       "Aggo",
+       "Alisa",
+       "Annil Hidestrike",
+       "Apprentice (artificing)",
+       "Apprentice (huntsman)",
+       "and 76 more"
+      ]
+     }
+    ],
+    "left_in_cheapest": "Symbol (ingredient)"
+   }
+  ]
  }
 }

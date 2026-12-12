@@ -9,7 +9,7 @@ import audit_sources as au  # noqa: E402
 import lookup  # noqa: E402
 
 WAITING = json.loads((ROOT / "config" / "recipe_sheets_waiting.json").read_text(encoding="utf-8"))
-GROUPS = ("part_left_to_player", "trading_post_only", "several_recipes")
+GROUPS = ("part_left_to_player", "trading_post_only", "several_recipes", "cheapest_leaves_part")
 
 
 def test_no_waiting_sheet_is_linked():
