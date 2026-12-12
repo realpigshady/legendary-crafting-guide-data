@@ -1,0 +1,114 @@
+{
+ "key": "ask:[[-Has subobject::Homestead Upgrade: Wood Trade Capacity]]|?Has game id|?Has rarity|limit=20",
+ "request": {
+  "ask": "[[-Has subobject::Homestead Upgrade: Wood Trade Capacity]]|?Has game id|?Has rarity|limit=20"
+ },
+ "fetched": "2026-12-12T00:28:11Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has rarity",
+     "key": "Has_rarity",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Homestead Upgrade: Wood Trade Capacity#item1": {
+     "printouts": {
+      "Has game id": [
+       102604
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Wood Trade Capacity#item1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Upgrade: Wood Trade Capacity#item2": {
+     "printouts": {
+      "Has game id": [
+       102576
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Wood Trade Capacity#item2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Upgrade: Wood Trade Capacity#item3": {
+     "printouts": {
+      "Has game id": [
+       103380
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Wood Trade Capacity#item3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Upgrade: Wood Trade Capacity#item4": {
+     "printouts": {
+      "Has game id": [
+       102351
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Wood Trade Capacity#item4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Upgrade: Wood Trade Capacity#item5": {
+     "printouts": {
+      "Has game id": [
+       102196
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Wood Trade Capacity#item5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Wood_Trade_Capacity#item5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "b57d9747ba706a5cd1cf37a0f2c1d1b5",
+    "count": 5,
+    "offset": 0,
+    "source": "",
+    "time": "0.030348"
+   }
+  }
+ }
+}

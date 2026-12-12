@@ -1,0 +1,75 @@
+{
+ "key": "ask:[[-Has subobject::Homestead Upgrade: Ore Trade Efficiency]]|?Has game id|?Has rarity|limit=20",
+ "request": {
+  "ask": "[[-Has subobject::Homestead Upgrade: Ore Trade Efficiency]]|?Has game id|?Has rarity|limit=20"
+ },
+ "fetched": "2026-12-12T00:28:17Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has rarity",
+     "key": "Has_rarity",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Homestead Upgrade: Ore Trade Efficiency#item1": {
+     "printouts": {
+      "Has game id": [
+       102415
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Ore Trade Efficiency#item1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Ore_Trade_Efficiency#item1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Upgrade: Ore Trade Efficiency#item2": {
+     "printouts": {
+      "Has game id": [
+       102416
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Ore Trade Efficiency#item2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Ore_Trade_Efficiency#item2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "30eb7fdd024be9d52b14f323448d7bb5",
+    "count": 2,
+    "offset": 0,
+    "source": "",
+    "time": "0.022189"
+   }
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "key": "ask:[[-Has subobject::Homestead Upgrade: Fiber Trade Capacity]]|?Has game id|?Has rarity|limit=20",
+ "request": {
+  "ask": "[[-Has subobject::Homestead Upgrade: Fiber Trade Capacity]]|?Has game id|?Has rarity|limit=20"
+ },
+ "fetched": "2026-12-12T00:28:07Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Has game id",
+     "key": "Has_game_id",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has rarity",
+     "key": "Has_rarity",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Homestead Upgrade: Fiber Trade Capacity#item1": {
+     "printouts": {
+      "Has game id": [
+       103432
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item1",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item1",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Upgrade: Fiber Trade Capacity#item2": {
+     "printouts": {
+      "Has game id": [
+       102304
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item2",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item2",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Upgrade: Fiber Trade Capacity#item3": {
+     "printouts": {
+      "Has game id": [
+       103447
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item3",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item3",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Upgrade: Fiber Trade Capacity#item4": {
+     "printouts": {
+      "Has game id": [
+       102989
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item4",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item4",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Homestead Upgrade: Fiber Trade Capacity#item5": {
+     "printouts": {
+      "Has game id": [
+       102883
+      ],
+      "Has rarity": []
+     },
+     "fulltext": "Homestead Upgrade: Fiber Trade Capacity#item5",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Homestead_Upgrade:_Fiber_Trade_Capacity#item5",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "73217f61bd9f3b115554d5fc61f91b4e",
+    "count": 5,
+    "offset": 0,
+    "source": "",
+    "time": "0.053781"
+   }
+  }
+ }
+}
