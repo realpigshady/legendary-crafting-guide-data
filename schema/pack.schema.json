@@ -419,6 +419,10 @@
               }
             }
           },
+          "teaches_all": {
+            "type": "boolean",
+            "description": "recipe sheet: one use teaches every recipe linked to it (official API details.type Unlock with extra_recipe_ids: Boxes and Sheaves of Recipes, Recipe: Legendary Obsidian Armor); absent: one recipe a use (a book where the player chooses one). Queue D9, DATA_HANDOVER 42"
+          },
           "guidance": {
             "type": "object",
             "properties": {

@@ -101,14 +101,13 @@ def test_janthir_map_masteries_take_the_castora_time():
 
 
 def test_every_recipe_sheet_has_a_priced_node_and_teaches_one_recipe():
-    """DATA_HANDOVER 36 / queue D9: the addon buys one sheet per recipe, so a sheet that teaches several pack recipes
-    is linked once at most. "choice" marks a book that teaches one recipe the player picks: one book per recipe."""
+    """DATA_HANDOVER 36 / queue D9: each recipe has one sheet. A sheet linked to several recipes either teaches them all
+    with one use (teaches_all from the API, tests/test_teaches_all.py; night 2026-12-12) or is a "choice" book that
+    teaches one recipe the player picks: one book per recipe."""
     items = {e["item_id"]: e for e in au.CONFIG["extra_nodes"]["nodes"] if "item_id" in e}
     sheets = au.CONFIG["recipe_sheets"]["sheets"]
     recipes = [s["recipe_id"] for s in sheets]
     assert len(recipes) == len(set(recipes))
-    once = [s["item_id"] for s in sheets if not s.get("choice")]
-    assert len(once) == len(set(once))
     for s in sheets:
         e = items.get(s["item_id"])
         if e is None:
