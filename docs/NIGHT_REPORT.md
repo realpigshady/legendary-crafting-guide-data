@@ -1,4 +1,4 @@
-# Night 2026-12-12  (status: open)
+# Night 2026-12-12  (status: Promoted 2026-12-12: D9 and D10 promoted to data `main` (fast-forward to `fd384ec`) with all their decisions (owner 08:44, Lead's picks; the six Aurene's weapons 1 to 2 days later in Balanced / Fastest accepted as rounding, N4b); published as `pack-20261212-0901` (run 48954532041); addon baselines accepted on the promoted addon (accept 48953953569 with `--pack data:fd384ecf6`, the same 187 lines as D9's record). D9's 100 waiting entries (D9.3, D9.6, D9.7) go to Planner as day work; branch `night-2026-12-12-D9` kept for the boxes commit `b6ddf34`)
 Runs: data https://claude.ai/code/session_01T6dtVnrC3ka9Wh31DKVwBh 00:17-03:12 London (D9 done for 68 sheets, 100 waiting entries left for Planner; D10 done; no open data item left; no hand-over)
 
 Start of the night: the 2026-12-10 report says "Promoted" and data `night` was an ancestor of data `main`, so `night` was reset to data `main` (3b6d0c2) with the lock on top (forced push, as the procedure says; nothing was lost: every old `night` commit is in `main`). Open data items tonight: D9, D10.
