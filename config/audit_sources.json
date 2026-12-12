@@ -6553,18 +6553,14 @@
         "id": "item:79996",
         "name": "Recipe: Legendary Inscription",
         "item_id": 79996,
-        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for nothing, and double-click it to learn its recipes at once (account bound, once per account).",
+        "guidance": "Take it from Grandmaster Craftsman Hobbs (Lion's Arch) for nothing (0 karma), and double-click it to learn its recipes at once (account bound, once per account).",
         "sources": [
           {
             "kind": "vendor",
-            "inputs": [
-              {
-                "node_id": "currency:2",
-                "count": 0
-              }
-            ],
+            "inputs": [],
             "output_count": 1,
-            "vendor": "Grandmaster Craftsman Hobbs (sheets)"
+            "vendor": "Grandmaster Craftsman Hobbs (sheets)",
+            "free": true
           }
         ]
       },

@@ -114,7 +114,7 @@ def test_every_recipe_sheet_has_a_priced_node_and_teaches_one_recipe():
             continue   # walked by the builder (DATA_HANDOVER 24)
         assert e["name"] == s["item"] and e["sources"], s["item"]
         for src in e["sources"]:
-            assert src["kind"] != "vendor" or src["inputs"], s["item"]
+            assert src["kind"] != "vendor" or src["inputs"] or src.get("free"), s["item"]   # free: Recipe: Legendary Inscription (0 karma)
 
 
 def test_recipe_sheets_match_the_official_api():
