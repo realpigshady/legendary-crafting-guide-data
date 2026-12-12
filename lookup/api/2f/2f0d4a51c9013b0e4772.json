@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:102537",
+ "request": {
+  "api": "/v2/items",
+  "id": "102537"
+ },
+ "fetched": "2026-12-12T00:27:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Homestead Upgrade: Wood Trade Efficiency",
+  "description": "Significantly improves the efficiency of trading logs for Homestead Wood.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 102537,
+  "chat_link": "[&AgGJkAEA]",
+  "icon": "https://render.guildwars2.com/file/6401271B8061C14ECBF86480BE02397F2B07AF7F/1998829.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

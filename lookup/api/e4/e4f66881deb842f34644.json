@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:103447",
+ "request": {
+  "api": "/v2/items",
+  "id": "103447"
+ },
+ "fetched": "2026-12-12T00:27:31Z",
+ "source": "api",
+ "reply": {
+  "name": "Homestead Upgrade: Fiber Trade Capacity",
+  "description": "Increases the maximum number of trades of plants for Homestead Fiber allowed per week.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 103447,
+  "chat_link": "[&AgEXlAEA]",
+  "icon": "https://render.guildwars2.com/file/73477E184315E753F00D3DACBE65EA216CB7D127/1876174.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}
