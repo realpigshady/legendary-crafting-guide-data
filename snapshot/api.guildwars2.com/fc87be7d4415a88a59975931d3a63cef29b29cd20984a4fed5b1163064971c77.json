@@ -1,0 +1,750 @@
+{
+"body": [
+{
+"chat_link": "[&AgGOsAAA]",
+"description": "Double-click and choose which Ascended Inscription recipe to receive.",
+"details": {
+"type": "Default"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"Activity",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/162616E65F5D247791C12B0BA27442536637E1D8/631170.png",
+"id": 45198,
+"level": 0,
+"name": "Recipe: Ascended Inscription",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Container",
+"vendor_value": 110
+},
+{
+"chat_link": "[&AgEUFAEA]",
+"description": "Contains all recipes required to craft the ascended backpack Finite Result:\n•Finite Result\n•Pristine Mist Essence\n•First Order Mist Frame\n•Finite Wings",
+"details": {
+"extra_recipe_ids": [
+10584,
+10866,
+10947
+],
+"recipe_id": 10117,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse",
+"DeleteWarning"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3F14127FC641215E51E157BD4C32790351D8E0DD/849271.png",
+"id": 70676,
+"level": 0,
+"name": "Recipe: Finite Result",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 0
+},
+{
+"chat_link": "[&AgEbFAEA]",
+"description": "Contains all recipes required to craft the ascended backpack Unbound:\n• Unbound\n• Third Order Mist Frame\n• Unbound Wings",
+"details": {
+"extra_recipe_ids": [
+10672,
+10733
+],
+"recipe_id": 10853,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse",
+"DeleteWarning"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3F14127FC641215E51E157BD4C32790351D8E0DD/849271.png",
+"id": 70683,
+"level": 0,
+"name": "Recipe: Unbound",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 0
+},
+{
+"chat_link": "[&AgGeHgEA]",
+"description": "Contains all recipes required to craft the ascended backpack Upper Bound:\n• Upper Bound\n• Second Order Mist Frame\n• Bound Wings",
+"details": {
+"extra_recipe_ids": [
+10077,
+10393
+],
+"recipe_id": 11144,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse",
+"DeleteWarning"
+],
+"game_types": [
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3F14127FC641215E51E157BD4C32790351D8E0DD/849271.png",
+"id": 73374,
+"level": 0,
+"name": "Recipe: Upper Bound",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 0
+},
+{
+"chat_link": "[&AgHFXQEA]",
+"description": "Double-click to choose a recipe for crafting gear with the Diviner's stat combination.",
+"details": {
+"type": "Default"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D2E203D80177DBEF0853033032EDDFC7B050B834/904657.png",
+"id": 89541,
+"level": 0,
+"name": "Dragonsblood Weapon Recipe Book",
+"rarity": "Rare",
+"restrictions": [],
+"type": "Container",
+"vendor_value": 0
+},
+{
+"chat_link": "[&AgGedQEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor short bow Dragon's Wing.",
+"details": {
+"extra_recipe_ids": [
+13623,
+13682,
+13800
+],
+"recipe_id": 13836,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/253A14641FBC6456C8F1FD2DB2DAAC045DDFEF6C/849319.png",
+"id": 95646,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Wing",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFXdgEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor hammer Dragon's Weight.",
+"details": {
+"extra_recipe_ids": [
+13554,
+13884,
+13800
+],
+"recipe_id": 13802,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/3520E022E7E669026648DC6A280B3CDD7DBE1302/849327.png",
+"id": 95831,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Weight",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgGldgEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor staff Dragon's Insight.",
+"details": {
+"extra_recipe_ids": [
+13666,
+13828,
+13800
+],
+"recipe_id": 13810,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/6233E7A2A3C9BE1E3DB8B2735819C3A13F1A7912/849322.png",
+"id": 95909,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Insight",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgGvdgEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor pistol Dragon's Argument.",
+"details": {
+"extra_recipe_ids": [
+13642,
+13754,
+13800
+],
+"recipe_id": 13705,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/01C770B1294490176DB874720555FCAD9E9A5514/849334.png",
+"id": 95919,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Argument",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgEueAEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor focus Dragon's Gaze.",
+"details": {
+"extra_recipe_ids": [
+13635,
+13652,
+13800
+],
+"recipe_id": 13564,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/077B91E457CFA9ABE67DAFF923570A4BDB974D47/849320.png",
+"id": 96302,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Gaze",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFWeAEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor shield Dragon's Scale.",
+"details": {
+"extra_recipe_ids": [
+13668,
+13691,
+13800
+],
+"recipe_id": 13868,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/583E335F780D3FD5AA2E149DBC9F28CEF6224F09/849315.png",
+"id": 96342,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Scale",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFXeAEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor scepter Dragon's Wisdom.",
+"details": {
+"extra_recipe_ids": [
+13745,
+13850,
+13800
+],
+"recipe_id": 13620,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/45FBC1B93A0E9C24E10269ADBD082905A0BB1A37/849321.png",
+"id": 96343,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Wisdom",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgEIeQEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor sword Dragon's Fang.",
+"details": {
+"extra_recipe_ids": [
+13773,
+13887,
+13800
+],
+"recipe_id": 13629,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/6D0D731F0DB34D90B72CD1FC79340CC00C91C1D2/849314.png",
+"id": 96520,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Fang",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgF2eQEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor dagger Dragon's Claw.",
+"details": {
+"extra_recipe_ids": [
+13748,
+13844,
+13800
+],
+"recipe_id": 13713,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/D7ABB45DB032945542623BABC6291639C0B4C7B2/849317.png",
+"id": 96630,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Claw",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgF2egEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor longbow Dragon's Flight.",
+"details": {
+"extra_recipe_ids": [
+13587,
+13682,
+13800
+],
+"recipe_id": 13609,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/1A060693BEC1773D0F07514442E81F60CF270D07/849330.png",
+"id": 96886,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Flight",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgHRegEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor mace Dragon's Tail.",
+"details": {
+"extra_recipe_ids": [
+13765,
+13645,
+13800
+],
+"recipe_id": 13888,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/BB7898A431A3B9190EEEF3B408226B9E20CED208/849316.png",
+"id": 96977,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Tail",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgH9egEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor warhorn Dragon's Horn.",
+"details": {
+"extra_recipe_ids": [
+13532,
+13520,
+13800
+],
+"recipe_id": 13653,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/98B83AED2BFA9B24D46797DC95E0A0112D6C3D64/849338.png",
+"id": 97021,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Horn",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFmewEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor rifle Dragon's Persuasion.",
+"details": {
+"extra_recipe_ids": [
+13742,
+13777,
+13800
+],
+"recipe_id": 13556,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/7178B149E19C65A5FEF44FFB71EBFA0968946B99/849335.png",
+"id": 97126,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Persuasion",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgGZewEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor torch Dragon's Breath.",
+"details": {
+"extra_recipe_ids": [
+13594,
+13797,
+13800
+],
+"recipe_id": 13560,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/96A924E9F149E20BF5341E6478D00DA3EA49ACEE/849336.png",
+"id": 97177,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Breath",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgG5ewEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor greatsword Dragon's Bite.",
+"details": {
+"extra_recipe_ids": [
+13703,
+13717,
+13800
+],
+"recipe_id": 13562,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/04ADE6C44959217F7B2A05720DBFB25B55AA42E4/849318.png",
+"id": 97209,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Bite",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgHxfAEA]",
+"description": "Unlocks all recipes needed to craft the legendary precursor axe Dragon's Rending.",
+"details": {
+"extra_recipe_ids": [
+13718,
+13645,
+13800
+],
+"recipe_id": 13865,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/07D213ECABAE4201A04809374424ACCB7FC6989B/849313.png",
+"id": 97521,
+"level": 0,
+"name": "Sheaf of Recipes: Dragon's Rending",
+"rarity": "Ascended",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 160
+},
+{
+"chat_link": "[&AgFrjAEA]",
+"details": {
+"extra_recipe_ids": [
+14073,
+14080,
+14079,
+14074,
+14084,
+14076,
+14077,
+14081,
+14078,
+14075,
+14082,
+14034,
+13972,
+13983,
+13946,
+14005,
+13948
+],
+"recipe_id": 14083,
+"type": "Unlock",
+"unlock_type": "CraftingRecipe"
+},
+"flags": [
+"AccountBound",
+"NoSalvage",
+"NoSell",
+"AccountBindOnUse"
+],
+"game_types": [
+"PvpLobby",
+"Wvw",
+"Dungeon",
+"Pve"
+],
+"icon": "https://render.guildwars2.com/file/E19734B71C949924A1353106E513DE62729A5313/849374.png",
+"id": 101483,
+"level": 0,
+"name": "Recipe: Legendary Obsidian Armor",
+"rarity": "Masterwork",
+"restrictions": [],
+"type": "Consumable",
+"vendor_value": 64
+}
+],
+"url": "https://api.guildwars2.com/v2/items?ids=45198,70676,70683,73374,89541,95646,95831,95909,95919,96302,96342,96343,96520,96630,96886,96977,97021,97126,97177,97209,97521,101483"
+}
