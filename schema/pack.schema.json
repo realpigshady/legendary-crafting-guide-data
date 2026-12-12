@@ -267,6 +267,12 @@
                   "type": "string",
                   "description": "craft: node id of the recipe sheet that teaches this recipe (Planner R25: a one-off cost while the account lacks the recipe); not an input"
                 },
+                "recipe_sheets": {
+                  "type": "array",
+                  "items": {"type": "string"},
+                  "minItems": 2,
+                  "description": "craft: node ids of the recipe sheets any one of which teaches this recipe (Planner D9 follow-up (c): Legendary Inscription, the Mystic Curio recipes, Transcendent Crystal); instead of recipe_sheet; not an input"
+                },
                 "after_activity": {
                   "type": "string",
                   "description": "vendor: sells the item only after the player has done this activity once (the activity gives the first copy: Gift of Shipwreck Strand Exploration after Map completion: Shipwreck Strand)"

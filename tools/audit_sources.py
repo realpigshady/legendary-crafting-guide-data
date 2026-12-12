@@ -194,21 +194,33 @@ def apply(final: dict[str, dict], nodes: dict[str, dict]) -> tuple[dict, list[st
         if not hit:
             warn.append(f"audit sources: achievement {a} ({c['name']}) is no reward source in this pack; inputs left out")
 
-    # DATA_HANDOVER 26: a recipe sheet names the craft it teaches (by API recipe id); not an input (Planner R25)
+    # DATA_HANDOVER 26: a recipe sheet names the craft it teaches (by API recipe id); not an input (Planner R25).
+    # Planner D9 follow-up (c), 2026-12-12: a recipe several sheets teach (Legendary Inscription, the Mystic Curio recipes,
+    # Transcendent Crystal, Jar of Luminesce Polish, ...) gets all of them as recipe_sheets (any of these sheets); a
+    # recipe one sheet teaches keeps recipe_sheet.
+    by_recipe: dict[str, list] = {}
     for c in CONFIG["recipe_sheets"]["sheets"]:
         sheet = f"item:{c['item_id']}"
         if sheet not in nodes:
             warn.append(f"audit sources: {c['item']} not in this pack; recipe {c['recipe_id']} left without its sheet")
             continue
+        lst = by_recipe.setdefault(str(c["recipe_id"]), [])
+        if sheet not in [x for x, _ in lst]:
+            lst.append((sheet, c))
+    for rid, lst in by_recipe.items():
         hit = 0
         for n in nodes.values():
             for s in n["sources"]:
-                if s["kind"] == "craft" and str(s.get("recipe_id")) == str(c["recipe_id"]):
-                    s["recipe_sheet"] = sheet
+                if s["kind"] == "craft" and str(s.get("recipe_id")) == rid:
+                    if len(lst) == 1:
+                        s["recipe_sheet"] = lst[0][0]
+                    else:
+                        s["recipe_sheets"] = sorted((x for x, _ in lst), key=lambda v: int(v.split(":")[1]))
                     hit += 1
         st["recipe_sheets"] += hit
         if not hit:
-            warn.append(f"audit sources: no craft source with recipe {c['recipe_id']} ({c['teaches']}) for {c['item']}")
+            c = lst[0][1]
+            warn.append(f"audit sources: no craft source with recipe {rid} ({c['teaches']}) for {c['item']}")
 
     for name, c in CONFIG["vendor_after_activity"]["items"].items():
         n = nodes.get(f"item:{c['item_id']}")

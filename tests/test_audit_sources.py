@@ -106,8 +106,8 @@ def test_every_recipe_sheet_has_a_priced_node_and_teaches_one_recipe():
     teaches one recipe the player picks: one book per recipe."""
     items = {e["item_id"]: e for e in au.CONFIG["extra_nodes"]["nodes"] if "item_id" in e}
     sheets = au.CONFIG["recipe_sheets"]["sheets"]
-    recipes = [s["recipe_id"] for s in sheets]
-    assert len(recipes) == len(set(recipes))
+    recipes = [(s["recipe_id"], s["item_id"]) for s in sheets]
+    assert len(recipes) == len(set(recipes))   # a recipe several sheets teach is linked to each (any_of; Planner D9 (c))
     for s in sheets:
         e = items.get(s["item_id"])
         if e is None:

@@ -6410,6 +6410,301 @@
             ]
           }
         ]
+      },
+      {
+        "id": "item:88641",
+        "name": "Recipe: Anima",
+        "item_id": 88641,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Obelisk is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Obelisk)"
+          }
+        ]
+      },
+      {
+        "id": "item:87110",
+        "name": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Claw of Execution is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Claw of Execution)"
+          }
+        ]
+      },
+      {
+        "id": "item:89754",
+        "name": "Recipe: Doctrina",
+        "item_id": 89754,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Exitus is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Exitus)"
+          }
+        ]
+      },
+      {
+        "id": "item:79569",
+        "name": "Recipe: For Science",
+        "item_id": 79569,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Hypothesis is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Hypothesis)"
+          }
+        ]
+      },
+      {
+        "id": "item:80301",
+        "name": "Recipe: Frigate",
+        "item_id": 80301,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Schooner is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Schooner)"
+          }
+        ]
+      },
+      {
+        "id": "item:87691",
+        "name": "Recipe: Lament",
+        "item_id": 87691,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Hifthorn is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Hifthorn)"
+          }
+        ]
+      },
+      {
+        "id": "item:79996",
+        "name": "Recipe: Legendary Inscription",
+        "item_id": 79996,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for nothing, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 0
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (sheets)"
+          }
+        ]
+      },
+      {
+        "id": "item:79716",
+        "name": "Recipe: Loyalty",
+        "item_id": 79716,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Trust is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Trust)"
+          }
+        ]
+      },
+      {
+        "id": "item:81155",
+        "name": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Forgotten Brilliance is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Forgotten Brilliance)"
+          }
+        ]
+      },
+      {
+        "id": "item:81728",
+        "name": "Recipe: Reclamation",
+        "item_id": 81728,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Vizier's Folly is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Vizier's Folly)"
+          }
+        ]
+      },
+      {
+        "id": "item:85959",
+        "name": "Recipe: The True Name",
+        "item_id": 85959,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Mark of the Unnamed is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Mark of the Unnamed)"
+          }
+        ]
+      },
+      {
+        "id": "item:82054",
+        "name": "Recipe: Vengeance",
+        "item_id": 82054,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Exemplar's Edge is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Exemplar's Edge)"
+          }
+        ]
+      },
+      {
+        "id": "item:90463",
+        "name": "Recipe: Visiospei",
+        "item_id": 90463,
+        "guidance": "Buy from Grandmaster Craftsman Hobbs (Lion's Arch) for 10,003 karma and 5 Spirit Shards once Malumres is done, and double-click it to learn its recipes at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "currency:2",
+                "count": 10003
+              },
+              {
+                "node_id": "currency:23",
+                "count": 5
+              }
+            ],
+            "output_count": 1,
+            "vendor": "Grandmaster Craftsman Hobbs (after Malumres)"
+          }
+        ]
       }
     ]
   },
@@ -7136,6 +7431,162 @@
       ],
       "requires": [
         "Anima"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Obelisk)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Obelisk"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Claw of Execution)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Claw of Execution"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Exitus)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Exitus"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Hypothesis)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Hypothesis"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Schooner)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Schooner"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Hifthorn)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Hifthorn"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Trust)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Trust"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Forgotten Brilliance)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Forgotten Brilliance"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Vizier's Folly)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Vizier's Folly"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Mark of the Unnamed)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Mark of the Unnamed"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Exemplar's Edge)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Exemplar's Edge"
+      ],
+      "map_id": 50,
+      "map": "Lion's Arch",
+      "waypoint_name": "Gate Hub Plaza Waypoint",
+      "waypoint_chat_code": "[&BBEEAAA=]"
+    },
+    "Grandmaster Craftsman Hobbs (after Malumres)": {
+      "npc": "Grandmaster Craftsman Hobbs",
+      "locations": [
+        "Trader's Forum"
+      ],
+      "requires": [
+        "Malumres"
       ],
       "map_id": 50,
       "map": "Lion's Arch",
@@ -9241,6 +9692,2890 @@
         "item_id": 76899,
         "recipe_id": 10433,
         "teaches": "Perfected Sword"
+      },
+      {
+        "item": "Box of Recipes: Research",
+        "item_id": 71495,
+        "recipe_id": 10080,
+        "teaches": "Experimental Pistol Frame",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Chaos Gun (First Tier)",
+        "item_id": 76825,
+        "recipe_id": 10080,
+        "teaches": "Experimental Pistol Frame",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Tooth of Frostfang (Second Tier)",
+        "item_id": 70679,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Storm (Second Tier)",
+        "item_id": 71170,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame (Second Tier)",
+        "item_id": 71302,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Chaos Gun (Second Tier)",
+        "item_id": 72777,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Dawn (Second Tier)",
+        "item_id": 73294,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Spark (Second Tier)",
+        "item_id": 73353,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Rage (Second Tier)",
+        "item_id": 73603,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Apparatus",
+        "item_id": 74189,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Dusk (Second Tier)",
+        "item_id": 74272,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Venom (Second Tier)",
+        "item_id": 74291,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Carcharias (Second Tier)",
+        "item_id": 74355,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Development",
+        "item_id": 74375,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Lover (Second Tier)",
+        "item_id": 74787,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Energizer (Second Tier)",
+        "item_id": 75704,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Legend (Second Tier)",
+        "item_id": 75752,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Leaf of Kudzu (Second Tier)",
+        "item_id": 75832,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Bard (Second Tier)",
+        "item_id": 75837,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Chosen (Second Tier)",
+        "item_id": 76562,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Colossus (Second Tier)",
+        "item_id": 76584,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Ravenswood Staff",
+        "item_id": 76762,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Howl (Second Tier)",
+        "item_id": 76887,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Zap (Second Tier)",
+        "item_id": 76899,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Hunter (Second Tier)",
+        "item_id": 77171,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Ambush",
+        "item_id": 78228,
+        "recipe_id": 10296,
+        "teaches": "Jar of Luminesce Polish",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: For Science",
+        "item_id": 79569,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Endeavor",
+        "item_id": 79609,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hypothesis",
+        "item_id": 79611,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Loyalty",
+        "item_id": 79716,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Friendship",
+        "item_id": 79741,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Trust",
+        "item_id": 79841,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Legendary Inscription",
+        "item_id": 79996,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Frigate",
+        "item_id": 80301,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Man o' War",
+        "item_id": 80534,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Schooner",
+        "item_id": 80640,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Liturgy",
+        "item_id": 81106,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Forgotten Brilliance",
+        "item_id": 81197,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exemplar's Edge",
+        "item_id": 81619,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Might of Arah",
+        "item_id": 81691,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Reclamation",
+        "item_id": 81728,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Save the Queen",
+        "item_id": 82001,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vizier's Folly",
+        "item_id": 82040,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vengeance",
+        "item_id": 82054,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Ars Goetia",
+        "item_id": 85754,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: The True Name",
+        "item_id": 85959,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Mark of the Unnamed",
+        "item_id": 86372,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Resolution",
+        "item_id": 87044,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Execution",
+        "item_id": 87254,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Lament",
+        "item_id": 87691,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hifthorn",
+        "item_id": 87864,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Call of the Void",
+        "item_id": 87992,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Anima",
+        "item_id": 88641,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Tlehco",
+        "item_id": 88844,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Obelisk",
+        "item_id": 88910,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Doctrina",
+        "item_id": 89754,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitus",
+        "item_id": 89763,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Spero",
+        "item_id": 89965,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Malumres",
+        "item_id": 90328,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Visiospei",
+        "item_id": 90463,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitare",
+        "item_id": 90531,
+        "recipe_id": 10442,
+        "teaches": "Legendary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Ravenswood Branch",
+        "item_id": 71405,
+        "recipe_id": 11357,
+        "teaches": "Experimental Staff Head",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Legend (First Tier)",
+        "item_id": 71677,
+        "recipe_id": 11357,
+        "teaches": "Experimental Staff Head",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Dawn",
+        "item_id": 71665,
+        "recipe_id": 11462,
+        "teaches": "Dimensional Destabilizer",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Dusk",
+        "item_id": 73223,
+        "recipe_id": 11462,
+        "teaches": "Dimensional Destabilizer",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Ravenswood Branch",
+        "item_id": 71405,
+        "recipe_id": 11525,
+        "teaches": "Experimental Staff Shaft",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Legend (First Tier)",
+        "item_id": 71677,
+        "recipe_id": 11525,
+        "teaches": "Experimental Staff Shaft",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Mechanism",
+        "item_id": 75019,
+        "recipe_id": 11527,
+        "teaches": "Engraver's Tools",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Zap",
+        "item_id": 76410,
+        "recipe_id": 11527,
+        "teaches": "Engraver's Tools",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Tooth of Frostfang (Second Tier)",
+        "item_id": 70679,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Storm (Second Tier)",
+        "item_id": 71170,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame (Second Tier)",
+        "item_id": 71302,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Chaos Gun (Second Tier)",
+        "item_id": 72777,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Dawn (Second Tier)",
+        "item_id": 73294,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Spark (Second Tier)",
+        "item_id": 73353,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Rage (Second Tier)",
+        "item_id": 73603,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Apparatus",
+        "item_id": 74189,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Dusk (Second Tier)",
+        "item_id": 74272,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Venom (Second Tier)",
+        "item_id": 74291,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Carcharias (Second Tier)",
+        "item_id": 74355,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Development",
+        "item_id": 74375,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Lover (Second Tier)",
+        "item_id": 74787,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Energizer (Second Tier)",
+        "item_id": 75704,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Legend (Second Tier)",
+        "item_id": 75752,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Leaf of Kudzu (Second Tier)",
+        "item_id": 75832,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Bard (Second Tier)",
+        "item_id": 75837,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Chosen (Second Tier)",
+        "item_id": 76562,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Colossus (Second Tier)",
+        "item_id": 76584,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Ravenswood Staff",
+        "item_id": 76762,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Howl (Second Tier)",
+        "item_id": 76887,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Zap (Second Tier)",
+        "item_id": 76899,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Hunter (Second Tier)",
+        "item_id": 77171,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Ambush",
+        "item_id": 78228,
+        "recipe_id": 11559,
+        "teaches": "Prismatic Lodestone",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Research",
+        "item_id": 71495,
+        "recipe_id": 11569,
+        "teaches": "Experimental Pistol Barrel",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Chaos Gun (First Tier)",
+        "item_id": 76825,
+        "recipe_id": 11569,
+        "teaches": "Experimental Pistol Barrel",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Device",
+        "item_id": 75922,
+        "recipe_id": 11627,
+        "teaches": "Experimental Axe Haft",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Tooth of Frostfang (First Tier)",
+        "item_id": 76732,
+        "recipe_id": 11627,
+        "teaches": "Experimental Axe Haft",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Dawn",
+        "item_id": 71665,
+        "recipe_id": 11642,
+        "teaches": "Mirror (item)",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Dusk",
+        "item_id": 73223,
+        "recipe_id": 11642,
+        "teaches": "Mirror (item)",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: The Device",
+        "item_id": 75922,
+        "recipe_id": 11722,
+        "teaches": "Experimental Axe Blade",
+        "any_of": true
+      },
+      {
+        "item": "Box of Recipes: Tooth of Frostfang (First Tier)",
+        "item_id": 76732,
+        "recipe_id": 11722,
+        "teaches": "Experimental Axe Blade",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: For Science",
+        "item_id": 79569,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Endeavor",
+        "item_id": 79609,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hypothesis",
+        "item_id": 79611,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Loyalty",
+        "item_id": 79716,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Friendship",
+        "item_id": 79741,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Trust",
+        "item_id": 79841,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Frigate",
+        "item_id": 80301,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Man o' War",
+        "item_id": 80534,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Schooner",
+        "item_id": 80640,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Liturgy",
+        "item_id": 81106,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Forgotten Brilliance",
+        "item_id": 81197,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exemplar's Edge",
+        "item_id": 81619,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Might of Arah",
+        "item_id": 81691,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Reclamation",
+        "item_id": 81728,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Save the Queen",
+        "item_id": 82001,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vizier's Folly",
+        "item_id": 82040,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vengeance",
+        "item_id": 82054,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Ars Goetia",
+        "item_id": 85754,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: The True Name",
+        "item_id": 85959,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Mark of the Unnamed",
+        "item_id": 86372,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Resolution",
+        "item_id": 87044,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Execution",
+        "item_id": 87254,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Lament",
+        "item_id": 87691,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hifthorn",
+        "item_id": 87864,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Call of the Void",
+        "item_id": 87992,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Anima",
+        "item_id": 88641,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Tlehco",
+        "item_id": 88844,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Obelisk",
+        "item_id": 88910,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Doctrina",
+        "item_id": 89754,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitus",
+        "item_id": 89763,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Spero",
+        "item_id": 89965,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Malumres",
+        "item_id": 90328,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Visiospei",
+        "item_id": 90463,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitare",
+        "item_id": 90531,
+        "recipe_id": 11847,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: For Science",
+        "item_id": 79569,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Endeavor",
+        "item_id": 79609,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hypothesis",
+        "item_id": 79611,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Loyalty",
+        "item_id": 79716,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Friendship",
+        "item_id": 79741,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Trust",
+        "item_id": 79841,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Frigate",
+        "item_id": 80301,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Man o' War",
+        "item_id": 80534,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Schooner",
+        "item_id": 80640,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Liturgy",
+        "item_id": 81106,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Forgotten Brilliance",
+        "item_id": 81197,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exemplar's Edge",
+        "item_id": 81619,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Might of Arah",
+        "item_id": 81691,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Reclamation",
+        "item_id": 81728,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Save the Queen",
+        "item_id": 82001,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vizier's Folly",
+        "item_id": 82040,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vengeance",
+        "item_id": 82054,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Ars Goetia",
+        "item_id": 85754,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: The True Name",
+        "item_id": 85959,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Mark of the Unnamed",
+        "item_id": 86372,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Resolution",
+        "item_id": 87044,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Execution",
+        "item_id": 87254,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Lament",
+        "item_id": 87691,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hifthorn",
+        "item_id": 87864,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Call of the Void",
+        "item_id": 87992,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Anima",
+        "item_id": 88641,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Tlehco",
+        "item_id": 88844,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Obelisk",
+        "item_id": 88910,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Doctrina",
+        "item_id": 89754,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitus",
+        "item_id": 89763,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Spero",
+        "item_id": 89965,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Malumres",
+        "item_id": 90328,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Visiospei",
+        "item_id": 90463,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitare",
+        "item_id": 90531,
+        "recipe_id": 11849,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: For Science",
+        "item_id": 79569,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Endeavor",
+        "item_id": 79609,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hypothesis",
+        "item_id": 79611,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Loyalty",
+        "item_id": 79716,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Friendship",
+        "item_id": 79741,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Trust",
+        "item_id": 79841,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Frigate",
+        "item_id": 80301,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Man o' War",
+        "item_id": 80534,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Schooner",
+        "item_id": 80640,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Liturgy",
+        "item_id": 81106,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Forgotten Brilliance",
+        "item_id": 81197,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exemplar's Edge",
+        "item_id": 81619,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Might of Arah",
+        "item_id": 81691,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Reclamation",
+        "item_id": 81728,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Save the Queen",
+        "item_id": 82001,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vizier's Folly",
+        "item_id": 82040,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vengeance",
+        "item_id": 82054,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Ars Goetia",
+        "item_id": 85754,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: The True Name",
+        "item_id": 85959,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Mark of the Unnamed",
+        "item_id": 86372,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Resolution",
+        "item_id": 87044,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Execution",
+        "item_id": 87254,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Lament",
+        "item_id": 87691,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hifthorn",
+        "item_id": 87864,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Call of the Void",
+        "item_id": 87992,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Anima",
+        "item_id": 88641,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Tlehco",
+        "item_id": 88844,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Obelisk",
+        "item_id": 88910,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Doctrina",
+        "item_id": 89754,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitus",
+        "item_id": 89763,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Spero",
+        "item_id": 89965,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Malumres",
+        "item_id": 90328,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Visiospei",
+        "item_id": 90463,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitare",
+        "item_id": 90531,
+        "recipe_id": 11850,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: For Science",
+        "item_id": 79569,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Endeavor",
+        "item_id": 79609,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hypothesis",
+        "item_id": 79611,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Loyalty",
+        "item_id": 79716,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Friendship",
+        "item_id": 79741,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Trust",
+        "item_id": 79841,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Frigate",
+        "item_id": 80301,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Man o' War",
+        "item_id": 80534,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Schooner",
+        "item_id": 80640,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Liturgy",
+        "item_id": 81106,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Forgotten Brilliance",
+        "item_id": 81197,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exemplar's Edge",
+        "item_id": 81619,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Might of Arah",
+        "item_id": 81691,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Reclamation",
+        "item_id": 81728,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Save the Queen",
+        "item_id": 82001,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vizier's Folly",
+        "item_id": 82040,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vengeance",
+        "item_id": 82054,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Ars Goetia",
+        "item_id": 85754,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: The True Name",
+        "item_id": 85959,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Mark of the Unnamed",
+        "item_id": 86372,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Resolution",
+        "item_id": 87044,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Execution",
+        "item_id": 87254,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Lament",
+        "item_id": 87691,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hifthorn",
+        "item_id": 87864,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Call of the Void",
+        "item_id": 87992,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Anima",
+        "item_id": 88641,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Tlehco",
+        "item_id": 88844,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Obelisk",
+        "item_id": 88910,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Doctrina",
+        "item_id": 89754,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitus",
+        "item_id": 89763,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Spero",
+        "item_id": 89965,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Malumres",
+        "item_id": 90328,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Visiospei",
+        "item_id": 90463,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitare",
+        "item_id": 90531,
+        "recipe_id": 11851,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: For Science",
+        "item_id": 79569,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Endeavor",
+        "item_id": 79609,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hypothesis",
+        "item_id": 79611,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Loyalty",
+        "item_id": 79716,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Friendship",
+        "item_id": 79741,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Trust",
+        "item_id": 79841,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Frigate",
+        "item_id": 80301,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Man o' War",
+        "item_id": 80534,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Schooner",
+        "item_id": 80640,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Liturgy",
+        "item_id": 81106,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Forgotten Brilliance",
+        "item_id": 81197,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exemplar's Edge",
+        "item_id": 81619,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Might of Arah",
+        "item_id": 81691,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Reclamation",
+        "item_id": 81728,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Save the Queen",
+        "item_id": 82001,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vizier's Folly",
+        "item_id": 82040,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vengeance",
+        "item_id": 82054,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Ars Goetia",
+        "item_id": 85754,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: The True Name",
+        "item_id": 85959,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Mark of the Unnamed",
+        "item_id": 86372,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Resolution",
+        "item_id": 87044,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Execution",
+        "item_id": 87254,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Lament",
+        "item_id": 87691,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hifthorn",
+        "item_id": 87864,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Call of the Void",
+        "item_id": 87992,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Anima",
+        "item_id": 88641,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Tlehco",
+        "item_id": 88844,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Obelisk",
+        "item_id": 88910,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Doctrina",
+        "item_id": 89754,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitus",
+        "item_id": 89763,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Spero",
+        "item_id": 89965,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Malumres",
+        "item_id": 90328,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Visiospei",
+        "item_id": 90463,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitare",
+        "item_id": 90531,
+        "recipe_id": 11852,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: For Science",
+        "item_id": 79569,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Endeavor",
+        "item_id": 79609,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hypothesis",
+        "item_id": 79611,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Loyalty",
+        "item_id": 79716,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Friendship",
+        "item_id": 79741,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Trust",
+        "item_id": 79841,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Frigate",
+        "item_id": 80301,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Man o' War",
+        "item_id": 80534,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Schooner",
+        "item_id": 80640,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Liturgy",
+        "item_id": 81106,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Forgotten Brilliance",
+        "item_id": 81197,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exemplar's Edge",
+        "item_id": 81619,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Might of Arah",
+        "item_id": 81691,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Reclamation",
+        "item_id": 81728,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Save the Queen",
+        "item_id": 82001,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vizier's Folly",
+        "item_id": 82040,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vengeance",
+        "item_id": 82054,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Ars Goetia",
+        "item_id": 85754,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: The True Name",
+        "item_id": 85959,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Mark of the Unnamed",
+        "item_id": 86372,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Resolution",
+        "item_id": 87044,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Execution",
+        "item_id": 87254,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Lament",
+        "item_id": 87691,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hifthorn",
+        "item_id": 87864,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Call of the Void",
+        "item_id": 87992,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Anima",
+        "item_id": 88641,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Tlehco",
+        "item_id": 88844,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Obelisk",
+        "item_id": 88910,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Doctrina",
+        "item_id": 89754,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitus",
+        "item_id": 89763,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Spero",
+        "item_id": 89965,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Malumres",
+        "item_id": 90328,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Visiospei",
+        "item_id": 90463,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitare",
+        "item_id": 90531,
+        "recipe_id": 11854,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: For Science",
+        "item_id": 79569,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Endeavor",
+        "item_id": 79609,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hypothesis",
+        "item_id": 79611,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Loyalty",
+        "item_id": 79716,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Friendship",
+        "item_id": 79741,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Trust",
+        "item_id": 79841,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Frigate",
+        "item_id": 80301,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Man o' War",
+        "item_id": 80534,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Schooner",
+        "item_id": 80640,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Liturgy",
+        "item_id": 81106,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Forgotten Brilliance",
+        "item_id": 81197,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exemplar's Edge",
+        "item_id": 81619,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Might of Arah",
+        "item_id": 81691,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Reclamation",
+        "item_id": 81728,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Save the Queen",
+        "item_id": 82001,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vizier's Folly",
+        "item_id": 82040,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vengeance",
+        "item_id": 82054,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Ars Goetia",
+        "item_id": 85754,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: The True Name",
+        "item_id": 85959,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Mark of the Unnamed",
+        "item_id": 86372,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Resolution",
+        "item_id": 87044,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Execution",
+        "item_id": 87254,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Lament",
+        "item_id": 87691,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hifthorn",
+        "item_id": 87864,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Call of the Void",
+        "item_id": 87992,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Anima",
+        "item_id": 88641,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Tlehco",
+        "item_id": 88844,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Obelisk",
+        "item_id": 88910,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Doctrina",
+        "item_id": 89754,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitus",
+        "item_id": 89763,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Spero",
+        "item_id": 89965,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Malumres",
+        "item_id": 90328,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Visiospei",
+        "item_id": 90463,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitare",
+        "item_id": 90531,
+        "recipe_id": 11867,
+        "teaches": "Mystic Curio",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: For Science",
+        "item_id": 79569,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Endeavor",
+        "item_id": 79609,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hypothesis",
+        "item_id": 79611,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Loyalty",
+        "item_id": 79716,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Friendship",
+        "item_id": 79741,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Trust",
+        "item_id": 79841,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Legendary Inscription",
+        "item_id": 79996,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Frigate",
+        "item_id": 80301,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Man o' War",
+        "item_id": 80534,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Schooner",
+        "item_id": 80640,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Liturgy",
+        "item_id": 81106,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Neophyte's Beacon",
+        "item_id": 81155,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Forgotten Brilliance",
+        "item_id": 81197,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exemplar's Edge",
+        "item_id": 81619,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Might of Arah",
+        "item_id": 81691,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Reclamation",
+        "item_id": 81728,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Save the Queen",
+        "item_id": 82001,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vizier's Folly",
+        "item_id": 82040,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Vengeance",
+        "item_id": 82054,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Ars Goetia",
+        "item_id": 85754,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: The True Name",
+        "item_id": 85959,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Mark of the Unnamed",
+        "item_id": 86372,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Resolution",
+        "item_id": 87044,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Retribution",
+        "item_id": 87110,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Claw of Execution",
+        "item_id": 87254,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Lament",
+        "item_id": 87691,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Hifthorn",
+        "item_id": 87864,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Call of the Void",
+        "item_id": 87992,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Anima",
+        "item_id": 88641,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Tlehco",
+        "item_id": 88844,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Obelisk",
+        "item_id": 88910,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Doctrina",
+        "item_id": 89754,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitus",
+        "item_id": 89763,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Spero",
+        "item_id": 89965,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Malumres",
+        "item_id": 90328,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Visiospei",
+        "item_id": 90463,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Recipe: Exitare",
+        "item_id": 90531,
+        "recipe_id": 11987,
+        "teaches": "Visionary Inscription",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Tail",
+        "item_id": 96977,
+        "recipe_id": 13645,
+        "teaches": "Small Fortified Precursor Haft",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Rending",
+        "item_id": 97521,
+        "recipe_id": 13645,
+        "teaches": "Small Fortified Precursor Haft",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Wing",
+        "item_id": 95646,
+        "recipe_id": 13682,
+        "teaches": "Fortified Precursor String",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Flight",
+        "item_id": 96886,
+        "recipe_id": 13682,
+        "teaches": "Fortified Precursor String",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Wing",
+        "item_id": 95646,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Weight",
+        "item_id": 95831,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Insight",
+        "item_id": 95909,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Argument",
+        "item_id": 95919,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Gaze",
+        "item_id": 96302,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Scale",
+        "item_id": 96342,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Wisdom",
+        "item_id": 96343,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Fang",
+        "item_id": 96520,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Claw",
+        "item_id": 96630,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Flight",
+        "item_id": 96886,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Tail",
+        "item_id": 96977,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Horn",
+        "item_id": 97021,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Persuasion",
+        "item_id": 97126,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Breath",
+        "item_id": 97177,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Bite",
+        "item_id": 97209,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
+      },
+      {
+        "item": "Sheaf of Recipes: Dragon's Rending",
+        "item_id": 97521,
+        "recipe_id": 13800,
+        "teaches": "Transcendent Crystal",
+        "any_of": true
       }
     ]
   }

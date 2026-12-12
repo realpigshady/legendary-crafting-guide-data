@@ -389,8 +389,9 @@ def mark_teaches_all(http: Http, nodes: dict) -> tuple[int, list[str]]:
     linked: dict[str, set[int]] = {}
     for n in nodes.values():
         for s in n["sources"]:
-            if s.get("recipe_sheet") and s.get("recipe_id"):
-                linked.setdefault(s["recipe_sheet"], set()).add(int(s["recipe_id"]))
+            if s.get("recipe_id"):
+                for sheet in ([s["recipe_sheet"]] if s.get("recipe_sheet") else []) + list(s.get("recipe_sheets") or []):
+                    linked.setdefault(sheet, set()).add(int(s["recipe_id"]))
     several = {sid: r for sid, r in linked.items() if len(r) > 1 and sid in nodes and nodes[sid].get("item_id")}
     api = item_unlocks(http, [nodes[sid]["item_id"] for sid in several])
     marked, warn = 0, []
