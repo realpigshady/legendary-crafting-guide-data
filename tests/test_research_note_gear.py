@@ -123,7 +123,7 @@ API = {
     "/v2/commerce/listings?ids=101,106": [
         {"id": 101, "buys": [{"listings": 1, "unit_price": 300, "quantity": 9}],
          "sells": [{"listings": 2, "unit_price": 450, "quantity": 20}, {"listings": 1, "unit_price": 451, "quantity": 10},
-                   {"listings": 1, "unit_price": 900, "quantity": 5}, {"listings": 1, "unit_price": 901, "quantity": 50}]},
+                   {"listings": 1, "unit_price": 1350, "quantity": 5}, {"listings": 1, "unit_price": 1351, "quantity": 50}]},
         {"id": 106, "buys": [], "sells": [{"listings": 3, "unit_price": 15, "quantity": 12}]},
     ],
 }
@@ -142,11 +142,12 @@ def test_fetch_keeps_tradeable_researchable_gear_with_prices():
                               "listed": 2}
     assert snap["rows"] == [[101, "Exotic Coat", "Exotic", 80, "Armor", 300, 450, 30],
                             [106, "Fine Boots", "Fine", 30, "Armor", 0, 15, 12]]
-    # listing depth up to 2 x the ranked price (450 -> 900): the 901 level is past it
-    assert snap["listings"] == {"101": [[450, 20], [451, 10], [900, 5]], "106": [[15, 12]]}
+    # listing depth up to 3 x the ranked price (450 -> 1350): the 1351 level is past it
+    assert CFG["listings"]["price_ceiling"] == 3.0
+    assert snap["listings"] == {"101": [[450, 20], [451, 10], [1350, 5]], "106": [[15, 12]]}
     sec = rng.section(snap, CFG)
     assert [r["id"] for r in sec["items"]] == [106, 101]   # 5.0 then 6.0 a note
-    assert [r["listings"] for r in sec["items"]] == [[[15, 12]], [[450, 20], [451, 10], [900, 5]]]
+    assert [r["listings"] for r in sec["items"]] == [[[15, 12]], [[450, 20], [451, 10], [1350, 5]]]
     assert sec["listings_rule"] == CFG["listings"]["rule"]
 
 
@@ -194,7 +195,7 @@ def test_units_within():
 
 
 def test_section_from_a_snapshot_with_listings():
-    snap = {"fetched_at": "t", "rows": ROWS, "listings": {"5": [[12, 40], [13, 2], [25, 9]], "2": []}}
+    snap = {"fetched_at": "t", "rows": ROWS, "listings": {"5": [[12, 40], [13, 2], [37, 9]], "2": []}}   # 37 > 3 x 12
     sec = rng.section(snap, dict(CFG, top=2))
     assert list(sec) == ["ranked_at", "price_rule", "listings_rule", "items"]
     assert sec["items"][0] == {"id": 5, "name": "No Buy Order", "notes": 3, "price": 12, "listings": [[12, 40], [13, 2]]}

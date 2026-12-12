@@ -14,10 +14,10 @@
                "Greatsword", "Hammer", "LongBow", "Rifle", "ShortBow", "Staff", "Harpoon", "Speargun", "Trident"]
   },
   "listings": {
-    "about": "Listing depth (night queue D11, 2026-12-12): for each listed item, its Trading Post sell listings from /v2/commerce/listings, read right after the prices, kept as [unit price, quantity] levels cheapest first, so Planner can cap each item's buys by the units really listed and spill to the next item (night N22: a plan bought 10,500 Strong Acolyte Gloves at 1s 84c). Depth by price, not by level count: every level up to price_ceiling times the price the item ranked on. At 2 times, the cheapest item costs more a note than the 20th item's ranked price (about 1.4 times the cheapest on the first lists), so deeper levels only matter once every listed item runs out at its cheaper levels. The lowest level always stays; max_levels guards the pack's size.",
-    "price_ceiling": 2.0,
+    "about": "Listing depth (night queue D11, 2026-12-12): for each listed item, its Trading Post sell listings from /v2/commerce/listings, read right after the prices, kept as [unit price, quantity] levels cheapest first, so Planner can cap each item's buys by the units really listed and spill to the next item (night N22: a plan bought 10,500 Strong Acolyte Gloves at 1s 84c). Depth by price, not by level count: every level up to price_ceiling times the price the item ranked on. The first live read (2026-12-12 10:45 UTC) found the markets thin: 1 to 42 units at the ranked price and about 2,500 items in all within 2 times, far under a large plan's need, so the depth goes to 3 times (the cheapest item at about 110 copper a note, twice the 20th item's ranked price) for Planner to see what a large plan really costs. The lowest level always stays; max_levels guards the pack's size.",
+    "price_ceiling": 3.0,
     "max_levels": 200,
-    "rule": "sell listings [unit price, quantity] cheapest first, up to 2 times the price ranked on (always the lowest level), read when ranked; the addon prices the items live"
+    "rule": "sell listings [unit price, quantity] cheapest first, up to 3 times the price ranked on (always the lowest level), read when ranked; the addon prices the items live"
   },
   "untradeable_flags": ["AccountBound", "SoulbindOnAcquire"],
   "notes_rule": {
