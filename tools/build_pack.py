@@ -162,7 +162,7 @@ class Http:
             return 0
         removed = 0
         for p in self.dir.rglob("*.json"):
-            if p == self._index_path or p.name in ("item-flags.json", "achievement-flags.json", "activity-catalog.json", "map-index.json", rng.SNAPSHOT_NAME) or p.relative_to(self.dir).parts[0] in ("wiki-pages", "wiki-sources"):
+            if p == self._index_path or p.name in ("item-flags.json", "item-unlocks.json", "achievement-flags.json", "activity-catalog.json", "map-index.json", rng.SNAPSHOT_NAME) or p.relative_to(self.dir).parts[0] in ("wiki-pages", "wiki-sources"):
                 continue   # wiki-pages/ belongs to the PageStore (revision-checked, not URL-keyed)
             key = self._key(p)
             if key not in self._used:
@@ -353,6 +353,60 @@ def repeatable_achievement_ids(http: Http, ids: list[int]) -> set[int]:
     if known != before:
         path.write_text(json.dumps(dict(sorted(known.items(), key=lambda kv: int(kv[0]))), indent=0) + "\n", encoding="utf-8")
     return {i for i in want if known.get(str(i))}
+
+
+def item_unlocks(http: Http, ids: list[int]) -> dict[int, dict]:
+    """What using an item unlocks (``/v2/items`` ``details``: type, recipe_id, extra_recipe_ids), for recipe sheets.
+
+    Kept per id in snapshot/item-unlocks.json, like item-flags.json: the ids asked depend on the sheets the
+    config links, so a URL-keyed snapshot alone misses them when the API is down."""
+    path = http.dir / "item-unlocks.json"
+    known: dict[str, dict] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    before = json.loads(json.dumps(known))
+    want = sorted(set(ids))
+    for i in range(0, len(want), 200):
+        part = want[i:i + 200]
+        try:
+            items = http.get_json(f"{GW2_API}/v2/items?ids={','.join(map(str, part))}", max_age_h=24 * 7)
+        except SourceDown:
+            items = []
+        for it in items if isinstance(items, list) else []:
+            d = it.get("details") or {}
+            known[str(it["id"])] = {"type": it.get("type"), "details_type": d.get("type"),
+                                    "recipe_id": d.get("recipe_id"), "extra_recipe_ids": d.get("extra_recipe_ids", [])}
+    if known != before:
+        path.write_text(json.dumps(dict(sorted(known.items(), key=lambda kv: int(kv[0]))), indent=0) + "\n", encoding="utf-8")
+    return {i: known[str(i)] for i in want if str(i) in known}
+
+
+def mark_teaches_all(http: Http, nodes: dict) -> tuple[int, list[str]]:
+    """``teaches_all: true`` on a recipe sheet's node when one use teaches every recipe linked to it (queue D9,
+    DATA_HANDOVER 42; addon Pack.cpp AddRecipeSheets shares one sheet across them). Read from the official API: the
+    item's ``details.type`` is ``Unlock`` and its ``recipe_id`` plus ``extra_recipe_ids`` hold every linked recipe
+    (Boxes and Sheaves of Recipes, Recipe: Legendary Obsidian Armor). A book where the player chooses one recipe
+    (``type`` ``Container``: Dragonsblood Weapon Recipe Book, Recipe: Ascended Inscription) never gets it: one book
+    per recipe (owner 2026-12-11 21:08). Only sheets linked to two or more recipes are asked."""
+    linked: dict[str, set[int]] = {}
+    for n in nodes.values():
+        for s in n["sources"]:
+            if s.get("recipe_sheet") and s.get("recipe_id"):
+                linked.setdefault(s["recipe_sheet"], set()).add(int(s["recipe_id"]))
+    several = {sid: r for sid, r in linked.items() if len(r) > 1 and sid in nodes and nodes[sid].get("item_id")}
+    api = item_unlocks(http, [nodes[sid]["item_id"] for sid in several])
+    marked, warn = 0, []
+    for sid, recipes in sorted(several.items()):
+        u = api.get(nodes[sid]["item_id"])
+        if u is None:
+            warn.append(f"teaches_all: {nodes[sid]['name']}: no API answer; one recipe a use")
+            continue
+        taught = {u["recipe_id"], *(u.get("extra_recipe_ids") or [])}
+        if u.get("details_type") == "Unlock" and recipes <= taught:
+            nodes[sid]["teaches_all"] = True
+            marked += 1
+        else:
+            warn.append(f"teaches_all: {nodes[sid]['name']}: API {u.get('type')}/{u.get('details_type')} does not teach "
+                        f"{sorted(recipes - taught) or sorted(recipes)} at once; one recipe a use")
+    return marked, warn
 
 
 def mark_repeatable_rewards(http: Http, nodes: dict) -> tuple[dict, list[str]]:
@@ -609,6 +663,10 @@ def _build(http: Http, out: Path, limit: int | None) -> dict:
     stats["audit_sources"], awarn = audit_sources.apply(final, nodes)
     warnings += awarn
     print(f"audit sources: {stats['audit_sources']}")
+    # recipe sheets that teach every linked recipe with one use (official API details; queue D9, DATA_HANDOVER 42)
+    stats["teaches_all"], twarn = mark_teaches_all(http, nodes)
+    warnings += twarn
+    print(f"teaches all: {stats['teaches_all']}")
     # achievements that count progress (DATA_HANDOVER 34): the runs that count give it, the Recollection opens it
     stats["achievement_progress"], pwarn = achievement_progress.apply(final, nodes)
     warnings += pwarn
