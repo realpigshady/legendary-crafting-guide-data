@@ -4538,6 +4538,1878 @@
             "vendor": "Leivas (sheets)"
           }
         ]
+      },
+      {
+        "id": "item:70662",
+        "name": "Box of Recipes: Carcharias",
+        "item_id": 70662,
+        "guidance": "Comes in Chest of Diving (the reward of Kamohoali'i Kotaki III: Carcharias, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Carcharias, Serrated Harpoon, Shark Figurine) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:70770",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:76157",
+                "name": "Essence of Diving",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71129",
+        "name": "Box of Recipes: Carcharias (First Tier)",
+        "item_id": 71129,
+        "guidance": "Comes in Chest of Sharks (the reward of Kamohoali'i Kotaki I: The Experimental Spear, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Carcharias Experiment, Experimental Spear Haft, Experimental Spear Head) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72067",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72337",
+                "name": "Essence of Sharks",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74355",
+        "name": "Box of Recipes: Carcharias (Second Tier)",
+        "item_id": 74355,
+        "guidance": "Comes in Tricks and Tips for Advanced Spear Crafting (the reward of Kamohoali'i Kotaki II: The Perfected Spear, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72970",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:74822",
+                "name": "Expertise in Spear Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:72923",
+        "name": "Box of Recipes: Chaos Gun",
+        "item_id": 72923,
+        "guidance": "Comes in Chest of Mischief (the reward of Quip III: Chaos Gun, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Chaos Gun, Confetti Bullets, Ornate Pistol Frame) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72041",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:71163",
+                "name": "Essence of Mischief",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76825",
+        "name": "Box of Recipes: Chaos Gun (First Tier)",
+        "item_id": 76825,
+        "guidance": "Comes in Chest of Audacity (the reward of Quip I: The Experimental Pistol, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71499",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:73332",
+                "name": "Essence of Audacity",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:72777",
+        "name": "Box of Recipes: Chaos Gun (Second Tier)",
+        "item_id": 72777,
+        "guidance": "Comes in Tricks and Tips for Advanced Pistol Crafting (the reward of Quip II: The Perfected Pistol, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:76235",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:70850",
+                "name": "Expertise in Pistol Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71665",
+        "name": "Box of Recipes: Dawn",
+        "item_id": 71665,
+        "guidance": "Comes in Chest of Illumination (the reward of Sunrise III: Dawn, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74499",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72142",
+                "name": "Essence of Illumination",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74465",
+        "name": "Box of Recipes: Dawn (First Tier)",
+        "item_id": 74465,
+        "guidance": "Comes in Chest of Hope (the reward of Sunrise I: The Experimental Daysword, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Dawn Experiment, Experimental Daysword Blade, Experimental Daysword Hilt) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:76570",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72766",
+                "name": "Essence of Hope",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:73294",
+        "name": "Box of Recipes: Dawn (Second Tier)",
+        "item_id": 73294,
+        "guidance": "Comes in Tricks and Tips for Advanced Daysword Crafting (the reward of Sunrise II: The Perfected Daysword, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72111",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:70798",
+                "name": "Expertise in Daysword Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74375",
+        "name": "Box of Recipes: Development",
+        "item_id": 74375,
+        "guidance": "Comes in Tricks and Tips for Mechanical Pistol Crafting (the reward of HOPE II: Development, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74682",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75982",
+                "name": "Expertise in Advanced Pistol Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:73223",
+        "name": "Box of Recipes: Dusk",
+        "item_id": 73223,
+        "guidance": "Comes in Chest of Gloom (the reward of Twilight III: Dusk, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:76511",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:76379",
+                "name": "Essence of Gloom",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:72230",
+        "name": "Box of Recipes: Dusk (First Tier)",
+        "item_id": 72230,
+        "guidance": "Comes in Chest of the End (the reward of Twilight I: The Experimental Nightsword, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Dusk Experiment, Experimental Nightsword Blade, Experimental Nightsword Hilt) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74838",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:71852",
+                "name": "Essence of the End",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74272",
+        "name": "Box of Recipes: Dusk (Second Tier)",
+        "item_id": 74272,
+        "guidance": "Comes in Tricks and Tips for Advanced Nightsword Crafting (the reward of Twilight II: The Perfected Nightsword, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72100",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:77089",
+                "name": "Expertise in Nightsword Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:72131",
+        "name": "Box of Recipes: Howl",
+        "item_id": 72131,
+        "guidance": "Comes in Chest of Spirit (the reward of Howler III: Howl, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Howl, Mithril Snake, Wolf Statue (exotic)) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:77159",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75899",
+                "name": "Essence of Spirit",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:72830",
+        "name": "Box of Recipes: Howl (First Tier)",
+        "item_id": 72830,
+        "guidance": "Comes in Chest of Prey (the reward of Howler I: The Experimental Warhorn, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Horn, Experimental Warhorn Mouthpiece, Howl Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71355",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:70493",
+                "name": "Essence of Prey",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76887",
+        "name": "Box of Recipes: Howl (Second Tier)",
+        "item_id": 76887,
+        "guidance": "Comes in Tricks and Tips for Advanced Warhorn Crafting (the reward of Howler II: The Perfected Warhorn, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75564",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:74846",
+                "name": "Expertise in Warhorn Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71448",
+        "name": "Box of Recipes: Leaf of Kudzu",
+        "item_id": 71448,
+        "guidance": "Comes in Chest of the Garden (the reward of Kudzu III: Leaf of Kudzu, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Lattice (component), Leaf of Kudzu, Pruning Shears) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75046",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:76405",
+                "name": "Essence of the Garden",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71838",
+        "name": "Box of Recipes: Leaf of Kudzu (First Tier)",
+        "item_id": 71838,
+        "guidance": "Comes in Chest of Blooms (the reward of Kudzu I: The Experimental Longbow, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Longbow Stave, Experimental Longbow String, Kudzu Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72988",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:73753",
+                "name": "Essence of Blooms",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75832",
+        "name": "Box of Recipes: Leaf of Kudzu (Second Tier)",
+        "item_id": 75832,
+        "guidance": "Comes in Tricks and Tips for Advanced Longbow Crafting (the reward of Kudzu II: The Perfected Longbow, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75584",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72961",
+                "name": "Expertise in Longbow Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75724",
+        "name": "Box of Recipes: Prototype",
+        "item_id": 75724,
+        "guidance": "Comes in Chest of Anomaly (the reward of HOPE III: Prototype, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Advanced Ammunition Cylinder, Finely Tuned Firing Pin, Prototype) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71096",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:77082",
+                "name": "Essence of Anomaly",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74866",
+        "name": "Box of Recipes: Rage",
+        "item_id": 74866,
+        "guidance": "Comes in Chest of Quaggan Friendship (the reward of Frenzy III: Rage, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Aerator, Fish Figurine, Rage (weapon)) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72962",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72445",
+                "name": "Essence of Quaggan Friendship",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:70713",
+        "name": "Box of Recipes: Rage (First Tier)",
+        "item_id": 70713,
+        "guidance": "Comes in Chest of Fish (the reward of Frenzy I: The Experimental Harpoon Gun, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Harpoon, Experimental Harpoon Gun Stock, Rage Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74591",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:71036",
+                "name": "Essence of Fish",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:73603",
+        "name": "Box of Recipes: Rage (Second Tier)",
+        "item_id": 73603,
+        "guidance": "Comes in Tricks and Tips for Advanced Harpoon Gun Crafting (the reward of Frenzy II: The Perfected Harpoon Gun, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74815",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:71277",
+                "name": "Expertise in Harpoon Gun Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71495",
+        "name": "Box of Recipes: Research",
+        "item_id": 71495,
+        "guidance": "Comes in Chest of Concoctions (the reward of HOPE I: Research, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:70448",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:76806",
+                "name": "Essence of Concoctions",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71544",
+        "name": "Box of Recipes: Rodgort's Flame",
+        "item_id": 71544,
+        "guidance": "Comes in Chest of Burning (the reward of Rodgort III: Rodgort's Flame, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 4 recipes (Dragon Statue, Everburning Flame, Fuel for the Fire, Rodgort's Flame) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72124",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72551",
+                "name": "Essence of Burning",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:77162",
+        "name": "Box of Recipes: Rodgort's Flame (First Tier)",
+        "item_id": 77162,
+        "guidance": "Comes in Chest of the Bonfire (the reward of Rodgort I: The Experimental Torch, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Torch Handle, Experimental Torch Head, Rodgort's Flame Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72201",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:71437",
+                "name": "Essence of the Bonfire",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71302",
+        "name": "Box of Recipes: Rodgort's Flame (Second Tier)",
+        "item_id": 71302,
+        "guidance": "Comes in Tricks and Tips for Advanced Torch Crafting (the reward of Rodgort II: The Perfected Torch, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:76239",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:74788",
+                "name": "Expertise in Torch Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:72368",
+        "name": "Box of Recipes: Spark",
+        "item_id": 72368,
+        "guidance": "Comes in Chest of Chemistry (the reward of Incinerator III: Spark, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Fuel Cannister, Regulator Nozzle, Spark (weapon)) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75957",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75504",
+                "name": "Essence of Chemistry",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76927",
+        "name": "Box of Recipes: Spark (First Tier)",
+        "item_id": 76927,
+        "guidance": "Comes in Chest of Industry (the reward of Incinerator I: The Experimental Dagger, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Dagger Blade, Experimental Dagger Hilt, Spark Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:76613",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:74544",
+                "name": "Essence of Industry",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:73353",
+        "name": "Box of Recipes: Spark (Second Tier)",
+        "item_id": 73353,
+        "guidance": "Comes in Tricks and Tips for Advanced Dagger Crafting (the reward of Incinerator II: The Perfected Dagger, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71429",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:76460",
+                "name": "Expertise in Dagger Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75923",
+        "name": "Box of Recipes: Storm",
+        "item_id": 75923,
+        "guidance": "Comes in Chest of Control (the reward of Meteorlogicus III: Storm, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Globe, Spinning Mechanism, Storm) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72134",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72454",
+                "name": "Essence of Control",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:72843",
+        "name": "Box of Recipes: Storm (First Tier)",
+        "item_id": 72843,
+        "guidance": "Comes in Chest of Meteorology (the reward of Meteorlogicus I: The Experimental Scepter, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Scepter Core, Experimental Scepter Rod, Storm Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:73467",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75801",
+                "name": "Essence of Meteorology",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71170",
+        "name": "Box of Recipes: Storm (Second Tier)",
+        "item_id": 71170,
+        "guidance": "Comes in Tricks and Tips for Advanced Scepter Crafting (the reward of Meteorlogicus II: The Perfected Scepter, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74125",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72995",
+                "name": "Expertise in Scepter Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:78228",
+        "name": "Box of Recipes: The Ambush",
+        "item_id": 78228,
+        "guidance": "Comes in Tricks and Tips for Short Bow Crafting (the reward of Chuka and Champawat II: Ambush, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:78643",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:78544",
+                "name": "Expertise in Advanced Short Bow Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74189",
+        "name": "Box of Recipes: The Apparatus",
+        "item_id": 74189,
+        "guidance": "Comes in Tricks and Tips for Celestial Axe Crafting (the reward of Astralaria II: The Apparatus, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:73706",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72622",
+                "name": "Expertise in Advanced Axe Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75044",
+        "name": "Box of Recipes: The Bard",
+        "item_id": 75044,
+        "guidance": "Comes in Chest of Performance (the reward of The Minstrel III: The Bard, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Harp, Rooster Statues, The Bard) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75155",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:71856",
+                "name": "Essence of Performance",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75119",
+        "name": "Box of Recipes: The Bard (First Tier)",
+        "item_id": 75119,
+        "guidance": "Comes in Chest of Chickens and Eggs (the reward of The Minstrel I: The Experimental Focus, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Focus Casing, Experimental Focus Core, The Bard Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:73597",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:71873",
+                "name": "Essence of Chickens and Eggs",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75837",
+        "name": "Box of Recipes: The Bard (Second Tier)",
+        "item_id": 75837,
+        "guidance": "Comes in Tricks and Tips for Advanced Focus Crafting (the reward of The Minstrel II: The Perfected Focus, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74415",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:74171",
+                "name": "Expertise in Focus Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:70898",
+        "name": "Box of Recipes: The Chosen",
+        "item_id": 70898,
+        "guidance": "Comes in Chest of Heroes (the reward of The Flameseeker Prophecies III: The Chosen, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Shield of Legend, The Chosen, Tome of Heroes) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72682",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:71979",
+                "name": "Essence of Heroes",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76766",
+        "name": "Box of Recipes: The Chosen (First Tier)",
+        "item_id": 76766,
+        "guidance": "Comes in Chest of Villains (the reward of The Flameseeker Prophecies I: The Experimental Shield, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Shield Backing, Experimental Shield Boss, The Chosen Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75457",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:73111",
+                "name": "Essence of Villains",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76562",
+        "name": "Box of Recipes: The Chosen (Second Tier)",
+        "item_id": 76562,
+        "guidance": "Comes in Tricks and Tips for Advanced Shield Crafting (the reward of The Flameseeker Prophecies II: The Perfected Shield, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:73003",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75095",
+                "name": "Expertise in Shield Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74435",
+        "name": "Box of Recipes: The Colossus",
+        "item_id": 74435,
+        "guidance": "Comes in Chest of the Ooze (the reward of The Juggernaut III: The Colossus, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Colossus Statue, Ooze Reservoir, The Colossus) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71376",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72331",
+                "name": "Essence of the Ooze",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:73817",
+        "name": "Box of Recipes: The Colossus (First Tier)",
+        "item_id": 73817,
+        "guidance": "Comes in Chest of the Colossal (the reward of The Juggernaut I: The Experimental Hammer, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Hammer Haft, Experimental Hammer Head, The Colossus Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:73535",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:74643",
+                "name": "Essence of the Colossal",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76584",
+        "name": "Box of Recipes: The Colossus (Second Tier)",
+        "item_id": 76584,
+        "guidance": "Comes in Tricks and Tips for Advanced Hammer Crafting (the reward of The Juggernaut II: The Perfected Hammer, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:76983",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:73804",
+                "name": "Expertise in Hammer Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75922",
+        "name": "Box of Recipes: The Device",
+        "item_id": 75922,
+        "guidance": "Comes in Chest of Ancient Knowledge (the reward of Astralaria I: The Device, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74236",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:70730",
+                "name": "Essence of Ancient Knowledge",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74984",
+        "name": "Box of Recipes: The Energizer",
+        "item_id": 74984,
+        "guidance": "Comes in Chest of the Celebration (the reward of The Moot III: The Energizer, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Party Ball, Party Stick, The Energizer) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:77116",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:73375",
+                "name": "Essence of the Celebration",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71493",
+        "name": "Box of Recipes: The Energizer (First Tier)",
+        "item_id": 71493,
+        "guidance": "Comes in Chest of the Hunt (the reward of The Moot I: The Experimental Mace, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Mace Haft, Experimental Mace Head, The Energizer Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74731",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72846",
+                "name": "Essence of the Hunt (mace)",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75704",
+        "name": "Box of Recipes: The Energizer (Second Tier)",
+        "item_id": 75704,
+        "guidance": "Comes in Tricks and Tips for Legendary Mace Crafting (the reward of The Moot II: The Perfected Mace, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72028",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:77018",
+                "name": "Expertise in Mace Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:78148",
+        "name": "Box of Recipes: The Hunt",
+        "item_id": 78148,
+        "guidance": "Comes in Chest of the Hunt (the reward of Chuka and Champawat I: The Hunt, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Hunter's Short-Bow Stave, Hunter's Short-Bow String, The Hunt (short bow)) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:78626",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:78685",
+                "name": "Essence of the Hunt (short bow)",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:73919",
+        "name": "Box of Recipes: The Hunter",
+        "item_id": 73919,
+        "guidance": "Comes in Chest of Bounty Hunting (the reward of The Predator III: The Hunter, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Living Flame, Scope, The Hunter) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71741",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:70439",
+                "name": "Essence of Bounty Hunting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74636",
+        "name": "Box of Recipes: The Hunter (First Tier)",
+        "item_id": 74636,
+        "guidance": "Comes in Chest of Technology (the reward of The Predator I: The Experimental Rifle, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Rifle Barrel, Experimental Rifle Stock, The Hunter Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:73762",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75939",
+                "name": "Essence of Technology",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:77171",
+        "name": "Box of Recipes: The Hunter (Second Tier)",
+        "item_id": 77171,
+        "guidance": "Comes in Tricks and Tips for Advanced Rifle Crafting (the reward of The Predator II: The Perfected Rifle, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74238",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:76093",
+                "name": "Expertise in Rifle Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74301",
+        "name": "Box of Recipes: The Legend",
+        "item_id": 74301,
+        "guidance": "Comes in Chest of Rainbows (the reward of The Bifrost III: The Legend, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Carved Beam, Carved Tear Drop, The Legend) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:76817",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:74378",
+                "name": "Essence of Rainbows",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71677",
+        "name": "Box of Recipes: The Legend (First Tier)",
+        "item_id": 71677,
+        "guidance": "Comes in Chest of Ancient Mysticism (the reward of The Bifrost I: The Experimental Staff, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72776",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:77190",
+                "name": "Essence of Ancient Mysticism",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75752",
+        "name": "Box of Recipes: The Legend (Second Tier)",
+        "item_id": 75752,
+        "guidance": "Comes in Tricks and Tips for Advanced Staff Crafting (the reward of The Bifrost II: The Perfected Staff, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74094",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:77139",
+                "name": "Expertise in Staff Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71316",
+        "name": "Box of Recipes: The Lover",
+        "item_id": 71316,
+        "guidance": "Comes in Chest of Dreams (the reward of The Dreamer III: The Lover, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 4 recipes (Bow Wings, Horse Figure, Jar of Pink Paint, The Lover) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72593",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:71260",
+                "name": "Essence of Dreams",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71891",
+        "name": "Box of Recipes: The Lover (First Tier)",
+        "item_id": 71891,
+        "guidance": "Comes in Chest of Love (the reward of The Dreamer I: The Experimental Short Bow, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Short Bow Stave, Experimental Short Bow String, The Lover Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71016",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75228",
+                "name": "Essence of Love",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74787",
+        "name": "Box of Recipes: The Lover (Second Tier)",
+        "item_id": 74787,
+        "guidance": "Comes in Tricks and Tips for Advanced Short Bow Crafting (the reward of The Dreamer II: The Perfected Short Bow, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75553",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:76682",
+                "name": "Expertise in Short Bow Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75019",
+        "name": "Box of Recipes: The Mechanism",
+        "item_id": 75019,
+        "guidance": "Comes in Chest of Time and Space (the reward of Astralaria III: The Mechanism, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 2 recipes (Balanced Counterweight, The Mechanism) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:73885",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:74457",
+                "name": "Essence of Time and Space",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:77005",
+        "name": "Box of Recipes: The Raven Staff",
+        "item_id": 77005,
+        "guidance": "Comes in Chest of the Wild Spirit (the reward of Nevermore III: The Raven Staff, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Raven Statue (Legendary Component), Rune Carving Tools, The Raven Staff) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:76624",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:72934",
+                "name": "Essence of the Wild Spirit",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71405",
+        "name": "Box of Recipes: The Ravenswood Branch",
+        "item_id": 71405,
+        "guidance": "Comes in Chest of Natural Protection (the reward of Nevermore I: Ravenswood Branch, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71338",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:70658",
+                "name": "Essence of Natural Protection",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76762",
+        "name": "Box of Recipes: The Ravenswood Staff",
+        "item_id": 76762,
+        "guidance": "Comes in Tricks and Tips for Runed Staff Crafting (the reward of Nevermore II: Ravenswood Staff, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:76844",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:73955",
+                "name": "Expertise in Runed Staff Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:78547",
+        "name": "Box of Recipes: Tigris",
+        "item_id": 78547,
+        "guidance": "Comes in Chest of the Tiger (the reward of Chuka and Champawat III: Tigris, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Tigris, Visage of Champawat, Visage of Chuka) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:78259",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:78119",
+                "name": "Spirit of the Tiger",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:73126",
+        "name": "Box of Recipes: Tooth of Frostfang",
+        "item_id": 73126,
+        "guidance": "Comes in Chest of Freezing (the reward of Frostfang III: Tooth of Frostfang, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Dragon Mold, Freezing Core, Tooth of Frostfang) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:72332",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75818",
+                "name": "Essence of Freezing",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76732",
+        "name": "Box of Recipes: Tooth of Frostfang (First Tier)",
+        "item_id": 76732,
+        "guidance": "Comes in Chest of Dragons (the reward of Frostfang I: The Experimental Axe, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:73865",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:73671",
+                "name": "Essence of Dragons",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:70679",
+        "name": "Box of Recipes: Tooth of Frostfang (Second Tier)",
+        "item_id": 70679,
+        "guidance": "Comes in Tricks and Tips for Advanced Axe Crafting (the reward of Frostfang II: The Perfected Axe, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75415",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:76051",
+                "name": "Expertise in Axe Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:75259",
+        "name": "Box of Recipes: Venom",
+        "item_id": 75259,
+        "guidance": "Comes in Chest of the Krait (the reward of Kraitkin III: Venom, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Congealed Water, Snake Statue, Venom (weapon)) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:74039",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75215",
+                "name": "Essence of the Krait",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:73441",
+        "name": "Box of Recipes: Venom (First Tier)",
+        "item_id": 73441,
+        "guidance": "Comes in Chest of Tentacles (the reward of Kraitkin I: The Experimental Trident, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Trident Head, Experimental Trident Shaft, Venom Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75599",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75043",
+                "name": "Essence of Tentacles",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:74291",
+        "name": "Box of Recipes: Venom (Second Tier)",
+        "item_id": 74291,
+        "guidance": "Comes in Tricks and Tips for Advanced Trident Crafting (the reward of Kraitkin II: The Perfected Trident, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71788",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:70757",
+                "name": "Expertise in Trident Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76410",
+        "name": "Box of Recipes: Zap",
+        "item_id": 76410,
+        "guidance": "Comes in Chest of Energy (the reward of Bolt III: Zap, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 2 recipes (Energy Source, Zap) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:71585",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:76380",
+                "name": "Essence of Energy",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:71679",
+        "name": "Box of Recipes: Zap (First Tier)",
+        "item_id": 71679,
+        "guidance": "Comes in Chest of Artistry (the reward of Bolt I: The Experimental Sword, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its 3 recipes (Experimental Sword Blade, Experimental Sword Hilt, Zap Experiment) at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:73912",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:75769",
+                "name": "Essence of Artistry",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "item:76899",
+        "name": "Box of Recipes: Zap (Second Tier)",
+        "item_id": 76899,
+        "guidance": "Comes in Tricks and Tips for Advanced Sword Crafting (the reward of Bolt II: The Perfected Sword, also sold by Grandmaster Craftsman Hobbs in Lion's Arch after it); double-click it to learn its recipe at once (account bound, once per account).",
+        "sources": [
+          {
+            "kind": "vendor",
+            "inputs": [
+              {
+                "node_id": "item:75891",
+                "count": 1
+              }
+            ],
+            "open_container": true,
+            "output_count": 1,
+            "byproducts": [
+              {
+                "node_id": "item:73473",
+                "name": "Expertise in Sword Crafting",
+                "count": 1
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -6457,6 +8329,918 @@
         "item_id": 96343,
         "recipe_id": 13850,
         "teaches": "Fortified Precursor Scepter Rod"
+      },
+      {
+        "item": "Box of Recipes: Carcharias",
+        "item_id": 70662,
+        "recipe_id": 10425,
+        "teaches": "Carcharias"
+      },
+      {
+        "item": "Box of Recipes: Carcharias",
+        "item_id": 70662,
+        "recipe_id": 10250,
+        "teaches": "Serrated Harpoon"
+      },
+      {
+        "item": "Box of Recipes: Carcharias",
+        "item_id": 70662,
+        "recipe_id": 10005,
+        "teaches": "Shark Figurine"
+      },
+      {
+        "item": "Box of Recipes: Carcharias (First Tier)",
+        "item_id": 71129,
+        "recipe_id": 11091,
+        "teaches": "Carcharias Experiment"
+      },
+      {
+        "item": "Box of Recipes: Carcharias (First Tier)",
+        "item_id": 71129,
+        "recipe_id": 10150,
+        "teaches": "Experimental Spear Haft"
+      },
+      {
+        "item": "Box of Recipes: Carcharias (First Tier)",
+        "item_id": 71129,
+        "recipe_id": 10453,
+        "teaches": "Experimental Spear Head"
+      },
+      {
+        "item": "Box of Recipes: Carcharias (Second Tier)",
+        "item_id": 74355,
+        "recipe_id": 10581,
+        "teaches": "Perfected Spear"
+      },
+      {
+        "item": "Box of Recipes: Chaos Gun",
+        "item_id": 72923,
+        "recipe_id": 10519,
+        "teaches": "Chaos Gun"
+      },
+      {
+        "item": "Box of Recipes: Chaos Gun",
+        "item_id": 72923,
+        "recipe_id": 11447,
+        "teaches": "Confetti Bullets"
+      },
+      {
+        "item": "Box of Recipes: Chaos Gun",
+        "item_id": 72923,
+        "recipe_id": 11424,
+        "teaches": "Ornate Pistol Frame"
+      },
+      {
+        "item": "Box of Recipes: Chaos Gun (First Tier)",
+        "item_id": 76825,
+        "recipe_id": 10970,
+        "teaches": "Chaos Gun Experiment"
+      },
+      {
+        "item": "Box of Recipes: Chaos Gun (Second Tier)",
+        "item_id": 72777,
+        "recipe_id": 11397,
+        "teaches": "Perfected Pistol"
+      },
+      {
+        "item": "Box of Recipes: Dawn",
+        "item_id": 71665,
+        "recipe_id": 11390,
+        "teaches": "Dawn"
+      },
+      {
+        "item": "Box of Recipes: Dawn (First Tier)",
+        "item_id": 74465,
+        "recipe_id": 11303,
+        "teaches": "Dawn Experiment"
+      },
+      {
+        "item": "Box of Recipes: Dawn (First Tier)",
+        "item_id": 74465,
+        "recipe_id": 10770,
+        "teaches": "Experimental Daysword Blade"
+      },
+      {
+        "item": "Box of Recipes: Dawn (First Tier)",
+        "item_id": 74465,
+        "recipe_id": 11442,
+        "teaches": "Experimental Daysword Hilt"
+      },
+      {
+        "item": "Box of Recipes: Dawn (Second Tier)",
+        "item_id": 73294,
+        "recipe_id": 11348,
+        "teaches": "Perfected Daysword"
+      },
+      {
+        "item": "Box of Recipes: Development",
+        "item_id": 74375,
+        "recipe_id": 10875,
+        "teaches": "Development"
+      },
+      {
+        "item": "Box of Recipes: Dusk",
+        "item_id": 73223,
+        "recipe_id": 11180,
+        "teaches": "Dusk"
+      },
+      {
+        "item": "Box of Recipes: Dusk (First Tier)",
+        "item_id": 72230,
+        "recipe_id": 10098,
+        "teaches": "Dusk Experiment"
+      },
+      {
+        "item": "Box of Recipes: Dusk (First Tier)",
+        "item_id": 72230,
+        "recipe_id": 10335,
+        "teaches": "Experimental Nightsword Hilt"
+      },
+      {
+        "item": "Box of Recipes: Dusk (First Tier)",
+        "item_id": 72230,
+        "recipe_id": 11013,
+        "teaches": "Experimental Nightsword Blade"
+      },
+      {
+        "item": "Box of Recipes: Dusk (Second Tier)",
+        "item_id": 74272,
+        "recipe_id": 10057,
+        "teaches": "Perfected Nightsword"
+      },
+      {
+        "item": "Box of Recipes: Howl",
+        "item_id": 72131,
+        "recipe_id": 10066,
+        "teaches": "Howl"
+      },
+      {
+        "item": "Box of Recipes: Howl",
+        "item_id": 72131,
+        "recipe_id": 11178,
+        "teaches": "Mithril Snake"
+      },
+      {
+        "item": "Box of Recipes: Howl",
+        "item_id": 72131,
+        "recipe_id": 10892,
+        "teaches": "Wolf Statue (exotic)"
+      },
+      {
+        "item": "Box of Recipes: Howl (First Tier)",
+        "item_id": 72830,
+        "recipe_id": 11391,
+        "teaches": "Howl Experiment"
+      },
+      {
+        "item": "Box of Recipes: Howl (First Tier)",
+        "item_id": 72830,
+        "recipe_id": 10996,
+        "teaches": "Experimental Warhorn Mouthpiece"
+      },
+      {
+        "item": "Box of Recipes: Howl (First Tier)",
+        "item_id": 72830,
+        "recipe_id": 11343,
+        "teaches": "Experimental Horn"
+      },
+      {
+        "item": "Box of Recipes: Howl (Second Tier)",
+        "item_id": 76887,
+        "recipe_id": 10333,
+        "teaches": "Perfected Warhorn"
+      },
+      {
+        "item": "Box of Recipes: Leaf of Kudzu",
+        "item_id": 71448,
+        "recipe_id": 9937,
+        "teaches": "Leaf of Kudzu"
+      },
+      {
+        "item": "Box of Recipes: Leaf of Kudzu",
+        "item_id": 71448,
+        "recipe_id": 10019,
+        "teaches": "Pruning Shears"
+      },
+      {
+        "item": "Box of Recipes: Leaf of Kudzu",
+        "item_id": 71448,
+        "recipe_id": 10501,
+        "teaches": "Lattice (component)"
+      },
+      {
+        "item": "Box of Recipes: Leaf of Kudzu (First Tier)",
+        "item_id": 71838,
+        "recipe_id": 9957,
+        "teaches": "Kudzu Experiment"
+      },
+      {
+        "item": "Box of Recipes: Leaf of Kudzu (First Tier)",
+        "item_id": 71838,
+        "recipe_id": 10050,
+        "teaches": "Experimental Longbow Stave"
+      },
+      {
+        "item": "Box of Recipes: Leaf of Kudzu (First Tier)",
+        "item_id": 71838,
+        "recipe_id": 10582,
+        "teaches": "Experimental Longbow String"
+      },
+      {
+        "item": "Box of Recipes: Leaf of Kudzu (Second Tier)",
+        "item_id": 75832,
+        "recipe_id": 11038,
+        "teaches": "Perfected Longbow"
+      },
+      {
+        "item": "Box of Recipes: Prototype",
+        "item_id": 75724,
+        "recipe_id": 10913,
+        "teaches": "Prototype"
+      },
+      {
+        "item": "Box of Recipes: Prototype",
+        "item_id": 75724,
+        "recipe_id": 11070,
+        "teaches": "Finely Tuned Firing Pin"
+      },
+      {
+        "item": "Box of Recipes: Prototype",
+        "item_id": 75724,
+        "recipe_id": 10131,
+        "teaches": "Advanced Ammunition Cylinder"
+      },
+      {
+        "item": "Box of Recipes: Rage",
+        "item_id": 74866,
+        "recipe_id": 11316,
+        "teaches": "Rage (weapon)"
+      },
+      {
+        "item": "Box of Recipes: Rage",
+        "item_id": 74866,
+        "recipe_id": 10469,
+        "teaches": "Aerator"
+      },
+      {
+        "item": "Box of Recipes: Rage",
+        "item_id": 74866,
+        "recipe_id": 11203,
+        "teaches": "Fish Figurine"
+      },
+      {
+        "item": "Box of Recipes: Rage (First Tier)",
+        "item_id": 70713,
+        "recipe_id": 10966,
+        "teaches": "Rage Experiment"
+      },
+      {
+        "item": "Box of Recipes: Rage (First Tier)",
+        "item_id": 70713,
+        "recipe_id": 10319,
+        "teaches": "Experimental Harpoon"
+      },
+      {
+        "item": "Box of Recipes: Rage (First Tier)",
+        "item_id": 70713,
+        "recipe_id": 10833,
+        "teaches": "Experimental Harpoon Gun Stock"
+      },
+      {
+        "item": "Box of Recipes: Rage (Second Tier)",
+        "item_id": 73603,
+        "recipe_id": 11173,
+        "teaches": "Perfected Harpoon Gun"
+      },
+      {
+        "item": "Box of Recipes: Research",
+        "item_id": 71495,
+        "recipe_id": 10942,
+        "teaches": "Research"
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame",
+        "item_id": 71544,
+        "recipe_id": 11076,
+        "teaches": "Rodgort's Flame"
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame",
+        "item_id": 71544,
+        "recipe_id": 11522,
+        "teaches": "Dragon Statue"
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame",
+        "item_id": 71544,
+        "recipe_id": 11177,
+        "teaches": "Everburning Flame"
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame",
+        "item_id": 71544,
+        "recipe_id": 10332,
+        "teaches": "Fuel for the Fire"
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame (First Tier)",
+        "item_id": 77162,
+        "recipe_id": 10187,
+        "teaches": "Rodgort's Flame Experiment"
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame (First Tier)",
+        "item_id": 77162,
+        "recipe_id": 10045,
+        "teaches": "Experimental Torch Handle"
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame (First Tier)",
+        "item_id": 77162,
+        "recipe_id": 10023,
+        "teaches": "Experimental Torch Head"
+      },
+      {
+        "item": "Box of Recipes: Rodgort's Flame (Second Tier)",
+        "item_id": 71302,
+        "recipe_id": 10206,
+        "teaches": "Perfected Torch"
+      },
+      {
+        "item": "Box of Recipes: Spark",
+        "item_id": 72368,
+        "recipe_id": 11227,
+        "teaches": "Spark (weapon)"
+      },
+      {
+        "item": "Box of Recipes: Spark",
+        "item_id": 72368,
+        "recipe_id": 10734,
+        "teaches": "Fuel Cannister"
+      },
+      {
+        "item": "Box of Recipes: Spark",
+        "item_id": 72368,
+        "recipe_id": 11499,
+        "teaches": "Regulator Nozzle"
+      },
+      {
+        "item": "Box of Recipes: Spark (First Tier)",
+        "item_id": 76927,
+        "recipe_id": 10563,
+        "teaches": "Spark Experiment"
+      },
+      {
+        "item": "Box of Recipes: Spark (First Tier)",
+        "item_id": 76927,
+        "recipe_id": 11034,
+        "teaches": "Experimental Dagger Hilt"
+      },
+      {
+        "item": "Box of Recipes: Spark (First Tier)",
+        "item_id": 76927,
+        "recipe_id": 11403,
+        "teaches": "Experimental Dagger Blade"
+      },
+      {
+        "item": "Box of Recipes: Spark (Second Tier)",
+        "item_id": 73353,
+        "recipe_id": 10503,
+        "teaches": "Perfected Dagger"
+      },
+      {
+        "item": "Box of Recipes: Storm",
+        "item_id": 75923,
+        "recipe_id": 11401,
+        "teaches": "Storm"
+      },
+      {
+        "item": "Box of Recipes: Storm",
+        "item_id": 75923,
+        "recipe_id": 10067,
+        "teaches": "Globe"
+      },
+      {
+        "item": "Box of Recipes: Storm",
+        "item_id": 75923,
+        "recipe_id": 11448,
+        "teaches": "Spinning Mechanism"
+      },
+      {
+        "item": "Box of Recipes: Storm (First Tier)",
+        "item_id": 72843,
+        "recipe_id": 10527,
+        "teaches": "Storm Experiment"
+      },
+      {
+        "item": "Box of Recipes: Storm (First Tier)",
+        "item_id": 72843,
+        "recipe_id": 10421,
+        "teaches": "Experimental Scepter Core"
+      },
+      {
+        "item": "Box of Recipes: Storm (First Tier)",
+        "item_id": 72843,
+        "recipe_id": 10697,
+        "teaches": "Experimental Scepter Rod"
+      },
+      {
+        "item": "Box of Recipes: Storm (Second Tier)",
+        "item_id": 71170,
+        "recipe_id": 10756,
+        "teaches": "Perfected Scepter"
+      },
+      {
+        "item": "Box of Recipes: The Ambush",
+        "item_id": 78228,
+        "recipe_id": 11831,
+        "teaches": "The Ambush"
+      },
+      {
+        "item": "Box of Recipes: The Apparatus",
+        "item_id": 74189,
+        "recipe_id": 11593,
+        "teaches": "The Apparatus"
+      },
+      {
+        "item": "Box of Recipes: The Bard",
+        "item_id": 75044,
+        "recipe_id": 11415,
+        "teaches": "The Bard"
+      },
+      {
+        "item": "Box of Recipes: The Bard",
+        "item_id": 75044,
+        "recipe_id": 10471,
+        "teaches": "Harp"
+      },
+      {
+        "item": "Box of Recipes: The Bard",
+        "item_id": 75044,
+        "recipe_id": 10549,
+        "teaches": "Rooster Statues"
+      },
+      {
+        "item": "Box of Recipes: The Bard (First Tier)",
+        "item_id": 75119,
+        "recipe_id": 11574,
+        "teaches": "The Bard Experiment"
+      },
+      {
+        "item": "Box of Recipes: The Bard (First Tier)",
+        "item_id": 75119,
+        "recipe_id": 10616,
+        "teaches": "Experimental Focus Casing"
+      },
+      {
+        "item": "Box of Recipes: The Bard (First Tier)",
+        "item_id": 75119,
+        "recipe_id": 10818,
+        "teaches": "Experimental Focus Core"
+      },
+      {
+        "item": "Box of Recipes: The Bard (Second Tier)",
+        "item_id": 75837,
+        "recipe_id": 10988,
+        "teaches": "Perfected Focus"
+      },
+      {
+        "item": "Box of Recipes: The Chosen",
+        "item_id": 70898,
+        "recipe_id": 10351,
+        "teaches": "The Chosen"
+      },
+      {
+        "item": "Box of Recipes: The Chosen",
+        "item_id": 70898,
+        "recipe_id": 11468,
+        "teaches": "Tome of Heroes"
+      },
+      {
+        "item": "Box of Recipes: The Chosen",
+        "item_id": 70898,
+        "recipe_id": 10059,
+        "teaches": "Shield of Legend"
+      },
+      {
+        "item": "Box of Recipes: The Chosen (First Tier)",
+        "item_id": 76766,
+        "recipe_id": 10158,
+        "teaches": "The Chosen Experiment"
+      },
+      {
+        "item": "Box of Recipes: The Chosen (First Tier)",
+        "item_id": 76766,
+        "recipe_id": 10619,
+        "teaches": "Experimental Shield Backing"
+      },
+      {
+        "item": "Box of Recipes: The Chosen (First Tier)",
+        "item_id": 76766,
+        "recipe_id": 11551,
+        "teaches": "Experimental Shield Boss"
+      },
+      {
+        "item": "Box of Recipes: The Chosen (Second Tier)",
+        "item_id": 76562,
+        "recipe_id": 10244,
+        "teaches": "Perfected Shield"
+      },
+      {
+        "item": "Box of Recipes: The Colossus",
+        "item_id": 74435,
+        "recipe_id": 10000,
+        "teaches": "The Colossus"
+      },
+      {
+        "item": "Box of Recipes: The Colossus",
+        "item_id": 74435,
+        "recipe_id": 11618,
+        "teaches": "Colossus Statue"
+      },
+      {
+        "item": "Box of Recipes: The Colossus",
+        "item_id": 74435,
+        "recipe_id": 10681,
+        "teaches": "Ooze Reservoir"
+      },
+      {
+        "item": "Box of Recipes: The Colossus (First Tier)",
+        "item_id": 73817,
+        "recipe_id": 10220,
+        "teaches": "The Colossus Experiment"
+      },
+      {
+        "item": "Box of Recipes: The Colossus (First Tier)",
+        "item_id": 73817,
+        "recipe_id": 11272,
+        "teaches": "Experimental Hammer Haft"
+      },
+      {
+        "item": "Box of Recipes: The Colossus (First Tier)",
+        "item_id": 73817,
+        "recipe_id": 11184,
+        "teaches": "Experimental Hammer Head"
+      },
+      {
+        "item": "Box of Recipes: The Colossus (Second Tier)",
+        "item_id": 76584,
+        "recipe_id": 10607,
+        "teaches": "Perfected Hammer"
+      },
+      {
+        "item": "Box of Recipes: The Device",
+        "item_id": 75922,
+        "recipe_id": 11279,
+        "teaches": "The Device"
+      },
+      {
+        "item": "Box of Recipes: The Energizer",
+        "item_id": 74984,
+        "recipe_id": 11327,
+        "teaches": "The Energizer"
+      },
+      {
+        "item": "Box of Recipes: The Energizer",
+        "item_id": 74984,
+        "recipe_id": 11541,
+        "teaches": "Party Stick"
+      },
+      {
+        "item": "Box of Recipes: The Energizer",
+        "item_id": 74984,
+        "recipe_id": 10029,
+        "teaches": "Party Ball"
+      },
+      {
+        "item": "Box of Recipes: The Energizer (First Tier)",
+        "item_id": 71493,
+        "recipe_id": 11160,
+        "teaches": "The Energizer Experiment"
+      },
+      {
+        "item": "Box of Recipes: The Energizer (First Tier)",
+        "item_id": 71493,
+        "recipe_id": 10615,
+        "teaches": "Experimental Mace Haft"
+      },
+      {
+        "item": "Box of Recipes: The Energizer (First Tier)",
+        "item_id": 71493,
+        "recipe_id": 10428,
+        "teaches": "Experimental Mace Head"
+      },
+      {
+        "item": "Box of Recipes: The Energizer (Second Tier)",
+        "item_id": 75704,
+        "recipe_id": 11265,
+        "teaches": "Perfected Mace"
+      },
+      {
+        "item": "Box of Recipes: The Hunt",
+        "item_id": 78148,
+        "recipe_id": 11822,
+        "teaches": "The Hunt (short bow)"
+      },
+      {
+        "item": "Box of Recipes: The Hunt",
+        "item_id": 78148,
+        "recipe_id": 11832,
+        "teaches": "Hunter's Short-Bow Stave"
+      },
+      {
+        "item": "Box of Recipes: The Hunt",
+        "item_id": 78148,
+        "recipe_id": 11826,
+        "teaches": "Hunter's Short-Bow String"
+      },
+      {
+        "item": "Box of Recipes: The Hunter",
+        "item_id": 73919,
+        "recipe_id": 10276,
+        "teaches": "The Hunter"
+      },
+      {
+        "item": "Box of Recipes: The Hunter",
+        "item_id": 73919,
+        "recipe_id": 10820,
+        "teaches": "Scope"
+      },
+      {
+        "item": "Box of Recipes: The Hunter",
+        "item_id": 73919,
+        "recipe_id": 11587,
+        "teaches": "Living Flame"
+      },
+      {
+        "item": "Box of Recipes: The Hunter (First Tier)",
+        "item_id": 74636,
+        "recipe_id": 11006,
+        "teaches": "The Hunter Experiment"
+      },
+      {
+        "item": "Box of Recipes: The Hunter (First Tier)",
+        "item_id": 74636,
+        "recipe_id": 10079,
+        "teaches": "Experimental Rifle Barrel"
+      },
+      {
+        "item": "Box of Recipes: The Hunter (First Tier)",
+        "item_id": 74636,
+        "recipe_id": 11035,
+        "teaches": "Experimental Rifle Stock"
+      },
+      {
+        "item": "Box of Recipes: The Hunter (Second Tier)",
+        "item_id": 77171,
+        "recipe_id": 11181,
+        "teaches": "Perfected Rifle"
+      },
+      {
+        "item": "Box of Recipes: The Legend",
+        "item_id": 74301,
+        "recipe_id": 11134,
+        "teaches": "The Legend"
+      },
+      {
+        "item": "Box of Recipes: The Legend",
+        "item_id": 74301,
+        "recipe_id": 10064,
+        "teaches": "Carved Beam"
+      },
+      {
+        "item": "Box of Recipes: The Legend",
+        "item_id": 74301,
+        "recipe_id": 10772,
+        "teaches": "Carved Tear Drop"
+      },
+      {
+        "item": "Box of Recipes: The Legend (First Tier)",
+        "item_id": 71677,
+        "recipe_id": 11352,
+        "teaches": "The Legend Experiment"
+      },
+      {
+        "item": "Box of Recipes: The Legend (Second Tier)",
+        "item_id": 75752,
+        "recipe_id": 10796,
+        "teaches": "Perfected Staff"
+      },
+      {
+        "item": "Box of Recipes: The Lover",
+        "item_id": 71316,
+        "recipe_id": 11008,
+        "teaches": "The Lover"
+      },
+      {
+        "item": "Box of Recipes: The Lover",
+        "item_id": 71316,
+        "recipe_id": 10922,
+        "teaches": "Bow Wings"
+      },
+      {
+        "item": "Box of Recipes: The Lover",
+        "item_id": 71316,
+        "recipe_id": 10740,
+        "teaches": "Horse Figure"
+      },
+      {
+        "item": "Box of Recipes: The Lover",
+        "item_id": 71316,
+        "recipe_id": 10614,
+        "teaches": "Jar of Pink Paint"
+      },
+      {
+        "item": "Box of Recipes: The Lover (First Tier)",
+        "item_id": 71891,
+        "recipe_id": 11533,
+        "teaches": "The Lover Experiment"
+      },
+      {
+        "item": "Box of Recipes: The Lover (First Tier)",
+        "item_id": 71891,
+        "recipe_id": 11122,
+        "teaches": "Experimental Short Bow Stave"
+      },
+      {
+        "item": "Box of Recipes: The Lover (First Tier)",
+        "item_id": 71891,
+        "recipe_id": 11474,
+        "teaches": "Experimental Short Bow String"
+      },
+      {
+        "item": "Box of Recipes: The Lover (Second Tier)",
+        "item_id": 74787,
+        "recipe_id": 11652,
+        "teaches": "Perfected Short Bow"
+      },
+      {
+        "item": "Box of Recipes: The Mechanism",
+        "item_id": 75019,
+        "recipe_id": 10155,
+        "teaches": "The Mechanism"
+      },
+      {
+        "item": "Box of Recipes: The Mechanism",
+        "item_id": 75019,
+        "recipe_id": 11058,
+        "teaches": "Balanced Counterweight"
+      },
+      {
+        "item": "Box of Recipes: The Raven Staff",
+        "item_id": 77005,
+        "recipe_id": 10078,
+        "teaches": "The Raven Staff"
+      },
+      {
+        "item": "Box of Recipes: The Raven Staff",
+        "item_id": 77005,
+        "recipe_id": 11678,
+        "teaches": "Raven Statue (Legendary Component)"
+      },
+      {
+        "item": "Box of Recipes: The Raven Staff",
+        "item_id": 77005,
+        "recipe_id": 11192,
+        "teaches": "Rune Carving Tools"
+      },
+      {
+        "item": "Box of Recipes: The Ravenswood Branch",
+        "item_id": 71405,
+        "recipe_id": 11232,
+        "teaches": "Ravenswood Branch"
+      },
+      {
+        "item": "Box of Recipes: The Ravenswood Staff",
+        "item_id": 76762,
+        "recipe_id": 11550,
+        "teaches": "Ravenswood Staff"
+      },
+      {
+        "item": "Box of Recipes: Tigris",
+        "item_id": 78547,
+        "recipe_id": 11803,
+        "teaches": "Tigris"
+      },
+      {
+        "item": "Box of Recipes: Tigris",
+        "item_id": 78547,
+        "recipe_id": 11805,
+        "teaches": "Visage of Chuka"
+      },
+      {
+        "item": "Box of Recipes: Tigris",
+        "item_id": 78547,
+        "recipe_id": 11825,
+        "teaches": "Visage of Champawat"
+      },
+      {
+        "item": "Box of Recipes: Tooth of Frostfang",
+        "item_id": 73126,
+        "recipe_id": 10795,
+        "teaches": "Tooth of Frostfang"
+      },
+      {
+        "item": "Box of Recipes: Tooth of Frostfang",
+        "item_id": 73126,
+        "recipe_id": 10931,
+        "teaches": "Freezing Core"
+      },
+      {
+        "item": "Box of Recipes: Tooth of Frostfang",
+        "item_id": 73126,
+        "recipe_id": 11409,
+        "teaches": "Dragon Mold"
+      },
+      {
+        "item": "Box of Recipes: Tooth of Frostfang (First Tier)",
+        "item_id": 76732,
+        "recipe_id": 10542,
+        "teaches": "Tooth of Frostfang Experiment"
+      },
+      {
+        "item": "Box of Recipes: Tooth of Frostfang (Second Tier)",
+        "item_id": 70679,
+        "recipe_id": 11273,
+        "teaches": "Perfected Axe"
+      },
+      {
+        "item": "Box of Recipes: Venom",
+        "item_id": 75259,
+        "recipe_id": 10377,
+        "teaches": "Venom (weapon)"
+      },
+      {
+        "item": "Box of Recipes: Venom",
+        "item_id": 75259,
+        "recipe_id": 11254,
+        "teaches": "Congealed Water"
+      },
+      {
+        "item": "Box of Recipes: Venom",
+        "item_id": 75259,
+        "recipe_id": 11347,
+        "teaches": "Snake Statue"
+      },
+      {
+        "item": "Box of Recipes: Venom (First Tier)",
+        "item_id": 73441,
+        "recipe_id": 11724,
+        "teaches": "Venom Experiment"
+      },
+      {
+        "item": "Box of Recipes: Venom (First Tier)",
+        "item_id": 73441,
+        "recipe_id": 10102,
+        "teaches": "Experimental Trident Head"
+      },
+      {
+        "item": "Box of Recipes: Venom (First Tier)",
+        "item_id": 73441,
+        "recipe_id": 10916,
+        "teaches": "Experimental Trident Shaft"
+      },
+      {
+        "item": "Box of Recipes: Venom (Second Tier)",
+        "item_id": 74291,
+        "recipe_id": 10586,
+        "teaches": "Perfected Trident"
+      },
+      {
+        "item": "Box of Recipes: Zap",
+        "item_id": 76410,
+        "recipe_id": 11440,
+        "teaches": "Zap"
+      },
+      {
+        "item": "Box of Recipes: Zap",
+        "item_id": 76410,
+        "recipe_id": 11033,
+        "teaches": "Energy Source"
+      },
+      {
+        "item": "Box of Recipes: Zap (First Tier)",
+        "item_id": 71679,
+        "recipe_id": 11629,
+        "teaches": "Zap Experiment"
+      },
+      {
+        "item": "Box of Recipes: Zap (First Tier)",
+        "item_id": 71679,
+        "recipe_id": 9936,
+        "teaches": "Experimental Sword Blade"
+      },
+      {
+        "item": "Box of Recipes: Zap (First Tier)",
+        "item_id": 71679,
+        "recipe_id": 10506,
+        "teaches": "Experimental Sword Hilt"
+      },
+      {
+        "item": "Box of Recipes: Zap (Second Tier)",
+        "item_id": 76899,
+        "recipe_id": 10433,
+        "teaches": "Perfected Sword"
       }
     ]
   }
