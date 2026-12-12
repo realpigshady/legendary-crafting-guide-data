@@ -1,14 +1,108 @@
 # Night 2026-12-12  (status: open)
-Runs: data https://claude.ai/code/session_01T6dtVnrC3ka9Wh31DKVwBh 00:17- London
+Runs: data https://claude.ai/code/session_01T6dtVnrC3ka9Wh31DKVwBh 00:17-03:12 London (D9 done for 68 sheets, 100 waiting entries left for Planner; D10 done; no open data item left; no hand-over)
 
 Start of the night: the 2026-12-10 report says "Promoted" and data `night` was an ancestor of data `main`, so `night` was reset to data `main` (3b6d0c2) with the lock on top (forced push, as the procedure says; nothing was lost: every old `night` commit is in `main`). Open data items tonight: D9, D10.
 
 ## Rule changes
-- None yet.
+- None.
 
 ## Items
 
-(in progress)
+### D9 The remaining recipe sheets, and which sheets teach every recipe: done for 69 of the 169 waiting entries (68 sheets), the other 100 wait for Planner with the reason
+- Branch `night-2026-12-12-D9` (data repo), merged into `night` as 43e7402. Start: data `data-36-waiting` (the 40 single sheets) merged in (3cdd996).
+- Linked tonight (121 recipe links): 24 sheets that teach one recipe a use (12 first-generation gifts, 4 statues, Vial of Liquid Flame, Vial of Quicksilver, Mystic Aspect, Mystic Mote, Paintbrush, the two Trading Post foods, and Recipe: Ascended Inscription, a choice book linked once for Soros' and once for Stonecleaver's inscription, so two of the 169 entries) and 44 sheets that teach several recipes (16 Sheaves of Recipes at Leivas, 25 of Hobbs' Recipe sheets, Recipe: Finite Result / Unbound / Upper Bound at BUY-4373, Recipe: Legendary Obsidian Armor at Lyhr); 20 of them carry `teaches_all`.
+- Still waiting (`config/recipe_sheets_waiting.json`, each group says why): the 14 superior sigil sheets and Relic of the Sunless (D9.6), the 72 Boxes of Recipes (D9.7), 12 of Hobbs' sheets whose every recipe other sheets teach too (D9.3) and the free Recipe: Legendary Inscription (D9.4).
+- Gates (addon `main` 8020875): regression on the 40 single sheets 3cdd996, run 48905083951, exit 0, 0 failed (66 lines move); accept-run on the vendor multi-recipe batch f265e93, run 48911498171, exit 0, 0 failed (188 lines); final commit ffa2435, accept-run 48916613693, exit 0, all_v2 0 failed, sets_v2 0 failed, Aurora unchanged, **187 lines of 73 legendaries and sets move**. The accept runs were used only to read the full list (the regression prints 20 lines); nothing was committed in the addon repo. The boxes commit 51117d9 was never gated remotely: its accept run 48914597475 was cancelled once the local check had failed (below).
+- Data tests 200 passed (3 new for `teaches_all`, 2 changed: a sheet may now be linked to several recipes, and the new waiting group). Offline build: only the linked sheet nodes, the `recipe_sheet` fields and `teaches_all` differ; warnings unchanged.
+- Done-when checks: no plan of the 71 moved legendaries leaves a part with a `recipe_sheet` to the player (local `pack_check`, `manual:` lines), and CheckLimits R25 fails nothing in the gate. Pudding pattern: none seen; every "Learn the recipes" step is 1 sheet.
+- Plan moves in plain words, largest first (full table: `docs/night/2026-12-12-D9-plan-moves.md` on data `night`):
+  - Aurene's Gaze, Wing, Insight, Wisdom, Flight, Voice, Balanced and Fastest: 1 to 2 days later (+3 to +5 h), gold within 3 g. These plans buy the precursor on the Trading Post and buy no sheaf; the smooth plan is the same or shorter (36.1 to 36.1 h for Gaze). Only the rounding to whole runs moves: the daily-limited T4 fractal run ends up setting the finish. This is the known effect N4b (a new offer moves rounded plans), not a cost.
+  - Gen-2 legendaries (The Shining Blade, Exordium, Eureka, Pharus, Sharur, Verdarach, Flames of War, Claw of the Khan-Ur, The Binding of Ipos, The HMS Divinity, Shooshadoo, Xiuquatl): two of Hobbs' ascended weapon sheets each (5 g + 10,003 karma, then 10,003 karma + 5 Spirit Shards). Balanced / Fastest +3 to +14 g, up to +1 day; Cheapest -4 to +14 g with the same smooth plan (312 h), so rounding.
+  - Legendary Obsidian Armor sheet (50 silver, one sheet for all 18 pieces): the 18 pieces Balanced / Fastest 16 to 24 g cheaper and 0 to 2 h shorter (smooth plan 18.2 to 17.9 h): with the sheet's column the solver picks a mix without the Chest of Legendary Crafting Materials collection and with other Provisioner Token sources (vendor coin 32 g to 8 g on Heavy Cuisses). Why it did not find that mix before was not traced. Cheapest +3 g, +1 h; the three full sets +1 g (one sheet for six pieces).
+  - First-generation gifts, statues and vials (10 gold each from Miyani or a Mystic Forge attendant): 21 legendaries, mostly exactly +10 g with the same days. Howler, The Minstrel, The Predator Balanced / Fastest +25 g (the sheet and 8 more Mystic Coins bought, smooth plan +0.1 h); Rodgort Balanced / Fastest +1 day and -5 g; Kudzu and The Flameseeker Prophecies Balanced / Fastest -6 / -7 g; Twilight Cheapest 132 to 129 h and +6 g; Frostfang Cheapest +11 g with no sheet (rounding, smooth plan 124 h both).
+  - Mystic Aspect and Mystic Mote (35,000 karma + 25 Piles of Lucent Crystal): Legendary Rune Cheapest 13 to 14 days, 65 to 62 g; Legendary Sigil +1 to +3 g.
+  - Fractal sheets (Finite Result, Unbound, Upper Bound, Fractal Relics and coin): Ad Infinitum Balanced / Fastest 671 to 646 g, +1 h (smooth plan 39.1 h both: rounding); Cheapest +1 h, -1 g.
+  - Sheaves (35,000 karma + 10 Tales of Adventure) in Cheapest: the 16 Aurene's weapons -9 to +2 g, within 1 h.
+  - Paintbrush (5,005 karma): The Dreamer Cheapest +7 g (with the Unicorn Statue sheet).
+- No baselines accepted: the data lane does not edit the addon repo. At the promote, accept on the merged commit (the 187 lines above).
+- Decision log:
+  - D9.1 Where to start?
+    - Options: a) link the 169 sheets from scratch; b) merge data `data-36-waiting` (the 40 single sheets, gated green with the new engine by Planner) and go on from there.
+    - Pick: b, the queue item says so. One conflict in `config/recipe_sheets_waiting.json` (main had renamed the test branch in a note): the branch's version kept, the rest checked equal. Confidence high.
+    - Impact: none by itself. Undo: commit 3cdd996.
+  - D9.2 How does the builder know a sheet teaches all its recipes?
+    - Options: a) a hand-written flag per sheet in the config; b) read the official API in the builder (`details.type` `Unlock`, `recipe_id` + `extra_recipe_ids`), kept per item in `snapshot/item-unlocks.json` like `item-flags.json`.
+    - Pick: b, the queue item says "read from the API in the builder". Only sheets linked to two or more recipes are asked; the two choice books (Dragonsblood Weapon Recipe Book, Recipe: Ascended Inscription) are `Container` and never get it. The snapshot file was seeded from the lookup cache (API answers of 2026-12-10); the publish run refreshes it online. New schema field `teaches_all` on nodes. Confidence high.
+    - Impact: no plan move by itself. Undo: commit cb926c4.
+  - D9.3 A recipe that several sheets teach (Legendary Inscription and the 7 Mystic Curio recipes in 36 or 37 of Hobbs' sheets, Transcendent Crystal in all 16 Sheaves, Jar of Luminesce Polish and Prismatic Lodestone in 24 boxes, 4 more in two boxes each): which sheet?
+    - Options: a) the first sheet met; b) none (the recipe stays without a sheet).
+    - Pick: b. The pack names one sheet per recipe, so a) would make a Dragon's Wing plan buy the Dragon's Bite sheaf too for Transcendent Crystal. With b) a plan learns the shared recipe from the sheet it buys anyway; the risk is a plan that crafts only a shared recipe and pays no sheet (not seen). 12 of Hobbs' sheets teach only shared recipes and stay waiting. Confidence medium. "For Planner": a recipe any of several sheets teaches would need an "any of" access node.
+    - Impact: in the table above. Undo: commit f265e93 (with the batch).
+  - D9.4 Recipe: Legendary Inscription costs 0 karma at Hobbs (wiki vendor row): link it?
+    - Options: a) link with no cost; b) leave it out.
+    - Pick: b: nothing to pay and a vendor row with no input would be new to the addon. Confidence high. Undo: none needed.
+  - D9.5 How does a Box of Recipes come into the plan?
+    - Options: a) bought from Hobbs (the wiki's again-from price, the same as the chest); b) opened from the collection chest that holds it (the chest is already a pack node with its achievement reward and Hobbs' row), with the chest's other content as a byproduct (the wiki lists exactly two guaranteed contents for all 72 chests).
+    - Pick: b (the game's way). Then taken out again, D9.7. Undo: commit b6ddf34, reverted in ffa2435.
+  - D9.6 The 14 superior sigil sheets and Relic of the Sunless.
+    - Options: a) keep them linked; b) hold them back.
+    - Pick: b. Linked, 18 Cheapest plans leave the sigil (or the relic) itself to the player instead of buying it on the Trading Post (R12 used to swap the craft for a 5-silver Trading Post buy; with the sheet, which costs Symbols of Enhancement / Control or Charms of Skill that Cheapest cannot have, the LP leaves the part, and R12 does not swap a part left to the player). The queue item says no plan may leave a part with a sheet to the player. Found on the local `pack_check` of the batch 1 pack; the regression did not fail on it (the check allows it when the sheet cannot be had). Confidence high. "For Planner": buy the part when its sheet cannot be had.
+    - Impact: those 15 sheets wait (`cheapest_leaves_part`). Undo: commit 51117d9.
+  - D9.7 The 72 Boxes of Recipes.
+    - Options: a) keep them; b) hold back the 10 whose plans fail; c) hold back all 72.
+    - Pick: c. With the boxes, 10 gen-1 Cheapest plans leave the precursor the box teaches to the player and CheckLimits R25 fails them (Chaos Gun, Dawn, Dusk, Kudzu / Storm / Bard / Colossus / Hunter Experiment, Perfected Staff, The Lover), and 6 more Cheapest plans (Bolt, Frenzy, Incinerator, Rodgort, The Flameseeker Prophecies, The Moot) leave about 300,000 Magnetite Shards to the player and finish after about 3,300 days (the weekly Fine Rift Essence exchange). Holding only the 10 would leave the 6 broken. Not traced further (hypothesis: the chest is both an achievement reward and the box's only source, and the byproduct makes the solver open many chests). Confidence high that they must wait; the cause is for Planner.
+    - Impact: none, nothing of it merged. Undo: nothing to undo (revert ffa2435 brings the boxes back).
+  - D9.8 Vendor rows of the new sheets: the walk's own NPC entries (Leivas only at Arborstone, as the walk has her; the wiki also lists the Crystal Cave, which would have needed a new wiki lookup in the build). Prerequisites (Hobbs' sheets after the weapon before them, Lyhr's sheet after Obsidian Armor Crafting) are shown in the vendor's `requires` and the guidance, not modelled, as for the other sheets. Confidence high. Undo: commit f265e93.
+- Night pack: published as `night-pack`, run 48919746716 (success; "Offline rebuild matches" green, `Publish` to `latest` skipped). Served `pack.json` 2,693,292 B, sha256 cbe2146aa6c5..., matches its checksum file; its nodes and activities equal the gated build. Superseded by the D10 publish below, which holds D9 too.
+
+### D10 Homestead upgrade facts per station, kept out of planning: done
+- Branch `night-2026-12-12-D10` (data repo), commit 939859d (decision D10.1); merged into `night` as e2972c9. Two lookup jobs fetched the API items and the wiki's item variants (probe runs 48905850046, partly failed: two SMW asks too large for the wiki, replaced by run 48905926878, success).
+- What changed: a new top-level pack field `homestead_upgrades` (schema in `schema/pack.schema.json`), one entry per station, which the addon does not read yet. Nothing became plannable: the pack's nodes and activities are byte-for-byte the same as without the change (offline build compared), and the 143 trades that need an efficiency upgrade stay out of the plannable sources (they are listed in the field instead).
+- Gate: data tests 203 passed (3 new). Addon regression on addon `main` 8020875 with `--pack data:939859d`: run 48919671074, exit 0, no difference from the baselines (all_v2 0 failed, sets_v2 0 failed, Aurora unchanged). Merged `night` (D9 + D10) builds the same nodes and activities as the D9 pack that was gated.
+- Plan moves: none (the queue item asks for none).
+- The field, per station (`station`, refined `item_id`, `weekly_trades` 200, `weekly_trades_max` 800, `wiki_revid`, `upgrades`, `efficiency_trades`). Every fact and its source:
+
+| Station (wiki revid) | Upgrade | Id | Rarity (API) | Effect | Cost |
+|---|---|---|---|---|---|
+| Homestead Refinement—Farm (3114660) | Fiber Trade Efficiency | 102728 | Rare | halves the station's prices (one step) | 200 Ursus Oblige + 30 Honey Flower |
+| | Fiber Trade Efficiency | 102803 | Exotic | halves the station's prices (one step) | 8 gold + 30 Charged Titan Ore |
+| | Fiber Trade Capacity | 103432 | Masterwork | +100 trades a week | 3 gold + 100 Ursus Oblige |
+| | Fiber Trade Capacity | 102304 | Rare | +100 | 200 Ursus Oblige + 45 Lowland Pine Log |
+| | Fiber Trade Capacity | 103447 | Rare | +100 | 7 gold + 75 Refined Homestead Wood |
+| | Fiber Trade Capacity | 102989 | Exotic | +150 | 100 Rotted Titan Amber + 70 Hardened Leather Section |
+| | Fiber Trade Capacity | 102883 | Exotic | +150 | 100 Refined Homestead Metal + 250 Gossamer Scrap |
+| Homestead Refinement—Lumber Mill (3090511) | Wood Trade Efficiency | 103462 | Rare | one step | 200 Ursus Oblige + 30 Honey Flower |
+| | Wood Trade Efficiency | 102537 | Exotic | one step | 8 gold + 30 Charged Titan Ore |
+| | Wood Trade Capacity | 102604 | Masterwork | +100 | 3 gold + 100 Ursus Oblige |
+| | Wood Trade Capacity | 102576 | Rare | +100 | 200 Ursus Oblige + 45 Lowland Pine Log |
+| | Wood Trade Capacity | 103380 | Rare | +100 | 7 gold + 75 Refined Homestead Metal |
+| | Wood Trade Capacity | 102351 | Exotic | +150 | 100 Rotted Titan Amber + 70 Hardened Leather Section |
+| | Wood Trade Capacity | 102196 | Exotic | +150 | 100 Refined Homestead Fiber + 250 Gossamer Scrap |
+| Homestead Refinement—Metal Forge (3090512) | Ore Trade Efficiency | 102415 | Rare | one step | 200 Ursus Oblige + 30 Honey Flower |
+| | Ore Trade Efficiency | 102416 | Exotic | one step | 8 gold + 30 Charged Titan Ore |
+| | Ore Trade Capacity | 103146 | Masterwork | +100 | 3 gold + 100 Ursus Oblige |
+| | Ore Trade Capacity | 103531 | Rare | +100 | 200 Ursus Oblige + 45 Lowland Pine Log |
+| | Ore Trade Capacity | 102500 | Rare | +100 | 7 gold + 75 Refined Homestead Fiber |
+| | Ore Trade Capacity | 103247 | Exotic | +150 | 100 Rotted Titan Amber + 70 Hardened Leather Section |
+| | Ore Trade Capacity | 102653 | Exotic | +150 | 100 Refined Homestead Wood + 250 Gossamer Scrap |
+
+  - Sources: ids and costs from each station page's "Trade Upgrades" table (revids above, lookup cache 2026-12-10). The same rows come from the SMW vendor rows of each upgrade's item variants (`#item1` to `#item5`), matched to ids by the asks `[[-Has subobject::Homestead Upgrade: <kind> Trade <Capacity|Efficiency>]]|?Has game id` (lookup, 2026-12-12); both agree on all 21. Names and rarity: official API `/v2/items` (2026-12-12). Effects: the station pages ("200 trades per account per week... increases by 100 for each Masterwork and Rare capacity upgrade and 150 for each Exotic... Fully upgraded, 800") and the efficiency upgrade pages ("Every ... permanently halves the prices").
+  - Note: the Wood and Ore capacity item pages say "+100" per upgrade without the exotic +150; their station pages say +150 for exotics and 800 in all, which only adds up with +150. The station pages were taken.
+  - The trades efficiency opens: the walk's own vendor rows with "one" or "two" efficiency upgrades as a requirement (station pages): Farm 58 at one upgrade and 59 at two, Lumber Mill 6 and 6, Metal Forge 7 and 7 (143 in all), each with its inputs, output and own weekly limit. Farm's Potato trade at one upgrade is the same as without (8 Potato), so the walk keeps it among the plannable rows (the wiki: "Potatoes are not discounted with first efficiency upgrade").
+  - Left out (none could not be confirmed): which of the two efficiency upgrades a player buys first does not matter in the data (each is one step); the Black Market rows stay as they are.
+- Decision log:
+  - D10.1 Layout of the field.
+    - Options: a) a field on each refined item's node; b) one top-level list `homestead_upgrades`, one object per station with its upgrades (id, name, kind, rarity, `adds_weekly_trades` or `efficiency_step`, cost with pack node ids) and the efficiency trades.
+    - Pick: b, as the queue item suggests; a top-level field cannot change how the addon plans nodes, and the addon ignores unknown top-level fields (as `research_note_gear`). Cost node ids are the pack's own (Ursus Oblige is currency 76). Confidence high.
+    - Impact: no plan move (regression above). Undo: commit 939859d.
+- Night pack: published as `night-pack`, run 48922409851 (success; "Offline rebuild matches" green, `Publish` to `latest` skipped). Served `pack.json` 2,715,008 B, sha256 976b3d122b70..., matches its checksum file; nodes and activities equal the gated D9 build, `homestead_upgrades` present (7 upgrades per station; 14, 117 and 12 efficiency trades), 20 sheets with `teaches_all`. Release 471699055 is still a pre-release with 12 files. `latest` (release 478510311, published 2026-12-11 16:41) was not touched. This pack holds D9 and D10.
+
+## For the owner
+- D9, the largest moves come from rounding, not from cost: six Aurene's weapons, Balanced and Fastest, finish 1 to 2 days later although they buy no sheaf (their smooth plans are the same or shorter). It is the known effect N4b (a new offer in the model moves the rounded plan). Keep, or ask Planner to look at it before accepting those lines.
+- D9, three things wait for Planner (none is a data question): Cheapest should buy a part on the Trading Post when its sheet cannot be had (14 superior sigils, Relic of the Sunless: D9.6); the 72 Boxes of Recipes break 16 gen-1 Cheapest plans when linked (D9.7, data kept on branch `night-2026-12-12-D9` at b6ddf34); a recipe any of several sheets teaches (Legendary Inscription, the Mystic Curio recipes, Transcendent Crystal) would need an "any of these sheets" link (D9.3).
+- D9, the Obsidian pieces get 16 to 24 g cheaper in Balanced and Fastest with a 50-silver sheet added: the solver found a cheaper mix it did not find before; not traced.
+- The night start reset data `night` to `main` with a forced push (the procedure); every old `night` commit was already in `main`.
+- Tools used tonight that the procedure does not name: `tools/remote.sh accept` runs were used only to read the full list of plan lines (the regression prints 20), and `pack_check` was built and run locally (2 jobs) to trace plans. No baseline or other addon file was committed.
 
 # Night 2026-12-10  (status: Promoted 2026-12-10: D6 and D7 promoted to data `main` (fast-forward to `ba7779d`) with decisions D6.1 and D7.1 (owner 10:14); published as `pack-20261210-1025` (run 48523156249); addon baseline accepted for Klobjarne Geirr Cheapest (regression 48523229168, accept 48524022003), and the published pack plans the same (regression 48525023687 with `--pack latest`, no difference); D8 stopped, branch `night-2026-12-10-D8` kept until Planner reads `own_weekly_cap`)
 Runs: data https://claude.ai/code/session_01T6dtVnsn3PaANN1K9RXxY5 02:12-03:36 London (D6 and D7 done, D8 stopped; no open data item left; no hand-over)
