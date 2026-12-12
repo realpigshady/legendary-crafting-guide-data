@@ -10,7 +10,2538 @@
  },
  "several_recipes": {
   "_why": "One sheet teaches several recipes of the pack; the addon buys one sheet per recipe (src/plan/Pack.cpp, AddRecipeSheets).",
+  "_night_2026_12_12": "The 72 Boxes of Recipes were linked on night branch night-2026-12-12-D9 (commit b6ddf34: each box from the collection chest that holds it, the chest's other content as a byproduct) and taken out again (D9.7): on the local pack_check (frozen prices) 10 gen-1 Cheapest plans leave the precursor the box teaches to the player and CheckLimits R25 fails them (Chaos Gun, Dawn, Dusk, Kudzu Experiment, Storm Experiment, The Bard / Colossus / Hunter Experiment, Perfected Staff, The Lover), and 6 more Cheapest plans (Bolt, Frenzy, Incinerator, Rodgort, The Flameseeker Prophecies, The Moot) leave hundreds of thousands of Magnetite Shards to the player and finish after about 3,300 days (the weekly Fine Rift Essence exchange). Waits for Planner. The remaining entries here teach only recipes other sheets teach too (night D9.3) or are free (D9.4).",
   "sheets": [
+   {
+    "item": "Box of Recipes: Carcharias",
+    "item_id": 70662,
+    "teaches": [
+     {
+      "recipe_id": 10425,
+      "makes": "Carcharias",
+      "node": "item:29171"
+     },
+     {
+      "recipe_id": 10250,
+      "makes": "Serrated Harpoon",
+      "node": "item:75841"
+     },
+     {
+      "recipe_id": 10005,
+      "makes": "Shark Figurine",
+      "node": "item:74650"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2535,
+     "achievement": "Kamohoali'i Kotaki III: Carcharias",
+     "in": "Chest of Diving",
+     "in_item_id": 70770
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Carcharias (First Tier)",
+    "item_id": 71129,
+    "teaches": [
+     {
+      "recipe_id": 11091,
+      "makes": "Carcharias Experiment",
+      "node": "item:72748"
+     },
+     {
+      "recipe_id": 10150,
+      "makes": "Experimental Spear Haft",
+      "node": "item:74717"
+     },
+     {
+      "recipe_id": 10453,
+      "makes": "Experimental Spear Head",
+      "node": "item:70466"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2642,
+     "achievement": "Kamohoali'i Kotaki I: The Experimental Spear",
+     "in": "Chest of Sharks",
+     "in_item_id": 72067
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Kamohoali'i Kotaki I: The Experimental Spear"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Carcharias (Second Tier)",
+    "item_id": 74355,
+    "teaches": [
+     {
+      "recipe_id": 10581,
+      "makes": "Perfected Spear",
+      "node": "item:70805"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2306,
+     "achievement": "Kamohoali'i Kotaki II: The Perfected Spear",
+     "in": "Tricks and Tips for Advanced Spear Crafting",
+     "in_item_id": 72970
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Kamohoali'i Kotaki II: The Perfected Spear"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Chaos Gun",
+    "item_id": 72923,
+    "teaches": [
+     {
+      "recipe_id": 10519,
+      "makes": "Chaos Gun",
+      "node": "item:29174"
+     },
+     {
+      "recipe_id": 11447,
+      "makes": "Confetti Bullets",
+      "node": "item:76094"
+     },
+     {
+      "recipe_id": 11424,
+      "makes": "Ornate Pistol Frame",
+      "node": "item:75429"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2524,
+     "achievement": "Quip III: Chaos Gun",
+     "in": "Chest of Mischief",
+     "in_item_id": 72041
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Chaos Gun (First Tier)",
+    "item_id": 76825,
+    "teaches": [
+     {
+      "recipe_id": 10970,
+      "makes": "Chaos Gun Experiment",
+      "node": "item:75846"
+     },
+     {
+      "recipe_id": 11569,
+      "makes": "Experimental Pistol Barrel",
+      "node": "item:70874"
+     },
+     {
+      "recipe_id": 10080,
+      "makes": "Experimental Pistol Frame",
+      "node": "item:75330"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2389,
+     "achievement": "Quip I: The Experimental Pistol",
+     "in": "Chest of Audacity",
+     "in_item_id": 71499
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Quip I: The Experimental Pistol"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Chaos Gun (Second Tier)",
+    "item_id": 72777,
+    "teaches": [
+     {
+      "recipe_id": 11397,
+      "makes": "Perfected Pistol",
+      "node": "item:73023"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2498,
+     "achievement": "Quip II: The Perfected Pistol",
+     "in": "Tricks and Tips for Advanced Pistol Crafting",
+     "in_item_id": 76235
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Quip II: The Perfected Pistol"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Dawn",
+    "item_id": 71665,
+    "teaches": [
+     {
+      "recipe_id": 11390,
+      "makes": "Dawn",
+      "node": "item:29169"
+     },
+     {
+      "recipe_id": 11462,
+      "makes": "Dimensional Destabilizer",
+      "node": "item:73411"
+     },
+     {
+      "recipe_id": 11642,
+      "makes": "Mirror (item)",
+      "node": "item:73291"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2630,
+     "achievement": "Sunrise III: Dawn",
+     "in": "Chest of Illumination",
+     "in_item_id": 74499
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Dawn (First Tier)",
+    "item_id": 74465,
+    "teaches": [
+     {
+      "recipe_id": 11303,
+      "makes": "Dawn Experiment",
+      "node": "item:70853"
+     },
+     {
+      "recipe_id": 10770,
+      "makes": "Experimental Daysword Blade",
+      "node": "item:75289"
+     },
+     {
+      "recipe_id": 11442,
+      "makes": "Experimental Daysword Hilt",
+      "node": "item:72679"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2253,
+     "achievement": "Sunrise I: The Experimental Daysword",
+     "in": "Chest of Hope",
+     "in_item_id": 76570
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Sunrise I: The Experimental Daysword"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Dawn (Second Tier)",
+    "item_id": 73294,
+    "teaches": [
+     {
+      "recipe_id": 11348,
+      "makes": "Perfected Daysword",
+      "node": "item:75163"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2278,
+     "achievement": "Sunrise II: The Perfected Daysword",
+     "in": "Tricks and Tips for Advanced Daysword Crafting",
+     "in_item_id": 72111
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Sunrise II: The Perfected Daysword"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Development",
+    "item_id": 74375,
+    "teaches": [
+     {
+      "recipe_id": 10875,
+      "makes": "Development",
+      "node": "item:70743"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2354,
+     "achievement": "HOPE II: Development",
+     "in": "Tricks and Tips for Mechanical Pistol Crafting",
+     "in_item_id": 74682
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "HOPE II: Development"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Dusk",
+    "item_id": 73223,
+    "teaches": [
+     {
+      "recipe_id": 11180,
+      "makes": "Dusk",
+      "node": "item:29185"
+     },
+     {
+      "recipe_id": 11462,
+      "makes": "Dimensional Destabilizer",
+      "node": "item:73411"
+     },
+     {
+      "recipe_id": 11642,
+      "makes": "Mirror (item)",
+      "node": "item:73291"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2183,
+     "achievement": "Twilight III: Dusk",
+     "in": "Chest of Gloom",
+     "in_item_id": 76511
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Dusk (First Tier)",
+    "item_id": 72230,
+    "teaches": [
+     {
+      "recipe_id": 10098,
+      "makes": "Dusk Experiment",
+      "node": "item:75592"
+     },
+     {
+      "recipe_id": 10335,
+      "makes": "Experimental Nightsword Hilt",
+      "node": "item:72743"
+     },
+     {
+      "recipe_id": 11013,
+      "makes": "Experimental Nightsword Blade",
+      "node": "item:76994"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2420,
+     "achievement": "Twilight I: The Experimental Nightsword",
+     "in": "Chest of the End",
+     "in_item_id": 74838
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Twilight I: The Experimental Nightsword"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Dusk (Second Tier)",
+    "item_id": 74272,
+    "teaches": [
+     {
+      "recipe_id": 10057,
+      "makes": "Perfected Nightsword",
+      "node": "item:75618"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2184,
+     "achievement": "Twilight II: The Perfected Nightsword",
+     "in": "Tricks and Tips for Advanced Nightsword Crafting",
+     "in_item_id": 72100
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Twilight II: The Perfected Nightsword"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Howl",
+    "item_id": 72131,
+    "teaches": [
+     {
+      "recipe_id": 10066,
+      "makes": "Howl",
+      "node": "item:29184"
+     },
+     {
+      "recipe_id": 11178,
+      "makes": "Mithril Snake",
+      "node": "item:77179"
+     },
+     {
+      "recipe_id": 10892,
+      "makes": "Wolf Statue (exotic)",
+      "node": "item:72862"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2260,
+     "achievement": "Howler III: Howl",
+     "in": "Chest of Spirit",
+     "in_item_id": 77159
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Howl (First Tier)",
+    "item_id": 72830,
+    "teaches": [
+     {
+      "recipe_id": 11391,
+      "makes": "Howl Experiment",
+      "node": "item:71345"
+     },
+     {
+      "recipe_id": 10996,
+      "makes": "Experimental Warhorn Mouthpiece",
+      "node": "item:76221"
+     },
+     {
+      "recipe_id": 11343,
+      "makes": "Experimental Horn",
+      "node": "item:77056"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2270,
+     "achievement": "Howler I: The Experimental Warhorn",
+     "in": "Chest of Prey",
+     "in_item_id": 71355
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Howler I: The Experimental Warhorn"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Howl (Second Tier)",
+    "item_id": 76887,
+    "teaches": [
+     {
+      "recipe_id": 10333,
+      "makes": "Perfected Warhorn",
+      "node": "item:74010"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2588,
+     "achievement": "Howler II: The Perfected Warhorn",
+     "in": "Tricks and Tips for Advanced Warhorn Crafting",
+     "in_item_id": 75564
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Howler II: The Perfected Warhorn"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Leaf of Kudzu",
+    "item_id": 71448,
+    "teaches": [
+     {
+      "recipe_id": 9937,
+      "makes": "Leaf of Kudzu",
+      "node": "item:29172"
+     },
+     {
+      "recipe_id": 10019,
+      "makes": "Pruning Shears",
+      "node": "item:72849"
+     },
+     {
+      "recipe_id": 10501,
+      "makes": "Lattice (component)",
+      "node": "item:73966"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2383,
+     "achievement": "Kudzu III: Leaf of Kudzu",
+     "in": "Chest of the Garden",
+     "in_item_id": 75046
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Leaf of Kudzu (First Tier)",
+    "item_id": 71838,
+    "teaches": [
+     {
+      "recipe_id": 9957,
+      "makes": "Kudzu Experiment",
+      "node": "item:73382"
+     },
+     {
+      "recipe_id": 10050,
+      "makes": "Experimental Longbow Stave",
+      "node": "item:73140"
+     },
+     {
+      "recipe_id": 10582,
+      "makes": "Experimental Longbow String",
+      "node": "item:74162"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2193,
+     "achievement": "Kudzu I: The Experimental Longbow",
+     "in": "Chest of Blooms",
+     "in_item_id": 72988
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Kudzu I: The Experimental Longbow"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Leaf of Kudzu (Second Tier)",
+    "item_id": 75832,
+    "teaches": [
+     {
+      "recipe_id": 11038,
+      "makes": "Perfected Longbow",
+      "node": "item:70814"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2311,
+     "achievement": "Kudzu II: The Perfected Longbow",
+     "in": "Tricks and Tips for Advanced Longbow Crafting",
+     "in_item_id": 75584
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Kudzu II: The Perfected Longbow"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Prototype",
+    "item_id": 75724,
+    "teaches": [
+     {
+      "recipe_id": 10913,
+      "makes": "Prototype",
+      "node": "item:76399"
+     },
+     {
+      "recipe_id": 11070,
+      "makes": "Finely Tuned Firing Pin",
+      "node": "item:74802"
+     },
+     {
+      "recipe_id": 10131,
+      "makes": "Advanced Ammunition Cylinder",
+      "node": "item:72535"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2556,
+     "achievement": "HOPE III: Prototype",
+     "in": "Chest of Anomaly",
+     "in_item_id": 71096
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Rage",
+    "item_id": 74866,
+    "teaches": [
+     {
+      "recipe_id": 11316,
+      "makes": "Rage (weapon)",
+      "node": "item:29179"
+     },
+     {
+      "recipe_id": 10469,
+      "makes": "Aerator",
+      "node": "item:71385"
+     },
+     {
+      "recipe_id": 11203,
+      "makes": "Fish Figurine",
+      "node": "item:75972"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2409,
+     "achievement": "Frenzy III: Rage",
+     "in": "Chest of Quaggan Friendship",
+     "in_item_id": 72962
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Rage (First Tier)",
+    "item_id": 70713,
+    "teaches": [
+     {
+      "recipe_id": 10966,
+      "makes": "Rage Experiment",
+      "node": "item:73087"
+     },
+     {
+      "recipe_id": 10319,
+      "makes": "Experimental Harpoon",
+      "node": "item:75524"
+     },
+     {
+      "recipe_id": 10833,
+      "makes": "Experimental Harpoon Gun Stock",
+      "node": "item:71110"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2637,
+     "achievement": "Frenzy I: The Experimental Harpoon Gun",
+     "in": "Chest of Fish",
+     "in_item_id": 74591
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Frenzy I: The Experimental Harpoon Gun"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Rage (Second Tier)",
+    "item_id": 73603,
+    "teaches": [
+     {
+      "recipe_id": 11173,
+      "makes": "Perfected Harpoon Gun",
+      "node": "item:75949"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2232,
+     "achievement": "Frenzy II: The Perfected Harpoon Gun",
+     "in": "Tricks and Tips for Advanced Harpoon Gun Crafting",
+     "in_item_id": 74815
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Frenzy II: The Perfected Harpoon Gun"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Research",
+    "item_id": 71495,
+    "teaches": [
+     {
+      "recipe_id": 10942,
+      "makes": "Research",
+      "node": "item:70960"
+     },
+     {
+      "recipe_id": 10080,
+      "makes": "Experimental Pistol Frame",
+      "node": "item:75330"
+     },
+     {
+      "recipe_id": 11569,
+      "makes": "Experimental Pistol Barrel",
+      "node": "item:70874"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2450,
+     "achievement": "HOPE I: Research",
+     "in": "Chest of Concoctions",
+     "in_item_id": 70448
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "HOPE I: Research"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Rodgort's Flame",
+    "item_id": 71544,
+    "teaches": [
+     {
+      "recipe_id": 11076,
+      "makes": "Rodgort's Flame",
+      "node": "item:29182"
+     },
+     {
+      "recipe_id": 11522,
+      "makes": "Dragon Statue",
+      "node": "item:70742"
+     },
+     {
+      "recipe_id": 11177,
+      "makes": "Everburning Flame",
+      "node": "item:74939"
+     },
+     {
+      "recipe_id": 10332,
+      "makes": "Fuel for the Fire",
+      "node": "item:74854"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2388,
+     "achievement": "Rodgort III: Rodgort's Flame",
+     "in": "Chest of Burning",
+     "in_item_id": 72124
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Rodgort's Flame (First Tier)",
+    "item_id": 77162,
+    "teaches": [
+     {
+      "recipe_id": 10187,
+      "makes": "Rodgort's Flame Experiment",
+      "node": "item:70566"
+     },
+     {
+      "recipe_id": 10045,
+      "makes": "Experimental Torch Handle",
+      "node": "item:72589"
+     },
+     {
+      "recipe_id": 10023,
+      "makes": "Experimental Torch Head",
+      "node": "item:74161"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2180,
+     "achievement": "Rodgort I: The Experimental Torch",
+     "in": "Chest of the Bonfire",
+     "in_item_id": 72201
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Rodgort I: The Experimental Torch"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Rodgort's Flame (Second Tier)",
+    "item_id": 71302,
+    "teaches": [
+     {
+      "recipe_id": 10206,
+      "makes": "Perfected Torch",
+      "node": "item:72245"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2596,
+     "achievement": "Rodgort II: The Perfected Torch",
+     "in": "Tricks and Tips for Advanced Torch Crafting",
+     "in_item_id": 76239
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Rodgort II: The Perfected Torch"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Spark",
+    "item_id": 72368,
+    "teaches": [
+     {
+      "recipe_id": 11227,
+      "makes": "Spark (weapon)",
+      "node": "item:29167"
+     },
+     {
+      "recipe_id": 10734,
+      "makes": "Fuel Cannister",
+      "node": "item:75825"
+     },
+     {
+      "recipe_id": 11499,
+      "makes": "Regulator Nozzle",
+      "node": "item:73736"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2502,
+     "achievement": "Incinerator III: Spark",
+     "in": "Chest of Chemistry",
+     "in_item_id": 75957
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Spark (First Tier)",
+    "item_id": 76927,
+    "teaches": [
+     {
+      "recipe_id": 10563,
+      "makes": "Spark Experiment",
+      "node": "item:72827"
+     },
+     {
+      "recipe_id": 11034,
+      "makes": "Experimental Dagger Hilt",
+      "node": "item:74031"
+     },
+     {
+      "recipe_id": 11403,
+      "makes": "Experimental Dagger Blade",
+      "node": "item:72017"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2564,
+     "achievement": "Incinerator I: The Experimental Dagger",
+     "in": "Chest of Industry",
+     "in_item_id": 76613
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Incinerator I: The Experimental Dagger"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Spark (Second Tier)",
+    "item_id": 73353,
+    "teaches": [
+     {
+      "recipe_id": 10503,
+      "makes": "Perfected Dagger",
+      "node": "item:77156"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2458,
+     "achievement": "Incinerator II: The Perfected Dagger",
+     "in": "Tricks and Tips for Advanced Dagger Crafting",
+     "in_item_id": 71429
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Incinerator II: The Perfected Dagger"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Storm",
+    "item_id": 75923,
+    "teaches": [
+     {
+      "recipe_id": 11401,
+      "makes": "Storm",
+      "node": "item:29176"
+     },
+     {
+      "recipe_id": 10067,
+      "makes": "Globe",
+      "node": "item:70884"
+     },
+     {
+      "recipe_id": 11448,
+      "makes": "Spinning Mechanism",
+      "node": "item:76229"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2449,
+     "achievement": "Meteorlogicus III: Storm",
+     "in": "Chest of Control",
+     "in_item_id": 72134
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Storm (First Tier)",
+    "item_id": 72843,
+    "teaches": [
+     {
+      "recipe_id": 10527,
+      "makes": "Storm Experiment",
+      "node": "item:74655"
+     },
+     {
+      "recipe_id": 10421,
+      "makes": "Experimental Scepter Core",
+      "node": "item:70545"
+     },
+     {
+      "recipe_id": 10697,
+      "makes": "Experimental Scepter Rod",
+      "node": "item:70977"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2441,
+     "achievement": "Meteorlogicus I: The Experimental Scepter",
+     "in": "Chest of Meteorology",
+     "in_item_id": 73467
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Meteorlogicus I: The Experimental Scepter"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Storm (Second Tier)",
+    "item_id": 71170,
+    "teaches": [
+     {
+      "recipe_id": 10756,
+      "makes": "Perfected Scepter",
+      "node": "item:71886"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2391,
+     "achievement": "Meteorlogicus II: The Perfected Scepter",
+     "in": "Tricks and Tips for Advanced Scepter Crafting",
+     "in_item_id": 74125
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Meteorlogicus II: The Perfected Scepter"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Ambush",
+    "item_id": 78228,
+    "teaches": [
+     {
+      "recipe_id": 11831,
+      "makes": "The Ambush",
+      "node": "item:78524"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2921,
+     "achievement": "Chuka and Champawat II: Ambush",
+     "in": "Tricks and Tips for Short Bow Crafting",
+     "in_item_id": 78643
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Chuka and Champawat II: Ambush"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Apparatus",
+    "item_id": 74189,
+    "teaches": [
+     {
+      "recipe_id": 11593,
+      "makes": "The Apparatus",
+      "node": "item:75974"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2447,
+     "achievement": "Astralaria II: The Apparatus",
+     "in": "Tricks and Tips for Celestial Axe Crafting",
+     "in_item_id": 73706
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Astralaria II: The Apparatus"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Bard",
+    "item_id": 75044,
+    "teaches": [
+     {
+      "recipe_id": 11415,
+      "makes": "The Bard",
+      "node": "item:29168"
+     },
+     {
+      "recipe_id": 10471,
+      "makes": "Harp",
+      "node": "item:75176"
+     },
+     {
+      "recipe_id": 10549,
+      "makes": "Rooster Statues",
+      "node": "item:75877"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2242,
+     "achievement": "The Minstrel III: The Bard",
+     "in": "Chest of Performance",
+     "in_item_id": 75155
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Bard (First Tier)",
+    "item_id": 75119,
+    "teaches": [
+     {
+      "recipe_id": 11574,
+      "makes": "The Bard Experiment",
+      "node": "item:72167"
+     },
+     {
+      "recipe_id": 10616,
+      "makes": "Experimental Focus Casing",
+      "node": "item:72268"
+     },
+     {
+      "recipe_id": 10818,
+      "makes": "Experimental Focus Core",
+      "node": "item:74798"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2313,
+     "achievement": "The Minstrel I: The Experimental Focus",
+     "in": "Chest of Chickens and Eggs",
+     "in_item_id": 73597
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Minstrel I: The Experimental Focus"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Bard (Second Tier)",
+    "item_id": 75837,
+    "teaches": [
+     {
+      "recipe_id": 10988,
+      "makes": "Perfected Focus",
+      "node": "item:70417"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2213,
+     "achievement": "The Minstrel II: The Perfected Focus",
+     "in": "Tricks and Tips for Advanced Focus Crafting",
+     "in_item_id": 74415
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Minstrel II: The Perfected Focus"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Chosen",
+    "item_id": 70898,
+    "teaches": [
+     {
+      "recipe_id": 10351,
+      "makes": "The Chosen",
+      "node": "item:29177"
+     },
+     {
+      "recipe_id": 11468,
+      "makes": "Tome of Heroes",
+      "node": "item:76120"
+     },
+     {
+      "recipe_id": 10059,
+      "makes": "Shield of Legend",
+      "node": "item:71890"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2536,
+     "achievement": "The Flameseeker Prophecies III: The Chosen",
+     "in": "Chest of Heroes",
+     "in_item_id": 72682
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Chosen (First Tier)",
+    "item_id": 76766,
+    "teaches": [
+     {
+      "recipe_id": 10158,
+      "makes": "The Chosen Experiment",
+      "node": "item:74275"
+     },
+     {
+      "recipe_id": 10619,
+      "makes": "Experimental Shield Backing",
+      "node": "item:73397"
+     },
+     {
+      "recipe_id": 11551,
+      "makes": "Experimental Shield Boss",
+      "node": "item:74293"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2479,
+     "achievement": "The Flameseeker Prophecies I: The Experimental Shield",
+     "in": "Chest of Villains",
+     "in_item_id": 75457
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Flameseeker Prophecies I: The Experimental Shield"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Chosen (Second Tier)",
+    "item_id": 76562,
+    "teaches": [
+     {
+      "recipe_id": 10244,
+      "makes": "Perfected Shield",
+      "node": "item:71847"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2390,
+     "achievement": "The Flameseeker Prophecies II: The Perfected Shield",
+     "in": "Tricks and Tips for Advanced Shield Crafting",
+     "in_item_id": 73003
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Flameseeker Prophecies II: The Perfected Shield"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Colossus",
+    "item_id": 74435,
+    "teaches": [
+     {
+      "recipe_id": 10000,
+      "makes": "The Colossus",
+      "node": "item:29170"
+     },
+     {
+      "recipe_id": 11618,
+      "makes": "Colossus Statue",
+      "node": "item:76843"
+     },
+     {
+      "recipe_id": 10681,
+      "makes": "Ooze Reservoir",
+      "node": "item:74207"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2468,
+     "achievement": "The Juggernaut III: The Colossus",
+     "in": "Chest of the Ooze",
+     "in_item_id": 71376
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Colossus (First Tier)",
+    "item_id": 73817,
+    "teaches": [
+     {
+      "recipe_id": 10220,
+      "makes": "The Colossus Experiment",
+      "node": "item:74163"
+     },
+     {
+      "recipe_id": 11272,
+      "makes": "Experimental Hammer Haft",
+      "node": "item:72403"
+     },
+     {
+      "recipe_id": 11184,
+      "makes": "Experimental Hammer Head",
+      "node": "item:75296"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2438,
+     "achievement": "The Juggernaut I: The Experimental Hammer",
+     "in": "Chest of the Colossal",
+     "in_item_id": 73535
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Juggernaut I: The Experimental Hammer"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Colossus (Second Tier)",
+    "item_id": 76584,
+    "teaches": [
+     {
+      "recipe_id": 10607,
+      "makes": "Perfected Hammer",
+      "node": "item:71134"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2241,
+     "achievement": "The Juggernaut II: The Perfected Hammer",
+     "in": "Tricks and Tips for Advanced Hammer Crafting",
+     "in_item_id": 76983
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Juggernaut II: The Perfected Hammer"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Device",
+    "item_id": 75922,
+    "teaches": [
+     {
+      "recipe_id": 11279,
+      "makes": "The Device",
+      "node": "item:70989"
+     },
+     {
+      "recipe_id": 11627,
+      "makes": "Experimental Axe Haft",
+      "node": "item:70952"
+     },
+     {
+      "recipe_id": 11722,
+      "makes": "Experimental Axe Blade",
+      "node": "item:70868"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2571,
+     "achievement": "Astralaria I: The Device",
+     "in": "Chest of Ancient Knowledge",
+     "in_item_id": 74236
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Astralaria I: The Device"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Energizer",
+    "item_id": 74984,
+    "teaches": [
+     {
+      "recipe_id": 11327,
+      "makes": "The Energizer",
+      "node": "item:29173"
+     },
+     {
+      "recipe_id": 11541,
+      "makes": "Party Stick",
+      "node": "item:71486"
+     },
+     {
+      "recipe_id": 10029,
+      "makes": "Party Ball",
+      "node": "item:73774"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2374,
+     "achievement": "The Moot III: The Energizer",
+     "in": "Chest of the Celebration",
+     "in_item_id": 77116
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Energizer (First Tier)",
+    "item_id": 71493,
+    "teaches": [
+     {
+      "recipe_id": 11160,
+      "makes": "The Energizer Experiment",
+      "node": "item:70610"
+     },
+     {
+      "recipe_id": 10615,
+      "makes": "Experimental Mace Haft",
+      "node": "item:75952"
+     },
+     {
+      "recipe_id": 10428,
+      "makes": "Experimental Mace Head",
+      "node": "item:72498"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2177,
+     "achievement": "The Moot I: The Experimental Mace",
+     "in": "Chest of the Hunt",
+     "in_item_id": 74731
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Moot I: The Experimental Mace"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Energizer (Second Tier)",
+    "item_id": 75704,
+    "teaches": [
+     {
+      "recipe_id": 11265,
+      "makes": "Perfected Mace",
+      "node": "item:74020"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2291,
+     "achievement": "The Moot II: The Perfected Mace",
+     "in": "Tricks and Tips for Legendary Mace Crafting",
+     "in_item_id": 72028
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Moot II: The Perfected Mace"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Hunt",
+    "item_id": 78148,
+    "teaches": [
+     {
+      "recipe_id": 11822,
+      "makes": "The Hunt (short bow)",
+      "node": "item:78330"
+     },
+     {
+      "recipe_id": 11832,
+      "makes": "Hunter's Short-Bow Stave",
+      "node": "item:78717"
+     },
+     {
+      "recipe_id": 11826,
+      "makes": "Hunter's Short-Bow String",
+      "node": "item:78370"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2990,
+     "achievement": "Chuka and Champawat I: The Hunt",
+     "in": "Chest of the Hunt",
+     "in_item_id": 78626
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Chuka and Champawat I: The Hunt"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Hunter",
+    "item_id": 73919,
+    "teaches": [
+     {
+      "recipe_id": 10276,
+      "makes": "The Hunter",
+      "node": "item:29175"
+     },
+     {
+      "recipe_id": 10820,
+      "makes": "Scope",
+      "node": "item:72997"
+     },
+     {
+      "recipe_id": 11587,
+      "makes": "Living Flame",
+      "node": "item:77217"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2280,
+     "achievement": "The Predator III: The Hunter",
+     "in": "Chest of Bounty Hunting",
+     "in_item_id": 71741
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Hunter (First Tier)",
+    "item_id": 74636,
+    "teaches": [
+     {
+      "recipe_id": 11006,
+      "makes": "The Hunter Experiment",
+      "node": "item:71078"
+     },
+     {
+      "recipe_id": 10079,
+      "makes": "Experimental Rifle Barrel",
+      "node": "item:74218"
+     },
+     {
+      "recipe_id": 11035,
+      "makes": "Experimental Rifle Stock",
+      "node": "item:76402"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2534,
+     "achievement": "The Predator I: The Experimental Rifle",
+     "in": "Chest of Technology",
+     "in_item_id": 73762
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Predator I: The Experimental Rifle"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Hunter (Second Tier)",
+    "item_id": 77171,
+    "teaches": [
+     {
+      "recipe_id": 11181,
+      "makes": "Perfected Rifle",
+      "node": "item:73785"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2503,
+     "achievement": "The Predator II: The Perfected Rifle",
+     "in": "Tricks and Tips for Advanced Rifle Crafting",
+     "in_item_id": 74238
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Predator II: The Perfected Rifle"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Legend",
+    "item_id": 74301,
+    "teaches": [
+     {
+      "recipe_id": 11134,
+      "makes": "The Legend",
+      "node": "item:29180"
+     },
+     {
+      "recipe_id": 10064,
+      "makes": "Carved Beam",
+      "node": "item:73875"
+     },
+     {
+      "recipe_id": 10772,
+      "makes": "Carved Tear Drop",
+      "node": "item:73809"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2187,
+     "achievement": "The Bifrost III: The Legend",
+     "in": "Chest of Rainbows",
+     "in_item_id": 76817
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Legend (First Tier)",
+    "item_id": 71677,
+    "teaches": [
+     {
+      "recipe_id": 11352,
+      "makes": "The Legend Experiment",
+      "node": "item:73431"
+     },
+     {
+      "recipe_id": 11357,
+      "makes": "Experimental Staff Head",
+      "node": "item:71932"
+     },
+     {
+      "recipe_id": 11525,
+      "makes": "Experimental Staff Shaft",
+      "node": "item:73748"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2530,
+     "achievement": "The Bifrost I: The Experimental Staff",
+     "in": "Chest of Ancient Mysticism",
+     "in_item_id": 72776
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Bifrost I: The Experimental Staff"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Legend (Second Tier)",
+    "item_id": 75752,
+    "teaches": [
+     {
+      "recipe_id": 10796,
+      "makes": "Perfected Staff",
+      "node": "item:76027"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2500,
+     "achievement": "The Bifrost II: The Perfected Staff",
+     "in": "Tricks and Tips for Advanced Staff Crafting",
+     "in_item_id": 74094
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Bifrost II: The Perfected Staff"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Lover",
+    "item_id": 71316,
+    "teaches": [
+     {
+      "recipe_id": 11008,
+      "makes": "The Lover",
+      "node": "item:29178"
+     },
+     {
+      "recipe_id": 10922,
+      "makes": "Bow Wings",
+      "node": "item:75034"
+     },
+     {
+      "recipe_id": 10740,
+      "makes": "Horse Figure",
+      "node": "item:72464"
+     },
+     {
+      "recipe_id": 10614,
+      "makes": "Jar of Pink Paint",
+      "node": "item:73863"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2428,
+     "achievement": "The Dreamer III: The Lover",
+     "in": "Chest of Dreams",
+     "in_item_id": 72593
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Lover (First Tier)",
+    "item_id": 71891,
+    "teaches": [
+     {
+      "recipe_id": 11533,
+      "makes": "The Lover Experiment",
+      "node": "item:77097"
+     },
+     {
+      "recipe_id": 11122,
+      "makes": "Experimental Short Bow Stave",
+      "node": "item:74840"
+     },
+     {
+      "recipe_id": 11474,
+      "makes": "Experimental Short Bow String",
+      "node": "item:72627"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2481,
+     "achievement": "The Dreamer I: The Experimental Short Bow",
+     "in": "Chest of Love",
+     "in_item_id": 71016
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Dreamer I: The Experimental Short Bow"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Lover (Second Tier)",
+    "item_id": 74787,
+    "teaches": [
+     {
+      "recipe_id": 11652,
+      "makes": "Perfected Short Bow",
+      "node": "item:75399"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2610,
+     "achievement": "The Dreamer II: The Perfected Short Bow",
+     "in": "Tricks and Tips for Advanced Short Bow Crafting",
+     "in_item_id": 75553
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "The Dreamer II: The Perfected Short Bow"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Mechanism",
+    "item_id": 75019,
+    "teaches": [
+     {
+      "recipe_id": 10155,
+      "makes": "The Mechanism",
+      "node": "item:71426"
+     },
+     {
+      "recipe_id": 11058,
+      "makes": "Balanced Counterweight",
+      "node": "item:75333"
+     },
+     {
+      "recipe_id": 11527,
+      "makes": "Engraver's Tools",
+      "node": "item:72724"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2433,
+     "achievement": "Astralaria III: The Mechanism",
+     "in": "Chest of Time and Space",
+     "in_item_id": 73885
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Raven Staff",
+    "item_id": 77005,
+    "teaches": [
+     {
+      "recipe_id": 10078,
+      "makes": "The Raven Staff",
+      "node": "item:74068"
+     },
+     {
+      "recipe_id": 11678,
+      "makes": "Raven Statue (Legendary Component)",
+      "node": "item:74118"
+     },
+     {
+      "recipe_id": 11192,
+      "makes": "Rune Carving Tools",
+      "node": "item:76587"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2336,
+     "achievement": "Nevermore III: The Raven Staff",
+     "in": "Chest of the Wild Spirit",
+     "in_item_id": 76624
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Ravenswood Branch",
+    "item_id": 71405,
+    "teaches": [
+     {
+      "recipe_id": 11232,
+      "makes": "Ravenswood Branch",
+      "node": "item:75467"
+     },
+     {
+      "recipe_id": 11357,
+      "makes": "Experimental Staff Head",
+      "node": "item:71932"
+     },
+     {
+      "recipe_id": 11525,
+      "makes": "Experimental Staff Shaft",
+      "node": "item:73748"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2528,
+     "achievement": "Nevermore I: Ravenswood Branch",
+     "in": "Chest of Natural Protection",
+     "in_item_id": 71338
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Nevermore I: Ravenswood Branch"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: The Ravenswood Staff",
+    "item_id": 76762,
+    "teaches": [
+     {
+      "recipe_id": 11550,
+      "makes": "Ravenswood Staff",
+      "node": "item:76582"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2288,
+     "achievement": "Nevermore II: Ravenswood Staff",
+     "in": "Tricks and Tips for Runed Staff Crafting",
+     "in_item_id": 76844
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Nevermore II: Ravenswood Staff"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Tigris",
+    "item_id": 78547,
+    "teaches": [
+     {
+      "recipe_id": 11803,
+      "makes": "Tigris",
+      "node": "item:78425"
+     },
+     {
+      "recipe_id": 11805,
+      "makes": "Visage of Chuka",
+      "node": "item:78475"
+     },
+     {
+      "recipe_id": 11825,
+      "makes": "Visage of Champawat",
+      "node": "item:78642"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2951,
+     "achievement": "Chuka and Champawat III: Tigris",
+     "in": "Chest of the Tiger",
+     "in_item_id": 78259
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Tooth of Frostfang",
+    "item_id": 73126,
+    "teaches": [
+     {
+      "recipe_id": 10795,
+      "makes": "Tooth of Frostfang",
+      "node": "item:29166"
+     },
+     {
+      "recipe_id": 10931,
+      "makes": "Freezing Core",
+      "node": "item:76342"
+     },
+     {
+      "recipe_id": 11409,
+      "makes": "Dragon Mold",
+      "node": "item:75619"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2393,
+     "achievement": "Frostfang III: Tooth of Frostfang",
+     "in": "Chest of Freezing",
+     "in_item_id": 72332
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Tooth of Frostfang (First Tier)",
+    "item_id": 76732,
+    "teaches": [
+     {
+      "recipe_id": 10542,
+      "makes": "Tooth of Frostfang Experiment",
+      "node": "item:76795"
+     },
+     {
+      "recipe_id": 11627,
+      "makes": "Experimental Axe Haft",
+      "node": "item:70952"
+     },
+     {
+      "recipe_id": 11722,
+      "makes": "Experimental Axe Blade",
+      "node": "item:70868"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2478,
+     "achievement": "Frostfang I: The Experimental Axe",
+     "in": "Chest of Dragons",
+     "in_item_id": 73865
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Frostfang I: The Experimental Axe"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Tooth of Frostfang (Second Tier)",
+    "item_id": 70679,
+    "teaches": [
+     {
+      "recipe_id": 11273,
+      "makes": "Perfected Axe",
+      "node": "item:71910"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2606,
+     "achievement": "Frostfang II: The Perfected Axe",
+     "in": "Tricks and Tips for Advanced Axe Crafting",
+     "in_item_id": 75415
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Frostfang II: The Perfected Axe"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Venom",
+    "item_id": 75259,
+    "teaches": [
+     {
+      "recipe_id": 10377,
+      "makes": "Venom (weapon)",
+      "node": "item:29183"
+     },
+     {
+      "recipe_id": 11254,
+      "makes": "Congealed Water",
+      "node": "item:74433"
+     },
+     {
+      "recipe_id": 11347,
+      "makes": "Snake Statue",
+      "node": "item:72543"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2296,
+     "achievement": "Kraitkin III: Venom",
+     "in": "Chest of the Krait",
+     "in_item_id": 74039
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Venom (First Tier)",
+    "item_id": 73441,
+    "teaches": [
+     {
+      "recipe_id": 11724,
+      "makes": "Venom Experiment",
+      "node": "item:72629"
+     },
+     {
+      "recipe_id": 10102,
+      "makes": "Experimental Trident Head",
+      "node": "item:76017"
+     },
+     {
+      "recipe_id": 10916,
+      "makes": "Experimental Trident Shaft",
+      "node": "item:74061"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2483,
+     "achievement": "Kraitkin I: The Experimental Trident",
+     "in": "Chest of Tentacles",
+     "in_item_id": 75599
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Kraitkin I: The Experimental Trident"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Venom (Second Tier)",
+    "item_id": 74291,
+    "teaches": [
+     {
+      "recipe_id": 10586,
+      "makes": "Perfected Trident",
+      "node": "item:74468"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2522,
+     "achievement": "Kraitkin II: The Perfected Trident",
+     "in": "Tricks and Tips for Advanced Trident Crafting",
+     "in_item_id": 71788
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Kraitkin II: The Perfected Trident"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Zap",
+    "item_id": 76410,
+    "teaches": [
+     {
+      "recipe_id": 11440,
+      "makes": "Zap",
+      "node": "item:29181"
+     },
+     {
+      "recipe_id": 11033,
+      "makes": "Energy Source",
+      "node": "item:70735"
+     },
+     {
+      "recipe_id": 11527,
+      "makes": "Engraver's Tools",
+      "node": "item:72724"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2480,
+     "achievement": "Bolt III: Zap",
+     "in": "Chest of Energy",
+     "in_item_id": 71585
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs"
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Zap (First Tier)",
+    "item_id": 71679,
+    "teaches": [
+     {
+      "recipe_id": 11629,
+      "makes": "Zap Experiment",
+      "node": "item:74093"
+     },
+     {
+      "recipe_id": 9936,
+      "makes": "Experimental Sword Blade",
+      "node": "item:76117"
+     },
+     {
+      "recipe_id": 10506,
+      "makes": "Experimental Sword Hilt",
+      "node": "item:73013"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2355,
+     "achievement": "Bolt I: The Experimental Sword",
+     "in": "Chest of Artistry",
+     "in_item_id": 73912
+    },
+    "again_from": [
+     {
+      "cost": "10003 Karma",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Bolt I: The Experimental Sword"
+      ]
+     }
+    ]
+   },
+   {
+    "item": "Box of Recipes: Zap (Second Tier)",
+    "item_id": 76899,
+    "teaches": [
+     {
+      "recipe_id": 10433,
+      "makes": "Perfected Sword",
+      "node": "item:77118"
+     },
+     {
+      "recipe_id": 10296,
+      "makes": "Jar of Luminesce Polish",
+      "node": "item:75316"
+     },
+     {
+      "recipe_id": 11559,
+      "makes": "Prismatic Lodestone",
+      "node": "item:73517"
+     }
+    ],
+    "given_by": {
+     "achievement_id": 2356,
+     "achievement": "Bolt II: The Perfected Sword",
+     "in": "Tricks and Tips for Advanced Sword Crafting",
+     "in_item_id": 75891
+    },
+    "again_from": [
+     {
+      "cost": "11432 Coin",
+      "seller": "Grandmaster Craftsman Hobbs",
+      "requires": [
+       "Bolt II: The Perfected Sword"
+      ]
+     }
+    ]
+   },
    {
     "item": "Recipe: Anima",
     "item_id": 88641,
