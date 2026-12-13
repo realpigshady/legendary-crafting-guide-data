@@ -1,0 +1,17 @@
+{
+ "key": "page:Reach the finish line in the Enchanting Grottoes",
+ "request": {
+  "page": "Reach the finish line in the Enchanting Grottoes"
+ },
+ "fetched": "2026-12-13T01:46:42Z",
+ "source": "wiki",
+ "reply": {
+  "title": "Reach the finish line in the Enchanting Grottoes",
+  "redirected_from": null,
+  "missing": false,
+  "pageid": 409194,
+  "revid": 3145395,
+  "timestamp": "2026-05-22T10:52:51Z",
+  "content": "{{Event infobox\n| location = Enchanting Grottoes\n| type = dynamic event\n| indicator = star\n| level = 80\n| start npc = Narcisse\n| previous = The Great Choya Race is starting soon!\n| success = Dance with the choya\n| coordinates = [9226.7, 58687.0]\n| id = \n| requires = voe\n}}\n[[Reach the finish line in the Enchanting Grottoes]] is a level 80 [[Dynamic event|event]] that occurs at the [[Choya Conclave]] in [[Enchanting Grottoes]] in [[Starlit Weald]]. \n\n== Objectives ==\n* Total racers finished: X\n* The race will end in: 5:00\n\n== Rewards == \n{{Section-stub|event|Confirm additional rewards and their quantities}}\n{{event rewards}}\n* One Event Bouncy Chest:\n** {{rewards item|Antiquated Ducat|qty=10}}\n** One of the following:\n*** {{rewards item|Chromatic Resin Box|chance=chance|qty=1}}\n** One of the following:\n*** {{rewards item|Drip of Liquid Karma|chance=chance|qty=1}}\n* Bonus Chest:\n** {{rewards item|Eternity's Garden Renown Token|qty=1}}\n\n== Walkthrough ==\n# Talk to [[Narcisse]] or be in the starting zone when event starts to be transformed into a choya (effect granted {{effect|You're a choya. (race)}}). \nRace through all the gates as a choya. The following skills can be used to help traverse terrain. \n\n{| {{STDT|pve}}\n{{Environmental skill table header}}\n{{Environmental skill table row|Dash!}}\n{{Environmental skill table row|Jump!}}\n{{Environmental skill table row|Leave Transform|0}}\n|}\n\n== NPCs ==\n=== Allies ===\n* [[Castoran Choya]]\n* [[Narcisse]]\n* [[Rhythmic Choya]]\n\n== Dialogue ==\n{{Section-stub|event|Any other missing dialogue?}} \n;Event start \n:'''Narcisse:''' You'll help me study choya locomotion, right? \n\n;Trigger dialogue with Narcisse\n:The race is now underway! Would you like to join in?\n:{{dialogue icon|ready}} ''Count me in!''\n:{{dialogue icon|end}} ''No, thank you.''\n\n;After starting the race\n:'''Narcisse:''' Off you go! Quickly, now!\n\n:'''Narcisse:''' No dawdling, now! You won't be a choya forever.\n\n;Successfully finishing the race\n:'''Narcisse:''' Excellent, just excellent! Honestly, I don't know why anyone works with anyone else.\n\n:'''Narcisse:''' You have proven to be an adept choya! Is there anything you can't do?\n\n== Related achievements ==\n* {{achievement|Choya Champion|id=9000}}\n* {{achievement|A Magical Journey}}\n\n== Notes ==\n{{bug|Starting the race event and using the [[Leave Transform]] skill early can cause the race gates to remain in the world even after the race has ended.}}\n\n[[es:Llega a la línea de meta en las Grutas Fascinantes]]"
+ }
+}
