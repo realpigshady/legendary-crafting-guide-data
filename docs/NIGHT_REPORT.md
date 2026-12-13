@@ -49,6 +49,19 @@ Wiki use tonight: two probe jobs (lookup mode) on branch `night-2026-12-13-D12`,
     - Impact: none. Undo: none needed.
 - Night pack: none for this item (no pack change).
 
+### D14 Nexus of Eternity, the new convergence: done (already a row since night D4; checked, nothing to add)
+- Branch `night-2026-12-13-D14` (record `docs/night/2026-12-13-D14-nexus-of-eternity.md`), merged into `night` as f7ee1d0. No pack change, so no regression and no publish for this item.
+- What is there: night D4 (2026-12-09) built Nexus of Eternity exactly like the other two convergences: the normal run (category Convergences, 10 min like the others, starts every 3 hours from 01:00 UTC, once a day: 1 Spirit Shard and 37.5 Fine / 15 Masterwork / 7.5 Rare Rift Essence), the challenge-mode run (CM Convergences, 20 min, the wiki's Gold objective), six Commander's Choice variants of each, and the weekly achievement row. All from the wiki's guaranteed rewards; chance drops stay out.
+- Checked tonight: the wiki page "Convergence: Nexus of Eternity" is at revid 3227202 (2026-12-12), the same revision the published pack was built from (`snapshot/wiki-pages`); its start times and rewards match the rows. "Convergence Challenge Mode: Gold" (revid 3205271) still has no contents for the Nexus of Eternity variant, so D4's assumed large chest stays (marked assumed in the config).
+- Why the queue had it: N24's note said Nexus of Eternity has "no [fast] record, only the wiki's guaranteed rewards". That is the state of these rows: no project-dataset record, so no gold value per run (the other two convergences get theirs from their record). Nothing in the item asks for more.
+- Decision log:
+  - D14.1 The row already exists: add another?
+    - Options: a) build a second row; b) keep D4's rows, check them against tonight's wiki and report.
+    - Pick: b; a second row would count the convergence twice a day. Confidence high.
+    - Impact: none. Undo: none needed.
+  - D14.2 Its time: not needed; the normal run already has the other convergences' 10 min and the CM run the wiki's 20 min (no new assumption).
+- Night pack: none for this item (no pack change).
+
 # Night 2026-12-12  (status: Promoted 2026-12-12: D9 and D10 promoted to data `main` (fast-forward to `fd384ec`) with all their decisions (owner 08:44, Lead's picks; the six Aurene's weapons 1 to 2 days later in Balanced / Fastest accepted as rounding, N4b); published as `pack-20261212-0901` (run 48954532041); addon baselines accepted on the promoted addon (accept 48953953569 with `--pack data:fd384ecf6`, the same 187 lines as D9's record). D9's 100 waiting entries (D9.3, D9.6, D9.7) go to Planner as day work; branch `night-2026-12-12-D9` kept for the boxes commit `b6ddf34`)
 Runs: data https://claude.ai/code/session_01T6dtVnrC3ka9Wh31DKVwBh 00:17-03:12 London (D9 done for 68 sheets, 100 waiting entries left for Planner; D10 done; no open data item left; no hand-over)
 
