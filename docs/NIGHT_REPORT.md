@@ -1,3 +1,42 @@
+# Night 2026-12-13  (status: open)
+Runs: data https://claude.ai/code/session_01T6dtVmvw21vWFvVNsUWDts 01:40- London
+
+Start of the night: the 2026-12-12 report says "Promoted" and data `night` was an ancestor of data `main` (`d12759a0`, the publish of `pack-20261213-0006`), so `night` was reset to data `main` with the lock on top (forced push, as the procedure says; nothing was lost: every old `night` commit is in `main`). Data `main` still carries an old lock file from 2026-12-07 (`.night/LOCK-data`, session ...nZKJ5T861AjNy25nH), far older than 3 hours, so it was replaced by this run's lock. Open data items tonight: D12, D13, D14, D15.
+
+Direct game API (trial from tonight): not reachable from this session. `https://api.guildwars2.com` was refused by the session proxy (HTTP 403, "this session's network settings don't allow this host"), so every fact below came through the lookup cache and the probe job on the runners, as before. To use the trial, `api.guildwars2.com` has to be allowed in the session network settings (claude.ai Settings > Capabilities).
+
+Wiki use tonight: two probe jobs (lookup mode) on branch `night-2026-12-13-D12`, both merged into `night`: run 49052703332 (28 requests; 27 fetched, one revisions query of 50 event pages refused by the wiki with HTTP 403 and failed the job) and run 49052848745 (the same 50 pages as ordinary page lookups, success). Answers are in `lookup/` on `night`; nothing went into `snapshot/` or a pack.
+
+## Rule changes
+- None.
+
+## Items
+
+### D12 Two open facts: the raid challenge-mode bonus and Fractal Capacitor (Infused) salvage: done (facts only, no row change)
+- Branch `night-2026-12-13-D12` (lookup cache answers only), merged into `night` as 5181bf9. No pack change, no gate needed (offline build of the branch equals `pack-20261213-0006` in nodes, legendaries, activities and the gear list; data tests 221 passed). No publish (the item says so).
+- **(1) Raid challenge-mode bonus: confirmed, and the six CM wing rows already carry it.**
+  - Wiki "Raid" (revid 3221368, 2026-11-26), section "Challenge mode": "In addition to normal mode rewards, once per boss per week: 2 gold, 10 Magnetite Shards, 133,350 experience, one random exotic weapon or armor piece". Wiki "Magnetite Shard" (revid 3175208, 2026-07-29), "Rewarded by": "Awarded for killing bosses with the Challenge mode (CM) activated (10 shards each)", and its encounter table marks the same 16 raid bosses "+10"; the same page says challenge-mode rewards do not count towards the weekly limit of 800 shards from encounters. The Raid page's 2026-02-03 notes: "Challenge modes will continue to reward 10 Magnetite Shards for all encounters". Wiki "Challenge Mote" (revid 3170385) is the boss list the rows were built from.
+  - The rows: night D1 / D2 already built the CM wing rows as the normal wing plus 10 Magnetite Shards per challenge-mode boss (`config/raid_wings.json` `cm.per_boss.magnetite` 10). In `latest` (`pack-20261213-0006`): Stronghold of the Faithful 34 to 44 (1 CM boss, +10), Bastion of the Penitent 52 to 92 (4, +40), Hall of Chains 58 to 78 (2, +20), Mythwright Gambit 50 to 80 (3, +30), The Key of Ahdashim 46 to 76 (3, +30), Mount Balrior 55 to 85 (3, +30). Spirit Vale and Salvation Pass have no CM boss and no CM row. The 16 CM bosses in the config are exactly the 16 raid bosses the wiki marks "+10".
+  - Proposed row change: none. HANDOFF Data "Gaps" can drop "raid CM bonus (+10 Magnetite a boss a week, to be checked)": checked, and in the rows since D2.
+- **(2) Fractal Capacitor (Infused) salvage: yes, 1 Ball of Dark Energy; neither Ad Infinitum's research nor the pack counts it.**
+  - Wiki "Fractal Capacitor (Infused)" (revid 3210579, 2026-10-09), "Salvage results": "1 Agony Infusion (5-9)" and "Ball of Dark Energy (1)"; its Notes: "This item can be salvaged for 1 Ball of Dark Energy to use in the collection Legendary Backpack: Ad Infinitum along with the ones obtained from salvaging Upper Bound for a total of 3 needed to purchase the Aetherblade Diploma." Item ids 49382 to 49391 (eight stat variants; the research uses 49382). The wiki's salvage query (snapshot `wiki-sources/salvage-bfeb7ece...`) lists it among the 37 items that salvage into Ball of Dark Energy.
+  - A second page says less: wiki "Ball of Dark Energy" (revid 3163955, 2026-06-27) lists guaranteed Balls only from ascended weapons and armor, Finite Result (5) and Upper Bound (9), and gives ascended back items in general "very low chance". Both are logged; the capacitor's own page states the 1 Ball plainly and twice.
+  - Ad Infinitum's research (`res/packs/research_layer.json` in the addon repo): counts Balls only from salvaging Finite Result (5) and Upper Bound (9); the capacitor upgrades are listed, no salvage of the capacitor. The pack: Ball of Dark Energy (`item:71994`) comes from salvaging the Ascended Armor / Weapon Chest (DATA_HANDOVER 1) and as a byproduct of salvaging Finite Result (5) and Upper Bound (9) (`config/audit_sources.json` "salvage"); the wiki's own salvage list is not used for it (more than 3 parents, `MAX_SALVAGE_PARENTS`). So the capacitor salvage is counted nowhere.
+  - Proposed row change (day work after the owner's yes): one more salvage byproduct in `config/audit_sources.json`: salvaging the Fractal Capacitor (Infused) (after the Ad Infinitum III: Unbound collection has credited it) gives 1 Ball of Dark Energy and 5-9 +1 Agony Infusions. Ad Infinitum's Balls would then be 17 spent, 15 back (was 14), 2 net from ascended chests (was 3). The capacitor is not an ingredient of Ad Infinitum's final recipe as far as the research and the wiki show, so salvaging it costs nothing once the collection has credited it and its skin is unlocked.
+- Decision log:
+  - D12.1 The raid CM bonus is already in the rows: change anything?
+    - Options: a) add +10 per CM boss again; b) no row change, report the check.
+    - Pick: b, the rows already hold exactly the wiki's +10 per CM boss (numbers above); the item allows no row change tonight anyway. Confidence high.
+    - Impact: none. Undo: none needed.
+  - D12.2 Two wiki pages differ on Balls from the capacitor (its own page: 1; the Ball page: back items "very low chance").
+    - Options: a) report the capacitor page's 1 Ball as the fact, with the other page noted; b) report "not found".
+    - Pick: a: the item's own page states it in its salvage results and again in its notes, naming Ad Infinitum's collection. Confidence medium-high (the Ball page's general line is about ascended back items as a class). The row change stays a proposal.
+    - Impact: none tonight. Undo: none needed.
+  - D12.3 How to read the current revisions of 50 event pages for D15 after the wiki refused a single revisions query (HTTP 403)?
+    - Options: a) retry the same query later; b) ask for the 50 pages as ordinary page lookups, which the cache already uses (50 titles a request, revid and timestamp kept).
+    - Pick: b (run 49052848745, success). Confidence high. Undo: none needed.
+- Night pack: none for this item.
+
 # Night 2026-12-12  (status: Promoted 2026-12-12: D9 and D10 promoted to data `main` (fast-forward to `fd384ec`) with all their decisions (owner 08:44, Lead's picks; the six Aurene's weapons 1 to 2 days later in Balanced / Fastest accepted as rounding, N4b); published as `pack-20261212-0901` (run 48954532041); addon baselines accepted on the promoted addon (accept 48953953569 with `--pack data:fd384ecf6`, the same 187 lines as D9's record). D9's 100 waiting entries (D9.3, D9.6, D9.7) go to Planner as day work; branch `night-2026-12-12-D9` kept for the boxes commit `b6ddf34`)
 Runs: data https://claude.ai/code/session_01T6dtVnrC3ka9Wh31DKVwBh 00:17-03:12 London (D9 done for 68 sheets, 100 waiting entries left for Planner; D10 done; no open data item left; no hand-over)
 
