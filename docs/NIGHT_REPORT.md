@@ -1,5 +1,5 @@
 # Night 2026-12-13  (status: open)
-Runs: data https://claude.ai/code/session_01T6dtVmvw21vWFvVNsUWDts 01:40- London
+Runs: data https://claude.ai/code/session_01T6dtVmvw21vWFvVNsUWDts 01:40-02:05 London (D12, D13, D14, D15 done, all four without a pack change; night pack republished; no open data item left; no hand-over)
 
 Start of the night: the 2026-12-12 report says "Promoted" and data `night` was an ancestor of data `main` (`d12759a0`, the publish of `pack-20261213-0006`), so `night` was reset to data `main` with the lock on top (forced push, as the procedure says; nothing was lost: every old `night` commit is in `main`). Data `main` still carries an old lock file from 2026-12-07 (`.night/LOCK-data`, session ...nZKJ5T861AjNy25nH), far older than 3 hours, so it was replaced by this run's lock. Open data items tonight: D12, D13, D14, D15.
 
@@ -72,6 +72,21 @@ Wiki use tonight: two probe jobs (lookup mode) on branch `night-2026-12-13-D12`,
     - Pick: b. The item says to update only where the wiki changed and to decide nothing beyond it; a) is a new source rule (a patch note over the event pages), which is the owner's call. Confidence high.
     - Impact: none tonight. Undo: none needed.
 - Night pack: none for this item (no pack change).
+
+## Night pack
+- Published once at the end, after all four items were merged: run 49053369887 (dispatched on `night` with target `night`, 01:52 to 02:04 UTC, success; "Offline rebuild matches" green, `Publish` to `latest` skipped, "Publish night-pack" green). It committed its snapshot to `night` (30bf155). Release `night-pack` (471699055, pre-release, 12 files): `pack.json` 2,829,256 B, sha256 9bcc5da7a33e..., equal to its checksum file. Against the gated offline build of `night` (4f3a946, itself equal to `latest` `pack-20261213-0006`): legendaries, nodes, activities, festivals and Homestead upgrades equal; only `research_note_gear` differs (the daily live-price list, as for every online build). So `night-pack` now carries the same plan data as `latest`, with tonight's lookup answers and records on top (none of which enters a pack).
+- Decision N.1 Publish at all, since no item changed the pack? Options: a) no publish; b) one publish at the end. Pick b: the run's procedure publishes after green merges and D13 / D14 list it in "done when"; it also brings `night-pack` (last published 2026-12-12 with D9 and D10) up to today's data for anyone testing the night DLL. D12 asked for no publish of its own, so none was made per item. Confidence high. Undo: republish from data `main` or ignore `night-pack`.
+
+## Gates and timing
+- No remote regression ran tonight: no item changed the pack (each branch's offline build is equal to `pack-20261213-0006` in legendaries, nodes and activities), so no plan could move and the addon gate had nothing to measure. The 4-process night cap trial got no regression timing from this lane tonight.
+- Local: data tests 221 passed (on `main` and on the final `night`), offline build about 3 s, equal to `latest`.
+- Remote jobs, one at a time: probe runs 49052703332 (about 1 min, failed on one request, see the start of the night) and 49052848745 (about 1 min, success); publish run 49053369887 (12.5 min).
+
+## For the owner
+- D15: the wiki's event pages for Shipwreck Strand and Starlit Weald still show the pre-patch amounts (5 and 15) that the wiki's own 2026-05-12 patch note says became 10 and 25. Should the build apply that note for these two currencies until the pages are fixed? It would raise the Shipwreck Strand block from about 46 to 65 Aether-Rich Sap and the Starlit Weald block from about 53 to 67 ducats (record `docs/night/2026-12-13-D15-castora-patch-watch.md`). Also: two near-identical Starlit Weald event pages ("Find and Rescue the Missing Skimmers" / "Find and rescue the missing skimmers") may be one event counted twice.
+- D12: add the Fractal Capacitor (Infused) salvage (1 Ball of Dark Energy) as a source for Ad Infinitum? It would lower the Balls Ad Infinitum needs from ascended chests from 3 to 2. HANDOFF Data "Gaps" can drop the raid CM bonus: checked, already in the rows.
+- D13: the four weekly raid encounters with no time from any source (Voice and Claw of the Fallen, Cold War, Guardian's Glade, Nexus of Eternity) stay untimed until played; the other 12 have project-dataset times the addon already reads.
+- Direct game API: not reachable from this session (HTTP 403 from the session proxy). Allowing `api.guildwars2.com` in the session network settings would let the trial run.
 
 # Night 2026-12-12  (status: Promoted 2026-12-12: D9 and D10 promoted to data `main` (fast-forward to `fd384ec`) with all their decisions (owner 08:44, Lead's picks; the six Aurene's weapons 1 to 2 days later in Balanced / Fastest accepted as rounding, N4b); published as `pack-20261212-0901` (run 48954532041); addon baselines accepted on the promoted addon (accept 48953953569 with `--pack data:fd384ecf6`, the same 187 lines as D9's record). D9's 100 waiting entries (D9.3, D9.6, D9.7) go to Planner as day work; branch `night-2026-12-12-D9` kept for the boxes commit `b6ddf34`)
 Runs: data https://claude.ai/code/session_01T6dtVnrC3ka9Wh31DKVwBh 00:17-03:12 London (D9 done for 68 sheets, 100 waiting entries left for Planner; D10 done; no open data item left; no hand-over)
