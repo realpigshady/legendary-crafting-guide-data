@@ -62,6 +62,17 @@ Wiki use tonight: two probe jobs (lookup mode) on branch `night-2026-12-13-D12`,
   - D14.2 Its time: not needed; the normal run already has the other convergences' 10 min and the CM run the wiki's 20 min (no new assumption).
 - Night pack: none for this item (no pack change).
 
+### D15 Shipwreck Strand and Starlit Weald rows older than 2026-05-12: done (wiki unchanged, revisions logged, no row change)
+- Branch `night-2026-12-13-D15` (record `docs/night/2026-12-13-D15-castora-patch-watch.md`: every page, its amount, revid and last edit), merged into `night` as 48fb35f. No pack change, so no regression and no publish for this item.
+- Checked: the 41 wiki pages behind the two map-event blocks (the events, hearts and bonus chests that pay Aether-Rich Sap or Antiquated Ducats) and the other Castora pages of the two maps (metas, Basilica Vaults, Seer chests, the two currencies, the maps and their achievements), current revisions read tonight. The newest edit of any of them is 2026-11-27, before the rows' snapshot (2026-12-09), so the rows already use the wiki's current amounts; nothing to update from the wiki.
+- But most event pages still show the amounts from before the patch. Wiki "Game updates/2026-05-12": "Events rewarding 5 were increased to 10, and those rewarding 15 were increased to 25" (bonus chests of both currencies). 28 of the counted events still show 5 or 15; 8 of their pages were last edited before the patch, the rest were edited later without the amount changing. Proposal under "For the owner".
+- Decision log:
+  - D15.1 The event pages are unchanged since the snapshot, but their amounts predate the patch by the wiki's own patch note: update the rows?
+    - Options: a) apply the patch note's 5 to 10 and 15 to 25 now; b) no change, log the revisions, propose a) to the owner with its numbers.
+    - Pick: b. The item says to update only where the wiki changed and to decide nothing beyond it; a) is a new source rule (a patch note over the event pages), which is the owner's call. Confidence high.
+    - Impact: none tonight. Undo: none needed.
+- Night pack: none for this item (no pack change).
+
 # Night 2026-12-12  (status: Promoted 2026-12-12: D9 and D10 promoted to data `main` (fast-forward to `fd384ec`) with all their decisions (owner 08:44, Lead's picks; the six Aurene's weapons 1 to 2 days later in Balanced / Fastest accepted as rounding, N4b); published as `pack-20261212-0901` (run 48954532041); addon baselines accepted on the promoted addon (accept 48953953569 with `--pack data:fd384ecf6`, the same 187 lines as D9's record). D9's 100 waiting entries (D9.3, D9.6, D9.7) go to Planner as day work; branch `night-2026-12-12-D9` kept for the boxes commit `b6ddf34`)
 Runs: data https://claude.ai/code/session_01T6dtVnrC3ka9Wh31DKVwBh 00:17-03:12 London (D9 done for 68 sheets, 100 waiting entries left for Planner; D10 done; no open data item left; no hand-over)
 
