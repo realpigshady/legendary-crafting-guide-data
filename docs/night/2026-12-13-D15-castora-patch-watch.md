@@ -70,7 +70,7 @@ Other pages the Castora rows read, current revision:
 
 ## Proposal for the owner (not applied: the item allows no decision beyond it)
 
-Most event pages still show the amounts from before the patch: every event at 5 or 15 is one the wiki's own patch note says now gives 10 or 25. Nine of those pages were last edited before 2026-05-12; the others were edited later without the amount being changed (for example Defeat Operative Neel, revid 3192196, 2026-09-09, still 5). If the owner accepts the patch note as the source, the build could map an event amount of 5 to 10 and 15 to 25 for these two currencies until the wiki pages are fixed:
+Most event pages still show the amounts from before the patch: every event at 5 or 15 is one the wiki's own patch note says now gives 10 or 25. Eight of those pages were last edited before 2026-05-12; the others were edited later without the amount being changed (for example Defeat Operative Neel, revid 3192196, 2026-09-09, still 5). If the owner accepts the patch note as the source, the build could map an event amount of 5 to 10 and 15 to 25 for these two currencies until the wiki pages are fixed:
 
 - Shipwreck Strand: 17 events, 195 to 275 sap, average 11.5 to 16.2, a 60-minute block 45.9 to 64.7 (3 an hour 34 to 49, 5 an hour 57 to 81).
 - Starlit Weald: 11 events, 145 to 185 ducats, average 13.2 to 16.8, a block 52.7 to 67.3 (3 an hour 40 to 50, 5 an hour 66 to 84).
