@@ -37,6 +37,18 @@ Wiki use tonight: two probe jobs (lookup mode) on branch `night-2026-12-13-D12`,
     - Pick: b (run 49052848745, success). Confidence high. Undo: none needed.
 - Night pack: none for this item.
 
+### D13 Legendary Insight run times: done (listed; no time added, the wiki states none)
+- Branch `night-2026-12-13-D13` (record `docs/night/2026-12-13-D13-insight-times.md`, the full list with every page's revid), merged into `night` as 48c6d89. No pack change, so no regression and no publish for this item (plans cannot move: offline build equal to `pack-20261213-0006`, data tests 221 passed).
+- In `latest` 32 activities yield Legendary Insight. With a time: the daily raid bounties (45 min) and the 8 raid wings (45 min) with their 6 challenge-mode rows (67.5 min), all owner times from night D2. Without a time: the 16 weekly raid encounters (the former strike missions: Old Lion's Court, Shiverpeaks Pass, Fraenir of Jormag, Voice and Claw of the Fallen, Whisper of Jormag, Boneskinner, Cold War, Forging Steel, Aetherblade Hideout, Xunlai Jade Junkyard, Kaineng Overlook, Harvest Temple, Cosmic Observatory, Temple of Febe, Guardian's Glade, Nexus of Eternity) and the weekly quickplay milestone (6 Insight for 10 quickplay raids).
+- Why none was found: each encounter's wiki page (16 pages, fetched tonight) states only time limits: the challenge or legendary mode's (10 to 16 minutes, "Players have 10 minutes to complete the encounter"), single phases (Cold War's 7 minutes for the Minister of Morale, Guardian's Glade's 1-minute survival) or a bonus threshold (Forging Steel: "within 28 minutes" for Fast Completion). None is how long a normal run takes. Strike Mission, Raid, Daily Raid Bounties, Weekly Raids and Legendary Insight state no run time either. No two pages disagree, so there was nothing to choose between.
+- For Lead / Planner: the project dataset (`data/fast/`, already joined in the addon through the overlay) has a duration for 12 of the 16 encounters (4:00 to 18:00, listed in the record); it has no record for Voice and Claw of the Fallen, Cold War (only its daily), Guardian's Glade and Nexus of Eternity, so those four have no time from any source.
+- Decision log:
+  - D13.1 Are a mode's time limit or a bonus threshold a run time?
+    - Options: a) use them (10 to 16 min, Forging Steel 28 min); b) no: they are caps on challenge modes or phases, and the rows are normal mode; leave the rows untimed.
+    - Pick: b, the item says "never a guessed time", and a cap is not a measured or stated duration. Confidence high.
+    - Impact: none. Undo: none needed.
+- Night pack: none for this item (no pack change).
+
 # Night 2026-12-12  (status: Promoted 2026-12-12: D9 and D10 promoted to data `main` (fast-forward to `fd384ec`) with all their decisions (owner 08:44, Lead's picks; the six Aurene's weapons 1 to 2 days later in Balanced / Fastest accepted as rounding, N4b); published as `pack-20261212-0901` (run 48954532041); addon baselines accepted on the promoted addon (accept 48953953569 with `--pack data:fd384ecf6`, the same 187 lines as D9's record). D9's 100 waiting entries (D9.3, D9.6, D9.7) go to Planner as day work; branch `night-2026-12-12-D9` kept for the boxes commit `b6ddf34`)
 Runs: data https://claude.ai/code/session_01T6dtVnrC3ka9Wh31DKVwBh 00:17-03:12 London (D9 done for 68 sheets, 100 waiting entries left for Planner; D10 done; no open data item left; no hand-over)
 
