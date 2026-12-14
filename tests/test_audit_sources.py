@@ -61,7 +61,9 @@ def test_audit_sources():
     assert all(v["requires"] == [] for v in sh["vendors"])
     g = nodes["item:71655"]["sources"]
     assert g[0]["recipe_sheet"] == "item:75645" and g[0]["inputs"] == [] and "recipe_sheet" not in g[1]
-    assert st["activity_yields"] == 1 and st["recipe_sheets"] == 1
+    # 1 in the test pack + the 11 Astralaria collection crafts the config adds itself (DATA_HANDOVER 47)
+    assert st["activity_yields"] == 1 and st["recipe_sheets"] == 12
+    assert nodes["item:76241"]["sources"][0]["recipe_sheet"] == "item:72043" and nodes["item:75640"]["sources"][0]["output_count"] == 25
     # DATA_HANDOVER 24: achievement nodes with their minutes; Brandstone Research one task a day; Efi takes the bandolier
     m = nodes["ach:4359"]
     assert m["type"] == "achievement" and m["achievement_id"] == 4359 and m["item_id"] is None
