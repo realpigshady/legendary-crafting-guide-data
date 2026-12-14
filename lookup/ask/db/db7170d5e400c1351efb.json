@@ -1,0 +1,175 @@
+{
+ "key": "ask:[[Sells item::Sheet of Aurillium]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|?Has daily purchase cap|?Has total purchase cap|limit=20",
+ "request": {
+  "ask": "[[Sells item::Sheet of Aurillium]]|?Sells item|?Has vendor|?Has item cost|?Located in|?Has requirement|?Has daily purchase cap|?Has total purchase cap|limit=20"
+ },
+ "fetched": "2026-12-14T11:18:01Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has requirement",
+     "key": "Has_requirement",
+     "redi": "",
+     "typeid": "_txt",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has daily purchase cap",
+     "key": "Has_daily_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has total purchase cap",
+     "key": "Has_total_purchase_cap",
+     "redi": "",
+     "typeid": "_num",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": {
+    "Exalted Mastery Vendor#vendor27": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Sheet of Aurillium",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Sheet_of_Aurillium",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Exalted Mastery Vendor",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Exalted_Mastery_Vendor",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "5"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Lump of Aurillium"
+         ]
+        }
+       },
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "2112"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Coin"
+         ]
+        }
+       }
+      ],
+      "Located in": [
+       {
+        "fulltext": "Noble Ledges",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Noble_Ledges",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       },
+       {
+        "fulltext": "Tarir, the Forgotten City",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Tarir,_the_Forgotten_City",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has requirement": [
+       "Exalted Acceptance"
+      ],
+      "Has daily purchase cap": [],
+      "Has total purchase cap": []
+     },
+     "fulltext": "Exalted Mastery Vendor#vendor27",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Exalted_Mastery_Vendor#vendor27",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    }
+   },
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "3388e4672a39eed2c4a7fb67b186f335",
+    "count": 1,
+    "offset": 0,
+    "source": "",
+    "time": "0.305280"
+   }
+  }
+ }
+}

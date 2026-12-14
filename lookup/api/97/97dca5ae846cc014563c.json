@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12851",
+ "request": {
+  "api": "/v2/items",
+  "id": "12851"
+ },
+ "fetched": "2026-12-14T11:17:59Z",
+ "source": "api",
+ "reply": {
+  "name": "Mithril Axe Blade",
+  "description": "Used to craft Axes.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12851,
+  "chat_link": "[&AgEzMgAA]",
+  "icon": "https://render.guildwars2.com/file/6CB70CE2519E6874AA057EEA09B35AAB3ACE722F/219518.png"
+ }
+}

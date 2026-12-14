@@ -1,0 +1,64 @@
+{
+ "key": "ask:[[Sells item::Karka Shell]]|?Sells item|?Has vendor|?Has item cost|?Located in|limit=20",
+ "request": {
+  "ask": "[[Sells item::Karka Shell]]|?Sells item|?Has vendor|?Has item cost|?Located in|limit=20"
+ },
+ "fetched": "2026-12-14T11:18:03Z",
+ "source": "wiki",
+ "reply": {
+  "query": {
+   "printrequests": [
+    {
+     "label": "",
+     "key": "",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 2,
+     "format": false
+    },
+    {
+     "label": "Sells item",
+     "key": "Sells_item",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has vendor",
+     "key": "Has_vendor",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Has item cost",
+     "key": "Has_item_cost",
+     "redi": "",
+     "typeid": "_rec",
+     "mode": 1,
+     "format": ""
+    },
+    {
+     "label": "Located in",
+     "key": "Located_in",
+     "redi": "",
+     "typeid": "_wpg",
+     "mode": 1,
+     "format": ""
+    }
+   ],
+   "results": [],
+   "serializer": "SMW\\Serializers\\QueryResultSerializer",
+   "version": 2,
+   "meta": {
+    "hash": "706b80825938fb7144b13fa8de331635",
+    "count": 0,
+    "offset": 0,
+    "source": "",
+    "time": "0.004841"
+   }
+  }
+ }
+}

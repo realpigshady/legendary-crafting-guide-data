@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:72362",
+ "request": {
+  "api": "/v2/items",
+  "id": "72362"
+ },
+ "fetched": "2026-12-14T11:17:59Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Star Charter's Bag",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 72362,
+  "chat_link": "[&AgGqGgEA]",
+  "icon": "https://render.guildwars2.com/file/E4E77178070B5004CDFEAE0DF86EB5F5AB484A0F/1301735.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11572
+  }
+ }
+}

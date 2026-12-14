@@ -1,0 +1,39 @@
+{
+ "key": "api:/v2/items:70486",
+ "request": {
+  "api": "/v2/items",
+  "id": "70486"
+ },
+ "fetched": "2026-12-14T11:17:59Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Meteorite Ingot",
+  "description": "A recipe to make Meteorite Ingots.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 70486,
+  "chat_link": "[&AgFWEwEA]",
+  "icon": "https://render.guildwars2.com/file/9E676FEA12E7780C35A223FA12E10F542A0F7818/1201549.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 11710
+  }
+ }
+}

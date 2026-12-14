@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12849",
+ "request": {
+  "api": "/v2/items",
+  "id": "12849"
+ },
+ "fetched": "2026-12-14T11:17:59Z",
+ "source": "api",
+ "reply": {
+  "name": "Darksteel Axe Blade",
+  "description": "Used to craft Axes.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 8,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12849,
+  "chat_link": "[&AgExMgAA]",
+  "icon": "https://render.guildwars2.com/file/440E00F9B5E326A009A640C7A4E90464AEA60138/340017.png"
+ }
+}

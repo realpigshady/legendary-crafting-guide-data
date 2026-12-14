@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:75882",
+ "request": {
+  "api": "/v2/items",
+  "id": "75882"
+ },
+ "fetched": "2026-12-14T11:17:59Z",
+ "source": "api",
+ "reply": {
+  "name": "Recipe: Counterweighting Mechanism",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 132,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 75882,
+  "chat_link": "[&AgFqKAEA]",
+  "icon": "https://render.guildwars2.com/file/43DEC3E72F73B6D8063EE1EA485F5B60DBFDB96B/849415.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "CraftingRecipe",
+   "recipe_id": 10630
+  }
+ }
+}

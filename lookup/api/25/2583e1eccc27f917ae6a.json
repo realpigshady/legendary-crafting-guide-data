@@ -1,0 +1,30 @@
+{
+ "key": "api:/v2/items:12853",
+ "request": {
+  "api": "/v2/items",
+  "id": "12853"
+ },
+ "fetched": "2026-12-14T11:17:59Z",
+ "source": "api",
+ "reply": {
+  "name": "Steel Axe Blade",
+  "description": "Used to craft Axes.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Basic",
+  "vendor_value": 5,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage"
+  ],
+  "restrictions": [],
+  "id": 12853,
+  "chat_link": "[&AgE1MgAA]",
+  "icon": "https://render.guildwars2.com/file/DBCC9A65ED3100B5CB6572049C1F6E39186F576B/63409.png"
+ }
+}
