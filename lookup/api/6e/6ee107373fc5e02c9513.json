@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:71416",
+ "request": {
+  "api": "/v2/items",
+  "id": "71416"
+ },
+ "fetched": "2026-12-14T11:15:28Z",
+ "source": "api",
+ "reply": {
+  "name": "Exalted Key",
+  "description": "Double-click to add an Exalted Key to your wallet.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 96,
+  "game_types": [
+   "PvpLobby",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "BulkConsume",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71416,
+  "chat_link": "[&AgH4FgEA]",
+  "icon": "https://render.guildwars2.com/file/D8A351CBB13B24E49F9755BD290F710964B8FD99/1203022.png",
+  "details": {
+   "type": "Generic"
+  }
+ }
+}

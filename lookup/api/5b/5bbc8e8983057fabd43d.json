@@ -1,0 +1,37 @@
+{
+ "key": "api:/v2/items:71765",
+ "request": {
+  "api": "/v2/items",
+  "id": "71765"
+ },
+ "fetched": "2026-12-14T11:15:28Z",
+ "source": "api",
+ "reply": {
+  "name": "Astralaria Vol. 1",
+  "description": "Double-click to unlock the first collection in the journey to craft The Mechanism, the precursor to the legendary axe, Astralaria.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 0,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 71765,
+  "chat_link": "[&AgFVGAEA]",
+  "icon": "https://render.guildwars2.com/file/6B43CCD0F3E6F21D5EE3E7F6950BBE080C5EE357/1204483.png",
+  "details": {
+   "type": "Unlock",
+   "unlock_type": "Content"
+  }
+ }
+}

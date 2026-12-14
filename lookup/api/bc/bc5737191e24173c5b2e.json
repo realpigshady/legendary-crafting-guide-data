@@ -1,0 +1,38 @@
+{
+ "key": "api:/v2/items:85943",
+ "request": {
+  "api": "/v2/items",
+  "id": "85943"
+ },
+ "fetched": "2026-12-14T11:15:28Z",
+ "source": "api",
+ "reply": {
+  "name": "Exalted Key",
+  "description": "Used to open Exalted chests in Auric Basin. Chests can contain armor, weapons, and recipes.",
+  "type": "Consumable",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 0,
+  "game_types": [
+   "PvpLobby",
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "NoSell",
+   "BulkConsume",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 85943,
+  "chat_link": "[&AgG3TwEA]",
+  "icon": "https://render.guildwars2.com/file/D8A351CBB13B24E49F9755BD290F710964B8FD99/1203022.png",
+  "details": {
+   "type": "Immediate"
+  }
+ }
+}

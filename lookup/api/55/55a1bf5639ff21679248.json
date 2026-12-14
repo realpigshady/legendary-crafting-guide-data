@@ -1,0 +1,31 @@
+{
+ "key": "api:/v2/items:73248",
+ "request": {
+  "api": "/v2/items",
+  "id": "73248"
+ },
+ "fetched": "2026-12-14T11:15:28Z",
+ "source": "api",
+ "reply": {
+  "name": "Stabilizing Matrix",
+  "description": "Found in Chests of the Mists and salvaged from ascended rings. Used to stabilize dark energy for the safe construction of items. Can also be traded for Fractal Encryptions.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Ascended",
+  "vendor_value": 1000,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "NoSalvage",
+   "NoSell"
+  ],
+  "restrictions": [],
+  "id": 73248,
+  "chat_link": "[&AgEgHgEA]",
+  "icon": "https://render.guildwars2.com/file/1995007E91F8EE320FBA5805AEF27EECCF9CD3A0/1200208.png"
+ }
+}

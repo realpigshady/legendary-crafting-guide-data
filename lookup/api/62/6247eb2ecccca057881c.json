@@ -1,0 +1,32 @@
+{
+ "key": "api:/v2/items:43772",
+ "request": {
+  "api": "/v2/items",
+  "id": "43772"
+ },
+ "fetched": "2026-12-14T11:15:28Z",
+ "source": "api",
+ "reply": {
+  "name": "Charged Quartz Crystal",
+  "description": "Transform 25 Quartz into a Charged Quartz Crystal at a place of power.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Rare",
+  "vendor_value": 50,
+  "game_types": [
+   "Activity",
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoSalvage",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 43772,
+  "chat_link": "[&AgH8qgAA]",
+  "icon": "https://render.guildwars2.com/file/10ABB44B459640C30CB8BFAEA9DFEAE19C6ECD67/603251.png"
+ }
+}

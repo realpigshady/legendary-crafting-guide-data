@@ -1,0 +1,17 @@
+{
+ "key": "page:Karka Shell",
+ "request": {
+  "page": "Karka Shell"
+ },
+ "fetched": "2026-12-14T11:15:28Z",
+ "source": "wiki",
+ "reply": {
+  "title": "Karka Shell",
+  "redirected_from": null,
+  "missing": false,
+  "pageid": 69667,
+  "revid": 2609260,
+  "timestamp": "2022-10-23T00:10:38Z",
+  "content": "{{Item infobox\n| type = crafting material\n| material type = fine\n| material storage = Intermediate Crafting Materials\n| rarity = rare\n| value = 37\n| id = 37897\n}}\n[[Karka Shell]]s are dropped by karka of all sizes, and are used as a currency for equipment with the settler prefix via [[Southsun Economist]]s.\n\n== Acquisition ==\n=== Gathered from ===\n{{gathered from}}\n\n=== Dropped by ===\n{{dropped by}}\n\n=== Contained in ===\n{{contained in}}\n\n=== Rewarded by ===\n{{rewarded by}}\n\n==== [[Map Bonus Reward]] ====\n* Week 1 - [[Southsun Cove]] - 4 total\n* Week 2 - [[Southsun Cove]] - 4 total\n* Week 3 - [[Southsun Cove]] - 4 total\n* Week 4 - [[Southsun Cove]] - 4 total\n* Week 5 - [[Southsun Cove]] - 4 total\n* Week 6 - [[Southsun Cove]] - 4 total\n* Week 7 - [[Southsun Cove]] - 4 total\n* Week 8 - [[Southsun Cove]] - 4 total\n\nIt is currently '''Week {{#vardefineecho:index|{{#expr: ((({{#time: U | {{{date|now}}} {{{1|}}} }} - {{#time: U | 2015/10/08 20:00 }})/(60*60*24*7)) mod 8 )+1}}}}'''.\n\n== Used in ==\n{{recipe list by discipline}}\n\n== Vendors ==\n''Note: Due to extensive length, items sold by the [[Southsun Economist]] have been excluded.''\n{{Vendor query table|currency=Karka Shell|vendor=!Southsun Economist}}\n\n{{Fine crafting materials nav}}\n\n[[de:Karka-Panzer]]\n[[es:Caparazón karka]]\n[[fr:Carapace de karka]]"
+ }
+}

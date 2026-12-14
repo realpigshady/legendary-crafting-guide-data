@@ -1,0 +1,34 @@
+{
+ "key": "api:/v2/items:70724",
+ "request": {
+  "api": "/v2/items",
+  "id": "70724"
+ },
+ "fetched": "2026-12-14T11:15:28Z",
+ "source": "api",
+ "reply": {
+  "name": "Meteorite Ore",
+  "description": "Gathered from orichalcum nodes. Refine into ingots.",
+  "type": "CraftingMaterial",
+  "level": 0,
+  "rarity": "Exotic",
+  "vendor_value": 66,
+  "game_types": [
+   "Wvw",
+   "Dungeon",
+   "Pve"
+  ],
+  "flags": [
+   "AccountBound",
+   "NoMysticForge",
+   "NoSalvage",
+   "NoSell",
+   "DeleteWarning",
+   "AccountBindOnUse"
+  ],
+  "restrictions": [],
+  "id": 70724,
+  "chat_link": "[&AgFEFAEA]",
+  "icon": "https://render.guildwars2.com/file/1A5E936650E0A42F6565E867BA46057149A9CAF2/1301957.png"
+ }
+}
