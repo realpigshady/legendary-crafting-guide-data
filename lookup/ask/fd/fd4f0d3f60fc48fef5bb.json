@@ -3,7 +3,7 @@
  "request": {
   "ask": "[[Contains item::Rotted Titan Amber||Snowflake||Spool of Gossamer Thread||Thermocatalytic Reagent||Titan Heatstone||Watchwork Sprocket]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500|offset=0"
  },
- "fetched": "2026-12-08T14:54:06Z",
+ "fetched": "2026-12-15T23:54:55Z",
  "source": "wiki",
  "reply": {
   "query": {
@@ -523,42 +523,6 @@
      },
      "fulltext": "Generosity's Reward#contains184",
      "fullurl": "https://wiki.guildwars2.com/wiki/Generosity%27s_Reward#contains184",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Gift from Mawdrey II#contains98": {
-     "printouts": {
-      "Contains item": [
-       {
-        "fulltext": "Watchwork Sprocket",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Watchwork_Sprocket",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Contained in": [
-       {
-        "fulltext": "Gift from Mawdrey II",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_from_Mawdrey_II",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has contained item chance": [
-       "Chance"
-      ],
-      "Has contained item quantity": [
-       "1"
-      ],
-      "Is historical": [
-       "f"
-      ]
-     },
-     "fulltext": "Gift from Mawdrey II#contains98",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Gift_from_Mawdrey_II#contains98",
      "namespace": 0,
      "exists": "1",
      "displaytitle": ""
@@ -2071,11 +2035,11 @@
    "serializer": "SMW\\Serializers\\QueryResultSerializer",
    "version": 2,
    "meta": {
-    "hash": "cdab32f6b361a04ddd09411457a55ef0",
-    "count": 56,
+    "hash": "eaa46fc2010bd05a3b1782dc025f347d",
+    "count": 55,
     "offset": 0,
     "source": "",
-    "time": "0.239619"
+    "time": "0.258493"
    }
   }
  }

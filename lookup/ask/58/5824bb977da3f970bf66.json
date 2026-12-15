@@ -3,10 +3,9 @@
  "request": {
   "ask": "[[Sells item::Light Crafting Bag||Medium Crafting Bag||Heavy Crafting Bag||Light Karmic Crafting Bag||Medium Karmic Crafting Bag||Heavy Karmic Crafting Bag]][[Has vendor.Is historical::N]]|?Sells item|?Has vendor|?Has item cost|?Has item quantity|?Has game id|limit=200"
  },
- "fetched": "2026-12-04T18:41:31Z",
+ "fetched": "2026-12-15T23:49:23Z",
  "source": "wiki",
  "reply": {
-  "query-continue-offset": 200,
   "query": {
    "printrequests": [
     {
@@ -277,159 +276,6 @@
      },
      "fulltext": "Black Lion Statuette#vendor17",
      "fullurl": "https://wiki.guildwars2.com/wiki/Black_Lion_Statuette#vendor17",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Brass Nettlemoor#vendor24": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Light Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Brass Nettlemoor",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Brass Nettlemoor#vendor24",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor#vendor24",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Brass Nettlemoor#vendor25": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Medium Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Brass Nettlemoor",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Brass Nettlemoor#vendor25",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor#vendor25",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Brass Nettlemoor#vendor27": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Heavy Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Brass Nettlemoor",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Brass Nettlemoor#vendor27",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Brass_Nettlemoor#vendor27",
      "namespace": 0,
      "exists": "1",
      "displaytitle": ""
@@ -2531,312 +2377,6 @@
      "exists": "1",
      "displaytitle": ""
     },
-    "Jale#vendor24": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Light Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Jale",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Jale",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Jale#vendor24",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Jale#vendor24",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Jale#vendor25": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Medium Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Jale",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Jale",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Jale#vendor25",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Jale#vendor25",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Jale#vendor27": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Heavy Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Jale",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Jale",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Jale#vendor27",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Jale#vendor27",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Jocasta#vendor24": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Light Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Jocasta",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Jocasta#vendor24",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta#vendor24",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Jocasta#vendor25": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Medium Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Jocasta",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Jocasta#vendor25",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta#vendor25",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Jocasta#vendor27": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Heavy Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Jocasta",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Jocasta#vendor27",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Jocasta#vendor27",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
     "Karmic Converter#vendor12": {
      "printouts": {
       "Sells item": [
@@ -3139,312 +2679,6 @@
      },
      "fulltext": "Kodan Landspeaker (Renown Heart NPC)#vendor46",
      "fullurl": "https://wiki.guildwars2.com/wiki/Kodan_Landspeaker_(Renown_Heart_NPC)#vendor46",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Kriss#vendor24": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Light Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Kriss",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Kriss",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Kriss#vendor24",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Kriss#vendor24",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Kriss#vendor25": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Medium Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Kriss",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Kriss",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Kriss#vendor25",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Kriss#vendor25",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Kriss#vendor27": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Heavy Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Kriss",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Kriss",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Kriss#vendor27",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Kriss#vendor27",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Laurel Merchant#vendor24": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Light Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Laurel Merchant",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Laurel Merchant#vendor24",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant#vendor24",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Laurel Merchant#vendor25": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Medium Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Laurel Merchant",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Laurel Merchant#vendor25",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant#vendor25",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Laurel Merchant#vendor27": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Heavy Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Laurel Merchant",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Laurel Merchant#vendor27",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Laurel_Merchant#vendor27",
      "namespace": 0,
      "exists": "1",
      "displaytitle": ""
@@ -4315,159 +3549,6 @@
      },
      "fulltext": "Mezzar Richmire#vendor17",
      "fullurl": "https://wiki.guildwars2.com/wiki/Mezzar_Richmire#vendor17",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Nicola (laurel merchant)#vendor24": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Light Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Nicola (laurel merchant)",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Nicola (laurel merchant)#vendor24",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)#vendor24",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Nicola (laurel merchant)#vendor25": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Medium Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Nicola (laurel merchant)",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Nicola (laurel merchant)#vendor25",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)#vendor25",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Nicola (laurel merchant)#vendor27": {
-     "printouts": {
-      "Sells item": [
-       {
-        "fulltext": "Heavy Crafting Bag",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Crafting_Bag",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has vendor": [
-       {
-        "fulltext": "Nicola (laurel merchant)",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has item cost": [
-       {
-        "Has item value": {
-         "label": "Has item value",
-         "key": "Has_item_value",
-         "typeid": "_txt",
-         "item": [
-          "1"
-         ]
-        },
-        "Has item currency": {
-         "label": "Has item currency",
-         "key": "Has_item_currency",
-         "typeid": "_txt",
-         "item": [
-          "Laurel"
-         ]
-        }
-       }
-      ],
-      "Has item quantity": [
-       1
-      ],
-      "Has game id": []
-     },
-     "fulltext": "Nicola (laurel merchant)#vendor27",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Nicola_(laurel_merchant)#vendor27",
      "namespace": 0,
      "exists": "1",
      "displaytitle": ""
@@ -10456,16 +9537,271 @@
      "namespace": 0,
      "exists": "1",
      "displaytitle": ""
+    },
+    "Wizard's Gobbler/Ley-Energy Matter Converter#vendor46": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Lump of Aurillium"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Has game id": []
+     },
+     "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter#vendor46",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter#vendor46",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Ley-Energy Matter Converter#vendor48": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Lump of Aurillium"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Has game id": []
+     },
+     "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter#vendor48",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter#vendor48",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Ley-Energy Matter Converter#vendor72": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Light Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Light_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Airship Part"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Has game id": []
+     },
+     "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter#vendor72",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter#vendor72",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Ley-Energy Matter Converter#vendor73": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Medium Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Medium_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Airship Part"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Has game id": []
+     },
+     "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter#vendor73",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter#vendor73",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
+    },
+    "Wizard's Gobbler/Ley-Energy Matter Converter#vendor75": {
+     "printouts": {
+      "Sells item": [
+       {
+        "fulltext": "Heavy Karmic Crafting Bag",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Heavy_Karmic_Crafting_Bag",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has vendor": [
+       {
+        "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter",
+        "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter",
+        "namespace": 0,
+        "exists": "1",
+        "displaytitle": ""
+       }
+      ],
+      "Has item cost": [
+       {
+        "Has item value": {
+         "label": "Has item value",
+         "key": "Has_item_value",
+         "typeid": "_txt",
+         "item": [
+          "25"
+         ]
+        },
+        "Has item currency": {
+         "label": "Has item currency",
+         "key": "Has_item_currency",
+         "typeid": "_txt",
+         "item": [
+          "Airship Part"
+         ]
+        }
+       }
+      ],
+      "Has item quantity": [
+       1
+      ],
+      "Has game id": []
+     },
+     "fulltext": "Wizard's Gobbler/Ley-Energy Matter Converter#vendor75",
+     "fullurl": "https://wiki.guildwars2.com/wiki/Wizard%27s_Gobbler/Ley-Energy_Matter_Converter#vendor75",
+     "namespace": 0,
+     "exists": "1",
+     "displaytitle": ""
     }
    },
    "serializer": "SMW\\Serializers\\QueryResultSerializer",
    "version": 2,
    "meta": {
-    "hash": "dabb81c15b82584cd6dd61810e45c52f",
-    "count": 200,
+    "hash": "9e123bb8b6183411125941a589632a89",
+    "count": 187,
     "offset": 0,
     "source": "",
-    "time": "0.967452"
+    "time": "0.675680"
    }
   }
  }

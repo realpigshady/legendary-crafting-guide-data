@@ -3,7 +3,7 @@
  "request": {
   "ask": "[[Contains item::Glob of Ectoplasm||Honey Flower||Jar of Vegetable Oil||Jar of Vinegar||Jug of Water||Lowland Pine Log]]|?Contains item|?Contained in|?Has contained item chance|?Has contained item quantity|?Contained in.Is historical|limit=500|offset=0"
  },
- "fetched": "2026-12-08T14:54:02Z",
+ "fetched": "2026-12-15T23:54:51Z",
  "source": "wiki",
  "reply": {
   "query": {
@@ -1031,42 +1031,6 @@
      "exists": "1",
      "displaytitle": ""
     },
-    "Gift from Mawdrey II#contains29": {
-     "printouts": {
-      "Contains item": [
-       {
-        "fulltext": "Glob of Ectoplasm",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Glob_of_Ectoplasm",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Contained in": [
-       {
-        "fulltext": "Gift from Mawdrey II",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Gift_from_Mawdrey_II",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has contained item chance": [
-       "Chance"
-      ],
-      "Has contained item quantity": [
-       "1"
-      ],
-      "Is historical": [
-       "f"
-      ]
-     },
-     "fulltext": "Gift from Mawdrey II#contains29",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Gift_from_Mawdrey_II#contains29",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
     "Glob of Destabilized Ectoplasm#contains1": {
      "printouts": {
       "Contains item": [
@@ -1099,42 +1063,6 @@
      },
      "fulltext": "Glob of Destabilized Ectoplasm#contains1",
      "fullurl": "https://wiki.guildwars2.com/wiki/Glob_of_Destabilized_Ectoplasm#contains1",
-     "namespace": 0,
-     "exists": "1",
-     "displaytitle": ""
-    },
-    "Gunk-Covered Pellet#contains141": {
-     "printouts": {
-      "Contains item": [
-       {
-        "fulltext": "Glob of Ectoplasm",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Glob_of_Ectoplasm",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Contained in": [
-       {
-        "fulltext": "Gunk-Covered Pellet",
-        "fullurl": "https://wiki.guildwars2.com/wiki/Gunk-Covered_Pellet",
-        "namespace": 0,
-        "exists": "1",
-        "displaytitle": ""
-       }
-      ],
-      "Has contained item chance": [
-       "Chance"
-      ],
-      "Has contained item quantity": [
-       "1"
-      ],
-      "Is historical": [
-       "f"
-      ]
-     },
-     "fulltext": "Gunk-Covered Pellet#contains141",
-     "fullurl": "https://wiki.guildwars2.com/wiki/Gunk-Covered_Pellet#contains141",
      "namespace": 0,
      "exists": "1",
      "displaytitle": ""
@@ -2187,11 +2115,11 @@
    "serializer": "SMW\\Serializers\\QueryResultSerializer",
    "version": 2,
    "meta": {
-    "hash": "f23bbee90067f246634d5e5519901627",
-    "count": 59,
+    "hash": "86855a45a7951945278cae1e7d8dde59",
+    "count": 57,
     "offset": 0,
     "source": "",
-    "time": "0.381537"
+    "time": "0.274556"
    }
   }
  }
