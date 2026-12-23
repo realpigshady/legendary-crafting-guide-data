@@ -2085,6 +2085,52 @@
 "vendor_value": 198
 },
 {
+"chat_link": "[&AgFgIwEA]",
+"description": "This item no longer functions as siege equipment. It may be double-clicked to turn it into new siege or exchanged in bulk at siege merchants throughout the Mists.",
+"details": {
+"type": "Default"
+},
+"flags": [
+"NoMysticForge",
+"NoSalvage",
+"NoSell"
+],
+"game_types": [
+"Wvw"
+],
+"icon": "https://render.guildwars2.com/file/207028A267BDC2130B55EE4C92F2066937E8B008/1201512.png",
+"id": 74592,
+"level": 0,
+"name": "Superior Shield Generator Blueprint",
+"rarity": "Basic",
+"restrictions": [],
+"type": "Gizmo",
+"vendor_value": 1
+},
+{
+"chat_link": "[&AgEvJgEA]",
+"description": "This item no longer functions as siege equipment. It may be double-clicked to turn it into new siege or exchanged in bulk at siege merchants throughout the Mists.",
+"details": {
+"type": "Default"
+},
+"flags": [
+"NoMysticForge",
+"NoSalvage",
+"NoSell"
+],
+"game_types": [
+"Wvw"
+],
+"icon": "https://render.guildwars2.com/file/DC635179B70C1FC120DDE95FEE0DA99B1B430F34/1201511.png",
+"id": 75311,
+"level": 0,
+"name": "Shield Generator Blueprint",
+"rarity": "Basic",
+"restrictions": [],
+"type": "Gizmo",
+"vendor_value": 1
+},
+{
 "chat_link": "[&AgHeKQEA]",
 "description": "Created by ore synthesizers in Lost Precipice. Used to craft guild weapons and armor.",
 "flags": [
@@ -3142,5 +3188,5 @@
 "vendor_value": 0
 }
 ],
-"url": "https://api.guildwars2.com/v2/items?ids=19664,19681,19685,19686,19700,19711,19722,19729,19736,19737,19744,19748,21156,21157,21158,21160,21161,21260,21261,21262,21263,21264,24273,24280,24281,24282,24283,24286,24287,24288,24289,24292,24293,24294,24295,24298,24299,24300,24305,24335,24341,24344,24345,24348,24349,24350,24351,24354,24355,24356,24357,24358,24363,24473,24474,24475,24509,24511,24519,24521,36059,36060,36061,39090,39752,43320,45177,46731,46733,46735,50030,68109,69392,69432,69434,70718,72205,73537,74323,74356,76254,77479,77492,77510,77519,80890,81190,81319,81407,81449,81494,85681,85707,85961,86010,86018,86115,86177,86241,89216,89271,92272,104677,104728,104740,104751,104756,104831,104838,104856,104879,104883,104888,104897,104906,104911,104945,104961,104993,105001"
+"url": "https://api.guildwars2.com/v2/items?ids=19664,19681,19685,19686,19700,19711,19722,19729,19736,19737,19744,19748,21156,21157,21158,21160,21161,21260,21261,21262,21263,21264,24273,24280,24281,24282,24283,24286,24287,24288,24289,24292,24293,24294,24295,24298,24299,24300,24305,24335,24341,24344,24345,24348,24349,24350,24351,24354,24355,24356,24357,24358,24363,24473,24474,24475,24509,24511,24519,24521,36059,36060,36061,39090,39752,43320,45177,46731,46733,46735,50030,68109,69392,69432,69434,70718,72205,73537,74323,74356,74592,75311,76254,77479,77492,77510,77519,80890,81190,81319,81407,81449,81494,85681,85707,85961,86010,86018,86115,86177,86241,89216,89271,92272,104677,104728,104740,104751,104756,104831,104838,104856,104879,104883,104888,104897,104906,104911,104945,104961,104993,105001"
 }

@@ -3012,60 +3012,6 @@
 "vendor_value": 264
 },
 {
-"chat_link": "[&AgHLJgEA]",
-"default_skin": 6330,
-"description": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
-"details": {
-"attribute_adjustment": 682.88,
-"damage_type": "Physical",
-"defense": 0,
-"infix_upgrade": {
-"attributes": [
-{
-"attribute": "Power",
-"modifier": 239
-},
-{
-"attribute": "Precision",
-"modifier": 171
-},
-{
-"attribute": "CritDamage",
-"modifier": 171
-}
-],
-"id": 161
-},
-"infusion_slots": [],
-"max_power": 1111,
-"min_power": 985,
-"secondary_suffix_item_id": "",
-"suffix_item_id": 24561,
-"type": "Staff"
-},
-"flags": [
-"HideSuffix",
-"AccountBound",
-"NoSell",
-"DeleteWarning",
-"AccountBindOnUse"
-],
-"game_types": [
-"Activity",
-"Wvw",
-"Dungeon",
-"Pve"
-],
-"icon": "https://render.guildwars2.com/file/0538015EA723A0A8E06311CFA2AC45F4FCD1B8AC/1206520.png",
-"id": 75467,
-"level": 80,
-"name": "Ravenswood Branch",
-"rarity": "Exotic",
-"restrictions": [],
-"type": "Weapon",
-"vendor_value": 396
-},
-{
 "chat_link": "[&AgEhJwEA]",
 "description": "Contains the book \"Expertise in Short Bow Crafting\" and recipes for second-tier The Lover.",
 "details": {
@@ -3412,33 +3358,6 @@
 "vendor_value": 264
 },
 {
-"chat_link": "[&AgEsLAEA]",
-"description": "Contains the book \"Expertise in Runed Staff Crafting\" and a Recipe: Ravenswood Staff.",
-"details": {
-"type": "Default"
-},
-"flags": [
-"AccountBound",
-"NoMysticForge",
-"NoSalvage",
-"DeleteWarning",
-"AccountBindOnUse"
-],
-"game_types": [
-"Wvw",
-"Dungeon",
-"Pve"
-],
-"icon": "https://render.guildwars2.com/file/0BD9518026DDAF6354CC2E47B60D5A94F39E0BA5/1204777.png",
-"id": 76844,
-"level": 0,
-"name": "Tricks and Tips for Runed Staff Crafting",
-"rarity": "Exotic",
-"restrictions": [],
-"type": "Container",
-"vendor_value": 264
-},
-{
 "chat_link": "[&AgG3LAEA]",
 "description": "Contains the book \"Expertise in Hammer Crafting\" and recipes for second-tier The Colossus.",
 "details": {
@@ -3776,5 +3695,5 @@
 "vendor_value": 104
 }
 ],
-"url": "https://api.guildwars2.com/v2/items?ids=19704,19710,19720,19728,19730,19738,19744,19748,23038,23040,23041,23042,23045,24279,24285,24291,24297,24303,24308,24313,24318,24323,24328,24333,24338,24343,24347,24353,24506,24870,24871,24872,24873,24875,36038,38024,38130,38131,38132,38133,45175,45176,46733,46735,68944,70566,70610,70853,70960,70989,71078,71345,71429,71788,72028,72100,72111,72167,72629,72748,72827,72970,73003,73087,73382,73431,73706,74093,74094,74125,74163,74238,74275,74415,74655,74682,74815,75415,75467,75553,75564,75584,75592,75846,75891,76235,76239,76708,76795,76844,76983,77097,78330,78643,82678,83757,95663,95906,102487,104371,104411"
+"url": "https://api.guildwars2.com/v2/items?ids=19704,19710,19720,19728,19730,19738,19744,19748,23038,23040,23041,23042,23045,24279,24285,24291,24297,24303,24308,24313,24318,24323,24328,24333,24338,24343,24347,24353,24506,24870,24871,24872,24873,24875,36038,38024,38130,38131,38132,38133,45175,45176,46733,46735,68944,70566,70610,70853,70960,70989,71078,71345,71429,71788,72028,72100,72111,72167,72629,72748,72827,72970,73003,73087,73382,73431,73706,74093,74094,74125,74163,74238,74275,74415,74655,74682,74815,75415,75553,75564,75584,75592,75846,75891,76235,76239,76708,76795,76983,77097,78330,78643,82678,83757,95663,95906,102487,104371,104411"
 }

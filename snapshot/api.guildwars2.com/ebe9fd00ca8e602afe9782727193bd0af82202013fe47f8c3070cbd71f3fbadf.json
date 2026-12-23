@@ -2164,6 +2164,100 @@
 "type": "Default"
 },
 {
+"bits": [
+{
+"id": 102891,
+"type": "Item"
+},
+{
+"id": 103174,
+"type": "Item"
+},
+{
+"id": 103174,
+"type": "Item"
+},
+{
+"id": 103518,
+"type": "Item"
+},
+{
+"id": 103174,
+"type": "Item"
+},
+{
+"id": 103174,
+"type": "Item"
+},
+{
+"id": 102923,
+"type": "Item"
+},
+{
+"id": 103174,
+"type": "Item"
+},
+{
+"id": 103174,
+"type": "Item"
+},
+{
+"id": 102444,
+"type": "Item"
+},
+{
+"id": 103174,
+"type": "Item"
+},
+{
+"id": 103174,
+"type": "Item"
+},
+{
+"id": 103174,
+"type": "Item"
+},
+{
+"id": 103116,
+"type": "Item"
+}
+],
+"description": "You've found a place in the cycle of nature.",
+"flags": [
+"Pvp",
+"RepairOnLogin",
+"Permanent"
+],
+"icon": "https://render.guildwars2.com/file/F43A732A0106EAFDC67D72AA1DFF9F7338E55F16/3713021.png",
+"id": 9065,
+"locked_text": "",
+"name": "Untamed Crags Renown Mastery",
+"requirement": "Gain favor with the norn hunters to grow your friendship.",
+"tiers": [
+{
+"count": 1,
+"points": 1
+},
+{
+"count": 4,
+"points": 1
+},
+{
+"count": 7,
+"points": 1
+},
+{
+"count": 10,
+"points": 1
+},
+{
+"count": 14,
+"points": 1
+}
+],
+"type": "ItemSet"
+},
+{
 "description": "",
 "flags": [
 "Permanent"
@@ -7418,6 +7512,50 @@
 "type": "ItemSet"
 },
 {
+"description": "",
+"flags": [
+"CategoryDisplay",
+"MoveToTop",
+"Permanent"
+],
+"icon": "https://render.guildwars2.com/file/F43A732A0106EAFDC67D72AA1DFF9F7338E55F16/3713021.png",
+"id": 9057,
+"locked_text": "",
+"name": "Starlit Weald Mastery",
+"requirement": "Complete  map achievements throughout Starlit Weald.",
+"rewards": [
+{
+"count": 1,
+"id": 106627,
+"type": "Item"
+},
+{
+"id": 883,
+"region": "Magic",
+"type": "Mastery"
+}
+],
+"tiers": [
+{
+"count": 9,
+"points": 1
+},
+{
+"count": 18,
+"points": 2
+},
+{
+"count": 27,
+"points": 2
+},
+{
+"count": 36,
+"points": 5
+}
+],
+"type": "Default"
+},
+{
 "bits": [
 {
 "id": 102891,
@@ -9166,156 +9304,6 @@
 "type": "Default"
 },
 {
-"bits": [
-{
-"id": 92389,
-"text": "Finish the story chapter Silence in the \"Whisper in the Dark\" episode of the Icebrood Saga.",
-"type": "Item"
-},
-{
-"id": 9039,
-"text": "Unlock the Ancient Boreal Axe Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9011,
-"text": "Unlock the Ancient Boreal Dagger Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9009,
-"text": "Unlock the Ancient Boreal Focus Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9030,
-"text": "Unlock the Ancient Boreal Greatsword skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9044,
-"text": "Unlock the Ancient Boreal Hammer Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9008,
-"text": "Unlock the Ancient Boreal Longbow Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9025,
-"text": "Unlock the Ancient Boreal Mace Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9041,
-"text": "Unlock the Ancient Boreal Pistol Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9035,
-"text": "Unlock the Ancient Boreal Rifle Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9043,
-"text": "Unlock the Ancient Boreal Scepter Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9019,
-"text": "Unlock the Ancient Boreal Shield Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9022,
-"text": "Unlock the Ancient Boreal Short Bow Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9046,
-"text": "Unlock the Ancient Boreal Staff Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9045,
-"text": "Unlock the Ancient Boreal Sword Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9040,
-"text": "Unlock the Ancient Boreal Torch Skin to purchase.",
-"type": "Skin"
-},
-{
-"id": 9015,
-"text": "Unlock the Ancient Boreal Warhorn Skin to purchase.",
-"type": "Skin"
-}
-],
-"description": "",
-"flags": [
-"Pvp",
-"RepairOnLogin",
-"MoveToTop",
-"Permanent"
-],
-"id": 5035,
-"locked_text": "",
-"name": "Master of the Ancestral Forge",
-"requirement": "Collect all Restored Boreal weapons.",
-"rewards": [
-{
-"id": 477,
-"region": "Tundra",
-"type": "Mastery"
-},
-{
-"id": 349,
-"type": "Title"
-}
-],
-"tiers": [
-{
-"count": 1,
-"points": 1
-},
-{
-"count": 3,
-"points": 3
-},
-{
-"count": 5,
-"points": 3
-},
-{
-"count": 7,
-"points": 3
-},
-{
-"count": 9,
-"points": 5
-},
-{
-"count": 11,
-"points": 5
-},
-{
-"count": 13,
-"points": 5
-},
-{
-"count": 15,
-"points": 10
-},
-{
-"count": 17,
-"points": 15
-}
-],
-"type": "ItemSet"
-},
-{
 "description": "",
 "flags": [
 "Permanent"
@@ -9785,135 +9773,6 @@
 {
 "bits": [
 {
-"id": 9036,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9026,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9032,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9038,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9010,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9029,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9048,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9047,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9033,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9024,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9023,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9013,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9028,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9020,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9012,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-},
-{
-"id": 9031,
-"text": "A rare chance to drop from raid encounter bosses. May be purchased from Anette Eymundrdottir in the Bjora Marches.",
-"type": "Skin"
-}
-],
-"description": "",
-"flags": [
-"Pvp",
-"RepairOnLogin",
-"Permanent"
-],
-"id": 5042,
-"locked_text": "",
-"name": "Ancient Weaponeer",
-"requirement": "Collect all Ancient Boreal weapons.",
-"tiers": [
-{
-"count": 2,
-"points": 1
-},
-{
-"count": 4,
-"points": 1
-},
-{
-"count": 6,
-"points": 2
-},
-{
-"count": 8,
-"points": 2
-},
-{
-"count": 10,
-"points": 3
-},
-{
-"count": 12,
-"points": 3
-},
-{
-"count": 14,
-"points": 5
-},
-{
-"count": 16,
-"points": 10
-}
-],
-"type": "ItemSet"
-},
-{
-"bits": [
-{
 "id": 9174,
 "type": "Skin"
 },
@@ -10370,5 +10229,5 @@
 "type": "Default"
 }
 ],
-"url": "https://api.guildwars2.com/v2/achievements?ids=5035,5042,5085,5198,5199,5213,5220,5240,5252,5284,5325,5351,5482,5537,5565,5570,5585,5591,5633,5647,5659,5666,5676,5677,5678,5679,5680,5682,5684,5685,5720,5723,5730,5731,5734,5737,5740,5742,5743,5748,5749,5751,5756,5758,5763,5767,5770,5773,5778,5779,5787,5789,5790,5791,5792,5799,5804,5808,5811,5822,5824,5826,5829,5832,5833,5842,5861,5863,5865,5869,5870,5872,5879,5881,5882,5883,5884,5887,5888,5889,5890,5893,5898,5899,5901,5902,5906,5911,5921,5923,5925,5926,5928,5931,5935,5936,5938,5941,5942,5945,5948,5954,5957,5958,5964,5969,5971,5972,5973,5974,5976,5983,5984,5987,5991,5992,5993,5994,5995,5996,5999,6004,6005,6008,6014,6015,6016,6017,6018,6023,6024,6057,6068,6106,6179,6186,6188,6224,6258,6274,6299,6314,6317,6321,6330,6336,6342,6344,6363,6380,6423,6439,6471,6489,6505,6506,6511,6579,7114,7608,7800,7831,7938,7941,7942,8162,8164,8168,8179,8185,8229,8241,8256,8259,8273,8275,8296,8346,8348,8442,8449,8455,8505,8554,8582,8605,8625,8721,8761,8769,8814,8826,8857,8869,8880,8900,8915,8923,8969,8995"
+"url": "https://api.guildwars2.com/v2/achievements?ids=5085,5198,5199,5213,5220,5240,5252,5284,5325,5351,5482,5537,5565,5570,5585,5591,5633,5647,5659,5666,5676,5677,5678,5679,5680,5682,5684,5685,5720,5723,5730,5731,5734,5737,5740,5742,5743,5748,5749,5751,5756,5758,5763,5767,5770,5773,5778,5779,5787,5789,5790,5791,5792,5799,5804,5808,5811,5822,5824,5826,5829,5832,5833,5842,5861,5863,5865,5869,5870,5872,5879,5881,5882,5883,5884,5887,5888,5889,5890,5893,5898,5899,5901,5902,5906,5911,5921,5923,5925,5926,5928,5931,5935,5936,5938,5941,5942,5945,5948,5954,5957,5958,5964,5969,5971,5972,5973,5974,5976,5983,5984,5987,5991,5992,5993,5994,5995,5996,5999,6004,6005,6008,6014,6015,6016,6017,6018,6023,6024,6057,6068,6106,6179,6186,6188,6224,6258,6274,6299,6314,6317,6321,6330,6336,6342,6344,6363,6380,6423,6439,6471,6489,6505,6506,6511,6579,7114,7608,7800,7831,7938,7941,7942,8162,8164,8168,8179,8185,8229,8241,8256,8259,8273,8275,8296,8346,8348,8442,8449,8455,8505,8554,8582,8605,8625,8721,8761,8769,8814,8826,8857,8869,8880,8900,8915,8923,8969,8995,9057,9065"
 }

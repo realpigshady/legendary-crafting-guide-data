@@ -1,5 +1,5 @@
 {
-"fetched": 1797435406.3220713,
+"fetched": 1798026038.067847,
 "item": "Jug of Water",
 "kind": "vendor",
 "q": "d02facdde0bc",
@@ -1438,12 +1438,7 @@
 "NPC"
 ],
 "Has daily purchase cap": [],
-"Has item cost": [
-{
-"Has item currency": "Coin",
-"Has item value": "200"
-}
-],
+"Has item cost": [],
 "Has item quantity": [
 10
 ],
@@ -1495,6 +1490,35 @@
 "Jug of Water"
 ],
 "_subject": "Gambil#vendor6"
+},
+{
+"Has context": [
+"NPC"
+],
+"Has daily purchase cap": [],
+"Has item cost": [
+{
+"Has item currency": "Coin",
+"Has item value": "80"
+}
+],
+"Has item quantity": [
+10
+],
+"Has requirement": [],
+"Has total purchase cap": [],
+"Has vendor": [
+"Garik"
+],
+"Has weekly purchase cap": [],
+"Is historical": [
+"f"
+],
+"Located in": [],
+"Sells item": [
+"Jug of Water"
+],
+"_subject": "Garik#vendor7"
 },
 {
 "Has context": [
